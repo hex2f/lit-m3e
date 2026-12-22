@@ -248,6 +248,27 @@ body > m3e-navigation-bar {
   }
 }
 
+/* It flies between a card and the page. Without a card it comes and goes with the rest of the page. */
+::view-transition-old(preview):only-child {
+  animation: preview-out 90ms cubic-bezier(0.3, 0, 1, 1) both;
+}
+
+::view-transition-new(preview):only-child {
+  animation: preview-in 210ms 90ms cubic-bezier(0, 0, 0, 1) both;
+}
+
+@keyframes preview-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes preview-in {
+  from {
+    opacity: 0;
+  }
+}
+
 .page-header > .preview > div {
   zoom: 1.2;
 }

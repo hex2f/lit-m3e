@@ -15,8 +15,8 @@ export const pathOf = (url: string | URL) =>
 
 export interface Route {
   title: string;
-  /** Put the new page into the document. */
-  show: () => void;
+  /** Put the new page into the document. The transition waits for a promise. */
+  show: () => unknown;
 }
 
 export interface Router {
@@ -37,7 +37,7 @@ export async function start({ load, region }: Router) {
   let current = pathOf(location.href);
   const show = ({ title, show: render }: Route) => {
     document.title = title ? `${title} – lit-m3e` : 'lit-m3e';
-    render();
+    return render();
   };
 
   // WebKit restores the wrong position if the new page is longer than the old one.
@@ -58,8 +58,8 @@ export async function start({ load, region }: Router) {
         const pattern = patternOf(current, path);
         current = path;
         await pageTransition(
-          () => {
-            show(route);
+          async () => {
+            await show(route);
             const position = navigationType === 'traverse' && positions.get(destination.key);
             if (position) scrollTo(0, position);
             else event.scroll();
@@ -74,6 +74,6 @@ export async function start({ load, region }: Router) {
     });
   });
 
-  show(await load(current));
+  await show(await load(current));
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }

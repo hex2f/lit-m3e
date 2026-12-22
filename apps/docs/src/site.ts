@@ -197,14 +197,16 @@ await start({
     const route = await load(to);
     return {
       title: route.title,
-      show() {
+      async show() {
         const from = path;
         path = to;
         route.show();
         update();
         followInPane();
         // On the way back, the picture shrinks into its card.
-        if (to === 'components' && from.startsWith('components/')) linkPreview(from.slice(11));
+        if (to === 'components' && from.startsWith('components/')) {
+          return linkPreview(from.slice(11));
+        }
       },
     };
   },

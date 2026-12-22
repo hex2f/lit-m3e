@@ -64,12 +64,24 @@ class DocsPreview extends LitElement {
 }
 customElements.define('docs-preview', DocsPreview);
 
+let linked: HTMLElement | null = null;
+let timer = 0;
+
+const unlink = () => {
+  clearTimeout(timer);
+  if (linked) linked.style.viewTransitionName = '';
+  linked = null;
+};
+
 /** The picture of a card and the one at the top of its page are the same one. */
-export function linkPreview(name: string) {
-  const preview = document.querySelector<HTMLElement>(`docs-preview[name='${name}'] > .preview`);
-  if (!preview) return;
-  preview.style.viewTransitionName = 'preview';
-  setTimeout(() => (preview.style.viewTransitionName = ''), 1500);
+export async function linkPreview(name: string) {
+  const card = document.querySelector<DocsPreview>(`docs-preview[name='${name}']`);
+  await card?.updateComplete;
+  // Two with the same name would stop the transition.
+  unlink();
+  linked = card?.querySelector<HTMLElement>('.preview') ?? null;
+  if (linked) linked.style.viewTransitionName = 'preview';
+  timer = window.setTimeout(unlink, 1500);
 }
 
 export const componentsView = (entries: Entry[]) => html`
