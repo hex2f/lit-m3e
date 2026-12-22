@@ -10,7 +10,7 @@
   display: flex;
   flex-direction: column;
   flex: none;
-  padding-block: var(--_menu-padding);
+  padding-block: var(--_menu-padding) !important;
 }
 
 :host(:first-of-type) {
@@ -47,7 +47,7 @@
 }
 
 :host(:state(divided)) {
-  padding-block: 0;
+  padding-block: 0 !important;
 }
 
 :host(:state(divided))::before,
@@ -79,8 +79,8 @@
 }
 
 ::slotted(hr) {
-  block-size: 1px;
-  border: 0;
+  block-size: 1px !important;
+  border: 0 !important;
   background-color: var(--_menu-divider);
 }
 

@@ -182,8 +182,8 @@ m3e-icon-button:focus-visible,
 }
 
 ::slotted(m3e-divider) {
-  margin-block: 12px 0;
-  margin-inline: 36px 20px;
+  margin-block: 12px 0 !important;
+  margin-inline: 36px 20px !important;
 }
 
 /* Secondary destinations. While they leave they take no room, and are still visible. */
@@ -193,6 +193,6 @@ m3e-icon-button:focus-visible,
 
 ::slotted([layout='rail leaving']) {
   block-size: 0;
-  margin-block: 0;
+  margin-block: 0 !important;
   opacity: 0;
 }

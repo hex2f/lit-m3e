@@ -123,12 +123,19 @@ slot {
 .trailing m3e-icon-button,
 slot[name='trailing']::slotted(*) {
   flex: none;
+}
+
+.trailing m3e-icon-button {
   margin-inline: 4px;
+}
+
+slot[name='trailing']::slotted(*) {
+  margin-inline: 4px !important;
 }
 
 slot[name='trailing']::slotted(m3e-icon),
 slot[name='trailing']::slotted(svg) {
-  margin-inline: 12px;
+  margin-inline: 12px !important;
 }
 
 ::slotted(svg) {

@@ -37,7 +37,7 @@ slot[name='bar']::slotted(*) {
   min-inline-size: 0;
   max-inline-size: none;
   inline-size: 100%;
-  margin: 0;
+  margin: 0 !important;
 }
 
 :host([variant='divided']) .popup:popover-open slot[name='bar'] {

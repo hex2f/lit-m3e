@@ -211,9 +211,9 @@
   flex: 1;
   display: flex;
   align-items: flex-start;
-  margin-inline-end: calc(-1 * token(elevated-card.container.shape));
-  padding-block-start: 16px;
-  padding-inline-end: token(elevated-card.container.shape);
+  margin-inline-end: calc(-1 * token(elevated-card.container.shape)) !important;
+  padding-block-start: 16px !important;
+  padding-inline-end: token(elevated-card.container.shape) !important;
   background: token(sys.color.surface-container);
   transition: background-color token(sys.motion.spring.fast.effects);
 }

@@ -307,7 +307,7 @@ a.action {
 .end ::slotted(svg) {
   flex: none;
   /* In the middle of the first line, where everything is aligned to the top. */
-  margin-block: 4px;
+  margin-block: 4px !important;
 }
 
 .leading ::slotted(svg),
@@ -316,12 +316,13 @@ a.action {
   block-size: token(list.list-item.leading-icon.expressive.size);
 }
 
-/* Pictures. */
+/* Pictures. With the ratio, `img { height: auto }` of a page changes nothing. */
 .leading ::slotted(img),
 .leading ::slotted(picture),
 :host([media='image']) .leading ::slotted(*) {
   inline-size: token(list.list-item.leading-image.width);
   block-size: token(list.list-item.leading-image.height);
+  aspect-ratio: 1;
   border-radius: token(list.list-item.leading-image.expressive.shape);
   object-fit: cover;
   overflow: hidden;
@@ -331,6 +332,7 @@ a.action {
 :host([media='video']) .leading ::slotted(*) {
   inline-size: token(list.list-item.small.leading-video.width);
   block-size: token(list.list-item.small.leading-video.height);
+  aspect-ratio: 25 / 14;
   border-radius: token(list.list-item.leading-video.shape);
   object-fit: cover;
   overflow: hidden;
@@ -339,6 +341,7 @@ a.action {
 :host([media='large-video']) .leading ::slotted(*) {
   inline-size: token(list.list-item.large.leading-video.width);
   block-size: token(list.list-item.large.leading-video.height);
+  aspect-ratio: 57 / 32;
   border-radius: token(list.list-item.leading-video.shape);
   object-fit: cover;
   overflow: hidden;
@@ -353,7 +356,7 @@ a.action {
 .leading ::slotted(m3e-radio),
 .end ::slotted(m3e-checkbox),
 .end ::slotted(m3e-radio) {
-  margin: 4px;
+  margin: 4px !important;
 }
 
 /*
@@ -362,7 +365,7 @@ a.action {
  */
 .leading ::slotted(m3e-icon-button),
 .end ::slotted(m3e-icon-button) {
-  margin: -4px 4px;
+  margin: -4px 4px !important;
 }
 
 .end.buttons {
@@ -383,7 +386,7 @@ a.action {
 }
 
 :host(:state(top)) :is(.leading, .end) ::slotted(m3e-icon-button) {
-  margin-block: 4px;
+  margin-block: 4px !important;
 }
 
 :host(:state(top)) .trailing-text {

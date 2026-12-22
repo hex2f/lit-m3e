@@ -177,29 +177,32 @@ slot {
   pointer-events: auto;
 }
 
-.items ::slotted(m3e-icon-button),
 .more {
   margin-inline: 4px;
 }
 
+.items ::slotted(m3e-icon-button) {
+  margin-inline: 4px !important;
+}
+
 .items ::slotted(m3e-icon-button[width='narrow']) {
-  margin-inline: 8px;
+  margin-inline: 8px !important;
 }
 
 .items ::slotted(m3e-icon-button[width='wide']),
 .items ::slotted(m3e-icon-button:is([size='m'], [size='l'], [size='xl'])) {
-  margin-inline: 0;
+  margin-inline: 0 !important;
 }
 
 .items ::slotted(m3e-divider) {
   align-self: center !important;
-  margin-inline: 4px;
+  margin-inline: 4px !important;
   block-size: 40px;
 }
 
 /* The round end of the surface leaves as much room beside a button as above it. */
 :host(:not([variant='docked'])) .items ::slotted(m3e-button:first-child) {
-  margin-inline-start: 4px;
+  margin-inline-start: 4px !important;
 }
 
 :host(:not([variant='docked']))
@@ -417,17 +420,17 @@ slot[name='fab'] {
   }
 
   .items ::slotted(m3e-icon-button) {
-    margin-block: 4px;
-    margin-inline: 0;
+    margin-block: 4px !important;
+    margin-inline: 0 !important;
   }
 
   .items ::slotted(m3e-icon-button:is([size='m'], [size='l'], [size='xl'])) {
-    margin-block: 0;
+    margin-block: 0 !important;
   }
 
   .items ::slotted(m3e-divider) {
-    margin-block: 4px;
-    margin-inline: 0;
+    margin-block: 4px !important;
+    margin-inline: 0 !important;
     block-size: auto;
     inline-size: 40px;
   }
@@ -453,21 +456,21 @@ slot[name='fab'] {
 :host([position^='bottom']) {
   inset-inline: var(--_margin);
   inset-block-end: calc(var(--_margin) + var(--_safe-bottom));
-  margin-inline: auto;
+  margin-inline: auto !important;
 }
 
 :host([position^='top']) {
   inset-inline: var(--_margin);
   inset-block-start: calc(var(--_margin) + var(--_safe-top));
-  margin-inline: auto;
+  margin-inline: auto !important;
 }
 
 :host([position$='-start']) {
-  margin-inline-start: 0;
+  margin-inline-start: 0 !important;
 }
 
 :host([position$='-end']) {
-  margin-inline-end: 0;
+  margin-inline-end: 0 !important;
 }
 
 :host([vertical][position]:not([variant='docked'])) {
@@ -477,7 +480,7 @@ slot[name='fab'] {
 :host(:is([position='start'], [position='end'])) {
   inset-block: calc(var(--_margin) + var(--_safe-top)) calc(var(--_margin) + var(--_safe-bottom));
   block-size: fit-content;
-  margin-block: auto;
+  margin-block: auto !important;
 }
 
 :host([position='start']) {
@@ -492,8 +495,8 @@ slot[name='fab'] {
   inset-inline: 0;
   inset-block: auto 0;
   max-inline-size: none;
-  margin: 0;
-  padding-block-end: var(--_safe-bottom);
+  margin: 0 !important;
+  padding-block-end: var(--_safe-bottom) !important;
 }
 
 /* It covers the system bar, and there is no gap below when it swings up. */

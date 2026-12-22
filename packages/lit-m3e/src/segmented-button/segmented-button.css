@@ -6,7 +6,7 @@
   grid-auto-columns: minmax(48px, 1fr);
   grid-auto-flow: column;
   max-inline-size: 100%;
-  padding-inline-start: 1px;
+  padding-inline-start: 1px !important;
   vertical-align: middle;
 }
 
@@ -23,7 +23,7 @@
 }
 
 ::slotted(*) {
-  margin-inline-start: -1px;
+  margin-inline-start: -1px !important;
 }
 
 /* The focus ring is not covered by the next segment. */

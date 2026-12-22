@@ -153,14 +153,14 @@ slot[name='icon'] {
 ::slotted(img) {
   display: block;
   inline-size: 100%;
-  block-size: 100%;
+  block-size: 100% !important;
 }
 
 ::slotted([slot='avatar']) {
   --m3e-avatar-size: token(chips.avatar.size);
 
   inline-size: 100%;
-  block-size: 100%;
+  block-size: 100% !important;
   object-fit: cover;
 }
 

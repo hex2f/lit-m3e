@@ -98,7 +98,7 @@
 .media ::slotted(*) {
   display: block;
   inline-size: 100%;
-  block-size: 100%;
+  block-size: 100% !important;
 }
 
 .media ::slotted(:is(img, picture, video)) {

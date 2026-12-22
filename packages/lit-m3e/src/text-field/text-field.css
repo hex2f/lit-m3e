@@ -35,12 +35,12 @@ textarea.control {
 
 .field:has(textarea) > .end,
 .field:has(textarea) > :is(.leading, .trailing)::slotted(*) {
-  margin-block-start: calc(var(--_first) - 12px);
+  margin-block-start: calc(var(--_first) - 12px) !important;
 }
 
 .field:has(textarea) > m3e-icon-button,
 .field:has(textarea) > :is(.leading, .trailing)::slotted(m3e-icon-button) {
-  margin-block-start: calc(var(--_first) - 20px);
+  margin-block-start: calc(var(--_first) - 20px) !important;
 }
 
 /* Native decorations that the field replaces. */

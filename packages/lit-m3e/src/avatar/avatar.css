@@ -58,7 +58,7 @@ img {
 ::slotted(img),
 ::slotted(svg) {
   inline-size: 100%;
-  block-size: 100%;
+  block-size: 100% !important;
   object-fit: cover;
 }
 

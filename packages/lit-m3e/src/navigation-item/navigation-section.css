@@ -14,7 +14,7 @@
 
 /* The kit: 12px between sections, and a heading 36px high that is in line with the icons. */
 :host([layout~='rail']) {
-  margin-block-start: 12px;
+  margin-block-start: 12px !important;
 }
 
 :host([layout~='rail']) .label {

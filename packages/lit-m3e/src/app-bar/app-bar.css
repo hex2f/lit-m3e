@@ -80,12 +80,12 @@ slot[name='trailing'] {
 .leading > ::slotted(*),
 .trailing > ::slotted(*) {
   flex: none;
-  margin-inline: 4px;
+  margin-inline: 4px !important;
 }
 
 .leading > ::slotted([width='narrow']),
 .trailing > ::slotted([width='narrow']) {
-  margin-inline: 8px;
+  margin-inline: 8px !important;
 }
 
 /* An avatar, on its own or in an icon button, with the same target. */
@@ -96,12 +96,12 @@ slot[name='avatar'] {
 }
 
 slot[name='avatar']::slotted(:is(img, m3e-avatar)) {
-  margin-inline: calc((48px - token(app-bar.avatar.size)) / 2);
+  margin-inline: calc((48px - token(app-bar.avatar.size)) / 2) !important;
 }
 
 slot[name='avatar']::slotted(img) {
   inline-size: token(app-bar.avatar.size);
-  block-size: token(app-bar.avatar.size);
+  block-size: token(app-bar.avatar.size) !important;
   border-radius: token(sys.shape.corner.full);
   object-fit: cover;
 }
@@ -230,7 +230,7 @@ slot[name='avatar']::slotted(img) {
 
 .centered ::slotted([slot='logo']),
 :host([align='center']) .big ::slotted([slot='logo']) {
-  margin-inline: auto;
+  margin-inline: auto !important;
 }
 
 /* Search. The field fills the room up to 312px, and takes half of it from 624px on. */
@@ -307,7 +307,7 @@ slot[name='search'] {
 :host(:state(apart)) {
   position: relative;
   inset: auto;
-  margin-block-end: calc(-1 * var(--_overlap, 0px));
+  margin-block-end: calc(-1 * var(--_overlap, 0px)) !important;
   clip-path: inset(0 0 -100vh);
 }
 

@@ -47,6 +47,9 @@ in another file of the folder, export it from the main file.
 - `[size]`, `[variant]` and so on are only present when they differ from the default.
 - Style icons through their slot (`--m3e-icon-size`, `--m3e-icon-fill`, `color`), not `::slotted`,
   so that `m3e-icon` keeps its own transitions. Raw `svg` and `img` need `::slotted` for the size.
+- Every rule of the page wins over `:host` and `::slotted`, also `* { margin: 0; padding: 0 }` and
+  `img { height: auto }`, which Tailwind has. Where the look depends on such a property, write
+  `!important`. `test/resets.test.ts` checks it.
 - Keep an icon in one slot over state changes. Moving it to another slot restarts its styles.
 - Logical properties everywhere (`inline-size`, `padding-inline`, `inset-inline-start`). For what has
   no logical form use `:host(:dir(rtl)) .x`. WebKit does not match `:dir()` on all elements inside of a

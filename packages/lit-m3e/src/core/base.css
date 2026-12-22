@@ -4,6 +4,14 @@
   -webkit-tap-highlight-color: transparent;
 }
 
+/*
+ * The ring is on the visible part. Many pages have a rule like `:focus-visible { outline: … }` for
+ * everything, and would put a second one around the box. Only `!important` wins over them here.
+ */
+:host(:focus) {
+  outline: none !important;
+}
+
 :host([hidden]),
 [hidden] {
   display: none !important;

@@ -179,7 +179,7 @@
 
 /* A heading element keeps its meaning, but not its looks. */
 ::slotted([slot='headline']) {
-  margin: 0;
+  margin: 0 !important;
   font: inherit;
   letter-spacing: inherit;
 }
@@ -209,7 +209,7 @@
 
 /* A list has the padding of its items. */
 ::slotted(m3e-list) {
-  margin-inline: -24px;
+  margin-inline: -24px !important;
 }
 
 /* 16px above and 24px below the buttons. With their height that is more than the 72px of the page. */
