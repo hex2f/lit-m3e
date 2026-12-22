@@ -9,6 +9,13 @@ const served = new WeakSet<Element>();
  */
 export const takeOver = (host: ReactiveControllerHost & HTMLElement) => {
   served.add(host);
+  // An empty text leaves no node behind. Lit would write the next text into the comment there.
+  const comments = document.createTreeWalker(host.shadowRoot!, NodeFilter.SHOW_COMMENT);
+  while (comments.nextNode()) {
+    const { data, nextSibling } = comments.currentNode as Comment;
+    if (data === 'lit-part' && (nextSibling as Comment | null)?.data === '/lit-part')
+      nextSibling!.before('');
+  }
   void host.updateComplete.then(() => {
     served.delete(host);
     host.requestUpdate();
@@ -61,10 +68,9 @@ export class SlotController implements ReactiveController {
 
   /** The elements in a slot, without ones that are only fading out. */
   elements<T extends HTMLElement = HTMLElement>(name = ''): T[] {
-    const { children } = this.#host;
-    return children
-      ? ([...children].filter((child) => child.slot === name && !ghostly(child)) as T[])
-      : [];
+    if (!this.known) return [];
+    const children = [...this.#host.children] as T[];
+    return children.filter((child) => child.slot === name && !ghostly(child));
   }
 }
 

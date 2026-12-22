@@ -11,20 +11,24 @@ process.chdir(root);
 const dist = join(root, 'dist');
 rmSync(dist, { recursive: true, force: true });
 
-// One module per source file: an app loads only what it uses, and shared code once.
-const bundle = await rolldown({
-  input: Object.fromEntries([
-    ['index', 'src/index.ts'],
-    ...entries.map((name) => [`${name}/${name}`, `src/${name}/${name}.ts`]),
-  ]),
-  external: /^(lit|@lit|@material)/,
-  plugins: [m3eCss()],
+const options = {
   tsconfig: 'tsconfig.json',
   checks: { pluginTimings: false },
   onLog(level, log, handler) {
     if (level === 'warn') throw new Error(log.message);
     handler(level, log);
   },
+};
+
+// One module per source file: an app loads only what it uses, and shared code once.
+const bundle = await rolldown({
+  ...options,
+  input: Object.fromEntries([
+    ['index', 'src/index.ts'],
+    ...entries.map((name) => [`${name}/${name}`, `src/${name}/${name}.ts`]),
+  ]),
+  external: /^(lit|@lit)|material-colors/,
+  plugins: [m3eCss()],
 });
 await bundle.write({
   dir: 'dist',
@@ -37,11 +41,29 @@ await bundle.write({
 });
 await bundle.close();
 
+// The colour library in one file, with only what is used of it.
+const colors = await rolldown({
+  ...options,
+  input: { 'theme/material-colors': 'src/theme/material-colors.ts' },
+  treeshake: { moduleSideEffects: false },
+});
+await colors.write({
+  dir: 'dist',
+  format: 'es',
+  minify: true,
+  banner:
+    '/*! Material Color Utilities. Copyright Google LLC. Licensed under the Apache License 2.0 */',
+  entryFileNames: '[name].js',
+});
+await colors.close();
+
 const tsc = spawnSync('bunx', ['tsc', '-p', 'tsconfig.build.json'], {
   stdio: 'inherit',
   shell: true,
 });
 if (tsc.status) process.exit(tsc.status);
+// It is not a part of the public typings, and the package behind it is not a dependency.
+rmSync(join(dist, 'theme/material-colors.d.ts'));
 
 const manifest = analyze();
 writeFileSync('custom-elements.json', JSON.stringify(manifest, null, 1));

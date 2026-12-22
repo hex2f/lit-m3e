@@ -10,6 +10,9 @@ import styles from './shape.css';
 export * from '../core/shape-data.js';
 export { mixShapes, morphKeyframes, morphShape, Shape } from '../core/shapes.js';
 
+// Before the element: it can be in the page already, and runs as soon as it is defined.
+const EVENTS = ['pointerenter', 'pointerleave', 'pointerdown', 'pointerup', 'pointercancel'];
+
 /**
  * One of the 35 abstract shapes of Material, for decoration: a crop for an image, the background
  * of an icon, an avatar. It morphs whenever `name` changes, and follows a new name in the middle
@@ -139,8 +142,6 @@ export class M3eShape extends M3eElement {
     </div>`;
   }
 }
-
-const EVENTS = ['pointerenter', 'pointerleave', 'pointerdown', 'pointerup', 'pointercancel'];
 
 declare global {
   interface HTMLElementTagNameMap {

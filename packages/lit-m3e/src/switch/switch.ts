@@ -1,4 +1,4 @@
-import { html, isServer, nothing, type CSSResultGroup, type PropertyValues } from 'lit';
+import { html, nothing, type CSSResultGroup, type PropertyValues } from 'lit';
 import { property, query, state } from 'lit/decorators.js';
 import { classMap } from 'lit/directives/class-map.js';
 import { drag, type DragMove } from '../core/drag.js';
@@ -231,7 +231,7 @@ export class M3eSwitch extends SelectionControlElement {
   protected override render() {
     const { on } = this;
     const both = this.icons === 'both';
-    const drawn = isServer || !this.#slots.has('selected-icon');
+    const drawn = !this.#slots.has('selected-icon');
     return html`<span class=${classMap({ root: true, on, 'with-icon': both })}>
       <span class="track" part="track"></span>
       <span class="surface"></span>

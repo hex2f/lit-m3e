@@ -179,7 +179,7 @@ export async function createTheme({
     Score,
     TonalPalette,
     Variant,
-  } = await import('@material/material-color-utilities');
+  } = await import('./material-colors.js');
 
   const argb =
     typeof source === 'string'

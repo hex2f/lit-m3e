@@ -151,6 +151,10 @@ function createLoops(): Loop[] {
   ];
 }
 
+// Before the element: it can be in the page already, and runs as soon as it is defined.
+const reduced =
+  typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : null;
+
 /**
  * A shape that keeps changing its form while something loads, for waits between 200ms and 5s.
  * It does not say how long it takes. For longer waits, or known progress, use
@@ -300,9 +304,6 @@ export class M3eLoadingIndicator extends M3eElement {
     return html`<div class="shape" part="shape" style=${this.#first}></div>`;
   }
 }
-
-const reduced =
-  typeof matchMedia === 'function' ? matchMedia('(prefers-reduced-motion: reduce)') : null;
 
 declare global {
   interface HTMLElementTagNameMap {

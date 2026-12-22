@@ -9,6 +9,7 @@ import { nativeMessage, type FormValue } from '../core/form-control.js';
 import { closeIcon, edit2Icon, todayIcon } from '../core/icons.js';
 import { animate, beginTransition, isMoving } from '../core/motion.js';
 import { PickerElement } from '../core/picker.js';
+import { isServed } from '../core/slots.js';
 import { fill, renderLanguageOf, strings } from '../core/strings.js';
 import '../icon-button/icon-button.js';
 import {
@@ -712,7 +713,7 @@ export class M3eDatePicker extends PickerElement {
 
   /** The name from a `<label>` or from `aria-label`. */
   get #outerLabel() {
-    if (this.ariaLabel || isServer) return this.ariaLabel ?? '';
+    if (this.ariaLabel || isServed(this)) return this.ariaLabel ?? '';
     const labels = [...this.labels] as HTMLElement[];
     return labels.map((label) => label.textContent.trim()).join(' ');
   }

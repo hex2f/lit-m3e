@@ -197,7 +197,7 @@ export class M3eSearchBar extends FormControlElement {
     const beside =
       trailing > 0 && (expanded ? expanded === 'docked' && trailing < 2 : !avatar && trailing < 2);
     const off = (on: boolean) => (on ? '' : 'off');
-    const name = this.ariaLabel || this.label || (isServer ? '' : this.#labelText);
+    const name = this.ariaLabel || this.label || (slots.known ? this.#labelText : '');
 
     return html`<div class="surface" part="surface">
       <div class=${classMap({ leading: true, empty: !leading && !expanded })}>

@@ -3,6 +3,7 @@ import { property, query } from 'lit/decorators.js';
 import { flag } from '../core/element.js';
 import type { FormValue } from '../core/form-control.js';
 import { OverlayEvent } from '../core/overlay.js';
+import { isServed } from '../core/slots.js';
 import { itemsIn } from '../menu/items.js';
 import '../menu/menu.js';
 import type { M3eMenu } from '../menu/menu.js';
@@ -68,7 +69,7 @@ export abstract class ListFieldElement extends FieldElement {
 
   /** All options, also those that are hidden. */
   get options(): M3eOption[] {
-    if (isServer) return [];
+    if (isServed(this)) return [];
     return [...itemsIn(this)].filter((item): item is M3eOption => item instanceof M3eOption);
   }
 

@@ -24,7 +24,8 @@
   "files": [
     "dist",
     "styles",
-    "custom-elements.json"
+    "custom-elements.json",
+    "THIRD-PARTY-LICENSES.txt"
   ],
   "customElements": "custom-elements.json",
   "exports": {
@@ -69,7 +70,7 @@
     "test": "vitest run",
     "typecheck": "tsc -p .",
     "build:index": "node scripts/build-index.mjs",
-    "test:ssr": "node test/ssr.mjs",
+    "test:ssr": "node --test test/ssr.mjs test/hydration.mjs",
     "size": "node scripts/size.mjs"
   },
   "peerDependencies": {
@@ -93,12 +94,13 @@
     }
   },
   "dependencies": {
-    "@material/material-color-utilities": "^0.4.0",
     "lit": "^3.3.3"
   },
   "devDependencies": {
     "@custom-elements-manifest/analyzer": "^0.11.0",
     "@lit-labs/ssr": "^4.1.0",
+    "@lit-labs/ssr-client": "^1.1.8",
+    "@material/material-color-utilities": "^0.4.0",
     "@types/node": "^24.19.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",

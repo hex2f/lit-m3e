@@ -80,7 +80,12 @@ in another file of the folder, export it from the main file.
 - A parent never forces its children to have a certain tag if a role is enough.
 - Constructors do not touch attributes, children or `document`. Rendering must work without a DOM
   (server rendering): guard browser APIs with `isServer`, or use them in `firstUpdated`, `updated` and
-  event handlers only.
+  event handlers only. The first update in a browser has to render the same as the server, which knows
+  only the attributes: not the children, the elements around, the language or the date. Ask
+  `isServed(this)` or `slots.known`; another update follows. `bun run test:ssr` checks it after a
+  build, so add new elements to the samples in `test/hydration.mjs`.
+- Constants go before the class. Elements can be in the page already, and then run as soon as they are
+  defined.
 - Document every public thing with JSDoc: a description that says when to use it, `@slot`, `@fires`,
   `@csspart`, `@cssprop`, and a comment on each property. The docs and typings are generated from it.
 - Export types for all enums. Add the tag to `HTMLElementTagNameMap`.

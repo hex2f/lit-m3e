@@ -13,7 +13,7 @@ import {
 } from '../core/motion.js';
 import part from '../core/part.css';
 import { PartsController } from '../core/parts.js';
-import { SlotController } from '../core/slots.js';
+import { isServed, SlotController } from '../core/slots.js';
 import { strings } from '../core/strings.js';
 import { StyleMotion } from '../core/style-motion.js';
 import type { M3eChipSet } from './chip-set.js';
@@ -155,10 +155,15 @@ export class M3eChip extends ActionElement {
   }
 
   /** Whether a click selects the chip. */
+  /** What the set around it allows. */
+  get #selection() {
+    return (!isServed(this) && this.#set?.selection) || 'none';
+  }
+
   get #selectable() {
     if (this.dropdown && !this.#splits) return false;
     if (this.variant === 'filter') return true;
-    return this.variant === 'input' && (this.#set?.selection ?? 'none') !== 'none';
+    return this.variant === 'input' && this.#selection !== 'none';
   }
 
   protected override ignores(event: Event) {
@@ -259,7 +264,7 @@ export class M3eChip extends ActionElement {
   }
 
   get #semantics() {
-    const single = this.#selectable && this.#set?.selection === 'single';
+    const single = this.#selectable && this.#selection === 'single';
     return {
       role: single ? 'radio' : 'button',
       ariaChecked: single ? this.selected : null,

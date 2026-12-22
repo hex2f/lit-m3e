@@ -5,7 +5,7 @@ import { ControlElement } from '../core/control.js';
 import { define, flag } from '../core/element.js';
 import { hitsControl } from '../core/interactive.js';
 import { PressController } from '../core/press.js';
-import { SlotController } from '../core/slots.js';
+import { isServed, SlotController } from '../core/slots.js';
 import surfaceStyles from '../core/surface.css';
 import styles from './carousel-item.css';
 
@@ -384,7 +384,7 @@ export class M3eCarouselItem extends ControlElement {
   #renderAction() {
     if (!this.#acts) return nothing;
     const user = this.getAttribute?.('aria-label');
-    const name = user || (isServer ? this.label : this.#name) || nothing;
+    const name = user || (isServed(this) ? this.label : this.#name) || nothing;
     return this.#isLink
       ? html`<a
           class="action"

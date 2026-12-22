@@ -12,6 +12,7 @@ import action from './action.css';
 import { ControlElement } from './control.js';
 import { flag, option } from './element.js';
 import { PressController, type PressOptions } from './press.js';
+import { isServed } from './slots.js';
 import surface from './surface.css';
 
 /** What names and describes an element. The control inside of it needs it too. */
@@ -162,7 +163,8 @@ export abstract class ActionElement extends ControlElement {
 
   /** Tab index of the control inside. */
   protected get innerTabIndex() {
-    return this.#tabIndex;
+    // A set around it may have spoken before it took over the markup of a server.
+    return isServed(this) ? null : this.#tabIndex;
   }
 
   /**

@@ -15,3 +15,11 @@ for (const { tagName, module } of elementsOf(analyze())) {
     assert.match(markup, /shadowroot/);
   });
 }
+
+test('a theme for the page', async () => {
+  const { createTheme, themeCss } = await import('../dist/theme/theme.js');
+  assert.match(
+    themeCss(await createTheme({ source: '#6750a4' })),
+    /--md-sys-color-primary: light-dark/,
+  );
+});

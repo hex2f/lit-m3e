@@ -8,6 +8,7 @@ import { asciiDigits, numberFormat } from '../core/format.js';
 import { FormControlElement, nativeMessage, type FormValue } from '../core/form-control.js';
 import { nameByLabels } from '../core/labels.js';
 import { prefersReducedMotion, resolveSpring } from '../core/motion.js';
+import { isServed } from '../core/slots.js';
 import { solveSpring, type Solution } from '../core/spring.js';
 import { fill, languageOf, renderLanguageOf, strings } from '../core/strings.js';
 import styles from './scroll-field.css';
@@ -677,7 +678,7 @@ export class M3eScrollField extends FormControlElement {
 
   #label() {
     const own = this.getAttribute('aria-label');
-    if (own || isServer) return own ?? '';
+    if (own || isServed(this)) return own ?? '';
     return [...(this.labels as NodeListOf<HTMLLabelElement>)]
       .map((label) => label.textContent.trim())
       .join(' ');

@@ -5,7 +5,7 @@ import { flag, option } from '../core/element.js';
 import { FormControlElement } from '../core/form-control.js';
 import { cancelIcon, errorIcon } from '../core/icons.js';
 import { beginTransition, isMoving } from '../core/motion.js';
-import { SlotController } from '../core/slots.js';
+import { isServed, SlotController } from '../core/slots.js';
 import { strings } from '../core/strings.js';
 import '../icon-button/icon-button.js';
 import styles from './field.css';
@@ -166,7 +166,7 @@ export abstract class FieldElement extends FormControlElement {
   /** Name for the control if there is no label inside of the field. */
   protected get controlLabel(): string | undefined {
     if (this.ariaLabel) return this.ariaLabel;
-    if (this.label || isServer) return undefined;
+    if (this.label || isServed(this)) return undefined;
     const labels = [...this.labels] as HTMLElement[];
     return labels.map((label) => label.textContent!.trim()).join(' ') || undefined;
   }
@@ -297,7 +297,7 @@ export abstract class FieldElement extends FormControlElement {
 
   /** Whether the outline has a gap for the label. */
   get #notched() {
-    return this.baseline && this.variant === 'outlined' && Boolean(this.label) && !isServer;
+    return this.baseline && this.variant === 'outlined' && Boolean(this.label) && !isServed(this);
   }
 
   #measureLabel() {
