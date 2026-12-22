@@ -1,0 +1,119 @@
+:host {
+  --_size: token(list.list-item.leading-avatar.size);
+
+  display: inline-flex;
+  flex: none;
+  vertical-align: middle;
+  inline-size: var(--m3e-avatar-size, var(--_size));
+  block-size: var(--m3e-avatar-size, var(--_size));
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.surface {
+  position: relative;
+  flex: 1;
+  overflow: clip;
+  background-color: token(list.list-item.leading-avatar.color);
+  color: token(list.list-item.leading-avatar-label.color);
+  typescale: token(list.list-item.leading-avatar-label);
+}
+
+:host(:not(:state(shaped))) .surface {
+  border-radius: token(list.list-item.leading-avatar.shape);
+}
+
+.content,
+.check,
+img {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    opacity token(sys.motion.spring.default.effects),
+    scale token(sys.motion.spring.fast.spatial);
+}
+
+/* The kit draws the icons a bit larger than the letter: 24 of 40px. */
+.content,
+.check {
+  --m3e-icon-size: calc(var(--m3e-avatar-size, var(--_size)) * 0.6);
+}
+
+.person {
+  inline-size: 100%;
+  block-size: 100%;
+  fill: currentColor;
+}
+
+::slotted(img),
+::slotted(svg) {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+img.loading,
+.covered,
+.check,
+:host([selected]) .content,
+:host([selected]) img {
+  opacity: 0;
+}
+
+.check {
+  scale: 0.6;
+}
+
+:host([selected]) .check {
+  opacity: 1;
+  scale: 1;
+}
+
+/* Sizes. The letter grows with the container. */
+:host([size='xs']) {
+  --_size: token(chips.avatar.size);
+}
+
+:host([size='xs']) .surface {
+  typescale: token(sys.typescale.label-small);
+}
+
+:host([size='s']) {
+  --_size: token(app-bar.avatar.size);
+}
+
+:host([size='s']) .surface {
+  typescale: token(sys.typescale.title-small);
+}
+
+/* The two large sizes are those of the examples and of the 3D avatars in the kit. */
+:host([size='l']) {
+  --_size: 96px;
+}
+
+:host([size='l']) .surface {
+  typescale: token(sys.typescale.display-small);
+}
+
+:host([size='xl']) {
+  --_size: 120px;
+}
+
+:host([size='xl']) .surface {
+  typescale: token(sys.typescale.display-medium);
+}
+
+@media (forced-colors: active) {
+  :host(:not(:state(shaped))) .surface {
+    border: 1px solid CanvasText;
+  }
+}

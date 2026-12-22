@@ -1,0 +1,243 @@
+:host {
+  --_container: token(elevated-card.container.color);
+  --_shape: token(elevated-card.container.shape);
+  --_elevation: token(elevated-card.container.elevation);
+  --_hover-elevation: token(elevated-card.hover.container.elevation);
+  --_dragged-elevation: token(elevated-card.dragged.container.elevation);
+  --_outline: transparent;
+  --_state-layer: token(elevated-card.hover.state-layer.color);
+  --m3e-icon-size: token(elevated-card.icon.size);
+
+  display: flex;
+  isolation: isolate;
+  min-inline-size: 0;
+  color: token(sys.color.on-surface);
+  typescale: token(sys.typescale.body-medium);
+}
+
+/* While layout motion changes its size, it cuts what sticks out. This leaves room for the shadow. */
+@supports (overflow-clip-margin: 1px) {
+  :host {
+    overflow: clip;
+    overflow-clip-margin: 32px;
+  }
+}
+
+:host([variant='filled']) {
+  --_container: token(filled-card.container.color);
+  --_elevation: token(filled-card.container.elevation);
+  --_hover-elevation: token(filled-card.hover.container.elevation);
+  --_dragged-elevation: token(filled-card.dragged.container.elevation);
+}
+
+:host([variant='outlined']) {
+  --_container: token(outlined-card.container.color);
+  --_elevation: token(outlined-card.container.elevation);
+  --_hover-elevation: token(outlined-card.hover.container.elevation);
+  --_dragged-elevation: token(outlined-card.dragged.container.elevation);
+  --_outline: token(outlined-card.outline.color);
+}
+
+/* A card that is only a container is no control: no hand, and its text can be selected. */
+:host(:not(:state(acts))) {
+  cursor: auto;
+  user-select: auto;
+  -webkit-user-select: auto;
+  touch-action: auto;
+}
+
+:host(:not(:state(acts)))::before {
+  content: none;
+}
+
+/* The browser leaves sideways moves of a finger to the card. */
+:host(:state(swipes)) {
+  touch-action: pan-y pinch-zoom;
+}
+
+.surface {
+  display: flex;
+  border-radius: var(--_shape);
+  background-color: var(--_container);
+  box-shadow: var(--_elevation);
+  transition:
+    background-color token(sys.motion.spring.fast.effects),
+    box-shadow token(sys.motion.spring.default.effects);
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  padding: var(--m3e-card-padding, 0px);
+}
+
+/* Over the pictures in the card, too. */
+.surface::before,
+.surface::after {
+  z-index: 1;
+}
+
+:host(:not(:state(acts), :state(dragged))) .surface::before {
+  opacity: 0;
+}
+
+@media (hover: hover) {
+  :host(:state(acts):hover) .surface {
+    box-shadow: var(--_hover-elevation);
+  }
+}
+
+:host(:state(acts):is(:state(pressed), :disabled, [soft-disabled])) .surface {
+  box-shadow: var(--_elevation);
+}
+
+:host(:state(dragged)) {
+  z-index: 1;
+}
+
+:host(:state(dragged)) .surface {
+  box-shadow: var(--_dragged-elevation);
+}
+
+/*
+ * Over the content, so that a picture at the edge does not cover it, and takes no room. A token
+ * makes it on-surface on focus, but the guidelines and the design kit only add the focus ring.
+ */
+:host([variant='outlined']) .surface > .outline {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border: token(outlined-card.outline.width) solid var(--_outline);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+/* Pictures fill the width. */
+::slotted(:is(img, picture, video)) {
+  max-inline-size: 100%;
+  object-fit: cover;
+}
+
+/* A card with an action and with controls inside. The action lies behind the content. */
+.action {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  appearance: none;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  cursor: inherit;
+}
+
+.action.raised {
+  z-index: 1;
+}
+
+.surface:has(> .action:focus-visible) {
+  outline-width: token(sys.state.focus-indicator.thickness);
+  outline-offset: token(sys.state.focus-indicator.outer-offset);
+  animation: focus-ring token(sys.motion.spring.fast.spatial);
+}
+
+.surface:has(> .action:focus-visible)::before {
+  opacity: token(sys.state.focus.state-layer-opacity);
+}
+
+/* Disabled ------------------------------------------------------------------------------------- */
+
+:host(:is(:disabled, [soft-disabled])) {
+  --_container: token-mix(
+    elevated-card.disabled.container.color,
+    elevated-card.disabled.container.opacity
+  );
+}
+
+/* The token says on-surface, but the guidelines draw the colour of the container. */
+:host([variant='filled']:is(:disabled, [soft-disabled])) {
+  --_container: token-mix(filled-card.container.color, filled-card.disabled.container.opacity);
+}
+
+:host([variant='outlined']:is(:disabled, [soft-disabled])) {
+  --_container: token(outlined-card.container.color);
+  --_outline: token-mix(
+    outlined-card.disabled.outline.color,
+    outlined-card.disabled.outline.opacity
+  );
+}
+
+:host(:is(:disabled, [soft-disabled])) .content {
+  opacity: token(filled-card.disabled.container.opacity);
+}
+
+/* Swipe action -------------------------------------------------------------------------------- */
+
+.swipe {
+  position: absolute;
+  z-index: -1;
+  inset-block: 0;
+  inset-inline-start: 0;
+  display: flex;
+  min-inline-size: 80px;
+  visibility: hidden;
+}
+
+:host(:state(swiped)) {
+  overflow: clip;
+  overflow-clip-margin: 0px;
+  border-radius: var(--_shape);
+  box-shadow: var(--_elevation);
+}
+
+:host(:state(swiped)) .swipe {
+  visibility: visible;
+}
+
+/* The outline of the card moves along. This one stays around both. */
+:host([variant='outlined']:state(swiped))::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: token(outlined-card.outline.width) solid var(--_outline);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+/* The button fills the whole strip, and goes on below the round corners of the card. */
+.swipe ::slotted(*) {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  margin-inline-end: calc(-1 * token(elevated-card.container.shape));
+  padding-block-start: 16px;
+  padding-inline-end: token(elevated-card.container.shape);
+  background: token(sys.color.surface-container);
+  transition: background-color token(sys.motion.spring.fast.effects);
+}
+
+.swipe ::slotted([selected]) {
+  background: token(sys.color.inverse-primary);
+}
+
+@media (forced-colors: active) {
+  .surface > .outline {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border: 1px solid ButtonBorder;
+    border-radius: inherit;
+    pointer-events: none;
+  }
+
+  :host(:is(:disabled, [soft-disabled])) .surface > .outline {
+    border-color: GrayText;
+  }
+
+  :host(:is(:disabled, [soft-disabled])) .content {
+    color: GrayText;
+    opacity: 1;
+  }
+}
