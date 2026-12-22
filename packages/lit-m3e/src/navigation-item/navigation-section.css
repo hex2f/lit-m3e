@@ -1,0 +1,32 @@
+/* The rail or drawer around it writes its layout into the `layout` attribute. */
+:host {
+  display: block;
+}
+
+.label {
+  box-sizing: border-box;
+  overflow: hidden;
+  color: token(nav-rail.item.inactive.label-text.color);
+  typescale: token(nav-rail.item.horizontal.label-text.font);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* The kit: 12px between sections, and a heading 36px high that is in line with the icons. */
+:host([layout~='rail']) {
+  margin-block-start: 12px;
+}
+
+:host([layout~='rail']) .label {
+  padding-block: 8px;
+  padding-inline: calc(
+    token(nav-rail.expanded.vertical.trailing-space) +
+      token(nav-rail.item.active-indicator.leading-space)
+  );
+}
+
+:host([layout~='drawer']) .label {
+  padding: 18px 16px;
+  color: token(navigation-drawer.headline.color);
+  typescale: token(navigation-drawer.headline);
+}

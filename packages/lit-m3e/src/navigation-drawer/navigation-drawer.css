@@ -1,0 +1,53 @@
+:host(:not([open])) {
+  inline-size: 0;
+}
+
+.home {
+  justify-content: flex-end;
+}
+
+.panel {
+  inline-size: token(navigation-drawer.container.width);
+  /* A narrow window still shows a part of the page, to press on. */
+  max-inline-size: calc(100vw - 56px - var(--_safe));
+}
+
+:host(:not([open], :state(shown))) .panel {
+  display: none;
+}
+
+/* Tokens name another scrim. The elevation page has one for everything. See overlay.css. */
+.home,
+.sheet {
+  border-start-end-radius: token(sys.shape.corner.large);
+  border-end-end-radius: token(sys.shape.corner.large);
+}
+
+.home {
+  background-color: token(navigation-drawer.standard.container.color);
+  box-shadow: token(navigation-drawer.standard.container.elevation);
+}
+
+.sheet {
+  background-color: token(navigation-drawer.modal.container.color);
+  box-shadow: token(navigation-drawer.modal.container.elevation);
+}
+
+.items {
+  padding: 12px;
+  padding-block: calc(12px + env(safe-area-inset-top, 0px))
+    calc(12px + env(safe-area-inset-bottom, 0px));
+}
+
+:host(:not([open])) .items {
+  opacity: 0;
+}
+
+::slotted(*) {
+  flex: none;
+}
+
+/* 28px from the edges of the drawer. The items and headings around it have enough space inside. */
+::slotted(m3e-divider) {
+  margin-inline: 16px;
+}
