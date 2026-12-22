@@ -11,6 +11,7 @@ import {
   morphShape,
   pill,
   shapes,
+  softBoom,
   softBurst,
   sunny,
   type M3eShape,
@@ -25,8 +26,8 @@ const clip = (el: Element) => el.shadowRoot!.querySelector<HTMLElement>('.shape'
 const outline = (el: Element) => numbers(getComputedStyle(el).clipPath);
 const supported = CSS.supports('clip-path', circle.css);
 
-/** The area of an outline in percent of its box, from the ends and middles of its curves. */
-function area(values: number[]) {
+/** Points all along an outline. */
+function along(values: number[]) {
   const points: [number, number][] = [[values[0]!, values[1]!]];
   for (let i = 2; i + 5 < values.length; i += 6) {
     const [x, y, ax, ay, bx, by] = values.slice(i, i + 6) as [
@@ -45,13 +46,16 @@ function area(values: number[]) {
       points.push([at(px, ax, bx, x), at(py, ay, by, y)]);
     }
   }
-  let sum = 0;
-  points.forEach(([x, y], i) => {
-    const [nx, ny] = points[(i + 1) % points.length]!;
-    sum += x * ny - nx * y;
-  });
-  return Math.abs(sum) / 2 / 100;
+  return points.map((point, i) => [point, points[(i + 1) % points.length]!] as const);
 }
+
+/** The area of an outline in percent of its box. */
+const area = (values: number[]) =>
+  Math.abs(along(values).reduce((sum, [[x, y], [nx, ny]]) => sum + x * ny - nx * y, 0)) / 2 / 100;
+
+/** The length of an outline. */
+const length = (values: number[]) =>
+  along(values).reduce((sum, [[x, y], [nx, ny]]) => sum + Math.hypot(nx - x, ny - y), 0);
 
 test('has the 35 official shapes, each in its box', () => {
   expect(names).toHaveLength(35);
@@ -84,6 +88,17 @@ test('morphs between any two shapes without folding over', () => {
         `${from} to ${to}`,
       ).toBeGreaterThan(least * 0.85);
     }
+  }
+});
+
+test('a ray becomes a ray', () => {
+  for (const [a, b] of [
+    [softBoom, boom],
+    [boom, softBoom],
+  ] as const) {
+    // Without its rays the outline would be much shorter on the way.
+    const least = Math.min(length(numbers(a.css)), length(numbers(b.css)));
+    expect(length(numbers(mixShapes(a, b, 0.5)))).toBeGreaterThan(least * 0.9);
   }
 });
 
@@ -207,6 +222,13 @@ test('is decoration, or an image if it has a name', async () => {
   await expectAccessible(el);
   expect(page.getByRole('img', { name: 'Favourite' }).elements()).toHaveLength(1);
   expect(page.getByRole('img', { name: 'A door' }).elements()).toHaveLength(1);
+
+  const [first, second] = el.querySelectorAll('m3e-shape');
+  first!.setAttribute('aria-label', 'New');
+  second!.removeAttribute('aria-label');
+  await second!.updateComplete;
+  expect(first!.role).toBe('img');
+  expect(second!.role).toBeNull();
 });
 
 test('can be removed in the middle of a morph', async () => {

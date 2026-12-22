@@ -3,6 +3,7 @@ import { page } from 'vitest/browser';
 import { describe, expect, test } from 'vitest';
 import '../src/progress/progress.js';
 import type { M3eCircularProgress, M3eLinearProgress } from '../src/progress/progress.js';
+import { cuts, straightLine, trace } from '../src/progress/wave.js';
 import { expectAccessible, fixture, frame, record, wait } from './helpers.js';
 
 type Progress = M3eLinearProgress | M3eCircularProgress;
@@ -312,6 +313,46 @@ const both = html`<div>
   <m3e-circular-progress value="30" max="60" label="Uploading photos"></m3e-circular-progress>
   <m3e-linear-progress></m3e-linear-progress>
 </div>`;
+
+test('the path is the wave of the design kit, wherever it starts', () => {
+  for (const phase of [0, 0.3, 0.8]) {
+    const wave = { amplitude: 3, length: 40, phase };
+    const line = straightLine(0, 0, wave);
+    const drawn = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    drawn.setAttribute('d', trace(line, 0, 130, ...cuts(wave, Infinity)));
+    for (let at = 0; at < drawn.getTotalLength(); at += 1.7) {
+      const { x, y } = drawn.getPointAtLength(at);
+      expect(y).toBeCloseTo(line(x)[1], 1);
+    }
+  }
+  // Rounder than a sine: 3/4 of the height after 1/8 of the wave.
+  expect(straightLine(0, 0, { amplitude: 1, length: 8, phase: 0 })(1)[1]).toBe(0.75);
+});
+
+test('the track differs from the active part in schemes with more contrast', async () => {
+  const canvas = document.createElement('canvas').getContext('2d')!;
+  const luminance = (color: string) => {
+    canvas.fillStyle = color;
+    canvas.fillRect(0, 0, 1, 1);
+    const [r, g, b] = [...canvas.getImageData(0, 0, 1, 1).data].map((n) => (n / 255) ** 2.2);
+    return 0.2126 * r! + 0.7152 * g! + 0.0722 * b!;
+  };
+  for (const [scheme, primary, container] of [
+    ['light', '#27174e', '#493971'],
+    ['dark', '#fff9ff', '#d3c1ff'],
+  ]) {
+    const el = await fixture(
+      html`<m3e-linear-progress
+        value="0.5"
+        style="color-scheme:${scheme};--md-sys-color-primary:${primary};--md-sys-color-secondary-container:${container}"
+      ></m3e-linear-progress>`,
+    );
+    const [a, b] = ['active', 'track'].map((name) =>
+      luminance(getComputedStyle(path(el, name)).stroke),
+    );
+    expect((Math.max(a!, b!) + 0.05) / (Math.min(a!, b!) + 0.05), scheme).toBeGreaterThan(3);
+  }
+});
 
 test('tells its name and value', async () => {
   const el = await fixture(both);

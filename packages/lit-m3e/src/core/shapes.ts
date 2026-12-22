@@ -226,7 +226,7 @@ function matchFeatures(a: Outline, b: Outline, strict: boolean): Matches {
         pairs.push({ distance: Math.hypot(from.x - to.x, from.y - to.y), from, to });
       }
     }
-    pairs.toSorted((p, q) => p.distance - q.distance);
+    pairs.sort((p, q) => p.distance - q.distance);
   }
   const map: Matches = [];
   const used = new Set<Feature>();

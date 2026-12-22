@@ -87,9 +87,22 @@ export class M3eShape extends M3eElement {
     );
   }
 
+  static override get observedAttributes() {
+    return [...super.observedAttributes, 'aria-label'];
+  }
+
+  override attributeChangedCallback(name: string, old: string | null, value: string | null) {
+    super.attributeChangedCallback(name, old, value);
+    if (name === 'aria-label') this.requestUpdate();
+  }
+
+  protected override willUpdate(changed: PropertyValues<this>) {
+    super.willUpdate(changed);
+    this.setAria({ role: this.getAttribute('aria-label') ? 'img' : null });
+  }
+
   override connectedCallback() {
     super.connectedCallback();
-    if (!isServer && this.ariaLabel) this.setAria({ role: 'img' });
     if (this.hasUpdated) this.#listen();
   }
 

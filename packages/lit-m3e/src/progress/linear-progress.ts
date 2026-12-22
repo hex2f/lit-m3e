@@ -4,7 +4,7 @@ import { define } from '../core/element.js';
 import { prefersReducedMotion } from '../core/motion.js';
 import { Glide, now, startAt } from './glide.js';
 import { GAP, partsOf, ProgressElement } from './progress-element.js';
-import { dashes, ruler, straightLine, trace, type Wave } from './wave.js';
+import { cuts, dashes, ruler, straightLine, trace, type Wave } from './wave.js';
 
 /** `progress-indicator.linear.active-indicator.wave` */
 const AMPLITUDE = 3;
@@ -350,10 +350,9 @@ export class M3eLinearProgress extends ProgressElement {
     const { width, stroke } = this;
     const height = this.#height;
     const line = straightLine(stroke / 2, height / 2, wave);
-    const step = wave.amplitude ? wave.length / 4 : Infinity;
     return parts
       .filter(([from, to]) => to > -stroke / 2 && from < width + stroke / 2)
-      .map(([from, to]) => trace(line, from - stroke / 2, to - stroke / 2, step))
+      .map(([from, to]) => trace(line, from - stroke / 2, to - stroke / 2, ...cuts(wave, Infinity)))
       .join('');
   }
 
@@ -382,10 +381,7 @@ export class M3eLinearProgress extends ProgressElement {
     const line = straightLine(stroke / 2, height / 2, wave);
     const lengthTo = wave.amplitude ? ruler(line, wave.length) : (d: number) => d;
     const from = -margin;
-    this.active.setAttribute(
-      'd',
-      trace(line, from, width + margin, wave.amplitude ? wave.length / 4 : Infinity),
-    );
+    this.active.setAttribute('d', trace(line, from, width + margin, ...cuts(wave, Infinity)));
     this.track.setAttribute('d', `M${from + stroke / 2} ${height / 2}H${width + margin}`);
     const start = lengthTo(from);
     const times = new Set([0, SEARCH]);
@@ -415,7 +411,7 @@ export class M3eLinearProgress extends ProgressElement {
     const wave = this.#wave(0);
     const line = straightLine(from, this.#height / 2, wave);
     const lengthTo = ruler(line, wave.length);
-    this.active.setAttribute('d', trace(line, 0, to - from + wave.length, wave.length / 4));
+    this.active.setAttribute('d', trace(line, 0, to - from + wave.length, ...cuts(wave, Infinity)));
     const keyframes: Keyframe[] = [];
     const STEPS = 16;
     for (let i = 0; i <= STEPS; i++) {

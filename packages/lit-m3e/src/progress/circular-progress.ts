@@ -4,7 +4,7 @@ import { define, flag } from '../core/element.js';
 import { prefersReducedMotion } from '../core/motion.js';
 import { Glide, now, startAt } from './glide.js';
 import { GAP, partsOf, ProgressElement } from './progress-element.js';
-import { dashes, roundLine, ruler, trace, type Wave } from './wave.js';
+import { cuts, dashes, roundLine, ruler, trace, type Wave } from './wave.js';
 
 /**
  * `progress-indicator.circular.active-indicator.wave`: 1.6px high and 15px long, which is a ninth
@@ -12,6 +12,9 @@ import { dashes, roundLine, ruler, trace, type Wave } from './wave.js';
  */
 const AMPLITUDE = 1.6;
 const WAVES = 9;
+const FLAT: Wave = { amplitude: 0, length: 1, phase: 0 };
+/** One curve for each part of a ring without a wave. */
+const STEP = 1 / 24;
 
 /** Milliseconds for the wave to travel by one wavelength, measured in the official film. */
 const TRAVEL = 717;
@@ -193,16 +196,15 @@ export class M3eCircularProgress extends ProgressElement {
       glide.set(glide.target);
   }
 
-  #ring(phase: number, amplitude = this.amplitude.value) {
+  #wave(phase: number): Wave {
     // `progress-indicator.circular.with-wave.size`: 48px, and 4px more if it is thick.
-    const height = (amplitude * AMPLITUDE * this.width) / (44 + this.stroke);
-    const wave: Wave = { amplitude: height, length: 1 / WAVES, phase };
-    // The peaks touch the edge of the box, where the track is.
-    return roundLine(this.width / 2, this.#radius - height, wave);
+    const amplitude = (this.amplitude.value * AMPLITUDE * this.width) / (44 + this.stroke);
+    return { amplitude, length: 1 / WAVES, phase };
   }
 
-  get #step() {
-    return 1 / (this.amplitude.value ? WAVES * 4 : 24);
+  /** The peaks touch the edge of the box, where the track is. */
+  #ring(wave = FLAT) {
+    return roundLine(this.width / 2, this.#radius - wave.amplitude, wave);
   }
 
   #now(time: number) {
@@ -225,14 +227,15 @@ export class M3eCircularProgress extends ProgressElement {
     const { turn, end } = this.#now(time);
     // It comes in as a dot that grows, and the gaps with it.
     const { dot: share, way: to } = partsOf(end);
-    active.setAttribute('d', trace(this.#ring(this.#phase(time)), 0, to, this.#step));
+    const wave = this.#wave(this.#phase(time));
+    active.setAttribute('d', trace(this.#ring(wave), 0, to, ...cuts(wave, STEP)));
     active.style.strokeWidth = share < 1 ? `${(stroke * share).toFixed(2)}px` : '';
     const rest = this.#trackOf(to, share);
     // The last bit of the track gets smaller between the two ends that close in on it.
     const room = Math.max(0, 1 + (rest.to - rest.from) / this.#space);
     const middle = (rest.from + rest.to) / 2;
     const [a, b] = room < 1 ? [middle, middle] : [rest.from, rest.to];
-    track.setAttribute('d', this.plain || !room ? '' : trace(this.#ring(0, 0), a, b, 1 / 24));
+    track.setAttribute('d', this.plain || !room ? '' : trace(this.#ring(), a, b, STEP));
     track.style.strokeWidth = room < 1 ? `${(stroke * room).toFixed(2)}px` : '';
     const angle = turn % 1;
     this.#svg.style.rotate = angle ? `${angle.toFixed(4)}turn` : '';
@@ -249,21 +252,22 @@ export class M3eCircularProgress extends ProgressElement {
 
   #startSearch(time: number) {
     const { active, track } = this;
-    const line = this.#ring(this.#wavePhase);
+    const wave = this.#wave(this.#wavePhase);
+    const line = this.#ring(wave);
     const lengthTo = ruler(line, 1 / WAVES);
-    active.setAttribute('d', trace(line, 0, 1, this.#step));
+    active.setAttribute('d', trace(line, 0, 1, ...cuts(wave, STEP)));
     active.style.strokeWidth = track.style.strokeWidth = '';
     const length = 2 * Math.PI * this.#radius;
     // Backwards from the top, so that only the length changes.
     const end = 1 - this.#space;
     const back = trace(
       (d) => {
-        const [x, y, dx, dy] = this.#ring(0, 0)(end - d);
+        const [x, y, dx, dy] = this.#ring()(end - d);
         return [x, y, -dx, -dy];
       },
       0,
       end,
-      1 / 24,
+      STEP,
     );
     track.setAttribute('d', this.plain ? '' : back);
     this.#svg.style.rotate = '';
@@ -309,9 +313,10 @@ export class M3eCircularProgress extends ProgressElement {
   /** The wave runs against the clock, while the ends of the arc stay in their place. */
   #startWave(time: number) {
     const end = partsOf(this.#end.value).way;
-    const line = this.#ring(0);
+    const wave = this.#wave(0);
+    const line = this.#ring(wave);
     const lengthTo = ruler(line, 1 / WAVES);
-    this.active.setAttribute('d', trace(line, 0, end + 1 / WAVES, this.#step));
+    this.active.setAttribute('d', trace(line, 0, end + 1 / WAVES, ...cuts(wave, STEP)));
     const keyframes: Keyframe[] = [];
     const STEPS = 16;
     for (let i = 0; i <= STEPS; i++) {

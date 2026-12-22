@@ -62,8 +62,18 @@ svg {
   scale: -1 1;
 }
 
+/*
+ * `progress-indicator.track.color`. The schemes with more contrast bring it so close to the active part
+ * that nobody could see how far that is (1.6:1). It keeps its hue, on the side of the surface.
+ */
 .track {
-  stroke: token(progress-indicator.track.color);
+  stroke: var(
+    --md-comp-progress-indicator-track-color,
+    light-dark(
+      oklch(from token(sys.color.secondary-container) max(l, 0.8) c h),
+      oklch(from token(sys.color.secondary-container) min(l, 0.5) c h)
+    )
+  );
 }
 
 .active {

@@ -15,12 +15,21 @@ export interface Wave {
   phase: number;
 }
 
+/**
+ * How high a wave is after a number of waves, and how it changes there. Every half is an arc, as in
+ * the design kit. Next to that a sine looks pointed.
+ */
+function arcs(waves: number): [height: number, slope: number] {
+  const at = waves - Math.floor(waves);
+  const [along, side] = at < 0.5 ? [at, 1] : [at - 0.5, -1];
+  return [side * 16 * along * (0.5 - along), side * (8 - 32 * along)];
+}
+
 /** From (`x`, `y`) to the right. */
 export function straightLine(x: number, y: number, { amplitude, length, phase }: Wave): Line {
-  const turn = (2 * Math.PI) / length;
   return (d) => {
-    const angle = d * turn + phase * 2 * Math.PI;
-    return [x + d, y + amplitude * Math.sin(angle), 1, amplitude * turn * Math.cos(angle)];
+    const [height, slope] = arcs(d / length + phase);
+    return [x + d, y + amplitude * height, 1, (amplitude * slope) / length];
   };
 }
 
@@ -32,9 +41,9 @@ export function roundLine(
 ): Line {
   const turn = 2 * Math.PI;
   return (d) => {
-    const angle = (d / length + phase) * turn;
-    const r = radius + amplitude * Math.sin(angle);
-    const dr = (amplitude * turn * Math.cos(angle)) / length;
+    const [height, slope] = arcs(d / length + phase);
+    const r = radius + amplitude * height;
+    const dr = (amplitude * slope) / length;
     const sin = Math.sin(d * turn);
     const cos = Math.cos(d * turn);
     return [
@@ -48,20 +57,28 @@ export function roundLine(
 
 const round = (n: number) => Math.round(n * 100) / 100;
 
-/** An SVG path along the line, with curves of at most `step`. */
-export function trace(line: Line, from: number, to: number, step: number): string {
-  const count = Math.max(1, Math.ceil((to - from) / step - 1e-6));
-  const third = (to - from) / count / 3;
+/** Where to cut a line with a wave: in the middle and at the ends of its arcs. */
+export const cuts = (wave: Wave, flat: number): [step: number, start?: number] =>
+  wave.amplitude ? [wave.length / 4, -wave.phase * wave.length] : [flat];
+
+/**
+ * An SVG path along the line, with curves that end at each `step` from `start`. One curve can
+ * follow an arc of a wave, but not a part of the next one too.
+ */
+export function trace(line: Line, from: number, to: number, step: number, start = from): string {
   let [x, y, dx, dy] = line(from);
   let path = `M${round(x)} ${round(y)}`;
-  for (let i = 1; i <= count; i++) {
-    const [x1, y1, dx1, dy1] = line(from + third * 3 * i);
-    // A line of no length gets no round ends in some browsers.
-    const nudge = i === count && to - from < 1e-3 ? 0.01 : 0;
+  // A line of no length gets no round ends in some browsers.
+  if (to - from < 1e-3) return `${path}h0.01`;
+  let next = Math.floor((from - start) / step + 1e-6);
+  for (let at = from; at < to;) {
+    const end = Math.min(to, start + ++next * step);
+    const third = (end - at) / 3;
+    const [x1, y1, dx1, dy1] = line(end);
     path +=
       `C${round(x + dx * third)} ${round(y + dy * third)} ` +
-      `${round(x1 - dx1 * third)} ${round(y1 - dy1 * third)} ${round(x1 + nudge)} ${round(y1)}`;
-    [x, y, dx, dy] = [x1, y1, dx1, dy1];
+      `${round(x1 - dx1 * third)} ${round(y1 - dy1 * third)} ${round(x1)} ${round(y1)}`;
+    [at, x, y, dx, dy] = [end, x1, y1, dx1, dy1];
   }
   return path;
 }
