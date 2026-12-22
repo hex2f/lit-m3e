@@ -18,6 +18,7 @@ Start with [`_data/index.json`](_data/index.json) for a flat list of every compo
 | `components/<page>/specs/*.spec.json` | Everything: every layer and property for every variant |
 | `components/<page>/renders/*.png` | Light: exported by Figma. `.dark`: redrawn from the spec |
 | `icons/`, `shapes/` | SVG files using `currentColor` |
+| [`guidelines/`](guidelines/README.md) | Usage, behaviour, accessibility and official token values from m3.material.io |
 | `_data/` | Inventory, coverage, index, image comparison results |
 | `_tools/` | Figma plugin, builder, renderer |
 
@@ -61,7 +62,7 @@ Of the 34, 33 contain a bitmap (3D avatars, a favicon, a brand logo) that the sp
 - **Bitmaps are not included as separate files.** They are visible in the light images only.
 - **Six variables come from a library outside the kit**, so only their values are known: `tokens/unresolved-variables.json`.
 - **A few vector layers have no path data**, in the status bar, the device frame and seven Examples screens: `_data/render-gaps.json`.
-- **Behaviour is not in Figma.** Keyboard handling, ARIA roles and spring physics need Material's guidelines, linked from each component where the kit has a link.
+- **Behaviour is not in Figma.** Keyboard handling, labelling and spring motion are in [`guidelines/`](guidelines/README.md).
 - **Quirks in the source file are kept.** For example, a disabled selected filter chip has its label at 38% opacity but its check icon at 100%.
 
 ## Refreshing the export
