@@ -1,0 +1,34 @@
+<body style="font:13px/1.5 system-ui;padding:16px"><b>M3E design export</b><p id="s">Starting…</p><a id="d" hidden>Save m3e-export.zip</a>
+<script>
+const files = [];
+const T = Uint32Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xEDB88320 ^ (n >>> 1) : n >>> 1; return n >>> 0; });
+const crc = b => { let c = ~0; for (const x of b) c = T[(c ^ x) & 255] ^ (c >>> 8); return ~c >>> 0; };
+function zipParts(files) { // uncompressed zip
+  const out = [], cd = []; let off = 0;
+  for (const f of files) {
+    const n = new TextEncoder().encode(f.name), c = crc(f.data), len = f.data.length;
+    const head = central => {
+      const v = new DataView(new ArrayBuffer(central ? 46 : 30)); let o = 0;
+      const w2 = x => { v.setUint16(o, x, true); o += 2; }, w4 = x => { v.setUint32(o, x, true); o += 4; };
+      w4(central ? 0x02014b50 : 0x04034b50); if (central) w2(20);
+      w2(20); w2(0x800); w2(0); w2(0); w2(0x21); w4(c); w4(len); w4(len); w2(n.length); w2(0);
+      if (central) { w2(0); w2(0); w2(0); w4(0); w4(off); }
+      return new Uint8Array(v.buffer);
+    };
+    cd.push(head(true), n); out.push(head(false), n, f.data); off += 30 + n.length + len;
+  }
+  const size = cd.reduce((a, b) => a + b.length, 0), e = new DataView(new ArrayBuffer(22));
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, size, true); e.setUint32(16, off, true);
+  return [...out, ...cd, new Uint8Array(e.buffer)];
+}
+onmessage = ({ data: { pluginMessage: m } }) => {
+  if (!m) return;
+  const s = document.getElementById('s'), d = document.getElementById('d');
+  if (m.status) s.textContent = m.status;
+  if (m.name) files.push({ name: m.name, data: typeof m.data === 'string' ? new TextEncoder().encode(m.data) : m.data });
+  if (m.done) {
+    d.href = URL.createObjectURL(new Blob(zipParts(files), { type: 'application/zip' })); d.download = 'm3e-export.zip'; d.hidden = false;
+    s.textContent = `Done: ${files.length} files` + (m.failed ? `, ${m.failed} failed (see failed.txt)` : ''); d.click();
+  }
+};
+</script></body>
