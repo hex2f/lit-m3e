@@ -1,0 +1,54 @@
+:host {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  vertical-align: middle;
+  inline-size: token(loading-indicator.container.width);
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+:host([contained]) {
+  background: token(loading-indicator.contained.container.color);
+}
+
+/* 38 of 48 at any size. The shapes in it are smaller, so that they fit while they turn. */
+.shape {
+  inline-size: calc(100% * 38 / 48);
+  aspect-ratio: 1;
+  background: token(loading-indicator.active-indicator.color);
+}
+
+:host([contained]) .shape {
+  background: token(loading-indicator.contained.active-indicator.color);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :host(:state(looping)) .shape {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes pulse {
+    50% {
+      opacity: 0.4;
+    }
+  }
+}
+
+@supports not (clip-path: shape(from 0 0, line to 1px 1px)) {
+  .shape {
+    border-radius: 50%;
+  }
+}
+
+@media (forced-colors: active) {
+  :host([contained]) {
+    border: 1px solid CanvasText;
+  }
+
+  .shape,
+  :host([contained]) .shape {
+    forced-color-adjust: none;
+    background: CanvasText;
+  }
+}

@@ -1,0 +1,109 @@
+:host {
+  --_thickness: token(progress-indicator.active-indicator.thickness);
+
+  vertical-align: middle;
+}
+
+:host(m3e-linear-progress) {
+  display: block;
+  /* The guidelines ask for no less. */
+  min-inline-size: 40px;
+}
+
+/* As wide as `.size`, unless it has a width. */
+:host(m3e-circular-progress) {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  inline-size: fit-content;
+  aspect-ratio: 1;
+}
+
+/* 40px, or 48px with a wave, and as much more as the line is thicker than 4px. */
+.size {
+  display: block;
+  inline-size: calc(
+    var(--_size, token(progress-indicator.circular.size)) + var(--_thickness) -
+      token(progress-indicator.active-indicator.thickness)
+  );
+  max-inline-size: 100%;
+}
+
+:host([wavy]) .size {
+  --_size: token(progress-indicator.circular.with-wave.size);
+}
+
+/* The size in the official film of a button. */
+:host([plain]) {
+  --_thickness: 2px;
+}
+
+:host([plain]) .size {
+  inline-size: 18px;
+}
+
+svg {
+  display: block;
+  inline-size: 100%;
+  overflow: hidden;
+  fill: none;
+  stroke-width: var(--_thickness);
+  stroke-linecap: round;
+}
+
+:host(m3e-circular-progress) svg {
+  position: absolute;
+  inset: 0;
+  block-size: 100%;
+  overflow: visible;
+}
+
+:host(m3e-linear-progress:dir(rtl)) svg {
+  scale: -1 1;
+}
+
+.track {
+  stroke: token(progress-indicator.track.color);
+}
+
+.active {
+  stroke: token(progress-indicator.active-indicator.color);
+  /* For the turn of the wave. The box of an SVG is its reference, not that of the path. */
+  transform-origin: center;
+}
+
+.stop {
+  fill: token(progress-indicator.stop-indicator.color);
+}
+
+:host([plain]) .active {
+  stroke: currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :host(:state(indeterminate)) .active {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes pulse {
+    50% {
+      opacity: 0.3;
+    }
+  }
+}
+
+@media (forced-colors: active) {
+  /* Thinner, because the colours may be alike. */
+  .track {
+    stroke: GrayText;
+    stroke-width: 2px;
+  }
+
+  .active {
+    stroke: Highlight;
+  }
+
+  .stop {
+    fill: Highlight;
+  }
+}
