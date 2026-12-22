@@ -150,6 +150,13 @@ export abstract class ActionElement extends ControlElement {
       return;
     }
     if (event.defaultPrevented) return;
+    if (this.isLink && event.composedPath()[0] === this) {
+      // The press hit the touch target around the link. Repeat it on the link, with its modifiers.
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      this.surface?.dispatchEvent(new MouseEvent('click', event as MouseEvent));
+      return;
+    }
     this.activate(event);
     if (this.type === 'button' || this.isLink) return;
     // Native buttons submit after all listeners had a chance to cancel.

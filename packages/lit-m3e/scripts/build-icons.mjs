@@ -47,7 +47,9 @@ const icon = (move: string, path: string): TemplateResult =>
 for (const name of NAMES) {
   const source = readFileSync(join(designDir, 'icons', `${name}.svg`), 'utf8');
   if (!source.includes('viewBox="0 0 24 24"')) throw new Error(`${name}: not on the 24 grid`);
-  const paths = [...source.matchAll(/<path transform="matrix\(1 0 0 1 ([\d.-]+) ([\d.-]+)\)" d="([^"]+)"\/>/g)];
+  const paths = [
+    ...source.matchAll(/<path transform="matrix\(1 0 0 1 ([\d.-]+) ([\d.-]+)\)" d="([^"]+)"\/>/g),
+  ];
   if (paths.length !== 1) throw new Error(`${name}: ${paths.length} paths`);
   const [, x, y, d] = paths[0];
   const path = d.replace(/ ?([MLHVCSQTAZ]) ?/g, '$1').trim();

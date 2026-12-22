@@ -110,3 +110,15 @@ test('is accessible in all variants', async () => {
   expect(page.getByRole('button', { name: 'Save', pressed: true }).elements()).toHaveLength(1);
   expect(page.getByRole('link', { name: 'Save' }).elements()).toHaveLength(1);
 });
+
+test('the space around a small link opens it too', async () => {
+  const el = await fixture(html`<m3e-button size="xs" href="#target" style="margin: 20px">Go</m3e-button>`);
+  const click = vi.fn();
+  el.addEventListener('click', click);
+  const { left, width, top } = el.getBoundingClientRect();
+  expect(document.elementFromPoint(left + width / 2, top - 5)).toBe(el);
+  await userEvent.click(el, { position: { x: width / 2, y: -5 }, force: true });
+  expect(location.hash).toBe('#target');
+  expect(click).toHaveBeenCalledTimes(1);
+  location.hash = '';
+});
