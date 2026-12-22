@@ -134,6 +134,16 @@ function update() {
   );
 }
 
+/** Show where the page is in the list, if that is further down. */
+function followInPane() {
+  const link = document.querySelector('.pane [aria-current="page"]');
+  if (!link) return;
+  const list = link.closest('.pane')!;
+  const [at, frame] = [link, list].map((element) => element.getBoundingClientRect());
+  if (at!.top < frame!.top || at!.bottom > frame!.bottom - 48)
+    list.scrollTop += at!.top - frame!.top - frame!.height / 2;
+}
+
 const missing = (): Route => ({
   title: 'Not found',
   show() {
@@ -192,6 +202,7 @@ await start({
         path = to;
         route.show();
         update();
+        followInPane();
         // On the way back, the picture shrinks into its card.
         if (to === 'components' && from.startsWith('components/')) linkPreview(from.slice(11));
       },

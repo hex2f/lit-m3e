@@ -38,7 +38,7 @@ const previews: Record<string, () => TemplateResult> = {
   `,
   autocomplete: () => html`
     <div style="display: grid; gap: 4px; inline-size: 240px">
-      <m3e-text-field label="City" value="Lis" variant="outlined"></m3e-text-field>
+      <m3e-autocomplete label="City" value="Lis" variant="outlined"></m3e-autocomplete>
       ${sheet(
         'padding: 8px; gap: 2px; border-radius: 16px',
         ['Lisbon', 'Lisburn'].map(
@@ -266,7 +266,7 @@ const previews: Record<string, () => TemplateResult> = {
     )}
   `,
   'navigation-rail': () => html`
-    <div style="block-size: 220px; overflow: clip; border-radius: 16px">
+    <div style="zoom: 0.8; overflow: clip; border-radius: 16px">
       <m3e-navigation-rail filled value="inbox" aria-label="Example" style="position: static">
         ${destinations}
       </m3e-navigation-rail>
@@ -308,7 +308,14 @@ const previews: Record<string, () => TemplateResult> = {
     </div>
   `,
   search: () => html`
-    <m3e-search-bar label="Search your trips" style="inline-size: 290px; min-inline-size: 0">
+    <m3e-search-bar
+      label="Search your trips"
+      style="
+        inline-size: 290px;
+        min-inline-size: 0;
+        --md-comp-search-bar-container-color: var(--md-sys-color-surface);
+      "
+    >
       ${icon('search', 'leading')}
       <m3e-avatar slot="avatar" size="xs" src=${portrait(3)} alt=""></m3e-avatar>
     </m3e-search-bar>
