@@ -136,6 +136,32 @@ test('stops at a value', async () => {
   expect(field.value).toBe('12');
 });
 
+test('has only a few values until somebody comes near', async () => {
+  const { field } = await setup(html`
+    <m3e-scroll-field aria-label="Minute" min="0" max="59" value="7" loop></m3e-scroll-field>
+  `);
+  const count = () => field.shadowRoot!.querySelectorAll('.item').length;
+  expect(count()).toBe(25);
+  // A finger that flings needs a place to stop at, also far away.
+  part(field, '.item').dispatchEvent(
+    new PointerEvent('pointerover', { bubbles: true, composed: true }),
+  );
+  await settled();
+  expect(count()).toBe(201);
+  expect(middle(field)).toBe('7');
+  expect(field.value).toBe('7');
+});
+
+test('has all values around once it moves', async () => {
+  const { field } = await setup(html`
+    <m3e-scroll-field aria-label="Minute" min="0" max="59" value="7"></m3e-scroll-field>
+  `);
+  field.value = '50';
+  await rest(field);
+  expect(middle(field)).toBe('50');
+  expect(field.shadowRoot!.querySelectorAll('.item')).toHaveLength(60);
+});
+
 test('goes to a value that is clicked', async () => {
   const { field, events } = await setup(plain);
   const { left, top, width, height } = box(field);

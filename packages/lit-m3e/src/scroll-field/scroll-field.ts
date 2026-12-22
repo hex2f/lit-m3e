@@ -25,6 +25,8 @@ export interface ScrollFieldOption {
 
 /** Values that are rendered on each side. Enough for a hard fling to find a place to stop at. */
 const AROUND = 100;
+/** The same until somebody comes near. Most fields on a page are never touched. */
+const AT_REST = 12;
 /** How many values an endless list has. Nobody scrolls to its end. */
 const ENDLESS = 20_000;
 
@@ -113,6 +115,7 @@ export class M3eScrollField extends FormControlElement {
   /** Position in the list. In an endless list the same value has many. */
   #index = 0;
   #center = 0;
+  #around = AT_REST;
   #glide: Glide | null = null;
   /** The value was set for good. What passes on the way there does not count. */
   #decided = false;
@@ -293,6 +296,13 @@ export class M3eScrollField extends FormControlElement {
     if (this.#glide || hasScrollEnd) return;
     clearTimeout(this.#timer);
     this.#timer = window.setTimeout(this.#settled, 120);
+  };
+
+  /** A pointer is over the field, or a finger has just touched it. It can fling from now on. */
+  readonly #approached = () => {
+    if (this.#around === AROUND) return;
+    this.#around = AROUND;
+    this.requestUpdate();
   };
 
   readonly #settled = () => {
@@ -574,6 +584,7 @@ export class M3eScrollField extends FormControlElement {
       this.typed = null;
       this.wrong = false;
     }
+    if (this.#index !== this.#center) this.#around = AROUND;
     // Render other values before the list runs out of them.
     if (Math.abs(this.#index - this.#center) > AROUND / 2) this.#center = this.#index;
 
@@ -686,8 +697,8 @@ export class M3eScrollField extends FormControlElement {
 
   protected override render() {
     const count = this.#count;
-    const from = Math.max(0, this.#center - AROUND);
-    const to = Math.min(count - 1, this.#center + AROUND);
+    const from = Math.max(0, this.#center - this.#around);
+    const to = Math.min(count - 1, this.#center + this.#around);
     const positions = Array.from({ length: to - from + 1 }, (_, i) => from + i);
     const active = this.#item(this.#index);
     const widest = this.#items.reduce(
@@ -704,6 +715,7 @@ export class M3eScrollField extends FormControlElement {
           aria-hidden="true"
           @scroll=${this.#scrolled}
           @scrollend=${this.#settled}
+          @pointerover=${this.#approached}
           @click=${this.#click}
         >
           <div class="track" style="--_count: ${count}">
