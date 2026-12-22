@@ -265,6 +265,7 @@ class LayoutScope {
       zIndex: '-1',
     });
     item.inert = true;
+    item.toggleAttribute('data-leaving', true);
     const opacity = getComputedStyle(item).opacity;
     item.style.opacity = '0';
     const fade = animate(
@@ -287,6 +288,7 @@ class LayoutScope {
       if (style === null) item.removeAttribute('style');
       else item.setAttribute('style', style);
       item.inert = inert;
+      item.removeAttribute('data-leaving');
       if (settle) item.remove();
     };
     ghosts.set(item, finish);

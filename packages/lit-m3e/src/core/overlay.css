@@ -1,0 +1,115 @@
+/*
+ * Popups in the top layer. `.popup` is a `popover="manual"` or a `<dialog>` in the shadow root.
+ */
+:host {
+  display: contents;
+}
+
+.popup {
+  position: fixed;
+  inset: auto;
+  inline-size: auto;
+  block-size: auto;
+  max-inline-size: none;
+  max-block-size: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: visible;
+  background: none;
+  color: inherit;
+  outline: none;
+}
+
+/* Next to an anchor. The element sets [data-placement] and --_gap. */
+.popup[data-placement] {
+  position-visibility: anchors-visible;
+  position-try-fallbacks:
+    flip-block,
+    flip-inline,
+    flip-block flip-inline,
+    --m3e-shrink,
+    --m3e-shrink flip-block;
+}
+
+@position-try --m3e-shrink {
+  max-block-size: 100%;
+}
+
+.popup[data-placement^='bottom'] {
+  position-area: self-block-end;
+  margin-block: var(--_gap, 4px);
+}
+
+.popup[data-placement='bottom-start'] {
+  position-area: self-block-end span-self-inline-end;
+  justify-self: self-start;
+}
+
+.popup[data-placement='bottom-end'] {
+  position-area: self-block-end span-self-inline-start;
+  justify-self: self-end;
+}
+
+.popup[data-placement^='top'] {
+  position-area: self-block-start;
+  margin-block: var(--_gap, 4px);
+}
+
+.popup[data-placement='top-start'] {
+  position-area: self-block-start span-self-inline-end;
+  justify-self: self-start;
+}
+
+.popup[data-placement='top-end'] {
+  position-area: self-block-start span-self-inline-start;
+  justify-self: self-end;
+}
+
+.popup[data-placement^='end'] {
+  position-area: self-inline-end;
+  margin-inline: var(--_gap, 4px);
+}
+
+.popup[data-placement='end-start'] {
+  position-area: self-inline-end span-self-block-end;
+}
+
+.popup[data-placement='end-end'] {
+  position-area: self-inline-end span-self-block-start;
+}
+
+.popup[data-placement^='start'] {
+  position-area: self-inline-start;
+  margin-inline: var(--_gap, 4px);
+}
+
+.popup[data-placement='start-start'] {
+  position-area: self-inline-start span-self-block-end;
+}
+
+.popup[data-placement='start-end'] {
+  position-area: self-inline-start span-self-block-start;
+}
+
+/* A modal fills the screen. Its first child is the scrim, and the container sits on top. */
+dialog.popup {
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+dialog.popup:not([open]) {
+  display: none;
+}
+
+dialog.popup::backdrop {
+  display: none;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background-color: token(sys.color.scrim);
+  opacity: 0.32;
+}

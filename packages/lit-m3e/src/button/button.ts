@@ -2,6 +2,7 @@ import { html, type CSSResultGroup, type PropertyValues } from 'lit';
 import { property } from 'lit/decorators.js';
 import { ActionElement } from '../core/action.js';
 import { define, flag, option } from '../core/element.js';
+import { SlotController } from '../core/slots.js';
 import { StyleMotion } from '../core/style-motion.js';
 import styles from './button.css';
 
@@ -50,6 +51,8 @@ export class M3eButton extends ActionElement {
     spring: 'fast-spatial',
   });
 
+  readonly #slots = new SlotController(this);
+
   protected override pressedChanged(pressed: boolean) {
     this.#morph.run(() => super.pressedChanged(pressed));
   }
@@ -69,12 +72,10 @@ export class M3eButton extends ActionElement {
   }
 
   protected override render() {
+    const selected = this.toggle && this.selected;
     return this.renderSurface(html`
-      ${
-        this.toggle && this.selected
-          ? html`<slot name="selected-icon"><slot name="icon"></slot></slot>`
-          : html`<slot name="icon"></slot>`
-      }
+      <slot name="icon" ?hidden=${selected && this.#slots.has('selected-icon')}></slot>
+      <slot name="selected-icon" ?hidden=${!selected}></slot>
       <slot></slot>
     `);
   }

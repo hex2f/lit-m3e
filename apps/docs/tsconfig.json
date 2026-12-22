@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "types": ["vite/types/importMeta.d.ts"],
+    "customConditions": ["source"]
+  },
+  "include": ["src", "../../packages/lit-m3e/src/css.d.ts"]
+}

@@ -4,6 +4,51 @@
   "description": "Material 3 Expressive web components, built with Lit",
   "type": "module",
   "license": "MIT",
+  "keywords": [
+    "material",
+    "material 3",
+    "material you",
+    "m3",
+    "expressive",
+    "web components",
+    "custom elements",
+    "lit"
+  ],
+  "sideEffects": [
+    "./dist/*/*.js",
+    "./dist/index.js",
+    "./src/*/*.ts",
+    "./src/index.ts",
+    "*.css"
+  ],
+  "files": [
+    "dist",
+    "styles",
+    "custom-elements.json"
+  ],
+  "customElements": "custom-elements.json",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./*.css": "./styles/*.css",
+    "./custom-elements.json": "./custom-elements.json",
+    "./package.json": "./package.json",
+    "./*": {
+      "source": "./src/*/*.ts",
+      "types": "./dist/*/*.d.ts",
+      "default": "./dist/*/*.js"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:theme": "node scripts/build-theme.mjs",
+    "build:icons": "node scripts/build-icons.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc -p ."
+  },
   "dependencies": {
     "lit": "^3.3.3"
   },

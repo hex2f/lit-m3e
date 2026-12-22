@@ -39,14 +39,23 @@
     box-shadow token(sys.motion.spring.default.effects);
 }
 
-::slotted([slot='icon']),
-::slotted([slot='selected-icon']) {
+/* Icons are styled through their slot, so that they keep their own transitions. */
+slot[name] {
   --m3e-icon-size: var(--_icon-size);
+  color: var(--_icon);
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+::slotted(svg),
+::slotted(img) {
   flex: none;
   inline-size: var(--_icon-size);
   block-size: var(--_icon-size);
-  color: var(--_icon);
-  transition: color token(sys.motion.spring.fast.effects);
+}
+
+/* The icon of a selected toggle button fills. */
+:host([toggle][selected]) slot[name] {
+  --m3e-icon-fill: 1;
 }
 
 /* Sizes */

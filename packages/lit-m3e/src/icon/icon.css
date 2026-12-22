@@ -1,0 +1,43 @@
+:host {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  inline-size: 1em;
+  block-size: 1em;
+  font-family: var(--m3e-icon-font, 'Material Symbols Rounded');
+  font-size: var(--m3e-icon-size, 24px);
+  font-style: normal;
+  font-weight: normal;
+  font-feature-settings: 'liga';
+  /* The optical size follows the font size on its own. */
+  font-optical-sizing: auto;
+  font-variation-settings:
+    'FILL' var(--_fill, var(--m3e-icon-fill, 0)),
+    'wght' var(--m3e-icon-weight, 400),
+    'GRAD' var(--m3e-icon-grade, 0);
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  direction: ltr;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-font-smoothing: antialiased;
+  transition: font-variation-settings token(sys.motion.spring.default.effects);
+}
+
+:host([filled]) {
+  --_fill: 1;
+}
+
+:host([mirror]:dir(rtl)) {
+  scale: -1 1;
+}
+
+::slotted(svg) {
+  inline-size: 1em;
+  block-size: 1em;
+  fill: currentColor;
+}
