@@ -153,16 +153,20 @@ export class M3eListItem extends ControlElement {
   /** @internal Set by the list. */
   @property({ attribute: false }) context?: ListContext;
 
+  /** @internal */
   @query('.container') readonly container!: HTMLElement;
   @query('.action') private readonly action!: HTMLElement;
   @query('.content') private readonly content!: HTMLElement;
   @query('.nested') private readonly nested!: HTMLElement;
   @query('.expander') private readonly expander!: HTMLElement | null;
+  /** @internal */
   @query('.swipe') readonly swipeBox!: HTMLElement;
+  /** @internal */
   @query('.handle') readonly handle!: HTMLElement | null;
 
   readonly #slots = new SlotController(this);
 
+  /** @internal */
   readonly press = new PressController(this, {
     surface: () => this.surface,
     isDisabled: () => this.isDisabled || this.#mode === 'none',
@@ -287,7 +291,10 @@ export class M3eListItem extends ControlElement {
 
   // Appearance ------------------------------------------------------------------------------------
 
-  /** Change a state that has an effect on the corners, and let them spring to their new shape. */
+  /**
+   * Change a state that has an effect on the corners, and let them spring to their new shape.
+   * @internal
+   */
   morph(state: string, on: boolean) {
     if (this.hasState(state) === on) return;
     if (!this.hasUpdated || !this.isConnected) {

@@ -53,6 +53,9 @@ function aliases(modules) {
   return found;
 }
 
+/** Methods that every element has. Only what is special about them is worth a line. */
+const INHERITED = new Set(['focus', 'blur', 'click']);
+
 /** Classes and members marked with `@internal`, as `Class` and `Class.member`. */
 function internals(modules) {
   const found = new Set();
@@ -108,6 +111,7 @@ export function analyze() {
       declaration.members = (declaration.members ?? []).filter(
         (member) =>
           isPublic(member) &&
+          !(INHERITED.has(member.name) && !member.description) &&
           !hidden.has(`${member.inheritedFrom?.name ?? declaration.name}.${member.name}`),
       );
       const names = new Set(declaration.members.map((member) => member.name));
@@ -122,6 +126,8 @@ export function analyze() {
         delete item.inheritedFrom;
         delete item.privacy;
         if (item.default) item.default = item.default.replace(/^\((.*)\)$/, '$1');
+        // A list at the start of a comment loses its first mark.
+        if (/^`[^`\n]+`: .*\n- /.test(item.description)) item.description = `- ${item.description}`;
         if (item.default === 'NaN') item.type = { text: 'number' };
       }
       if (names.has('form')) {

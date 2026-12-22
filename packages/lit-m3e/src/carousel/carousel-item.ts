@@ -203,7 +203,10 @@ export class M3eCarouselItem extends ControlElement {
     this.lines?.style.setProperty('--_width', width);
   }
 
-  /** Called on every frame of a scroll, so it only writes, and only what does not cause layout. */
+  /**
+   * Called on every frame of a scroll, so it only writes, and only what does not cause layout.
+   * @internal
+   */
   place(placement: Placement | null) {
     this.#placement = placement;
     const { surface } = this;
