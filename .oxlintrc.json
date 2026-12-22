@@ -1,0 +1,6 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "categories": { "correctness": "error", "suspicious": "warn", "perf": "warn" },
+  "rules": { "no-unused-expressions": "off", "no-await-in-loop": "off", "no-extraneous-class": "off" },
+  "ignorePatterns": ["design", "**/dist", "**/generated"]
+}
