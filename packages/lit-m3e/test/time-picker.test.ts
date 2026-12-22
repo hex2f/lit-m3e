@@ -575,3 +575,18 @@ test('opens with an anchor from outside of its shadow root', async () => {
   expect(picker.open).toBe(true);
   picker.hide();
 });
+
+test('has room for its labels with text of twice the size', async () => {
+  document.documentElement.style.fontSize = '32px';
+  onTestFinished(() => void document.documentElement.style.removeProperty('font-size'));
+  const { picker } = await dialog({ value: '07:20' });
+  const { right } = box(part(picker, '.picker'));
+  for (const period of picker.shadowRoot!.querySelectorAll<HTMLElement>('.period .part')) {
+    expect(period.scrollWidth).toBeLessThanOrEqual(period.clientWidth);
+    expect(box(period).right).toBeLessThanOrEqual(right - 8);
+  }
+  picker.hourCycle = 'h23';
+  await settled();
+  await atRest(picker);
+  expect(box(button(picker, 'OK')).right).toBeLessThanOrEqual(box(part(picker, '.picker')).right);
+});
