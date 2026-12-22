@@ -206,7 +206,12 @@ test('a button that is removed while pressed leaves nothing behind', async () =>
 });
 
 const connected = (selection = 'single') => html`
-  <m3e-button-group variant="connected" selection=${selection} aria-label="View" style="width: 400px">
+  <m3e-button-group
+    variant="connected"
+    selection=${selection}
+    aria-label="View"
+    style="width: 400px"
+  >
     <m3e-button selected>Day</m3e-button><m3e-button>Week</m3e-button><m3e-button>Year</m3e-button>
   </m3e-button-group>
 `;

@@ -169,6 +169,11 @@ kbd {
 
 body > m3e-navigation-bar {
   z-index: 2;
+
+  /* So that the longest label fits into a fifth of the smallest phones. */
+  @media (width < 390px) {
+    --md-comp-nav-bar-item-vertical-label-text-font-tracking: 0;
+  }
 }
 
 /* Pages */
