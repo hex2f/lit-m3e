@@ -198,6 +198,8 @@ export class M3eLoadingIndicator extends M3eElement {
 
   readonly #first = `clip-path:${softBurst.css};scale:${STEPS[0]!.size}`;
   #loop: Animation[] = [];
+  /** Where the loop goes on. */
+  #time = 0;
   readonly #visible: VisibleController | undefined;
 
   constructor() {
@@ -220,6 +222,10 @@ export class M3eLoadingIndicator extends M3eElement {
   override disconnectedCallback() {
     super.disconnectedCallback();
     reduced?.removeEventListener('change', this.#restart);
+    // Chromium never frees an element with an animation that is paused. Perhaps it only moves.
+    const time = Number(this.#loop[0]?.currentTime ?? 0);
+    this.#stop();
+    this.#time = time;
   }
 
   readonly #restart = () => {
@@ -230,6 +236,7 @@ export class M3eLoadingIndicator extends M3eElement {
   #stop() {
     for (const animation of this.#loop) animation.cancel();
     this.#loop = [];
+    this.#time = 0;
   }
 
   /** Run the loop only while it is on screen and has something to say. */
@@ -245,6 +252,7 @@ export class M3eLoadingIndicator extends M3eElement {
       this.#loop = loops.map(({ keyframes, ...timing }) =>
         this.shape.animate(keyframes, { ...timing, iterations: Infinity }),
       );
+      for (const animation of this.#loop) animation.currentTime = this.#time;
     }
     for (const animation of this.#loop) animation.play();
   }

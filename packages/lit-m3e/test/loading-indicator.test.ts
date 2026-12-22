@@ -115,3 +115,23 @@ test('follows a pull, and goes on from there when it is released', async () => {
   expect(running(el)).toBe(4);
   expect(getComputedStyle(el).opacity).toBe('1');
 });
+
+test('goes on where it was after a move, and keeps nothing running once it is gone', async () => {
+  const root = await fixture(html`
+    <div>
+      <div><m3e-loading-indicator></m3e-loading-indicator></div>
+      <div></div>
+    </div>
+  `);
+  const el = root.querySelector('m3e-loading-indicator')!;
+  await expect.poll(() => running(el)).toBe(4);
+  await wait(300);
+  const time = Number(shape(el).getAnimations()[0]!.currentTime);
+  root.children[1]!.append(el);
+  await expect.poll(() => running(el)).toBe(4);
+  for (const animation of shape(el).getAnimations())
+    expect(Number(animation.currentTime)).toBeGreaterThanOrEqual(time);
+  const [animation] = shape(el).getAnimations();
+  el.remove();
+  expect(animation!.playState).toBe('idle');
+});
