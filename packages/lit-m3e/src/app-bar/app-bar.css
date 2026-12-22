@@ -1,0 +1,330 @@
+:host {
+  --_height: token(app-bar.small.container.height);
+  --_container: token(app-bar.container.color);
+  --_safe: var(--m3e-app-bar-safe-area, 0px);
+  /* How far the bar scrolls with the content before it stays. The element measures it. */
+  --_collapse: 0px;
+
+  display: block;
+  position: sticky;
+  inset-block-start: calc(-1 * var(--_collapse));
+  z-index: 1;
+  /* The place of a bar that has slid away does not block the content. */
+  pointer-events: none;
+}
+
+.bar {
+  position: relative;
+  padding-block-start: var(--_safe);
+  background-color: var(--_container);
+  border-radius: token(app-bar.container.shape);
+  color: token(app-bar.title.color);
+  pointer-events: auto;
+  transition: background-color token(sys.motion.spring.slow.effects);
+}
+
+/*
+ * The icons stay in place while the big headline scrolls away under them. When the height of the
+ * headline changes, Firefox only puts them back if their own place depends on it, too.
+ */
+.row {
+  position: sticky;
+  inset-block-start: calc(var(--_safe) + var(--_collapse) / 100000);
+  z-index: 1;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  min-block-size: var(--_height);
+  padding-inline: token(app-bar.leading-space) token(app-bar.trailing-space);
+  pointer-events: none;
+}
+
+/* Centred between the edges of the bar, not between the icons, as long as there is room. */
+.row.centered {
+  grid-template-columns: minmax(min-content, 1fr) minmax(0, max-content) minmax(min-content, 1fr);
+}
+
+.leading,
+.trailing {
+  display: flex;
+  align-items: center;
+  gap: token(app-bar.icon-button-space);
+}
+
+.trailing {
+  justify-content: flex-end;
+}
+
+.leading > *,
+.trailing > * {
+  pointer-events: auto;
+}
+
+slot[name='leading'] {
+  --md-comp-icon-button-standard-icon-color: token(app-bar.leading-icon.color);
+  --m3e-icon-size: token(app-bar.icon.size);
+
+  color: token(app-bar.leading-icon.color);
+}
+
+slot[name='trailing'] {
+  --md-comp-icon-button-standard-icon-color: token(app-bar.trailing-icon.color);
+  --m3e-icon-size: token(app-bar.icon.size);
+
+  color: token(app-bar.trailing-icon.color);
+}
+
+/* Targets of 48px side by side. The visible part of an icon button is 40px wide, a narrow one 32px. */
+.leading > ::slotted(*),
+.trailing > ::slotted(*) {
+  flex: none;
+  margin-inline: 4px;
+}
+
+.leading > ::slotted([width='narrow']),
+.trailing > ::slotted([width='narrow']) {
+  margin-inline: 8px;
+}
+
+/* An avatar, on its own or in an icon button, with the same target. */
+slot[name='avatar'] {
+  --m3e-avatar-size: token(app-bar.avatar.size);
+  --md-comp-icon-button-small-icon-size: token(app-bar.avatar.size);
+  --md-comp-icon-button-small-default-leading-space: calc((40px - token(app-bar.avatar.size)) / 2);
+}
+
+slot[name='avatar']::slotted(:is(img, m3e-avatar)) {
+  margin-inline: calc((48px - token(app-bar.avatar.size)) / 2);
+}
+
+slot[name='avatar']::slotted(img) {
+  inline-size: token(app-bar.avatar.size);
+  block-size: token(app-bar.avatar.size);
+  border-radius: token(sys.shape.corner.full);
+  object-fit: cover;
+}
+
+.center {
+  min-inline-size: 0;
+  padding-inline: 4px;
+  pointer-events: none;
+}
+
+.center > * {
+  pointer-events: auto;
+}
+
+/* Without an icon the text keeps the margin of the page. */
+.row.no-leading .center {
+  padding-inline-start: calc(16px - token(app-bar.leading-space));
+}
+
+.row.no-trailing .center {
+  padding-inline-end: calc(16px - token(app-bar.trailing-space));
+}
+
+.headline {
+  text-wrap: balance;
+}
+
+.subtitle {
+  color: token(app-bar.subtitle.color);
+}
+
+.small .headline {
+  typescale: token(app-bar.small.title.font);
+}
+
+.small .subtitle {
+  typescale: token(app-bar.small.subtitle.font);
+}
+
+/* A small bar has one line. Cutting the text off is the last resort. */
+.small :is(.headline, .subtitle) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.centered .small {
+  text-align: center;
+}
+
+/* Medium and large: the text has its own rows below the icons. */
+.big {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  padding: 0 16px 12px;
+  overflow-wrap: break-word;
+}
+
+.big > * {
+  max-inline-size: 100%;
+}
+
+.medium .headline {
+  typescale: token(app-bar.medium-flexible.title.font);
+}
+
+.medium .subtitle {
+  typescale: token(app-bar.medium-flexible.subtitle.font);
+}
+
+.large {
+  gap: 8px;
+}
+
+.large .headline {
+  typescale: token(app-bar.large-flexible.title.font);
+}
+
+.large .subtitle {
+  typescale: token(app-bar.large-flexible.subtitle.font);
+}
+
+:host([align='center']) .big {
+  justify-items: center;
+  text-align: center;
+}
+
+/* Until it has been measured, assume one line of text. */
+:host([size='medium']) {
+  --_collapse: calc(
+    token(app-bar.medium-flexible.container.height) - token(app-bar.small.container.height)
+  );
+}
+
+:host([size='medium'][subtitle]) {
+  --_collapse: calc(
+    token(app-bar.medium-flexible.with-subtitle.container.height) -
+      token(app-bar.small.container.height)
+  );
+}
+
+:host([size='large']) {
+  --_collapse: calc(
+    token(app-bar.large-flexible.container.height) - token(app-bar.small.container.height)
+  );
+}
+
+:host([size='large'][subtitle]) {
+  --_collapse: calc(
+    token(app-bar.large-flexible.with-subtitle.container.height) -
+      token(app-bar.small.container.height)
+  );
+}
+
+:host([scroll-behavior='stay']) {
+  --_collapse: 0px !important;
+}
+
+/* Logo: instead of the text in a small bar, above it in the others. */
+::slotted([slot='logo']) {
+  display: block;
+  max-inline-size: 100%;
+  max-block-size: 40px;
+}
+
+.centered ::slotted([slot='logo']),
+:host([align='center']) .big ::slotted([slot='logo']) {
+  margin-inline: auto;
+}
+
+/* Search. The field fills the room up to 312px, and takes half of it from 624px on. */
+.search .center {
+  padding-inline: token(app-bar.search.leading-space) token(app-bar.search.trailing-space);
+}
+
+slot[name='search'] {
+  --md-comp-search-bar-container-color: token(app-bar.search.container.color);
+  --md-comp-search-bar-supporting-text-color: token(app-bar.search.label.color);
+  --md-comp-search-bar-contained-no-actions-leading-space: 24px;
+}
+
+::slotted([slot='search']) {
+  inline-size: max(min(100%, 312px), 50%) !important;
+  min-inline-size: 0 !important;
+  max-inline-size: none !important;
+  margin-inline: auto !important;
+}
+
+.unseen {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The small headline takes over when the big one has gone, and then the container fills. */
+.copy {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+:host(:state(compact)) .copy {
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity token(sys.motion.spring.slow.effects);
+}
+
+:host(:state(scrolled)) {
+  --_container: token(app-bar.on-scroll.container.color);
+}
+
+:host(:state(scrolled):state(compact)) .bar {
+  transition-delay: 200ms;
+}
+
+:host(:state(scrolled)) slot[name='search'] {
+  --md-comp-search-bar-container-color: token(app-bar.search.on-scroll.container.color);
+}
+
+/* Transparent: only the buttons float over the content. They get a container of their own. */
+:host([scroll-behavior='transparent']) {
+  --_container: transparent !important;
+}
+
+:host([scroll-behavior='transparent']) .bar {
+  pointer-events: none;
+}
+
+:host([scroll-behavior='transparent']) .big > * {
+  pointer-events: auto;
+}
+
+:host([scroll-behavior='transparent']:state(scrolled)) .leading > ::slotted([variant='standard']),
+:host([scroll-behavior='transparent']:state(scrolled)) .trailing > ::slotted([variant='standard']) {
+  --_container: token(app-bar.on-scroll.container.color);
+}
+
+/* The bar is next to the scroller, and not in it: it lies over the start of the content. */
+:host(:state(apart)) {
+  position: relative;
+  inset: auto;
+  margin-block-end: calc(-1 * var(--_overlap, 0px));
+  clip-path: inset(0 0 -100vh);
+}
+
+:host(:state(apart)) .row {
+  position: relative;
+  inset: auto;
+}
+
+@media (forced-colors: active) {
+  .bar::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0;
+    border-block-end: 1px solid transparent;
+    opacity: 0;
+  }
+
+  :host(:state(scrolled):not([scroll-behavior='transparent'])) .bar::after {
+    border-color: CanvasText;
+    opacity: 1;
+  }
+}

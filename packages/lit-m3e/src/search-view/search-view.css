@@ -1,0 +1,224 @@
+/*
+ * The bar stays the same element from closed to open. It is in a popup that is part of the page
+ * while closed, and moves to the top layer when it opens. The host keeps its place.
+ */
+:host {
+  --_margin: token(search-view.contained.leading-margin);
+  --_bar: token(search-view.contained.full-screen.bar.container.height);
+  --_header: token(search-view.full-screen.header.container.height);
+  --_gap: token(search-view.contained.docked.bar-results.gap);
+  --_safe: env(safe-area-inset-top, 0px);
+
+  display: block;
+  position: relative;
+  block-size: token(search-bar.container.height);
+  min-inline-size: min(360px, 100%);
+  max-inline-size: 720px;
+}
+
+.popup:not(:popover-open) {
+  display: block;
+  position: relative;
+  inline-size: 100%;
+}
+
+.popup:not(:popover-open) > :not(.field) {
+  display: none;
+}
+
+.popup:popover-open {
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  overflow: clip;
+}
+
+slot[name='bar']::slotted(*) {
+  min-inline-size: 0;
+  max-inline-size: none;
+  inline-size: 100%;
+  margin: 0;
+}
+
+:host([variant='divided']) .popup:popover-open slot[name='bar'] {
+  --md-comp-search-view-container-color: transparent;
+}
+
+/* Field and panel. The element sets the place and width in the docked layout. */
+.popup:popover-open > .field {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: calc((var(--_header) - var(--_bar)) / 2 + var(--_safe));
+  left: var(--_margin);
+  inline-size: calc(100% - 2 * var(--_margin));
+}
+
+:host([variant='divided']) {
+  --_margin: 0px;
+}
+
+.panel {
+  position: absolute;
+  inset: 0;
+  background-color: token(search-view.contained.background.color);
+}
+
+:host([variant='divided']) .panel {
+  background-color: token(search-view.container.color);
+}
+
+/* The results scroll beneath the bar. */
+.results {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding-block: calc((var(--_header) + var(--_bar)) / 2 + var(--_gap) + var(--_safe))
+    max(env(safe-area-inset-bottom, 0px), var(--_keyboard, 0px));
+  outline: none;
+
+  /* The panel is the background of the list. */
+  --m3e-list-item-container-color: transparent;
+}
+
+.divider {
+  display: none;
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: calc(var(--_header) + var(--_safe));
+  block-size: 1px;
+  background-color: token(search-view.divider.color);
+}
+
+:host([variant='divided']) .divider {
+  display: block;
+}
+
+:host([variant='divided']) .results {
+  inset-block-start: calc(var(--_header) + var(--_safe) + 1px);
+  padding-block-start: 0;
+}
+
+.scrim {
+  display: none;
+}
+
+/* Docked: the results hang below the bar, and the rest of the page is dimmed. */
+.docked .scrim {
+  display: block;
+}
+
+.docked:popover-open > .field {
+  inset-block-start: var(--_y);
+  left: var(--_x);
+  inline-size: var(--_w);
+}
+
+.docked .panel {
+  --_top: calc(var(--_bar) + var(--_gap));
+
+  display: flex;
+  flex-direction: column;
+  inset: auto;
+  left: var(--_x);
+  top: calc(var(--_y) + var(--_top));
+  inline-size: var(--_w);
+  /* 240px to two thirds of the screen, with the bar. */
+  min-block-size: calc(240px - var(--_top));
+  max-block-size: calc(
+    min(100dvh * 2 / 3, 100dvh - var(--_keyboard, 0px) - var(--_y) - 12px) - var(--_top)
+  );
+  padding: 4px;
+  overflow: clip;
+  border-radius: token(search-view.contained.docked.results.shape);
+  background-color: token(search-view.container.color);
+}
+
+.docked .panel.empty {
+  display: none;
+}
+
+.docked .results,
+:host([variant='divided']) .docked .results {
+  position: static;
+  flex: 1;
+  min-block-size: 0;
+  padding: 0;
+  /* The corners of the items inside follow the ones of the container. */
+  border-radius: calc(token(search-view.contained.docked.results.shape) - 4px);
+}
+
+:host([variant='divided']) .docked .panel {
+  --_top: 0px;
+
+  padding: token(search-view.docked.header.container.height) 0 0;
+  border-radius: token(search-view.docked.container.shape);
+}
+
+:host([variant='divided']) .docked .panel.empty {
+  display: block;
+  min-block-size: 0;
+}
+
+:host([variant='divided']) .docked .divider {
+  position: static;
+  flex: none;
+}
+
+:host([variant='divided']) .docked .empty .divider {
+  display: none;
+}
+
+:host([variant='divided']) .docked .results {
+  border-radius: 0;
+}
+
+/* On the way back to the place in the page. Only the bar can be used by then. */
+.closing:popover-open {
+  pointer-events: none;
+}
+
+.closing:popover-open > .field {
+  inline-size: var(--_rest);
+  translate: var(--_dx) var(--_dy);
+  pointer-events: auto;
+}
+
+.closing:popover-open :is(.panel, .results, .divider, .scrim) {
+  opacity: 0;
+}
+
+/* One container, which gets as small as the bar, and has the same colour. */
+:host([variant='divided']) .closing:popover-open .panel {
+  clip-path: var(--_pill);
+}
+
+@media not (prefers-reduced-motion: reduce) {
+  :host([variant='divided']) .closing:popover-open .panel {
+    opacity: 1;
+  }
+}
+
+.status {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (forced-colors: active) {
+  .docked .panel {
+    border: 1px solid CanvasText;
+  }
+
+  .divider {
+    background-color: CanvasText;
+  }
+
+  /* The container is around the bar, too. */
+  :host([variant='divided']) .popup:popover-open slot[name='bar'] {
+    --_border: 0px;
+  }
+}
