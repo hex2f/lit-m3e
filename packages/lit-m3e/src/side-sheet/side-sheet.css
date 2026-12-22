@@ -1,0 +1,242 @@
+:host {
+  --_width: min(var(--m3e-side-sheet-width, token(sheet.side.docked.container.width)), 400px);
+  --_inset: 0px;
+}
+
+:host([detached]) {
+  --_inset: 16px;
+}
+
+/*
+ * A standard sheet is a part of the layout and as high as the row that it is in, but never higher
+ * than the window. While it is closed there is nothing of it.
+ */
+:host(:state(shown):not(:state(modal))) {
+  display: block;
+  position: sticky;
+  inset-block-start: 0;
+  flex: none;
+  align-self: stretch;
+  inline-size: calc(var(--_width) + var(--_inset));
+  min-inline-size: 0;
+  max-block-size: 100dvh;
+}
+
+:host(:state(shown):not(:state(modal)):not([open])) {
+  inline-size: 0;
+}
+
+/* It has just become modal. The content takes its place back. */
+:host(:state(yields)) {
+  display: block;
+  flex: none;
+  inline-size: 0;
+}
+
+/* What fades is transparent while it is closed, so that nothing shows up again after its fade. */
+:host(:not([open])) .scrim,
+:host(:not([open]):not(:state(modal))) .fades {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :host(:not([open])) .sheet {
+    opacity: 0;
+  }
+}
+
+:host(:not(:state(modal))) .popup {
+  position: relative;
+  overflow: clip;
+}
+
+:host(:not(:state(modal))) .scrim {
+  display: none;
+}
+
+/* It has just stopped being modal. It stays over the content until that has given way. */
+:host(:state(covers)) .popup {
+  z-index: 1;
+  overflow: visible;
+}
+
+:host(:state(covers)) .scrim {
+  display: block;
+  position: fixed;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sheet {
+  position: absolute;
+  inset-block: var(--_inset);
+  /* It hangs on the edge of the content, so that it comes out of the edge of the window. */
+  inset-inline-start: 0;
+  inline-size: var(--_width);
+}
+
+:host([edge='start']) .sheet {
+  inset-inline: auto 0;
+}
+
+:host(:state(modal)) .sheet {
+  inset-inline: auto var(--_inset);
+  max-inline-size: calc(100% - 56px);
+  touch-action: pan-y;
+}
+
+:host(:state(modal)[edge='start']) .sheet {
+  inset-inline: var(--_inset) auto;
+}
+
+/* It goes on over the edge of the window, so that nothing shows through when it swings. */
+.surface {
+  position: absolute;
+  inset: 0;
+  inset-inline-end: -64px;
+  border-radius: token(sheet.side.docked.container.shape);
+  background-color: token(sheet.side.docked.standard.container.color);
+  box-shadow: token(sheet.side.docked.standard.container.elevation);
+}
+
+:host([edge='start']) .surface {
+  inset-inline: -64px 0;
+}
+
+:host(:state(modal)) .surface {
+  border-start-start-radius: token(sys.shape.corner.large);
+  border-end-start-radius: token(sys.shape.corner.large);
+  background-color: token(sheet.side.docked.modal.container.color);
+  box-shadow: token(sheet.side.docked.modal.container.elevation);
+}
+
+:host(:state(modal)[edge='start']) .surface {
+  border-radius: 0;
+  border-start-end-radius: token(sys.shape.corner.large);
+  border-end-end-radius: token(sys.shape.corner.large);
+}
+
+/* Without the clip of the popup it would make the page wider. */
+:host(:state(covers)) .surface {
+  inset-inline: 0;
+}
+
+:host([detached]) .surface,
+:host([detached]:state(modal)) .surface {
+  inset-inline: 0;
+  border-radius: token(sheet.side.detached.container.shape);
+}
+
+/* The page, its pictures and the kit have outline-variant for the lines. Only the token is outline. */
+:host(:not(:state(modal)):not([detached]):not([no-dividers])) .surface {
+  border-inline-start: 1px solid token(sys.color.outline-variant);
+}
+
+:host([edge='start']:not(:state(modal)):not([detached]):not([no-dividers])) .surface {
+  border-inline: 0 solid token(sys.color.outline-variant);
+  border-inline-end-width: 1px;
+}
+
+.content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  block-size: 100%;
+  color: token(sys.color.on-surface);
+  typescale: token(sys.typescale.body-medium);
+}
+
+:host(:state(modal):not([detached])) .content {
+  padding-block: env(safe-area-inset-top, 0px) env(safe-area-inset-bottom, 0px);
+}
+
+/* The icons are 24px away from the edges. Their targets of 48px reach over that. */
+.header {
+  flex: none;
+  display: flex;
+  align-items: flex-start;
+  padding-block: 12px 16px;
+  padding-inline: 24px 12px;
+}
+
+.header:has(.back) {
+  padding-inline-start: 4px;
+}
+
+.header m3e-icon-button {
+  flex: none;
+  margin: 4px;
+}
+
+.headline {
+  flex: 1;
+  min-inline-size: 0;
+  padding-block-start: 12px;
+  color: token(sheet.side.docked.headline.color);
+  typescale: token(sheet.side.docked.headline);
+  overflow-wrap: anywhere;
+}
+
+/* A heading element keeps its meaning, but not its looks. */
+::slotted([slot='headline']) {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.more {
+  display: flex;
+  gap: 8px;
+  padding: 4px;
+}
+
+.body {
+  flex: 1;
+  min-block-size: 0;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  outline: none;
+}
+
+.body:focus-visible {
+  outline: token(sys.state.focus-indicator.thickness) solid token(sys.color.secondary);
+  outline-offset: calc(-1 * token(sys.state.focus-indicator.thickness));
+}
+
+.inner {
+  padding-inline: 24px;
+}
+
+/* A list has the padding of its items. */
+::slotted(m3e-list) {
+  margin-inline: -24px;
+}
+
+/* 16px above and 24px below the buttons. With their height that is more than the 72px of the page. */
+.actions {
+  position: relative;
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 17px 24px 24px;
+}
+
+.actions::before {
+  content: '';
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  block-size: 1px;
+  background-color: token(sys.color.outline-variant);
+}
+
+:host([no-dividers]) .actions::before {
+  content: none;
+}
+
+@media (forced-colors: active) {
+  .surface {
+    border: 1px solid CanvasText;
+  }
+}

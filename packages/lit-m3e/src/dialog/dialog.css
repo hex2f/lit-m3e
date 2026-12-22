@@ -1,0 +1,324 @@
+/* What fades is transparent while it is closed, so that nothing shows up again after its fade. */
+:host(:not([open])) :is(.scrim, .surface, .head, .body, .foot) {
+  opacity: 0;
+}
+
+.popup {
+  /* Distance to the edges of the window. 56px from the placement area, less in small windows. */
+  --_margin: 56px;
+}
+
+.popup:is([open], :popover-open) {
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: var(--m3e-dialog-placement, center);
+  block-size: 100dvh;
+  padding: var(--_margin);
+  padding-block-end: calc(var(--_margin) + var(--_keyboard, 0px));
+}
+
+@media (width < 600px) {
+  .popup {
+    --_margin: max(16px, min(50px, (100vw - 280px) / 2));
+  }
+}
+
+@media (height < 480px) {
+  .popup {
+    --_margin: 16px;
+  }
+}
+
+.container {
+  position: relative;
+  display: flex;
+  inline-size: var(--m3e-dialog-width, fit-content);
+  min-inline-size: min(280px, 100%);
+  max-inline-size: min(560px, 100%);
+  max-block-size: 100%;
+}
+
+.surface {
+  position: absolute;
+  inset: 0;
+  border-radius: token(dialog.container.shape);
+  background-color: token(dialog.container.color);
+  box-shadow: token(dialog.container.elevation);
+}
+
+.content {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  overflow: auto;
+  border-radius: token(dialog.container.shape);
+}
+
+.head {
+  flex: none;
+  padding: 24px 24px 16px;
+}
+
+/* Without anything in the head the body starts at the padding of the container. */
+.head:not(:has(> :not([hidden]))) {
+  padding-block: 24px 0;
+}
+
+.icon-box {
+  display: flex;
+  justify-content: center;
+  margin-block-end: 16px;
+  color: token(dialog.with-icon.icon.color);
+  --m3e-icon-size: token(dialog.with-icon.icon.size);
+}
+
+.icon-box ::slotted(:is(svg, img)) {
+  inline-size: token(dialog.with-icon.icon.size);
+  block-size: token(dialog.with-icon.icon.size);
+}
+
+.headline {
+  color: token(dialog.headline.color);
+  typescale: token(dialog.headline);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+/* A heading element keeps its meaning, but not its looks. */
+::slotted([slot='headline']) {
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.icon-box:not([hidden]) + .headline {
+  text-align: center;
+}
+
+.body {
+  position: relative;
+  flex: 0 1 auto;
+  min-block-size: 0;
+  overscroll-behavior: contain;
+  outline: none;
+}
+
+/* Only if it has to: it would cut off focus rings at its edges. */
+:host(:is(:state(scrolls), :state(full))) .body {
+  overflow: auto;
+}
+
+.text {
+  padding-inline: 24px;
+  color: token(dialog.supporting-text.color);
+  typescale: token(dialog.supporting-text);
+  overflow-wrap: anywhere;
+}
+
+/* A list has the padding of its items. */
+::slotted(m3e-list) {
+  margin-inline: -24px;
+}
+
+.foot {
+  position: relative;
+  flex: none;
+  padding-block-end: 24px;
+}
+
+.actions {
+  display: flex;
+  /* Labels that are too long go below each other, with the confirming one on top. */
+  flex-wrap: wrap-reverse;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 24px 24px 0;
+}
+
+/* Between two lines, if there is more to see. */
+.head::after,
+.foot::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  block-size: token(dialog.with-divider.divider.height);
+  background-color: token(dialog.with-divider.divider.color);
+  opacity: 0;
+}
+
+.head {
+  position: relative;
+}
+
+.head::after {
+  inset-block-end: 0;
+}
+
+.foot::before {
+  inset-block-start: 0;
+}
+
+:host(:state(scrolls):not(:state(full))) .head::after,
+:host(:state(scrolls):not(:state(full))) .foot::before {
+  opacity: 1;
+}
+
+:host(:state(scrolls):not(:state(full))) .text {
+  padding-block: 16px;
+}
+
+:host(:state(scrolls):not(:state(full))) ::slotted(m3e-list) {
+  margin-block: -16px;
+}
+
+.body:focus-visible {
+  outline: token(sys.state.focus-indicator.thickness) solid token(sys.color.secondary);
+  outline-offset: calc(-1 * token(sys.state.focus-indicator.thickness));
+}
+
+/* Full-screen */
+:host(:state(full)) {
+  .popup {
+    place-items: stretch;
+    padding: 0;
+    padding-block-end: var(--_keyboard, 0px);
+  }
+
+  .scrim {
+    display: none;
+  }
+
+  .container {
+    inline-size: 100%;
+    max-inline-size: none;
+    min-block-size: 0;
+  }
+
+  .surface {
+    border-radius: token(full-screen-dialog.container.shape);
+    background-color: token(full-screen-dialog.container.color);
+    box-shadow: token(full-screen-dialog.container.elevation);
+  }
+
+  .content {
+    overflow: clip;
+    border-radius: 0;
+  }
+
+  /* 56px as in the tokens and the table. The picture has 64px. */
+  .head {
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-block-size: calc(
+      token(full-screen-dialog.header.container.height) + env(safe-area-inset-top, 0px)
+    );
+    padding-block: env(safe-area-inset-top, 0px) 0;
+    padding-inline: 8px 12px;
+    background-color: token(full-screen-dialog.header.container.color);
+    transition:
+      background-color token(sys.motion.spring.default.effects),
+      box-shadow token(sys.motion.spring.default.effects);
+  }
+
+  .head::after,
+  .foot::before {
+    content: none;
+  }
+
+  .head m3e-icon-button {
+    --_icon: token(full-screen-dialog.header.icon.color);
+  }
+
+  .headline {
+    flex: 1;
+    min-inline-size: 0;
+    overflow: hidden;
+    color: token(full-screen-dialog.header.headline.color);
+    typescale: token(full-screen-dialog.header.headline);
+    text-wrap: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  ::slotted([slot='headline']) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .actions {
+    flex: none;
+    flex-wrap: nowrap;
+    margin-inline-start: auto;
+    padding: 0;
+  }
+
+  /* The close button does the same. */
+  ::slotted([slot='actions'][data-close='']) {
+    display: none;
+  }
+
+  .body {
+    flex: 1;
+    scroll-padding-block: 24px;
+  }
+
+  .text {
+    max-inline-size: calc(560px + 2 * 24px);
+    margin-inline: auto;
+    padding: 24px;
+  }
+
+  .foot {
+    padding: 0;
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    min-block-size: calc(
+      token(full-screen-dialog.action-bar.container.height) + env(safe-area-inset-bottom, 0px)
+    );
+    padding-inline: 12px;
+    padding-block-end: env(safe-area-inset-bottom, 0px);
+    background-color: token(full-screen-dialog.action-bar.container.color);
+    transition: box-shadow token(sys.motion.spring.default.effects);
+  }
+}
+
+:host(:state(full):state(scrolled)) .head {
+  background-color: token(full-screen-dialog.header.on-scroll.container.color);
+  box-shadow: token(full-screen-dialog.header.on-scroll.container.elevation);
+}
+
+:host(:state(full):state(scrolls)) .bar {
+  box-shadow: token(full-screen-dialog.action-bar.on-scroll.container.elevation);
+}
+
+/* Its content leaves while it is still opaque. */
+:host(:state(full):not([open])) .body {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :host(:state(full):not([open])) .body {
+    opacity: 0;
+  }
+}
+
+/* In a very low window everything scrolls, not just the body. */
+@media (height < 320px) {
+  :host(:not(:state(full))) .body {
+    flex: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .surface {
+    border: 1px solid CanvasText;
+  }
+}
