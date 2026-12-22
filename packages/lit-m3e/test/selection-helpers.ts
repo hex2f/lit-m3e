@@ -45,11 +45,11 @@ export function watch(read: () => number) {
     },
     /** The largest step so far. */
     jump() {
-      const steps = samples.slice(1).map(([time, value], i) => {
+      const sizes = samples.slice(1).map(([time, value], i) => {
         const [before, from] = samples[i]!;
         return Math.abs(value - from) / Math.max(1, ((time - before) * 60) / 1000);
       });
-      return Math.max(0, ...steps);
+      return Math.max(0, ...sizes);
     },
   };
 }

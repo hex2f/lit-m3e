@@ -27,13 +27,7 @@
   position-try-fallbacks:
     flip-block,
     flip-inline,
-    flip-block flip-inline,
-    --m3e-shrink,
-    --m3e-shrink flip-block;
-}
-
-@position-try --m3e-shrink {
-  max-block-size: 100%;
+    flip-block flip-inline;
 }
 
 .popup[data-placement^='bottom'] {

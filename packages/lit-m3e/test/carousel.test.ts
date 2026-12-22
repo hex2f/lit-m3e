@@ -741,8 +741,8 @@ test('with forced colours the line around an item follows the mask', async () =>
   });
   const el = await carousel();
   for (const item of el.items.slice(0, 3)) {
-    const frame = item.shadowRoot!.querySelector('.frame')!.getBoundingClientRect();
-    expect(frame.width).toBeCloseTo(seen(item)[1] - seen(item)[0], 0);
+    const shown = item.shadowRoot!.querySelector('.frame')!.getBoundingClientRect();
+    expect(shown.width).toBeCloseTo(seen(item)[1] - seen(item)[0], 0);
   }
 });
 

@@ -552,6 +552,15 @@ const tasks = () => html`
   </m3e-list>
 `;
 
+test('the buttons of an item know its new label', async () => {
+  const list = await fixture<M3eList>(tasks());
+  const [ferns] = list.items;
+  (ferns!.firstChild as Text).data = 'Palms';
+  await expect.poll(() => handle(ferns!).getAttribute('aria-label')).toBe('Reorder Palms');
+  ferns!.replaceChildren('Ivy');
+  await expect.poll(() => handle(ferns!).getAttribute('aria-label')).toBe('Reorder Ivy');
+});
+
 test('moves an item by its handle', async () => {
   const list = await fixture<M3eList>(tasks());
   const moves: number[][] = [];

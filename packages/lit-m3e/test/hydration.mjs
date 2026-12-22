@@ -105,7 +105,7 @@ const content = () => {
       .map(({ name, value }) => [name, value.trim().split(/\s+/).toSorted().join(' ')])
       // Numbers, what motions write on their way, and a value that only counts before the script.
       .filter(
-        ([name, value]) => !/^(style|d|value|defer-hydration)$/.test(name) && !/^m3e/.test(value),
+        ([name, value]) => !/^(style|d|value|defer-hydration)$/.test(name) && !value.startsWith('m3e'),
       )
       .map(([name, value]) => `${name}="${value}"`)
       .toSorted();

@@ -5,6 +5,7 @@ import { keyed } from 'lit/directives/keyed.js';
 import { live } from 'lit/directives/live.js';
 import '../button/button.js';
 import { define, flag, option } from '../core/element.js';
+import { composes } from '../core/focus.js';
 import { nativeMessage, type FormValue } from '../core/form-control.js';
 import { closeIcon, edit2Icon, todayIcon } from '../core/icons.js';
 import { animate, beginTransition, isMoving } from '../core/motion.js';
@@ -349,7 +350,7 @@ export class M3eDatePicker extends PickerElement {
 
   readonly #pageKey = (event: KeyboardEvent) => {
     // The button has keys of its own.
-    if (event.key !== 'Enter' || event.isComposing || event.target !== this.field) return;
+    if (event.key !== 'Enter' || composes(event) || event.target !== this.field) return;
     event.preventDefault();
     const right = this.#readPage();
     if (this.open) {
@@ -430,7 +431,7 @@ export class M3eDatePicker extends PickerElement {
   }
 
   readonly #dialogKey = (event: KeyboardEvent) => {
-    if (event.key !== 'Enter' || event.isComposing) return;
+    if (event.key !== 'Enter' || composes(event)) return;
     event.preventDefault();
     this.#confirm();
   };

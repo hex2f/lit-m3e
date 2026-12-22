@@ -380,7 +380,7 @@ test('grows, and pushes the next card down smoothly', async () => {
   // Looked at with a stopped clock, so that a slow machine does not matter.
   const way = film(() => top() - before, [0, 30, 60, 90, 120]);
   expect(way[0]).toBeCloseTo(0, 0);
-  expect(way).toEqual([...way].sort((a, b) => a - b));
+  expect(way).toEqual(way.toSorted((a, b) => a - b));
   expect(way[1]).toBeGreaterThan(0);
   expect(way[1]).toBeLessThan(60);
   await expect.poll(top).toBeCloseTo(before + 100, 0);

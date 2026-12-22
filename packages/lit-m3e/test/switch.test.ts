@@ -50,17 +50,17 @@ const pointer = (el: Element, type: string, x: number, pointerId = 1, time?: num
  * A drag without a real pointer. Capturing fails for those, which the component must survive. The
  * events carry the times of a smooth drag, so that a busy machine does not make it slower.
  */
-async function dragBy(el: M3eSwitch, from: number, to: number, ms = 200, rest = 120) {
+async function dragBy(el: M3eSwitch, from: number, to: number, ms = 200, pause = 120) {
   el.setPointerCapture = () => {};
   const start = performance.now();
   pointer(el, 'pointerdown', from, 1, start);
-  const steps = Math.max(3, Math.round(ms / 16));
-  for (let i = 1; i <= steps; i++) {
+  const count = Math.max(3, Math.round(ms / 16));
+  for (let i = 1; i <= count; i++) {
     await frame();
-    pointer(el, 'pointermove', from + ((to - from) * i) / steps, 1, start + 16 * i);
+    pointer(el, 'pointermove', from + ((to - from) * i) / count, 1, start + 16 * i);
   }
-  await wait(rest);
-  pointer(el, 'pointerup', to, 1, start + 16 * steps + rest);
+  await wait(pause);
+  pointer(el, 'pointerup', to, 1, start + 16 * count + pause);
 }
 
 test('toggles by click, space and enter', async () => {

@@ -89,7 +89,7 @@ export class M3eList extends M3eElement {
 
   #context: ListContext | undefined;
   #reorder?: ReorderController;
-  #hidden?: MutationObserver;
+  #content?: MutationObserver;
 
   /** All items, with the ones inside of other items, in order. */
   get items(): M3eListItem[] {
@@ -114,17 +114,32 @@ export class M3eList extends M3eElement {
 
   override connectedCallback() {
     super.connectedCallback();
-    this.#hidden ??= new MutationObserver(() => this.arrange());
-    this.#hidden.observe(this, { subtree: true, attributeFilter: ['hidden'] });
+    this.#content ??= new MutationObserver(this.#changed);
+    this.#content.observe(this, {
+      subtree: true,
+      childList: true,
+      characterData: true,
+      attributeFilter: ['hidden'],
+    });
     this.addEventListener('focusout', this.#leave);
   }
 
   override disconnectedCallback() {
     super.disconnectedCallback();
-    this.#hidden?.disconnect();
+    this.#content?.disconnect();
     this.#reorder?.cancel();
     this.removeEventListener('focusout', this.#leave);
   }
+
+  readonly #changed = (records: MutationRecord[]) => {
+    if (records.some(({ type }) => type === 'attributes')) this.arrange();
+    // Buttons in an item say its label, so they have to know a new one.
+    for (const { type, target } of records) {
+      if (type === 'attributes') continue;
+      const element = target instanceof Element ? target : target.parentElement;
+      element?.closest('m3e-list-item')?.requestUpdate();
+    }
+  };
 
   /** Once the focus is elsewhere, Tab comes back to the selected item. */
   readonly #leave = ({ relatedTarget }: FocusEvent) => {
