@@ -905,7 +905,8 @@ interface Shared {
  * ```
  *
  * Two elements with the same `data-layout-id`, one before and one after the change, count as one:
- * the new one starts with the place, size, shape and colour of the old one.
+ * the new one starts with the place, size, shape and colour of the old one. It is above its siblings
+ * on its way, and below everything that is above the container.
  *
  * The change may be asynchronous, for frameworks that render later (`await tick()`).
  */
