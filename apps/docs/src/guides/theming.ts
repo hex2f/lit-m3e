@@ -99,7 +99,8 @@ export default page({
       )}
       <p>
         The palettes of the design kit are ready as CSS, too: import
-        <code>lit-m3e/palettes.css</code> and set <code>data-palette="teal"</code>.
+        <code>lit-m3e/palettes.css</code> and set <code>data-palette="teal"</code>. The kit has them
+        for the standard contrast only: for more contrast, make the theme from a colour.
       </p>
     </section>
 
@@ -107,7 +108,8 @@ export default page({
       <h2>A theme for a part of the page</h2>
       <p>
         <a href=${href('components/theme')}><code>m3e-theme</code></a> gives its content colours,
-        contrast, motion or typefaces of its own. It can also take the colours from a picture.
+        contrast, motion or typefaces of its own, and what it does not set stays as it is around it.
+        It can also take the colours from a picture.
       </p>
       <div style="display: grid; gap: 8px; margin-block-start: 16px">
         <m3e-theme source="#146c2e">${sample}</m3e-theme>

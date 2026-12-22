@@ -1,7 +1,7 @@
 // Writes styles/*.css from the official tokens and the Figma colour modes.
 //
 //   theme.css       all system tokens: colour, type, shape, elevation, state, motion
-//   palettes.css    the 14 colour themes of the design kit, by [data-palette]
+//   palettes.css    the 13 colour themes of the design kit, by [data-palette]
 //   typography.css  a class per type style
 //
 // Run with `bun run build:theme`. The output is committed, so that a change of a token shows up in
@@ -141,10 +141,12 @@ const plain = (pattern) =>
 
 const theme = [
   HEADER,
+  block(
+    ":root,\n:where([data-contrast='standard'])",
+    roles.map((role) => `${cssName(role)}: ${baseline[role]};`),
+  ),
   block(':root', [
     'color-scheme: light dark;',
-    '',
-    ...roles.map((role) => `${cssName(role)}: ${baseline[role]};`),
     '',
     '--md-ref-typeface-brand: Roboto, system-ui, sans-serif;',
     '--md-ref-typeface-plain: Roboto, system-ui, sans-serif;',

@@ -79,7 +79,7 @@ const distance = (a: string, b: string) =>
 /** The scheme in theme.css. */
 function baseline() {
   const rule = [...sheet.cssRules].find(
-    (r): r is CSSStyleRule => r instanceof CSSStyleRule && r.selectorText === ':root',
+    (r): r is CSSStyleRule => r instanceof CSSStyleRule && r.selectorText.startsWith(':root'),
   )!;
   return Object.fromEntries(
     [...rule.style]
@@ -338,6 +338,58 @@ describe('m3e-theme', () => {
     expect(colorOf(inner, 'primary')).toBe(high['primary']!.light);
   });
 
+  it('keeps the colours of a source around it, with another contrast', async () => {
+    const theme = await themed(html`
+      <m3e-theme source="#006a6a">
+        <m3e-theme contrast="high"><p>Sea</p></m3e-theme>
+      </m3e-theme>
+    `);
+    const inner = theme.querySelector('m3e-theme')!;
+    const settle = () =>
+      vi.waitFor(async () => {
+        await theme.updateComplete;
+        await inner.updateComplete;
+        expect(inner.colors).toEqual(
+          await createTheme({ source: theme.source!, contrast: 'high' }),
+        );
+      });
+    await settle();
+    theme.source = '#c2185b';
+    await settle();
+    // Without a source further out, the ones of the stylesheet.
+    theme.source = undefined;
+    await theme.updateComplete;
+    await inner.updateComplete;
+    expect(inner.colors).toBeUndefined();
+    expect(inner.dataset.contrast).toBe('high');
+
+    await applyTheme(theme.parentElement!, { source: '#1f6feb' });
+    await inner.updateComplete;
+    expect(inner.colors).toEqual(await createTheme({ source: '#1f6feb', contrast: 'high' }));
+    clearTheme(theme.parentElement!);
+    await inner.updateComplete;
+    expect(inner.colors).toBeUndefined();
+  });
+
+  it('can have the standard contrast in a place with more', async () => {
+    const theme = await themed(html`
+      <m3e-theme contrast="high">
+        <m3e-theme contrast="standard"><p>Text</p></m3e-theme>
+      </m3e-theme>
+    `);
+    expect(colorOf(theme.querySelector('p')!, 'primary')).toBe(colorOf(root, 'primary'));
+    expect(colorOf(theme, 'primary')).not.toBe(colorOf(root, 'primary'));
+  });
+
+  it('follows the contrast of the page', async () => {
+    const theme = await themed(html`<m3e-theme source="#006a6a"></m3e-theme>`);
+    const high = await createTheme({ source: '#006a6a', contrast: 'high' });
+    root.dataset.contrast = 'high';
+    await vi.waitFor(() => expect(theme.colors).toEqual(high));
+    delete root.dataset.contrast;
+    await vi.waitFor(() => expect(theme.colors).not.toEqual(high));
+  });
+
   it('follows the first picture inside', async () => {
     const theme = await themed(html`
       <m3e-theme source="image" variant="content">
@@ -434,7 +486,12 @@ describe('m3e-theme', () => {
   });
 
   it('fades between two states', async () => {
-    const theme = await themed(html`<m3e-theme source="#006a6a" crossfade><p></p></m3e-theme>`);
+    let theme!: M3eTheme;
+    const first = await transitions(async () => {
+      theme = await themed(html`<m3e-theme source="#006a6a" crossfade><p></p></m3e-theme>`);
+    });
+    // At the start there is nothing to fade from.
+    expect(first).toBe(0);
     const count = await transitions(() => {
       theme.source = '#c2185b';
       theme.scheme = 'dark';

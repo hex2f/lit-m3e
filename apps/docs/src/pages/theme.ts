@@ -85,6 +85,20 @@ const trip = (seed: number) => html`
 const stage = (event: Event) =>
   (event.currentTarget as HTMLElement).closest('.demo')!.querySelector('m3e-theme') as M3eTheme;
 
+/** Take the colour of a swatch or of the colour field, and mark where it comes from. */
+const pick = (event: Event) => {
+  const picked = event.currentTarget as HTMLElement;
+  const isOwn = picked instanceof HTMLInputElement;
+  const color = isOwn ? picked.value : picked.ariaLabel!;
+  stage(event).source = color;
+  const group = picked.closest('[role=group]')!;
+  for (const button of group.querySelectorAll('button'))
+    button.ariaPressed = String(button === picked);
+  const own = group.querySelector<HTMLElement>('.own')!;
+  own.toggleAttribute('data-on', isOwn);
+  if (isOwn) own.style.setProperty('--swatch', color);
+};
+
 const swatches = (roles: string[]) => html`
   <div style="display:flex;block-size:40px;border-radius:12px;overflow:clip">
     ${roles.map(
@@ -124,54 +138,53 @@ export default page({
       content: () => html`
         <m3e-theme source="#6750a4" crossfade>${trip(5)}</m3e-theme>
         <div style="display:grid;gap:24px;flex:1;min-inline-size:280px">
-          <div style="display:flex;flex-wrap:wrap;gap:12px" role="group" aria-label="Source">
+          <div class="swatches" role="group" aria-label="Source">
             ${sources.map(
-              (color) => html`
+              (color, i) => html`
                 <button
+                  class="swatch"
+                  style="--swatch:${color}"
                   aria-label=${color}
-                  @click=${(event: Event) => (stage(event).source = color)}
-                  style="inline-size:48px;aspect-ratio:1;border:0;border-radius:16px;background:${color};cursor:pointer"
+                  aria-pressed=${i === 0}
+                  @click=${pick}
                 ></button>
               `,
             )}
-            <label
-              style="display:grid;place-items:center;position:relative;inline-size:48px;aspect-ratio:1;border-radius:16px;border:2px dashed var(--md-sys-color-outline);box-sizing:border-box"
-            >
-              <m3e-icon>palette</m3e-icon>
-              <input
-                type="color"
-                aria-label="Own colour"
-                value="#6750a4"
-                @input=${(event: Event) =>
-                  (stage(event).source = (event.target as HTMLInputElement).value)}
-                style="position:absolute;inset:0;inline-size:100%;block-size:100%;opacity:0;cursor:pointer"
-              />
+            <label class="swatch own" title="Own colour">
+              <m3e-icon>colorize</m3e-icon>
+              <input type="color" aria-label="Own colour" value="#6750a4" @input=${pick} />
             </label>
           </div>
-          <div style="display:flex;flex-wrap:wrap;gap:8px" role="group" aria-label="Variant">
+          <m3e-chip-set selection="single" required aria-label="Variant">
             ${variants.map(
-              (variant) => html`
-                <m3e-button
-                  size="xs"
-                  variant="outlined"
-                  @click=${(event: Event) => (stage(event).variant = variant)}
-                  >${words(variant)}</m3e-button
+              (variant, i) => html`
+                <m3e-chip
+                  no-check
+                  ?selected=${i === 0}
+                  @change=${(event: Event) => (stage(event).variant = variant)}
+                  >${words(variant)}</m3e-chip
                 >
               `,
             )}
-          </div>
-          <div style="display:flex;flex-wrap:wrap;gap:8px" role="group" aria-label="Scheme">
+          </m3e-chip-set>
+          <m3e-button-group
+            variant="connected"
+            selection="single"
+            required
+            size="xs"
+            aria-label="Scheme"
+          >
             ${(['light', 'dark', 'auto'] as ThemeScheme[]).map(
               (scheme) => html`
                 <m3e-button
-                  size="xs"
                   variant="tonal"
+                  ?selected=${scheme === 'auto'}
                   @click=${(event: Event) => (stage(event).scheme = scheme)}
                   >${scheme}</m3e-button
                 >
               `,
             )}
-          </div>
+          </m3e-button-group>
         </div>
       `,
     },
@@ -181,12 +194,12 @@ export default page({
       content: () => html`
         <m3e-theme source="image" variant="content" crossfade>
           <div
-            style="display:grid;grid-template-columns:auto 1fr;align-items:center;gap:20px;box-sizing:border-box;inline-size:min(520px,100%);padding:20px;border-radius:32px;background:var(--md-sys-color-surface-container-highest);color:var(--md-sys-color-on-surface)"
+            style="display:grid;grid-template-columns:minmax(64px,128px) 1fr;align-items:center;gap:20px;box-sizing:border-box;inline-size:min(520px,100%);padding:20px;border-radius:32px;background:var(--md-sys-color-surface-container-highest);color:var(--md-sys-color-on-surface)"
           >
             <img
               src=${songs[0][2]}
               alt="Cover"
-              style="inline-size:128px;aspect-ratio:1;border-radius:20px;object-fit:cover"
+              style="inline-size:100%;aspect-ratio:1;border-radius:20px;object-fit:cover"
             />
             <div style="display:grid;gap:8px">
               <div>

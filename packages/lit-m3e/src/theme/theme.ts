@@ -2,7 +2,16 @@ import { html, isServer, type CSSResultGroup, type PropertyValues } from 'lit';
 import { property } from 'lit/decorators.js';
 import { define, flag, M3eElement, option } from '../core/element.js';
 import type { MotionScheme } from '../core/motion.js';
-import { contrastAround, crossfade, moreContrast } from './apply.js';
+import {
+  announce,
+  contrastAround,
+  crossfade,
+  follow,
+  originAround,
+  origins,
+  parentOf,
+  unfollow,
+} from './apply.js';
 import {
   createTheme,
   themeProperties,
@@ -28,10 +37,7 @@ export {
 
 export type ThemeScheme = 'light' | 'dark' | 'auto';
 
-const byValue = {
-  attribute: false,
-  hasChanged: (a: unknown, b: unknown) => JSON.stringify(a) !== JSON.stringify(b),
-};
+const isOther = (a: unknown, b: unknown) => JSON.stringify(a) !== JSON.stringify(b);
 
 const typeStyles = ['', 'emphasized-'].flatMap((weight) =>
   ['display', 'headline', 'title', 'body', 'label'].flatMap((role) =>
@@ -79,7 +85,10 @@ export class M3eTheme extends M3eElement {
   /** `auto` follows the system, even in a part of the page that does not. */
   @property({ reflect: true }) scheme?: ThemeScheme;
 
-  /** Without it, the setting of the system or of the page counts. */
+  /**
+   * Without it, the setting of the system or of the page counts. The colours stay the ones around
+   * it, made again from their source.
+   */
   @property({ reflect: true }) contrast?: 'standard' | 'medium' | 'high';
 
   /** Springs with or without a bounce. */
@@ -94,17 +103,22 @@ export class M3eTheme extends M3eElement {
   /** Fade between old and new colours when something changes. */
   @property(flag) crossfade = false;
 
-  /** Colours to use for a group, such as `{ secondary: '#625b71' }`, instead of derived ones. */
-  @property(byValue) keyColors?: ColorOptions['keyColors'];
+  /**
+   * Colours to use for a group, such as `{ secondary: '#625b71' }`, instead of ones derived from
+   * the source.
+   */
+  @property({ attribute: false, hasChanged: isOther }) keyColors?: ColorOptions['keyColors'];
 
   /**
-   * Colours with a meaning of their own, such as `{ success: '#146c2e' }`. Each adds four roles:
+   * Colours with a meaning of their own, next to a source: `{ success: '#146c2e' }`. Each adds four roles:
    * `--md-sys-color-success`, `-on-success`, `-success-container` and `-on-success-container`.
    */
-  @property(byValue) custom?: ColorOptions['custom'];
+  @property({ attribute: false, hasChanged: isOther }) custom?: ColorOptions['custom'];
 
   #colors?: ThemeColors;
   #stale = false;
+  /** Something of its own has changed, which themes inside can depend on. */
+  #hasNews = false;
   #latest?: object;
   #settled: Promise<void> = Promise.resolve();
   #sheet?: CSSStyleSheet;
@@ -118,26 +132,27 @@ export class M3eTheme extends M3eElement {
 
   override connectedCallback() {
     super.connectedCallback();
-    moreContrast?.addEventListener('change', this.#refresh);
+    if (!isServer) follow(this, this.#refresh);
     this.addEventListener('load', this.#onLoad, true);
     if (this.hasUpdated) this.#refresh();
   }
 
   override disconnectedCallback() {
     super.disconnectedCallback();
-    moreContrast?.removeEventListener('change', this.#refresh);
+    unfollow(this);
     this.#watch();
   }
 
   /** Something outside has changed that the colours depend on. */
   readonly #refresh = () => {
-    if (!this.source) return;
+    if (!this.source && !this.contrast) return;
     this.#stale = true;
     this.requestUpdate();
   };
 
   readonly #onLoad = ({ target }: Event) => {
     if (target === this.#image || (this.source === 'image' && target === this.#picture())) {
+      this.#hasNews = true;
       this.#refresh();
     }
   };
@@ -155,40 +170,44 @@ export class M3eTheme extends M3eElement {
 
   protected override willUpdate(changed: PropertyValues<this>) {
     for (const name of ['source', 'variant', 'spec', 'contrast', 'keyColors', 'custom'] as const) {
-      if (changed.has(name)) this.#stale = true;
+      if (changed.has(name)) this.#stale = this.#hasNews = true;
     }
-    this.#settled = this.#update(changed.has('contrast'));
+    this.#settled = this.#update();
   }
 
   /** Make the colours first, so that all changes show at once. */
-  async #update(contrastChanged: boolean) {
+  async #update() {
     const latest = (this.#latest = {});
+    const fades = this.crossfade && this.hasUpdated && !isServer;
     let colors = this.#colors;
     if (this.#stale && !isServer) {
       const source = this.source === 'image' ? this.#picture() : this.source;
       this.#watch(typeof source === 'object' ? source : undefined);
-      colors = source ? await this.#create(source) : undefined;
+      colors = await this.#create(source);
       if (this.#latest !== latest) return;
     }
     this.#stale = false;
     const apply = () => {
       this.#colors = colors;
       this.#apply();
-      if (contrastChanged && !isServer) {
-        for (const theme of this.querySelectorAll<M3eTheme>('m3e-theme:not([contrast])')) {
-          theme.#refresh();
-        }
-      }
+      if (this.#hasNews && !isServer) announce(this);
+      this.#hasNews = false;
     };
-    if (this.crossfade && this.hasUpdated && !isServer) await crossfade(apply);
+    if (fades) await crossfade(apply);
     else apply();
   }
 
-  async #create(source: string | ThemeImage) {
-    const { variant, spec, keyColors, custom } = this;
-    const contrast = this.contrast ?? contrastAround(this.parentElement ?? this);
+  async #create(source?: string | ThemeImage) {
+    const { contrast, variant, spec, keyColors, custom } = this;
+    const own = source && { source, variant, spec, keyColors, custom };
+    if (own) origins.set(this, own);
+    else origins.delete(this);
+    const around = parentOf(this);
+    // With only another contrast, the colours have the same source as around it.
+    const origin = own || (contrast && originAround(around));
+    if (!origin) return undefined;
     try {
-      return await createTheme({ source, variant, spec, contrast, keyColors, custom });
+      return await createTheme({ ...origin, contrast: contrast ?? contrastAround(around) });
     } catch (error) {
       // A wrong colour, or a picture that does not load or must not be read.
       console.warn('m3e-theme:', error);
@@ -258,7 +277,9 @@ export class M3eTheme extends M3eElement {
   }
 
   #onSlotChange() {
-    if (this.source === 'image' && this.#picture() !== this.#image) this.#refresh();
+    if (this.source !== 'image' || this.#picture() === this.#image) return;
+    this.#hasNews = true;
+    this.#refresh();
   }
 }
 
