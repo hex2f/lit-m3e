@@ -10,13 +10,13 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const pascal = (text) => text.replace(/(^|-)(\w)/g, (_, __, c) => c.toUpperCase());
-const comment = (text, indent = '  ') =>
-  text
-    ? `${indent}/** ${text
-        .trim()
-        .replace(/\s*\n\s*/g, ' ')
-        .replaceAll('*/', '*\\/')} */\n`
-    : '';
+const comment = (text, indent = '  ') => {
+  if (!text) return '';
+  const lines = text.trim().replaceAll('*/', '*\\/').split(/\r?\n/);
+  return lines.length === 1
+    ? `${indent}/** ${lines[0]} */\n`
+    : `${indent}/**\n${lines.map((line) => `${indent} * ${line}`.trimEnd()).join('\n')}\n${indent} */\n`;
+};
 const key = (name) => (/^[\w$]+$/.test(name) ? name : `'${name}'`);
 const union = (names) => names.map((name) => `'${name}'`).join(' | ') || 'never';
 const local = (path) => path.replace(/^dist\//, '');
@@ -30,6 +30,12 @@ const propsOf = (element) =>
       member.type?.text &&
       (member.attribute || member.description),
   );
+
+/** The form is given by its `id`, and the property returns the element. */
+const typeOf = (element, prop) =>
+  prop.name === 'form' ? 'string' : `${element.name}['${prop.name}']`;
+/** React does not know custom properties, which style the components. */
+const STYLE = `type Style = CSSProperties & { [property: \`--\${string}\`]: string | number | undefined };\n`;
 
 const isOverlayEvent = (event) => event.type.text === 'OverlayEvent';
 const handler = (element, event) =>
@@ -55,7 +61,7 @@ export function writeFrameworks(elements, dist) {
     const names = [];
     let body = '';
     for (const prop of propsOf(element)) {
-      const type = `${element.name}['${prop.name}']`;
+      const type = typeOf(element, prop);
       names.push(prop.name);
       body += `${comment(prop.description, '    ')}    ${prop.name}?: ${type};\n`;
       if (prop.attribute && prop.attribute !== prop.name) {
@@ -76,11 +82,12 @@ export function writeFrameworks(elements, dist) {
     join(out, 'jsx.d.ts'),
     `${imports}import type * as React from 'react';
 
+${STYLE.replace('CSS', 'React.CSS')}
 declare namespace M3e {
 ${jsx
   .map(
     ({ element, omit, body }) =>
-      `  interface ${element.name}Attributes extends Omit<React.HTMLAttributes<${element.name}>, ${omit}>, React.RefAttributes<${element.name}> {\n${body}    class?: string;\n  }\n`,
+      `  interface ${element.name}Attributes extends Omit<React.HTMLAttributes<${element.name}>, 'style' | ${omit}>, React.RefAttributes<${element.name}> {\n${body}    class?: string;\n    style?: Style;\n  }\n`,
   )
   .join('')}}
 
@@ -160,10 +167,10 @@ export const wrap = (tag, name, events) => {
     const file = module.split('/').at(-1).replace(/\.js$/, '');
     files.push(file);
     let js = `import '../../${local(module)}';\nimport { wrap } from './wrap.js';\n\n`;
-    let dts = `import type { HTMLAttributes, ReactElement, ReactNode, Ref } from 'react';
+    let dts = `import type { CSSProperties, HTMLAttributes, ReactElement, ReactNode, Ref } from 'react';
 import type { ${group.map((e) => e.name).join(', ')} } from '../../${local(module)}';
 ${group.some((e) => e.events.some(isOverlayEvent)) ? "import type { OverlayEvent } from '../../core/overlay.js';\n" : ''}
-`;
+${STYLE}`;
     for (const element of group) {
       const name = pascal(element.tagName.replace(/^m3e-/, ''));
       const events = element.events.map((event) => [`on${pascal(event.name)}`, `on${event.name}`]);
@@ -172,15 +179,16 @@ ${group.some((e) => e.events.some(isOverlayEvent)) ? "import type { OverlayEvent
       dts += `export interface ${name}Props
   extends Omit<
     HTMLAttributes<${element.name}>,
-    ${union([...props.map((p) => p.name), ...events.map(([prop]) => prop), 'children'])}
+    ${union([...props.map((p) => p.name), ...events.map(([prop]) => prop), 'children', 'style'])}
   > {
-${props.map((p) => `${comment(p.description)}  ${p.name}?: ${element.name}['${p.name}'];\n`).join('')}${element.events
+${props.map((p) => `${comment(p.description)}  ${p.name}?: ${typeOf(element, p)};\n`).join('')}${element.events
         .map(
           (event, i) =>
             `${comment(event.description)}  ${events[i][0]}?: ${handler(element, event)};\n`,
         )
         .join('')}  ref?: Ref<${element.name}>;
   children?: ReactNode;
+  style?: Style;
 }
 ${comment(element.description, '')}export declare const ${name}: {
   (props: ${name}Props): ReactElement;

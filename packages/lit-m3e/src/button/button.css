@@ -17,6 +17,9 @@
   --_elevation: token(button.filled.container.elevation);
   --_hover-elevation: token(button.filled.hovered.container.elevation);
   --_outline: transparent;
+
+  /* As wide as its label. Only a label that is wider than all the room there is goes on wrapping. */
+  min-inline-size: fit-content;
 }
 
 .surface {
@@ -25,6 +28,8 @@
   justify-content: center;
   gap: var(--_gap);
   min-block-size: var(--_height);
+  /* It shows with large text, and with more than one line. */
+  padding-block: calc(var(--_height) * 0.15);
   padding-inline: var(--_padding);
   border-radius: var(--_shape);
   background-color: var(--_container);
@@ -32,7 +37,6 @@
   box-shadow: var(--_elevation);
   typescale: token(button.small.label-text);
   text-align: center;
-  white-space: nowrap;
   transition:
     background-color token(sys.motion.spring.fast.effects),
     color token(sys.motion.spring.fast.effects),
@@ -53,8 +57,9 @@ slot[name] {
   block-size: var(--_icon-size);
 }
 
-/* The icon of a selected toggle button fills. */
-:host([toggle][selected]) slot[name] {
+/* Icons are filled, except for a toggle button that is not selected. */
+:host(:not([toggle])) slot[name],
+:host([selected]) slot[name] {
   --m3e-icon-fill: 1;
 }
 
@@ -197,7 +202,7 @@ slot[name] {
   box-shadow: inset 0 0 0 var(--_outline-width) var(--_outline);
 }
 
-/* Shape. The pressed shape wins over all others. */
+/* Shape. A button group sets its own values for `--_shape` and `--_pressed`. */
 :host([shape='square']) {
   --_shape: var(--_square);
 }
@@ -210,8 +215,8 @@ slot[name] {
   --_shape: var(--_selected-square);
 }
 
-:host(:state(pressed)) {
-  --_shape: var(--_pressed) !important;
+:host(:state(pressed)) .surface {
+  border-radius: var(--_pressed);
 }
 
 /* States */
@@ -240,7 +245,9 @@ slot[name] {
     border: 1px solid ButtonBorder;
   }
 
-  :host([toggle][selected]) .surface {
+  :host([toggle][selected]:not(:disabled, [soft-disabled])) .surface {
+    --_icon: HighlightText;
+
     forced-color-adjust: none;
     background-color: Highlight;
     color: HighlightText;

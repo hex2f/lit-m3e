@@ -5,6 +5,18 @@ export function deepActiveElement(): HTMLElement | null {
   return active === document.body ? null : (active as HTMLElement | null);
 }
 
+/** The parent on the screen: the slot of what is slotted, and the host of a shadow root. */
+export const flatParent = (node: Node): Node | null =>
+  (node as Element).assignedSlot ?? node.parentNode ?? (node as ShadowRoot).host ?? null;
+
+/** Whether an element is inside of another one, also through shadow roots. */
+export function holds(container: Node, element: Node): boolean {
+  for (let node: Node | null = element; node; node = node.parentNode ?? (node as ShadowRoot).host) {
+    if (node === container) return true;
+  }
+  return false;
+}
+
 const FOCUSABLE =
   'a[href], button, input, select, textarea, summary, [tabindex], [contenteditable]';
 
@@ -20,15 +32,29 @@ function* flatTree(node: Element): Generator<HTMLElement> {
   for (const child of children) yield* flatTree(child);
 }
 
-/** Everything the Tab key stops at inside of an element, through slots and shadow roots. */
-export function tabbables(root: Element): HTMLElement[] {
+/**
+ * Everything the Tab key stops at inside of an element, through slots and shadow roots. With `all`
+ * also what only arrow keys reach, such as the other items of a list.
+ */
+export function tabbables(root: Element, all = false): HTMLElement[] {
   return [...flatTree(root)].filter(
     (element) =>
       element.matches(FOCUSABLE) &&
       !element.matches(':disabled') &&
-      element.tabIndex >= 0 &&
+      (all || element.tabIndex >= 0) &&
       element.checkVisibility({ visibilityProperty: true }),
   );
+}
+
+/**
+ * Make a scrolling part work with the keyboard: if nothing in it takes the focus, it has to do that
+ * itself. Call it when the content or the size has changed.
+ */
+export function reachable(scroller: HTMLElement) {
+  const scrolls = scroller.scrollHeight > scroller.clientHeight + 1;
+  if (scrolls && !tabbables(scroller).some((element) => element !== scroller))
+    scroller.tabIndex = 0;
+  else scroller.removeAttribute('tabindex');
 }
 
 /** Focus the element with `autofocus`, or else the first one that takes the focus. */
@@ -36,3 +62,9 @@ export function focusFirstIn(root: HTMLElement, options?: FocusOptions) {
   const wanted = [...flatTree(root)].find((element) => element.hasAttribute('autofocus'));
   (wanted ?? tabbables(root)[0] ?? root).focus(options);
 }
+
+/**
+ * Whether a key belongs to an input method, such as one for Japanese. In Safari the Enter that takes
+ * its text comes after the end of the composition, and only has this code.
+ */
+export const composes = (event: KeyboardEvent) => event.isComposing || event.keyCode === 229;

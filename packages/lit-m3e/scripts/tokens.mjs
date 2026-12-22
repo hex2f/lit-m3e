@@ -177,6 +177,9 @@ export function tokenCss(name) {
     return `var(${cssName(full)}, ${shadowCss(full.split('.').pop())})`;
   }
   if (full === 'md.sys.shape.corner.full') return `var(${cssName(full)}, 9999px)`;
+  // As in the type style itself: it follows the font size of the page and the script of the language.
+  const line = /^md\.sys\.typescale\.(?:emphasized\.)?([a-z]+-[a-z]+)\.line-height$/.exec(full);
+  if (line) return `var(--md-ref-typeface-${line[1]}-line-height, ${rem(literal(full))})`;
 
   const { value } = token;
   if (value === null || typeof value === 'object') {

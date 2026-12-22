@@ -29,10 +29,12 @@ const spellOut = (code) =>
     .replace(/@property\(option\)/g, '@property({ reflect: true })')
     .replace(/@property\(flag\)/g, '@property({ type: Boolean, reflect: true })')
     .replace(/\{\s*\.\.\.flag,/g, '{ type: Boolean, reflect: true,')
-    .replace(/\{\s*\.\.\.option,/g, '{ reflect: true,');
+    .replace(/\{\s*\.\.\.option,/g, '{ reflect: true,')
+    // The type of the base class would win over the narrower one of the element.
+    .replace(/^ *abstract \w+: .*;$/gm, '');
 
-/** Members that are not for users, although TypeScript lets subclasses see them. */
-const INTERNAL = new Set(['styles', 'formAssociated', 'internals', 'constructor']);
+/** Members that are not for users, or that every HTML element has. */
+const INTERNAL = new Set(['styles', 'formAssociated', 'internals', 'constructor', 'tabIndex']);
 const isPublic = (member) =>
   !INTERNAL.has(member.name) &&
   !/^[#_]/.test(member.name) &&
@@ -51,8 +53,31 @@ function aliases(modules) {
   return found;
 }
 
+/** Classes and members marked with `@internal`, as `Class` and `Class.member`. */
+function internals(modules) {
+  const found = new Set();
+  const isInternal = (node) => ts.getJSDocTags(node).some((tag) => tag.tagName.text === 'internal');
+  for (const module of modules) {
+    ts.forEachChild(module, (node) => {
+      if (!ts.isClassDeclaration(node) || !node.name) return;
+      if (isInternal(node)) found.add(node.name.text);
+      for (const member of node.members) {
+        if (!member.name || !isInternal(member)) continue;
+        found.add(`${node.name.text}.${member.name.getText(module)}`);
+      }
+    });
+  }
+  return found;
+}
+
 /** Events of all overlays carry a reason. */
 const OVERLAY_EVENTS = new Set(['open', 'opened', 'close', 'closed']);
+
+/** What controls take from forms, and what the analyzer does not see in the types. */
+const FORM = {
+  type: { text: 'string' },
+  description: 'The `id` of the form the control belongs to, if that is not around it.',
+};
 
 export function analyze() {
   const modules = [...sources('src')].map((path) =>
@@ -64,10 +89,13 @@ export function analyze() {
     ),
   );
   const types = aliases(modules);
+  const hidden = internals(modules);
   const manifest = create({ modules, plugins: litPlugin() });
 
   manifest.modules = manifest.modules.filter((module) =>
-    module.declarations.some((declaration) => declaration.customElement && declaration.tagName),
+    module.declarations.some(
+      ({ customElement, tagName, name }) => customElement && tagName && !hidden.has(name),
+    ),
   );
   for (const module of manifest.modules) {
     const compiled = (path) => path?.replace(/^\/?src\//, 'dist/').replace(/\.ts$/, '.js');
@@ -77,7 +105,11 @@ export function analyze() {
       if (e.declaration?.module) e.declaration.module = compiled(e.declaration.module);
     for (const declaration of module.declarations) {
       if (!declaration.customElement) continue;
-      declaration.members = (declaration.members ?? []).filter(isPublic);
+      declaration.members = (declaration.members ?? []).filter(
+        (member) =>
+          isPublic(member) &&
+          !hidden.has(`${member.inheritedFrom?.name ?? declaration.name}.${member.name}`),
+      );
       const names = new Set(declaration.members.map((member) => member.name));
       declaration.attributes = (declaration.attributes ?? []).filter(
         (a) => !a.fieldName || names.has(a.fieldName),
@@ -90,20 +122,24 @@ export function analyze() {
         delete item.inheritedFrom;
         delete item.privacy;
         if (item.default) item.default = item.default.replace(/^\((.*)\)$/, '$1');
+        if (item.default === 'NaN') item.type = { text: 'number' };
+      }
+      if (names.has('form')) {
+        declaration.members = declaration.members.filter((member) => member.name !== 'form');
+        declaration.members.push({ kind: 'field', name: 'form', attribute: 'form', ...FORM });
+        declaration.attributes.push({ name: 'form', fieldName: 'form', ...FORM });
       }
       for (const item of [...declaration.members, ...declaration.attributes]) {
-        const text = item.type?.text.replace(/ \| undefined$/, '');
-        if (!types.has(text)) continue;
-        item.parsedType = {
-          text: types
-            .get(text)
-            .replace(/\s+/g, ' ')
-            .replace(/^ ?\| /, ''),
-        };
+        const name = item.type?.text.replace(/ \| undefined$/, '');
+        let text = name;
+        while (types.has(text)) text = types.get(text);
+        if (text !== name)
+          item.parsedType = { text: text.replace(/\s+/g, ' ').replace(/^ ?\| /, '') };
       }
       // `emit(type)` in the base class is not an event.
       declaration.events = (declaration.events ?? [])
-        .filter((event) => event.name && event.name !== 'type')
+        // Those without a description are between the elements of the library.
+        .filter((event) => event.name && event.name !== 'type' && event.description)
         .map((event) => ({
           ...event,
           type: {

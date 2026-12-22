@@ -1,4 +1,27 @@
-import type { ReactiveController, ReactiveControllerHost } from 'lit';
+import { isServer, type ReactiveController, type ReactiveControllerHost } from 'lit';
+
+/** Elements that have not taken over the markup of a server yet. */
+const served = new WeakSet<Element>();
+
+/**
+ * Call it for an element whose shadow root comes from a server. The slots there have reported their
+ * content before anyone could listen, so they do it again after the first update.
+ */
+export const takeOver = (host: ReactiveControllerHost & HTMLElement) => {
+  served.add(host);
+  void host.updateComplete.then(() => {
+    served.delete(host);
+    host.requestUpdate();
+    for (const slot of host.shadowRoot!.querySelectorAll('slot'))
+      slot.dispatchEvent(new Event('slotchange', { bubbles: true }));
+  });
+};
+
+/**
+ * Whether the next update has to give what a server renders, which knows neither the content nor
+ * the language of the page. Another update follows, with all that the browser knows.
+ */
+export const isServed = (host: Element) => isServer || served.has(host);
 
 /** Knows which slots of an element have content, and updates it when that changes. */
 export class SlotController implements ReactiveController {
@@ -16,10 +39,18 @@ export class SlotController implements ReactiveController {
     this.#host.shadowRoot.addEventListener('slotchange', () => this.#host.requestUpdate());
   }
 
+  /**
+   * A server cannot look into the slots. The first update in the browser has to give the same
+   * result, because Lit does not correct attributes while it takes over the markup.
+   */
+  get known(): boolean {
+    return !isServed(this.#host);
+  }
+
   /** Whether a named slot has an element, or the default slot has an element or text. */
   has(name = ''): boolean {
+    if (!this.known) return false;
     const { childNodes } = this.#host;
-    if (!childNodes) return false; // On a server.
     for (const node of childNodes) {
       if (node.nodeType === Node.ELEMENT_NODE) {
         if ((node as Element).slot === name && !ghostly(node as Element)) return true;

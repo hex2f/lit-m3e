@@ -13,6 +13,31 @@ export interface RovingOptions<T extends HTMLElement> {
   onMove?: (item: T, event: KeyboardEvent) => void;
   /** Text for finding an item by typing. Without it typing does nothing. */
   text?: (item: T) => string;
+  /** Leave a key alone, for example because it moves the cursor in a text field. */
+  ignore?: (event: KeyboardEvent) => boolean;
+}
+
+/** Typing finds the next item that starts with the letters typed in quick succession. */
+export class TypeAhead {
+  #typed = '';
+  #timer = 0;
+
+  /** Whether a space belongs to what is being typed. */
+  get running() {
+    return this.#typed !== '';
+  }
+
+  find<T>(key: string, items: readonly T[], index: number, text: (item: T) => string) {
+    clearTimeout(this.#timer);
+    this.#timer = window.setTimeout(() => (this.#typed = ''), 700);
+    this.#typed += key.toLocaleLowerCase();
+    // The same letter again and again goes through all items that start with it.
+    const same = [...this.#typed].every((letter) => letter === this.#typed[0]);
+    const query = same ? this.#typed[0]! : this.#typed;
+    const from = same ? index + 1 : Math.max(0, index);
+    const order = [...items.slice(from), ...items.slice(0, from)];
+    return order.find((item) => text(item).trim().toLocaleLowerCase().startsWith(query));
+  }
 }
 
 /**
@@ -23,8 +48,7 @@ export class RovingController<T extends HTMLElement> implements ReactiveControll
   readonly #host: ReactiveControllerHost & HTMLElement;
   readonly #options: RovingOptions<T>;
   #last: T | undefined;
-  #typed = '';
-  #typing = 0;
+  readonly #typeAhead = new TypeAhead();
 
   constructor(host: ReactiveControllerHost & HTMLElement, options: RovingOptions<T>) {
     this.#host = host;
@@ -47,8 +71,9 @@ export class RovingController<T extends HTMLElement> implements ReactiveControll
         ? this.#last
         : (this.#options.current?.() ?? (items.includes(this.#last!) ? this.#last : items[0]));
     for (const item of items) {
-      const value = item === stop ? '0' : '-1';
-      if (item.getAttribute('tabindex') !== value) item.setAttribute('tabindex', value);
+      const value = item === stop ? 0 : -1;
+      // Elements that let a control inside take the focus have no attribute.
+      if (item.tabIndex !== value || !item.hasAttribute('tabindex')) item.tabIndex = value;
     }
   }
 
@@ -56,8 +81,8 @@ export class RovingController<T extends HTMLElement> implements ReactiveControll
   focus(item: T | undefined, options?: FocusOptions) {
     if (!item) return;
     this.#last = item;
-    this.sync();
     item.focus(options);
+    this.sync();
   }
 
   focusFirst() {
@@ -68,9 +93,19 @@ export class RovingController<T extends HTMLElement> implements ReactiveControll
     this.focus(this.#options.items().at(-1));
   }
 
+  /** Index of the item that an event comes from. Items can be inside of each other. */
+  #hit(items: T[], event: Event) {
+    for (const node of event.composedPath()) {
+      const index = items.indexOf(node as T);
+      if (index >= 0) return index;
+      if (node === this.#host) break;
+    }
+    return -1;
+  }
+
   readonly #focusin = (event: FocusEvent) => {
-    const path = event.composedPath();
-    const item = this.#options.items().find((candidate) => path.includes(candidate));
+    const items = this.#options.items();
+    const item = items[this.#hit(items, event)];
     if (!item || item === this.#last) return;
     this.#last = item;
     this.sync();
@@ -78,9 +113,9 @@ export class RovingController<T extends HTMLElement> implements ReactiveControll
 
   readonly #keydown = (event: KeyboardEvent) => {
     if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey) return;
+    if (this.#options.ignore?.(event)) return;
     const items = this.#options.items();
-    const path = event.composedPath();
-    const index = items.findIndex((item) => path.includes(item));
+    const index = this.#hit(items, event);
     if (index < 0) return;
     const next = this.#target(event, items, index);
     if (!next) return;
@@ -105,22 +140,9 @@ export class RovingController<T extends HTMLElement> implements ReactiveControll
     }
     if (key === 'Home') return items[0];
     if (key === 'End') return items.at(-1);
-    if (text && key.length === 1 && (key !== ' ' || this.#typed)) {
-      return this.#find(key, items, index, text) ?? items[index];
+    if (text && key.length === 1 && (key !== ' ' || this.#typeAhead.running)) {
+      return this.#typeAhead.find(key, items, index, text) ?? items[index];
     }
     return undefined;
-  }
-
-  /** Typing finds the next item that starts with the letters typed in quick succession. */
-  #find(key: string, items: T[], index: number, text: (item: T) => string) {
-    clearTimeout(this.#typing);
-    this.#typing = window.setTimeout(() => (this.#typed = ''), 700);
-    this.#typed += key.toLocaleLowerCase();
-    // The same letter again and again goes through all items that start with it.
-    const same = [...this.#typed].every((letter) => letter === this.#typed[0]);
-    const query = same ? this.#typed[0]! : this.#typed;
-    const from = same ? index + 1 : index;
-    const order = [...items.slice(from), ...items.slice(0, from)];
-    return order.find((item) => text(item).trim().toLocaleLowerCase().startsWith(query));
   }
 }

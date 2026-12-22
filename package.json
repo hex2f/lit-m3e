@@ -3,7 +3,11 @@
   "private": true,
   "type": "module",
   "packageManager": "bun@1.5.0",
-  "workspaces": ["packages/*", "apps/*", "examples/*"],
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "examples/*"
+  ],
   "scripts": {
     "dev": "bun run --filter @lit-m3e/docs dev",
     "build": "bun run build:lib && bun run --filter './apps/*' --filter './examples/*' build",

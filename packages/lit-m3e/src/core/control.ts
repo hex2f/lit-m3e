@@ -28,14 +28,41 @@ export abstract class ControlElement extends M3eElement {
     return this.disabled || this.fieldsetDisabled;
   }
 
-  /** The form the control belongs to. */
-  get form() {
+  /** The form the control belongs to. Set the `id` of a form for one that is not around it. */
+  get form(): HTMLFormElement | null {
     return this.internals.form;
+  }
+  // Native controls only have the attribute for it. React sets properties where there are any.
+  set form(id: string | null) {
+    if (id === null) this.removeAttribute('form');
+    else this.setAttribute('form', id);
   }
 
   /** The `<label>` elements of the control. */
   get labels() {
     return this.internals.labels;
+  }
+
+  /**
+   * Submit or reset the form because of a click on a button. Native buttons do it after all
+   * listeners had a chance to cancel.
+   */
+  protected actOnForm(
+    event: Event,
+    { type, name, value }: { type: 'button' | 'submit' | 'reset'; name: string; value: string },
+  ) {
+    if (type === 'button') return;
+    setTimeout(() => {
+      const { form } = this;
+      if (event.defaultPrevented || !form) return;
+      if (type === 'reset') {
+        form.reset();
+        return;
+      }
+      if (name) this.internals.setFormValue(value);
+      form.requestSubmit();
+      this.internals.setFormValue(null);
+    });
   }
 
   /** @internal */

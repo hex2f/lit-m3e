@@ -20,6 +20,7 @@ const bundle = await rolldown({
   external: /^(lit|@lit|@material)/,
   plugins: [m3eCss()],
   tsconfig: 'tsconfig.json',
+  checks: { pluginTimings: false },
   onLog(level, log, handler) {
     if (level === 'warn') throw new Error(log.message);
     handler(level, log);

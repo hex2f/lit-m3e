@@ -44,7 +44,9 @@ slot {
   block-size: var(--_icon-size);
 }
 
-:host([toggle][selected]) slot {
+/* Icons are filled, except for a toggle button that is not selected. */
+:host(:not([toggle])) slot,
+:host([selected]) slot {
   --m3e-icon-fill: 1;
 }
 
@@ -159,7 +161,7 @@ slot {
   --_icon: token(icon-button.standard.selected.icon.color);
 }
 
-/* Shape. The pressed shape wins over all others. */
+/* Shape. A button group sets its own values for `--_shape` and `--_pressed`. */
 :host([shape='square']) {
   --_shape: var(--_square);
 }
@@ -172,8 +174,24 @@ slot {
   --_shape: var(--_selected-square);
 }
 
-:host(:state(pressed)) {
-  --_shape: var(--_pressed) !important;
+:host(:state(pressed)) .surface {
+  border-radius: var(--_pressed);
+}
+
+/*
+ * A badge goes over the edge, so nothing may be cut off. The state layer and the ripple have the
+ * shape of the container then.
+ */
+:host(:state(badge)) .surface {
+  overflow: visible;
+}
+
+:host(:state(badge)) .surface::before,
+:host(:state(badge)) .surface::after {
+  inset: 0;
+  inline-size: auto;
+  block-size: auto;
+  border-radius: inherit;
 }
 
 /* Disabled */
@@ -196,7 +214,9 @@ slot {
     border: 1px solid ButtonBorder;
   }
 
-  :host([toggle][selected]) .surface {
+  :host([toggle][selected]:not(:disabled, [soft-disabled])) .surface {
+    --_icon: HighlightText;
+
     forced-color-adjust: none;
     background-color: Highlight;
     color: HighlightText;

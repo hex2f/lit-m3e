@@ -52,7 +52,8 @@ const css = `
 `;
 
 let sheet: CSSStyleSheet | undefined;
-let running: ViewTransition | undefined;
+/** The transition on screen. Its end gives the region back its own name. */
+let running: { transition: ViewTransition; clean: () => void } | undefined;
 
 /**
  * Change the screen with one of the Material transition patterns.
@@ -62,7 +63,8 @@ let running: ViewTransition | undefined;
  * ```
  *
  * With reduced motion the slides become fades. Without support in the browser the screen just
- * changes. Resolves when the new screen is in place.
+ * changes. Another call in the middle ends the first one at once. Resolves when the new screen is in
+ * place.
  */
 export async function pageTransition(
   update: () => unknown,
@@ -77,7 +79,9 @@ export async function pageTransition(
     sheet.replaceSync(css);
     document.adoptedStyleSheets.push(sheet);
   }
-  running?.skipTransition();
+  // Two regions with the same name would stop the transition, and so would none.
+  running?.transition.skipTransition();
+  running?.clean();
 
   const root = document.documentElement;
   const lateral = pattern === 'next' || pattern === 'previous';
@@ -95,13 +99,13 @@ export async function pageTransition(
     update: async () => void (await update()),
     types,
   });
-  running = transition;
   const clean = () => {
-    region.style.viewTransitionName = own;
-    if (running !== transition) return;
+    if (running?.transition !== transition) return;
     running = undefined;
+    region.style.viewTransitionName = own;
     root.style.removeProperty('--m3e-page-shift');
   };
+  running = { transition, clean };
   transition.finished.then(clean, clean);
   transition.ready.catch(() => {}); // Skipped: the update still happened.
   await transition.updateCallbackDone;

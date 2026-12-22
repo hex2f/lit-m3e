@@ -152,7 +152,7 @@
   --md-ref-typeface-title-medium-line-height: 1.5rem;
   --md-ref-typeface-title-small-line-height: 1.25rem;
 }
-[lang]:lang(zh, ja, ko, he, yi, hy, ka, vi) {
+[lang]:is(:lang(zh), :lang(ja), :lang(ko), :lang(he), :lang(yi), :lang(hy), :lang(ka), :lang(vi)) {
   --md-ref-typeface-body-large-line-height: 1.6875rem;
   --md-ref-typeface-body-medium-line-height: 1.4375rem;
   --md-ref-typeface-body-small-line-height: 1.125rem;
@@ -169,7 +169,7 @@
   --md-ref-typeface-title-medium-line-height: 1.6875rem;
   --md-ref-typeface-title-small-line-height: 1.4375rem;
 }
-[lang]:lang(ar, fa, ps, ug, hi, mr, ne, bn, as, pa, gu, or, ta, te, kn, ml, si, th, lo, am, ti) {
+[lang]:is(:lang(ar), :lang(fa), :lang(ps), :lang(ug), :lang(hi), :lang(mr), :lang(ne), :lang(bn), :lang(as), :lang(pa), :lang(gu), :lang(or), :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(si), :lang(th), :lang(lo), :lang(am), :lang(ti)) {
   --md-ref-typeface-body-large-line-height: 1.9375rem;
   --md-ref-typeface-body-medium-line-height: 1.625rem;
   --md-ref-typeface-body-small-line-height: 1.3125rem;
@@ -186,7 +186,7 @@
   --md-ref-typeface-title-medium-line-height: 1.9375rem;
   --md-ref-typeface-title-small-line-height: 1.625rem;
 }
-[lang]:lang(ur, my, km, bo, dz) {
+[lang]:is(:lang(ur), :lang(my), :lang(km), :lang(bo), :lang(dz)) {
   --md-ref-typeface-body-large-line-height: 2.5625rem;
   --md-ref-typeface-body-medium-line-height: 2.1875rem;
   --md-ref-typeface-body-small-line-height: 1.875rem;
@@ -203,7 +203,7 @@
   --md-ref-typeface-title-medium-line-height: 2.625rem;
   --md-ref-typeface-title-small-line-height: 2.25rem;
 }
-[lang]:not(:lang(zh, ja, ko, he, yi, hy, ka, vi, ar, fa, ps, ug, hi, mr, ne, bn, as, pa, gu, or, ta, te, kn, ml, si, th, lo, am, ti, ur, my, km, bo, dz)) {
+[lang]:not(:lang(zh), :lang(ja), :lang(ko), :lang(he), :lang(yi), :lang(hy), :lang(ka), :lang(vi), :lang(ar), :lang(fa), :lang(ps), :lang(ug), :lang(hi), :lang(mr), :lang(ne), :lang(bn), :lang(as), :lang(pa), :lang(gu), :lang(or), :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(si), :lang(th), :lang(lo), :lang(am), :lang(ti), :lang(ur), :lang(my), :lang(km), :lang(bo), :lang(dz)) {
   --md-ref-typeface-body-large-line-height: 1.5rem;
   --md-ref-typeface-body-medium-line-height: 1.25rem;
   --md-ref-typeface-body-small-line-height: 1rem;

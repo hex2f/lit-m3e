@@ -23,7 +23,7 @@
 
 /* Next to an anchor. The element sets [data-placement] and --_gap. */
 .popup[data-placement] {
-  position-visibility: anchors-visible;
+  position-visibility: anchor-visible;
   position-try-fallbacks:
     flip-block,
     flip-inline,
@@ -92,6 +92,32 @@
   position-area: self-inline-start span-self-block-start;
 }
 
+/*
+ * The box overlaps the corner of the anchor by as much as its own round corner leaves free, and
+ * keeps a distance to the edges of the screen.
+ */
+.popup[data-placement='corner'] {
+  position-area: self-block-end self-inline-end;
+  margin-block: -4px 8px;
+  margin-inline: -4px 8px;
+  position-try-fallbacks:
+    flip-inline,
+    flip-block,
+    flip-block flip-inline,
+    --m3e-below,
+    --m3e-above;
+}
+
+@position-try --m3e-below {
+  position-area: self-block-end;
+  margin: var(--_gap, 4px) 8px;
+}
+
+@position-try --m3e-above {
+  position-area: self-block-start;
+  margin: var(--_gap, 4px) 8px;
+}
+
 /* A modal fills the screen. Its first child is the scrim, and the container sits on top. */
 dialog.popup {
   inset: 0;
@@ -99,7 +125,7 @@ dialog.popup {
   block-size: 100%;
 }
 
-dialog.popup:not([open]) {
+dialog.popup:not([open], :popover-open) {
   display: none;
 }
 

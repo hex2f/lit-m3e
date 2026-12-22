@@ -50,6 +50,11 @@
   opacity: token(sys.state.focus.state-layer-opacity);
 }
 
+/* Its menu is open. */
+:host([aria-haspopup='menu'][aria-expanded='true']) .surface::before {
+  opacity: token(sys.state.pressed.state-layer-opacity);
+}
+
 :host(:state(dragged)) .surface::before {
   opacity: token(sys.state.dragged.state-layer-opacity);
 }
@@ -58,7 +63,14 @@
 .surface:focus-visible {
   outline-width: token(sys.state.focus-indicator.thickness);
   outline-offset: var(--_focus-offset, token(sys.state.focus-indicator.outer-offset));
-  transition: outline-offset token(sys.motion.spring.fast.spatial);
+  /* A transition would replace the ones of the component. */
+  animation: focus-ring token(sys.motion.spring.fast.spatial);
+}
+
+@keyframes focus-ring {
+  from {
+    outline-offset: 0;
+  }
 }
 
 :host(:disabled) .surface::before,

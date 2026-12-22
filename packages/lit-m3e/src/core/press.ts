@@ -81,6 +81,11 @@ export class PressController implements ReactiveController {
     else end();
   }
 
+  /** The press has turned into another gesture, such as a drag. */
+  cancel() {
+    this.#finish();
+  }
+
   /** A press and release in one, for activation by keyboard or script. */
   tap(origin?: { clientX: number; clientY: number }) {
     this.press(origin);

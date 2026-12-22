@@ -5,6 +5,8 @@ import { flag, option } from './element.js';
 
 export type FormValue = File | string | FormData | null;
 
+export { composes } from './focus.js';
+
 const messages = new Map<string, string>();
 
 /** The browser's own message for a problem, in the language of the user. */
@@ -54,9 +56,12 @@ export abstract class FormControlElement extends ControlElement {
     return null;
   }
 
-  /** Where the browser points its message at. */
+  /**
+   * Where the browser points its message at. Default: the inner field, else the element itself.
+   * Firefox and Safari also focus it, and show nothing at all if it cannot take the focus.
+   */
   protected validityAnchor(): HTMLElement | undefined {
-    return this.renderRoot?.querySelector<HTMLElement>('.surface, input, textarea') ?? undefined;
+    return this.renderRoot?.querySelector<HTMLElement>('input, textarea') ?? undefined;
   }
 
   get validity() {
@@ -118,7 +123,8 @@ export abstract class FormControlElement extends ControlElement {
   /** Tell the form about the current value and its validity. */
   protected syncForm() {
     if (isServer) return;
-    this.internals.setFormValue(this.formValue(), this.formState());
+    // The browser leaves a disabled control out as well, but only after the next render.
+    this.internals.setFormValue(this.isDisabled ? null : this.formValue(), this.formState());
     this.#syncValidity();
   }
 

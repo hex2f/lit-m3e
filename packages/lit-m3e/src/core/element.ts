@@ -6,6 +6,7 @@ import {
   type PropertyDeclaration,
 } from 'lit';
 import base from './base.css';
+import { takeOver } from './slots.js';
 
 type AriaName = Exclude<
   Extract<keyof ARIAMixin, `aria${string}`>,
@@ -30,15 +31,28 @@ export abstract class M3eElement extends LitElement {
     return [base, ...super.finalizeStyles(styles)];
   }
 
+  protected override createRenderRoot() {
+    if (this.shadowRoot) takeOver(this);
+    return super.createRenderRoot();
+  }
+
+  // WebKit sometimes forgets what is in `internals.states`, but CSS still sees it.
+  readonly #states = new Set<string>();
+
   /** Set or clear a custom state, which CSS sees as `:state(name)`. */
   protected setState(name: string, on: boolean) {
     if (isServer) return;
-    if (on) this.internals.states.add(name);
-    else this.internals.states.delete(name);
+    if (on) {
+      this.#states.add(name);
+      this.internals.states.add(name);
+    } else {
+      this.#states.delete(name);
+      this.internals.states.delete(name);
+    }
   }
 
   protected hasState(name: string) {
-    return !isServer && this.internals.states.has(name);
+    return this.#states.has(name);
   }
 
   readonly #aria = new Map<string, string>();
@@ -78,6 +92,18 @@ export abstract class M3eElement extends LitElement {
     return this.dispatchEvent(new Event(type, { bubbles: true, ...init }));
   }
 }
+
+// The DOM of `@lit-labs/ssr` does not know it, and the markup of the server would have no name.
+if (isServer)
+  Object.defineProperty(M3eElement.prototype, 'ariaLabel', {
+    get(this: M3eElement) {
+      return this.getAttribute('aria-label');
+    },
+    set(this: M3eElement, label: string | null) {
+      if (label === null) this.removeAttribute('aria-label');
+      else this.setAttribute('aria-label', label);
+    },
+  });
 
 /**
  * Register an element. A second copy of the library on the page, or a hot reload, keeps the first

@@ -49,7 +49,8 @@ in another file of the folder, export it from the main file.
   so that `m3e-icon` keeps its own transitions. Raw `svg` and `img` need `::slotted` for the size.
 - Keep an icon in one slot over state changes. Moving it to another slot restarts its styles.
 - Logical properties everywhere (`inline-size`, `padding-inline`, `inset-inline-start`). For what has
-  no logical form use `:dir(rtl)`.
+  no logical form use `:host(:dir(rtl)) .x`. WebKit does not match `:dir()` on all elements inside of a
+  shadow root.
 - Fully round corners are `token(sys.shape.corner.full)` (9999px). Never mix it with small radii on
   one box, CSS then shrinks all of them. Use half of the height for shapes with unequal corners.
 - Support `@media (forced-colors: active)`: borders where only colour separates, `Highlight` for

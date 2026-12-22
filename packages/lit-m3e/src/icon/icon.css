@@ -6,7 +6,12 @@
   overflow: hidden;
   inline-size: 1em;
   block-size: 1em;
-  font-family: var(--m3e-icon-font, 'Material Symbols Rounded');
+  /* The second name is the one that Fontsource uses. */
+  font-family: var(
+    --m3e-icon-font,
+    'Material Symbols Rounded',
+    'Material Symbols Rounded Variable'
+  );
   font-size: var(--m3e-icon-size, 24px);
   font-style: normal;
   font-weight: normal;

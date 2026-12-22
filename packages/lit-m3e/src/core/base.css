@@ -22,6 +22,7 @@
   block-size: var(--m3e-icon-size, 24px);
 }
 
-.icon.mirror:dir(rtl) {
+/* Asked of the host: WebKit does not match :dir() on all elements inside of a shadow root. */
+:host(:dir(rtl)) .icon.mirror {
   scale: -1 1;
 }

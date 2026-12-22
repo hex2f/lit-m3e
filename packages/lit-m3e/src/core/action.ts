@@ -14,6 +14,15 @@ import { flag, option } from './element.js';
 import { PressController, type PressOptions } from './press.js';
 import surface from './surface.css';
 
+/** What names and describes an element. The control inside of it needs it too. */
+export const NAMES = ['aria-label', 'aria-labelledby', 'aria-describedby'];
+
+/** From inside, an `id` in the page cannot be found. The elements themselves can be used. */
+export const passNames = (from: Element, to: Element) => {
+  to.ariaLabelledByElements = from.ariaLabelledByElements;
+  to.ariaDescribedByElements = from.ariaDescribedByElements;
+};
+
 /**
  * Base class for elements that are one control: buttons, chips, tabs, menu items and so on.
  *
@@ -45,6 +54,11 @@ export abstract class ActionElement extends ControlElement {
 
   @query('.surface') protected readonly surface!: HTMLElement | null;
 
+  /** What takes focus, clicks and names while the element `delegates`. */
+  protected get inner(): HTMLElement | null {
+    return this.surface;
+  }
+
   /** Role of the element when it is not a link. */
   protected defaultRole = 'button';
 
@@ -68,15 +82,35 @@ export abstract class ActionElement extends ControlElement {
     return this.href !== undefined && !this.inactive;
   }
 
+  /**
+   * Whether the surface is the control, and not the element around it. For links, and for elements
+   * that hold a second control, because a button must not contain another one.
+   */
+  protected get delegates() {
+    return this.isLink;
+  }
+
+  /** Whether an event belongs to another control inside of the element. */
+  protected ignores(_event: Event) {
+    return false;
+  }
+
   protected pressOptions(): PressOptions {
     return {
       surface: () => this.surface,
       isDisabled: () => this.inactive,
-      onChange: (pressed) => this.pressedChanged(pressed),
+      ignore: (event) => this.ignores(event),
+      onChange: (pressed) => {
+        this.pressedChanged(pressed);
+        this.dispatchEvent(new Event('m3e-press'));
+      },
     };
   }
 
-  /** Called when a press starts and ends. Override to add motion. */
+  /**
+   * Called when a press starts and ends. Override to add motion. A group around the element, which
+   * moves the neighbours, hears of it by `m3e-press`. That does not bubble, so listen for capture.
+   */
   protected pressedChanged(pressed: boolean) {
     this.setState('pressed', pressed);
   }
@@ -90,34 +124,82 @@ export abstract class ActionElement extends ControlElement {
   }
 
   override focus(options?: FocusOptions) {
-    if (this.isLink && this.surface) this.surface.focus(options);
+    if (this.delegates && this.inner) this.inner.focus(options);
     else super.focus(options);
   }
 
   override click() {
-    if (this.isLink && this.surface) this.surface.click();
+    if (this.delegates && this.inner) this.inner.click();
     else super.click();
   }
 
   protected override willUpdate(changed: PropertyValues) {
     super.willUpdate(changed);
+    const { delegates } = this;
     if (
+      delegates !== this.#delegated ||
       ['disabled', 'fieldsetDisabled', 'softDisabled', 'href'].some((name) => changed.has(name))
     ) {
+      this.#delegated = delegates;
       this.setAria({
-        role: this.isLink ? null : this.href === undefined ? this.defaultRole : 'link',
-        ariaDisabled: this.inactive ? 'true' : null,
+        role: delegates ? null : this.href === undefined ? this.defaultRole : 'link',
+        ariaDisabled: this.inactive && !delegates ? 'true' : null,
       });
-      if (this.hasUpdated) this.#updateFocusable();
+      // Also the first time: properties from before the definition arrive only now.
+      this.#updateFocusable();
     }
   }
 
-  /** The tab index in place before the element was disabled or became a link. */
+  protected override updated(changed: PropertyValues) {
+    super.updated(changed);
+    if (this.inner && this.isLink) passNames(this, this.inner);
+  }
+
+  #delegated = false;
+
+  /** The tab index in place before the element was disabled or became a link. The link uses it. */
   #tabIndex: string | null = null;
+
+  /** Tab index of the control inside. */
+  protected get innerTabIndex() {
+    return this.#tabIndex;
+  }
+
+  /**
+   * As a property it also works while the control inside has the focus. Setting and removing the
+   * attribute would take that away in Chromium.
+   */
+  override get tabIndex(): number {
+    if (!this.delegates) return super.tabIndex;
+    return this.isDisabled ? -1 : Number(this.#tabIndex ?? 0);
+  }
+
+  override set tabIndex(value: number) {
+    if (!this.delegates) super.tabIndex = value;
+    else if (String(value) !== this.#tabIndex) {
+      this.#tabIndex = String(value);
+      this.requestUpdate();
+    }
+  }
+
+  static override get observedAttributes() {
+    return [...super.observedAttributes, 'tabindex', ...NAMES];
+  }
+
+  override attributeChangedCallback(name: string, old: string | null, value: string | null) {
+    super.attributeChangedCallback(name, old, value);
+    if (NAMES.includes(name) && this.delegates) this.requestUpdate();
+    if (name !== 'tabindex' || value === null || !this.delegates) return;
+    // The control inside takes the focus. Only one of the two may be a tab stop.
+    this.removeAttribute('tabindex');
+    if (value === this.#tabIndex) return;
+    this.#tabIndex = value;
+    this.requestUpdate();
+  }
 
   #updateFocusable() {
     if (isServer) return;
-    const focusable = !this.isDisabled && !this.isLink;
+    const focusable = !this.isDisabled && !this.delegates;
     if (focusable) {
       if (!this.hasAttribute('tabindex')) this.setAttribute('tabindex', this.#tabIndex ?? '0');
       this.#tabIndex = null;
@@ -137,6 +219,7 @@ export abstract class ActionElement extends ControlElement {
           target=${ifDefined(this.target)}
           rel=${ifDefined(this.rel)}
           download=${ifDefined(this.download)}
+          tabindex=${this.#tabIndex ?? nothing}
           aria-label=${this.ariaLabel || nothing}
           >${content}</a
         >`
@@ -144,37 +227,26 @@ export abstract class ActionElement extends ControlElement {
   }
 
   readonly #click = (event: Event) => {
+    if (this.ignores(event)) return;
     if (this.inactive) {
       event.preventDefault();
       event.stopImmediatePropagation();
       return;
     }
     if (event.defaultPrevented) return;
-    if (this.isLink && event.composedPath()[0] === this) {
+    if (this.delegates && event.composedPath()[0] === this) {
       // The press hit the touch target around the link. Repeat it on the link, with its modifiers.
       event.preventDefault();
       event.stopImmediatePropagation();
-      this.surface?.dispatchEvent(new MouseEvent('click', event as MouseEvent));
+      this.inner?.dispatchEvent(new MouseEvent('click', event as MouseEvent));
       return;
     }
     this.activate(event);
-    if (this.type === 'button' || this.isLink) return;
-    // Native buttons submit after all listeners had a chance to cancel.
-    setTimeout(() => {
-      const { form } = this;
-      if (event.defaultPrevented || !form) return;
-      if (this.type === 'reset') {
-        form.reset();
-        return;
-      }
-      if (this.name) this.internals.setFormValue(this.value);
-      form.requestSubmit();
-      this.internals.setFormValue(null);
-    });
+    if (!this.isLink) this.actOnForm(event, this);
   };
 
   readonly #keydown = (event: KeyboardEvent) => {
-    if (event.target !== this || event.defaultPrevented || this.isLink) return;
+    if (event.target !== this || event.defaultPrevented || this.delegates) return;
     if (event.key === 'Enter') {
       event.preventDefault();
       if (event.repeat || this.inactive) return;
@@ -187,7 +259,7 @@ export abstract class ActionElement extends ControlElement {
   };
 
   readonly #keyup = (event: KeyboardEvent) => {
-    if (event.target !== this || event.key !== ' ' || this.isLink) return;
+    if (event.target !== this || event.key !== ' ' || this.delegates) return;
     const wasPressed = this.press.pressed;
     this.press.release();
     if (wasPressed && !event.defaultPrevented) super.click();

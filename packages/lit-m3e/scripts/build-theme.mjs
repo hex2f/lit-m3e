@@ -61,6 +61,8 @@ const lineHeights = (script) =>
       const token = official[`md.ref.typeface.${sizeOf(style)}.line-height`];
       return `--md-ref-typeface-${sizeOf(style)}-line-height: ${rem(token[script])};`;
     });
+/** Chromium does not know `:lang()` with a list. */
+const languages = (list) => list.map((language) => `:lang(${language})`).join(', ');
 const typescale = styles.flatMap((style) => {
   const { weight, size, tracking, face } = typescaleParts(style);
   const line = `var(--md-ref-typeface-${sizeOf(style)}-line-height)`;
@@ -159,10 +161,10 @@ const theme = [
   ]),
   '\n/* Type. Set again at every language change, because line heights depend on the script. */\n',
   block(':root', lineHeights('value')),
-  ...Object.entries(SCRIPTS).map(([script, languages]) =>
-    block(`[lang]:lang(${languages.join(', ')})`, lineHeights(script)),
+  ...Object.entries(SCRIPTS).map(([script, list]) =>
+    block(`[lang]:is(${languages(list)})`, lineHeights(script)),
   ),
-  block(`[lang]:not(:lang(${Object.values(SCRIPTS).flat().join(', ')}))`, lineHeights('value')),
+  block(`[lang]:not(${languages(Object.values(SCRIPTS).flat())})`, lineHeights('value')),
   block(':root,\n[lang]', typescale),
   '\n/* Motion: springs, sampled as CSS easings. Expressive is the default scheme. */\n',
   block(":root,\n[data-motion='expressive']", springs('expressive')),
