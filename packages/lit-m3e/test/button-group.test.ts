@@ -304,7 +304,7 @@ test('connected: is as wide as its buttons where it does not get more room', asy
       const group = wrapper.querySelector('m3e-button-group')!;
       const [a, b] = [...group.children];
       const name = `${display} ${size}`;
-      await expect.poll(() => a!.getAttribute('size'), name).toBe(size);
+      await expect.poll(() => a!.getAttribute('size'), { message: name }).toBe(size);
       await settled(group);
       const box = group.getBoundingClientRect();
       expect(b!.getBoundingClientRect().right, name).toBeCloseTo(box.right, 0);
@@ -567,8 +567,8 @@ test('overflow: the group is as wide as the buttons that it shows', async () => 
       [600, 5],
     ] as const) {
       wrapper.style.width = `${width}px`;
-      await expect.poll(() => shown(group).length, String(width)).toBe(count);
-      await expect.poll(space, String(width)).toBeCloseTo(8, 0);
+      await expect.poll(() => shown(group).length, { message: String(width) }).toBe(count);
+      await expect.poll(space, { message: String(width) }).toBeCloseTo(8, 0);
     }
     // The room also changes when something beside it comes or goes.
     wrapper.style.width = '390px';

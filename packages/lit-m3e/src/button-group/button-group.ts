@@ -28,7 +28,9 @@ const YIELD = 0.75;
  * buttons share the full width and only their corners change.
  *
  * It holds `m3e-button` and `m3e-icon-button`. Use one size and one shape per group, and one
- * variant in a connected group. On large windows give a connected group a `max-inline-size`.
+ * variant in a connected group. On large windows give a connected group a `max-inline-size`. Icon
+ * buttons in it get no wider than with `width="wide"`, so a group of only icon buttons may leave
+ * room at its end.
  *
  * The buttons fire `input` and `change`, which bubble through the group. With `overflow` they also do
  * when they are chosen in the menu, and they get the `click`.

@@ -3,7 +3,7 @@ import { cdp, page, server, userEvent } from 'vitest/browser';
 import { expect, onTestFinished, test, vi } from 'vitest';
 import '../src/fab/fab.js';
 import type { M3eFab } from '../src/fab/fab.js';
-import { expectAccessible, fixture, frame, record, settled, wait } from './helpers.js';
+import { expectAccessible, fixture, frame, settled, wait } from './helpers.js';
 import { holdAt } from './overlay-helpers.js';
 import { rest } from './selection-helpers.js';
 
@@ -95,23 +95,20 @@ test('can turn around at any time without a jump', async () => {
   const wrapper = await fixture(compose(true));
   const el = wrapper.querySelector('m3e-fab')!;
   const { width } = boxOf(el);
-  const flips = (async () => {
-    for (let i = 0; i < 10; i++) {
-      el.extended = !el.extended;
-      await wait(35);
-    }
-  })();
-  const clock = await record(() => Number(document.timeline.currentTime), 0);
-  let time = clock[0] ?? Number(document.timeline.currentTime);
-  let last = boxOf(el).width;
-  for (let i = 0; i < 25; i++) {
-    await frame();
-    const now = Number(document.timeline.currentTime);
-    const next = boxOf(el).width;
-    expect(Math.abs(next - last)).toBeLessThan(18 * Math.max(1, (now - time) / 16.7));
-    [time, last] = [now, next];
+  const surface = part(el, '.surface');
+  let motions: Animation[] = [];
+  for (const time of [35, 20, 60, 10, 90, 35, 150, 5, 45, 30]) {
+    const before = boxOf(el).width;
+    el.extended = !el.extended;
+    await el.updateComplete;
+    // It goes on from where it was: the browser draws a spring as short straight lines, which are
+    // up to 0.6px off. And it has gone somewhere when it turns the next time.
+    holdAt(surface, 0);
+    expect(Math.abs(boxOf(el).width - before)).toBeLessThan(1);
+    motions = holdAt(surface, time);
+    expect(boxOf(el).width).not.toBeCloseTo(before, 1);
   }
-  await flips;
+  for (const motion of motions) motion.play();
   await rest(100);
   expect(boxOf(el).width).toBeCloseTo(width, 1);
   expect(el.querySelector('svg')!.getBoundingClientRect().left - boxOf(el).left).toBeCloseTo(16, 1);
