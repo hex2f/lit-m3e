@@ -6,7 +6,8 @@ const raw = process.argv[2]; const D = path.resolve(path.dirname(fileURLToPath(i
 const FILE = 'qsVIyYi9XqexLZrm0JcGEG';
 const url = id => `https://www.figma.com/design/${FILE}/?node-id=${id.replace(':', '-')}`;
 export const slug = s => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const W = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, typeof o === 'string' ? o : JSON.stringify(o, null, 1) + '\n'); };
+const retry = fn => { for (let i = 0; ; i++) try { return fn(); } catch (e) { if (i > 40 || !/UNKNOWN|EBUSY|EPERM/.test(e.code)) throw e; Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 250); } }; // Windows briefly locks files that are being indexed
+const W = (f, o) => { fs.mkdirSync(path.dirname(f), { recursive: true }); retry(() => fs.writeFileSync(f, typeof o === 'string' ? o : JSON.stringify(o, null, 1) + '\n')); };
 const inv = JSON.parse(fs.readFileSync(path.join(D, '_data/inventory.json'), 'utf8'));
 
 // ---------- load ----------
@@ -37,6 +38,7 @@ const varToken = n => {
   const p = n.split('/');
   if (p[0] === 'Schemes') return 'md.sys.color.' + kebab(p[1]);
   if (p[0] === 'State Layers') return `md.sys.color.${kebab(p[1])}@${+p[2].split('-')[1]}%`;
+  const st = n.match(/^(\w+) state layer opacity$/); if (st) return `md.sys.state.${st[1].toLowerCase()}.state-layer-opacity`;
   if (p[0] === 'Corner') return 'md.sys.shape.corner.' + kebab(p[1]);
   return 'figma.' + p.map(kebab).join('.');
 };
@@ -53,7 +55,7 @@ const TS = [['display-large', 57, 64], ['display-medium', 45, 52], ['display-sma
 const styles = {}, FXN = {};
 if (F) {
   for (const s of F.textStyles) styles[s.id] = { token: 'md.sys.typescale.' + s.name.replace(/^M3\//, '').split('/').map(kebab).join('-'), name: s.name };
-  for (const s of F.effectStyles) FXN[s.id] = s.name;
+  for (const s of F.effectStyles) FXN[s.id] = s.name.replace(/^M3\/Elevation (Light|Dark)\//, 'md.sys.elevation.level'); // light and dark levels are identical
 }
 const LVL = { level1: [[3, 1, 1, '26'], [2, 1, 0, '4d']], level2: [[6, 2, 2, '26'], [2, 1, 0, '4d']], level3: [[3, 1, 0, '4d'], [8, 4, 3, '26']], level4: [[3, 2, 0, '4d'], [10, 6, 4, '26']], level5: [[4, 4, 0, '4d'], [12, 8, 6, '26']] };
 const elevation = fx => {
@@ -80,6 +82,16 @@ const paint = ps => !ps ? undefined : ps === 'mixed' ? 'mixed' : ps.map(p =>
 
 // ---------- component registry ----------
 const reg = {};
+// ---------- icons and shapes ----------
+const written = new Map(), iconFile = new Map(); // iconFile: Figma component id -> file name in icons/, because one name can have several drawings
+if (vec) for (const [kindDir, list] of Object.entries(vec)) for (const g of list) {
+  const name = kindDir === 'icons' ? g.name.replace(/[^\w-]+/g, '-') : slug(g.name.replace(/^.*=/, ''));
+  const paths = g.paths.map(p => `<path transform="matrix(${p.m.join(' ')})" d="${p.d.join(' ')}"${p.rule === 'EVENODD' ? ' fill-rule="evenodd"' : ''}/>`).join('');
+  let f = path.join(D, kindDir, name + '.svg'), i = 1; const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${g.w}" height="${g.h}" viewBox="0 0 ${g.w} ${g.h}" fill="currentColor">${paths}</svg>\n`;
+  while (written.has(f) && written.get(f) !== svg) f = path.join(D, kindDir, `${name}-${++i}.svg`); // same name, different drawing
+  written.set(f, svg); W(f, svg); if (kindDir === 'icons') iconFile.set(g.id, path.basename(f, '.svg'));
+}
+
 for (const p of pages) for (const c of p.comps) for (const v of c.variants) reg[v.id] = { set: c.name, page: p.name, variant: c.type === 'COMPONENT_SET' ? v.vp : undefined };
 for (const [id, m] of Object.entries(mains)) reg[id] ??= { set: m.setName || m.name, page: inv.find(p => p.id === m.page)?.page, variant: m.setName ? Object.fromEntries(m.name.split(', ').map(x => x.split('='))) : undefined };
 for (const p of inv) for (const c of p.components) reg[c.id] ??= { set: c.name, page: p.page };
@@ -113,7 +125,7 @@ function flat(n, root) {
   if (n.s) { S('stroke', paint(n.s)); S('stroke.width', Array.isArray(n.sw) ? n.sw.join(' ') : n.sw); S('stroke.align', n.sa.toLowerCase()); if (n.dash) S('stroke.dash', n.dash.join(' ')); if (n.cap) S('stroke.cap', n.cap.toLowerCase()); }
   if (n.fx) {
     const css = n.fx.map(e => e.t.includes('SHADOW') ? `${e.t === 'INNER_SHADOW' ? 'inset ' : ''}${e.x || 0}px ${e.y || 0}px ${e.r}px ${e.s || 0}px ${e.c}` : `${e.t.toLowerCase()}(${e.r}px)`).join(', ');
-    const e = FXN[n.es] || elevation(n.fx); if (e) usedFx[e] ??= css; S('elevation', e || css);
+    const e = FXN[n.es] || elevation(n.fx) || null; if (e) usedFx[e] ??= css; S('elevation', e || css);
   }
   if (n.text) {
     const t = n.text; S('text', t.s); S('typography', typo(n) || (t.size === 'mixed' ? 'mixed' : `${t.font} ${t.size}/${t.lh} tracking ${t.ls}`));
@@ -122,7 +134,7 @@ function flat(n, root) {
     if (t.ellipsis) S('text.maxLines', t.maxLines || 1); S('text.case', t.case); S('text.decoration', t.deco);
   }
   S('arc', n.arc); S('path.fill', n.geo); S('path.stroke', n.sgeo); if (n.pathMissing && n.t !== 'LINE') o.pathMissing = true;
-  if (n.icon) { S('icon', n.icon); S('icon.color', paint(n.tint)); }
+  if (n.icon) { S('icon', iconFile.get(n.mc) || n.icon); S('icon.color', paint(n.tint)); }
   else if (n.t === 'INSTANCE') { S('component', comp(n)); const p = cleanProps(n.props); if (Object.keys(p).length) S('component.props', p); }
   if (n.exposed) o.exposed = true; if (n.refs) S('bindings', Object.fromEntries(Object.entries(n.refs).map(([k, v]) => [k, v.split('#')[0]])));
   return o;
@@ -154,7 +166,7 @@ const md = s => String(s).replace(/\|/g, '\\|').replace(/\n+/g, ' ');
 const cov = new Set(); let nSpec = 0, lossErr = 0; const index = [];
 for (const p of pages) {
   const dir = path.join(D, 'components', slug(p.name)), used = {}, sets = [];
-  if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (f !== 'renders') fs.rmSync(path.join(dir, f), { recursive: true });
+  if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (f !== 'renders') retry(() => fs.rmSync(path.join(dir, f), { recursive: true }));
   for (const c of p.comps) {
     let s = slug(c.name); if (used[s]) s += '-' + (++used[s]); else used[s] = 1;
     const bb = /building\s*blocks?|^\./i.test(c.name), isSet = c.type === 'COMPONENT_SET';
@@ -181,8 +193,8 @@ for (const p of pages) {
     const spec = { name: c.name, figma: { id: c.id, key: c.key, type: c.type, url: url(c.id) }, section: c.sectionName || undefined, description: c.desc, docs: c.docs?.map(d => d.trim()), props, axes, defaultVariant: c.variants[def].vp, variants: c.variants.map(v => ({ id: v.id, ...(v.vp ? { values: v.vp } : {}), size: v.abs ? v.abs.slice(2) : null })), motion: [...motion], parts };
     W(path.join(dir, 'specs', s + '.spec.json'), spec);
     W(path.join(dir, 'tokens', s + '.tokens.json'), { component: c.name, figmaId: c.id, axes, parts: tokens });
-    const png = path.join(raw, 'renders', c.id.replace(':', '_') + '.png'), hasPng = fs.existsSync(png); // true Figma render, from the plugin
-    if (hasPng) { fs.mkdirSync(path.join(dir, 'renders'), { recursive: true }); fs.copyFileSync(png, path.join(dir, 'renders', s + '.figma.png')); }
+    const png = path.join(raw, 'renders', c.id.replace(':', '_') + '.png'), hasPng = fs.existsSync(png) && (h => h.length > 24 && (h.readUInt32BE(16) > 1 || h.readUInt32BE(20) > 1))(fs.readFileSync(png)); // true Figma render from the plugin; an empty node exports as 1x1
+    if (hasPng) { fs.mkdirSync(path.join(dir, 'renders'), { recursive: true }); retry(() => fs.copyFileSync(png, path.join(dir, 'renders', s + '.png'))); }
     const tag = c.sectionName + ' ' + c.name;
     sets.push({ c, s, bb, hasPng, spec, tokens, axes, T, def, base: /baseline|baseilne/i.test(tag), depr: /deprecated/i.test(tag) }); cov.add(c.id); nSpec++;
   }
@@ -194,7 +206,7 @@ for (const p of pages) {
   for (const x of sets) {
     const { c, spec, tokens } = x;
     index.push({ page: p.name, dir: `components/${slug(p.name)}`, slug: x.s, name: c.name, status: kind(x), variants: c.variants.length, figmaId: c.id });
-    o += `\n<a id="${x.s}"></a>\n\n## ${c.name}\n\n${c.desc ? c.desc.trim() + '\n\n' : ''}[Figma](${url(c.id)})${(c.docs || []).map(d => ` · [Guidelines](${d.trim()})`).join('')}\n\n![${c.name}](renders/${x.s}${x.hasPng ? '.figma' : ''}.png)\n\n`;
+    o += `\n<a id="${x.s}"></a>\n\n## ${c.name}\n\n${c.desc ? c.desc.trim() + '\n\n' : ''}[Figma](${url(c.id)})${(c.docs || []).map(d => ` · [Guidelines](${d.trim()})`).join('')}\n\n![${c.name}](renders/${x.s}.png)\n\n${x.hasPng ? '' : 'Light image redrawn from the spec, because Figma exported this one empty. '}[Dark, redrawn](renders/${x.s}.dark.png)\n\n`;
     const pr = Object.entries(spec.props);
     if (pr.length) o += '### Properties\n\n| Property | Type | Default | Options |\n|---|---|---|---|\n' + pr.map(([k, v]) => `| ${md(k)} | ${v.type.toLowerCase()} | ${md(typeof v.default === 'object' ? JSON.stringify(v.default) : v.default ?? '')} | ${(v.options || []).map(md).join(', ')} |`).join('\n') + '\n\n';
     const A = x.T[x.def].filter(e => !e.inC), lim = 60, vp = c.variants[x.def].vp;
@@ -217,12 +229,6 @@ for (const p of pages) {
   W(path.join(dir, 'README.md'), o);
 }
 
-// ---------- icons and shapes ----------
-if (vec) for (const [kindDir, list] of Object.entries(vec)) for (const g of list) {
-  const paths = g.paths.map(p => `<path transform="matrix(${p.m.join(' ')})" d="${p.d.join(' ')}"${p.rule === 'EVENODD' ? ' fill-rule="evenodd"' : ''}/>`).join('');
-  W(path.join(D, kindDir, slug(g.name.replace(/^.*=/, '')) + '.svg'), `<svg xmlns="http://www.w3.org/2000/svg" width="${g.w}" height="${g.h}" viewBox="0 0 ${g.w} ${g.h}" fill="currentColor">${paths}</svg>\n`);
-}
-
 // ---------- foundations ----------
 const TD = path.join(D, 'tokens'), css = [], dtcg = {};
 const setPath = (t, v) => { const k = t.split('.'); let o = dtcg; k.slice(0, -1).forEach(x => { o = o[x] ??= {}; }); o[k.at(-1)] = v; };
@@ -242,6 +248,16 @@ if (CM) {
   css.push(block(':root', L), `@media (prefers-color-scheme: dark) {\n${block(':root:not([data-theme])', K)}\n}`, ...CM.modes.map((m, i) => block(`[data-theme="${slug(m)}"]`, i)));
   base.forEach(v => setPath(varToken(v.name), { $type: 'color', $value: v.values[L], $extensions: { figmaVariable: v.name, dark: v.values[K] } }));
 }
+if (F) { // full scales, not only the values the components happen to use
+  const by = Object.fromEntries(F.collections.flatMap(x => x.vars.map(v => [v.id, v]))), W8 = { Regular: 400, Medium: 500, SemiBold: 600, Bold: 700 };
+  for (const s of F.textStyles) usedText[styles[s.id].token] = { family: s.font.family, weight: s.font.variationSettings?.wght || W8[s.font.style], size: s.size, lineHeight: s.lh.value, tracking: s.ls.value, figmaStyle: s.name, variables: Object.fromEntries(Object.entries(s.bv).map(([k, v]) => [k, by[v]?.name || v])) };
+  for (const c of F.collections) for (const v of c.vars) if (v.name.startsWith('Corner/')) usedShape[varToken(v.name)] = v.values[0];
+  for (const s of F.effectStyles) usedFx[FXN[s.id]] = s.fx.map(e => `${e.x || 0}px ${e.y || 0}px ${e.r}px ${e.s || 0}px ${e.c}`).join(', ');
+  const st = Object.fromEntries(F.collections.flatMap(c => c.vars).filter(v => / state layer opacity$/.test(v.name)).map(v => [varToken(v.name), v.values[0] / 100]));
+  W(path.join(TD, 'state.json'), st); for (const [t, v] of Object.entries(st)) setPath(t, { $type: 'number', $value: v });
+  for (const [f, n] of [['layout.json', 'UI Specs'], ['devices.json', 'Devices']]) { const c = F.collections.find(x => x.name === n); if (c) W(path.join(TD, f), { source: `Figma variable collection "${n}"`, modes: c.modes, values: Object.fromEntries(c.vars.map(v => [v.name, c.modes.length === 1 ? v.values[0] : Object.fromEntries(c.modes.map((m, i) => [m, v.values[i]]))])) }); }
+  css.push(`:root {\n${Object.entries(st).map(([t, v]) => `  ${dash(t)}: ${v};`).join('\n')}\n}`);
+}
 const sc = [], rank = t => TS.findIndex(s => t.includes(s[0]));
 for (const [t, v] of Object.entries(usedText).sort((a, b) => rank(a[0]) - rank(b[0]) || a[0].length - b[0].length)) {
   sc.push(`  ${dash(t)}: ${v.weight} ${v.size / 16}rem/${v.lineHeight / 16}rem ${v.family}, sans-serif;`, `  ${dash(t)}-tracking: ${+(v.tracking / 16).toFixed(5)}rem;`);
@@ -255,5 +271,5 @@ W(path.join(TD, 'tokens.dtcg.json'), dtcg); W(path.join(TD, 'typography.json'), 
 if (F) W(path.join(TD, 'figma-variables.json'), F);
 W(path.join(TD, 'unresolved-variables.json'), Object.fromEntries(Object.entries(unresolved).map(([k, v]) => [k, [...v]])));
 W(path.join(D, '_data/index.json'), index);
-W(path.join(D, '_data/coverage.json'), inv.map(p => { const got = p.components.filter(c => cov.has(c.id)).length; return { page: p.page, id: p.id, extracted: got, total: p.components.length, variants: p.components.reduce((a, c) => a + c.variants, 0), status: got === 0 ? 'missing' : got === p.components.length ? 'complete' : 'partial' }; }));
+W(path.join(D, '_data/coverage.json'), inv.map(p => { const got = p.components.filter(c => cov.has(c.id)).length; return { page: p.page, id: p.id, extracted: got, total: p.components.length, variants: p.components.reduce((a, c) => a + c.variants, 0), ...(p.note ? { note: p.note } : {}), status: !p.components.length ? (vec?.icons?.length ? 'complete, as SVG files in icons/' : 'missing') : got === 0 ? 'missing' : got === p.components.length ? 'complete' : 'partial' }; }));
 console.log({ specs: nSpec, lossErr, text: Object.keys(usedText).length, shape: usedShape, fx: Object.keys(usedFx), unresolved: Object.keys(unresolved) });
