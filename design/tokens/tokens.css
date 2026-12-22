@@ -1770,26 +1770,50 @@
 }
 
 :root {
+  --md-sys-state-hover-state-layer-opacity: 0.08;
+  --md-sys-state-focus-state-layer-opacity: 0.1;
+  --md-sys-state-pressed-state-layer-opacity: 0.1;
+  --md-sys-state-dragged-state-layer-opacity: 0.16;
+  --md-sys-state-disabled-state-layer-opacity: 0.38;
+}
+
+:root {
   --md-sys-typescale-display-large: 400 3.5625rem/4rem Roboto, sans-serif;
   --md-sys-typescale-display-large-tracking: -0.01563rem;
   --md-sys-typescale-display-large-emphasized: 500 3.5625rem/4rem Roboto, sans-serif;
   --md-sys-typescale-display-large-emphasized-tracking: -0.01563rem;
   --md-sys-typescale-display-medium: 400 2.8125rem/3.25rem Roboto, sans-serif;
   --md-sys-typescale-display-medium-tracking: 0rem;
+  --md-sys-typescale-display-medium-emphasized: 500 2.8125rem/3.25rem Roboto, sans-serif;
+  --md-sys-typescale-display-medium-emphasized-tracking: 0rem;
   --md-sys-typescale-display-small: 400 2.25rem/2.75rem Roboto, sans-serif;
   --md-sys-typescale-display-small-tracking: 0rem;
+  --md-sys-typescale-display-small-emphasized: 500 2.25rem/2.75rem Roboto, sans-serif;
+  --md-sys-typescale-display-small-emphasized-tracking: 0rem;
   --md-sys-typescale-headline-large: 400 2rem/2.5rem Roboto, sans-serif;
   --md-sys-typescale-headline-large-tracking: 0rem;
+  --md-sys-typescale-headline-large-emphasized: 500 2rem/2.5rem Roboto, sans-serif;
+  --md-sys-typescale-headline-large-emphasized-tracking: 0rem;
   --md-sys-typescale-headline-medium: 400 1.75rem/2.25rem Roboto, sans-serif;
   --md-sys-typescale-headline-medium-tracking: 0rem;
+  --md-sys-typescale-headline-medium-emphasized: 500 1.75rem/2.25rem Roboto, sans-serif;
+  --md-sys-typescale-headline-medium-emphasized-tracking: 0rem;
   --md-sys-typescale-headline-small: 400 1.5rem/2rem Roboto, sans-serif;
   --md-sys-typescale-headline-small-tracking: 0rem;
+  --md-sys-typescale-headline-small-emphasized: 500 1.5rem/2rem Roboto, sans-serif;
+  --md-sys-typescale-headline-small-emphasized-tracking: 0rem;
   --md-sys-typescale-title-large: 400 1.375rem/1.75rem Roboto, sans-serif;
   --md-sys-typescale-title-large-tracking: 0rem;
+  --md-sys-typescale-title-large-emphasized: 500 1.375rem/1.75rem Roboto, sans-serif;
+  --md-sys-typescale-title-large-emphasized-tracking: 0rem;
   --md-sys-typescale-title-medium: 500 1rem/1.5rem Roboto, sans-serif;
-  --md-sys-typescale-title-medium-tracking: 0.00937rem;
+  --md-sys-typescale-title-medium-tracking: 0.00938rem;
+  --md-sys-typescale-title-medium-emphasized: 600 1rem/1.5rem Roboto, sans-serif;
+  --md-sys-typescale-title-medium-emphasized-tracking: 0.00938rem;
   --md-sys-typescale-title-small: 500 0.875rem/1.25rem Roboto, sans-serif;
   --md-sys-typescale-title-small-tracking: 0.00625rem;
+  --md-sys-typescale-title-small-emphasized: 600 0.875rem/1.25rem Roboto, sans-serif;
+  --md-sys-typescale-title-small-emphasized-tracking: 0.00625rem;
   --md-sys-typescale-label-large: 500 0.875rem/1.25rem Roboto, sans-serif;
   --md-sys-typescale-label-large-tracking: 0.00625rem;
   --md-sys-typescale-label-large-emphasized: 600 0.875rem/1.25rem Roboto, sans-serif;
@@ -1800,20 +1824,33 @@
   --md-sys-typescale-label-medium-emphasized-tracking: 0.03125rem;
   --md-sys-typescale-label-small: 500 0.6875rem/1rem Roboto, sans-serif;
   --md-sys-typescale-label-small-tracking: 0.03125rem;
+  --md-sys-typescale-label-small-emphasized: 600 0.6875rem/1rem Roboto, sans-serif;
+  --md-sys-typescale-label-small-emphasized-tracking: 0.03125rem;
   --md-sys-typescale-body-large: 400 1rem/1.5rem Roboto, sans-serif;
   --md-sys-typescale-body-large-tracking: 0.03125rem;
+  --md-sys-typescale-body-large-emphasized: 500 1rem/1.5rem Roboto, sans-serif;
+  --md-sys-typescale-body-large-emphasized-tracking: 0.03125rem;
   --md-sys-typescale-body-medium: 400 0.875rem/1.25rem Roboto, sans-serif;
   --md-sys-typescale-body-medium-tracking: 0.01563rem;
+  --md-sys-typescale-body-medium-emphasized: 500 0.875rem/1.25rem Roboto, sans-serif;
+  --md-sys-typescale-body-medium-emphasized-tracking: 0.01563rem;
   --md-sys-typescale-body-small: 400 0.75rem/1rem Roboto, sans-serif;
   --md-sys-typescale-body-small-tracking: 0.025rem;
+  --md-sys-typescale-body-small-emphasized: 500 0.75rem/1rem Roboto, sans-serif;
+  --md-sys-typescale-body-small-emphasized-tracking: 0.025rem;
   --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-large: 16px;
+  --md-sys-shape-corner-full: 1000px;
+  --md-sys-shape-corner-large-increased: 20px;
   --md-sys-shape-corner-medium: 12px;
   --md-sys-shape-corner-extra-extra-large: 48px;
-  --md-sys-shape-corner-large: 16px;
-  --md-sys-shape-corner-small: 8px;
   --md-sys-shape-corner-extra-small: 4px;
+  --md-sys-shape-corner-small: 8px;
+  --md-sys-shape-corner-none: 0px;
+  --md-sys-shape-corner-extra-large-increased: 32px;
+  --md-sys-elevation-level1: 0px 1px 2px 0px #0000004d, 0px 1px 3px 1px #00000026;
   --md-sys-elevation-level3: 0px 1px 3px 0px #0000004d, 0px 4px 8px 3px #00000026;
-  --md-sys-elevation-level1: 0px 1px 3px 1px #00000026, 0px 1px 2px 0px #0000004d;
-  --md-sys-elevation-level2: 0px 2px 6px 2px #00000026, 0px 1px 2px 0px #0000004d;
+  --md-sys-elevation-level2: 0px 1px 2px 0px #0000004d, 0px 2px 6px 2px #00000026;
   --md-sys-elevation-level4: 0px 2px 3px 0px #0000004d, 0px 6px 10px 4px #00000026;
+  --md-sys-elevation-level5: 0px 4px 4px 0px #0000004d, 0px 8px 12px 6px #00000026;
 }
