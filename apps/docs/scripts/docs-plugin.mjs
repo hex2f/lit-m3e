@@ -41,7 +41,7 @@ const highlight = (text, lang) => ({
 // Markdown in the comments of the source.
 marked.use({
   renderer: {
-    code: ({ text, lang }) => `<pre>${highlight(text, lang || 'html').html}</pre>`,
+    code: ({ text, lang }) => `<pre tabindex="0">${highlight(text, lang || 'html').html}</pre>`,
     link: ({ href, text }) => `<a href="${href}">${text}</a>`,
   },
 });
