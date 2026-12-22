@@ -7,7 +7,7 @@ import {
 } from 'lit';
 import { property, query } from 'lit/decorators.js';
 import { define, flag } from './element.js';
-import { deepActiveElement } from './focus.js';
+import { deepActiveElement, following } from './focus.js';
 import { FormControlElement } from './form-control.js';
 import { animate, isMoving, type MotionHandle } from './motion.js';
 import {
@@ -85,7 +85,7 @@ export class PickerPopup extends AnchoredElement {
       super.focusInside(popup);
       return;
     }
-    target.focus({ preventScroll: true });
+    target.focus(following());
     // In a low window it can be further down in the container.
     const focused = deepActiveElement();
     if (this.blocking) focused?.scrollIntoView({ block: 'nearest', behavior: 'instant' });

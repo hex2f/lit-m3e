@@ -38,7 +38,8 @@ export interface MotionOptions {
   pseudoElement?: string;
   /**
    * Run although reduced motion is on. For fades that carry meaning. Without it effects springs run
-   * and spatial ones do not; `false` is for something that moves with an effects spring.
+   * and spatial ones do not; with an own spring, colours and opacity do. `false` is for something
+   * that moves with an effects spring.
    */
   essential?: boolean;
 }
@@ -61,8 +62,12 @@ const reducedMotionQuery =
 
 export const prefersReducedMotion = () => reducedMotionQuery?.matches ?? false;
 
-const isEffects = (spring: SpringToken | Spring) =>
-  typeof spring === 'string' ? spring.endsWith('effects') : spring.damping >= 1;
+const EFFECTS = /opacity|color|^(fill|stroke)$/;
+/** Whether something only changes its looks. An own spring does not say it, but the properties do. */
+const isEffects = (spring: SpringToken | Spring, properties: readonly string[]) =>
+  typeof spring === 'string'
+    ? spring.endsWith('effects')
+    : properties.every((property) => EFFECTS.test(property));
 
 /** The spring a token stands for at this element. */
 export function resolveSpring(element: Element, spring: SpringToken | Spring): Spring {
@@ -128,10 +133,13 @@ function normalize(property: string, value: string | number): string {
     return v.includes(' ') ? v : `${v} ${v}`;
   }
   if (property === 'rotate' && (v === 'none' || v === '')) return '0deg';
-  if (property === 'border-radius' && !v.includes('/')) {
+  if (property === 'border-radius') {
     // One to four values. Spell out all corners, so that any two shapes have the same parts.
-    const [a = '0px', b = a, c = a, d = b] = v.split(/\s+/);
-    return `${a} ${b} ${c} ${d}`;
+    const corners = v.split('/').map((radii) => {
+      const [a = '0px', b = a, c = a, d = b] = radii.trim().split(/\s+/);
+      return `${a} ${b} ${c} ${d}`;
+    });
+    return corners.join(' / ');
   }
   return v;
 }
@@ -189,7 +197,8 @@ export function startMotion(
 ): MotionHandle {
   const tracks = tracksOf(element);
   for (const { property } of legs) take(tracks, trackKey(property, options.pseudoElement));
-  if (skipsMotion(element, options)) return done;
+  const properties = legs.map(({ property }) => property);
+  if (skipsMotion(element, properties, options)) return done;
   return run(
     element,
     tracks,
@@ -214,9 +223,13 @@ const tracksOf = (element: Element) => {
   return tracks;
 };
 
-const skipsMotion = (element: Element, { spring = 'default-spatial', essential }: MotionOptions) =>
+const skipsMotion = (
+  element: Element,
+  properties: readonly string[],
+  { spring = 'default-spatial', essential }: MotionOptions,
+) =>
   typeof element.animate !== 'function' ||
-  (!(essential ?? isEffects(spring)) && prefersReducedMotion());
+  (!(essential ?? isEffects(spring, properties)) && prefersReducedMotion());
 
 /**
  * Animate properties to their new values.
@@ -235,7 +248,7 @@ export function animate(
 ): MotionHandle {
   const { pseudoElement } = options;
   const tracks = tracksOf(element);
-  const skip = skipsMotion(element, options);
+  const skip = skipsMotion(element, Object.keys(targets).map(kebab), options);
   const legs: Leg[] = [];
   for (const name in targets) {
     const property = kebab(name);
@@ -367,17 +380,16 @@ export function currentMotion(element: Element, property: string) {
 
 const RADIUS = /^border-.*radius$/;
 
-/** The largest radius a corner can have: half of the shorter side. */
-function maxRadius(element: Element, pseudo?: string) {
-  if (!pseudo && element instanceof HTMLElement)
-    return Math.min(element.offsetWidth, element.offsetHeight) / 2;
+function sizeOf(element: Element, pseudo?: string): [width: number, height: number] {
+  if (!pseudo && element instanceof HTMLElement) return [element.offsetWidth, element.offsetHeight];
   const style = getComputedStyle(element, pseudo ?? null);
-  return Math.min(parseFloat(style.width) || 0, parseFloat(style.height) || 0) / 2;
+  return [parseFloat(style.width) || 0, parseFloat(style.height) || 0];
 }
 
 /**
- * A corner that swings past its largest radius would make CSS scale down all the others with it.
- * Where they are not all the same this shows, so such a corner stops there.
+ * A corner that swings past its largest radius, which is half of the shorter side, would make CSS
+ * scale down all the others with it. Where they are not all the same this shows, so such a corner
+ * stops there.
  */
 function radiusCap(
   element: Element,
@@ -388,19 +400,34 @@ function radiusCap(
 ) {
   const even = (radii: number[]) => radii.every((radius) => radius === radii[0]);
   if (!RADIUS.test(property) || (even(from) && even(to))) return Infinity;
-  return Math.max(maxRadius(element, pseudo), ...to);
+  return Math.max(Math.min(...sizeOf(element, pseudo)) / 2, ...to);
 }
 
-/** Computed values as they appear, so that a fully round corner is half the height, not 9999px. */
-function visualStyles(element: Element, properties: readonly string[], pseudo?: string) {
+/**
+ * Computed values as they appear: a fully round corner is half the height, not 9999px or 50%.
+ * @internal
+ */
+export function visualStyles(element: Element, properties: readonly string[], pseudo?: string) {
   const style = getComputedStyle(element, pseudo ?? null);
-  let limit: number | undefined;
+  let size: ReturnType<typeof sizeOf> | undefined;
   return properties.map((property) => {
     const name = kebab(property);
     const value = style.getPropertyValue(name);
-    if (!RADIUS.test(name) || value.includes('%')) return value;
-    limit ??= maxRadius(element, pseudo);
-    return value.replace(NUMBER, (n) => String(Math.min(parseFloat(n), limit!)));
+    if (!RADIUS.test(name)) return value;
+    const [width, height] = (size ??= sizeOf(element, pseudo));
+    // Across and down, which differ if someone says so, or in percent of unequal sides.
+    const mark = name === 'border-radius' ? '/' : ' ';
+    const [across = '', down = across] = value.split(mark);
+    const inPixels = (radii: string, side: number) =>
+      radii.trim().replace(/([\d.]+)(px|%)/g, (_, n: string, unit: string) => {
+        const [length, limit] =
+          unit === '%'
+            ? [(Number(n) * side) / 100, side / 2]
+            : [Number(n), Math.min(width, height) / 2];
+        return `${Math.min(length, limit)}px`;
+      });
+    const [x, y] = [inPixels(across, width), inPixels(down, height)];
+    return x === y ? x : `${x} ${mark} ${y}`;
   });
 }
 
@@ -429,26 +456,68 @@ export function beginTransition(
   properties: readonly string[],
   pseudoElement?: string,
 ): (options?: MotionOptions) => MotionHandle {
-  const before = visualStyles(element, properties, pseudoElement);
-  return (options = {}) => {
-    const tracks = tracksOf(element);
-    // Stop first: the end state is only visible without the running motion on top.
-    const moving = properties.map((p) => take(tracks, trackKey(kebab(p), pseudoElement)));
-    const after = visualStyles(element, properties, pseudoElement);
-    const all = { ...options, pseudoElement };
-    if (skipsMotion(element, all)) return done;
-    const legs: Leg[] = [];
-    properties.forEach((p, i) => {
-      const property = kebab(p);
-      const now = moving[i];
-      if (before[i] === after[i] && !now) return;
-      legs.push({
-        property,
-        from: now?.values ?? parse(normalize(property, before[i]!)).numbers,
-        velocities: now?.velocities,
-        to: parse(normalize(property, after[i]!)),
-      });
-    });
-    return run(element, tracks, legs, all);
+  const change = new StyleChange(element, properties, pseudoElement);
+  return (options) => {
+    change.stop();
+    change.read();
+    return change.run(options);
   };
+}
+
+/**
+ * A change of styles in single steps, so that many elements can be read before the first of them
+ * moves. It can end on another element than the one it started on, which then takes over its look.
+ * @internal
+ */
+export class StyleChange {
+  readonly #properties: readonly string[];
+  readonly #pseudo: string | undefined;
+  readonly #before: string[];
+  #element: Element;
+  #moving: ReturnType<typeof take>[] = [];
+  #after: string[] = [];
+
+  constructor(element: Element, properties: readonly string[], pseudoElement?: string) {
+    this.#element = element;
+    this.#properties = properties.map(kebab);
+    this.#pseudo = pseudoElement;
+    this.#before = visualStyles(element, properties, pseudoElement);
+  }
+
+  /** The end state is only visible without the running motion on top. */
+  stop(target = this.#element) {
+    const tracks = tracksOf(target);
+    const moving = this.#properties.map((name) => take(tracks, trackKey(name, this.#pseudo)));
+    this.#moving = target === this.#element ? moving : [];
+    this.#element = target;
+  }
+
+  read() {
+    this.#after = visualStyles(this.#element, this.#properties, this.#pseudo);
+  }
+
+  /** The value of a property before and after. */
+  of(property: string): [before: string, after: string] {
+    const i = this.#properties.indexOf(property);
+    return [this.#before[i]!, this.#after[i]!];
+  }
+
+  run(options: MotionOptions = {}): MotionHandle {
+    const all = { ...options, pseudoElement: this.#pseudo };
+    if (skipsMotion(this.#element, this.#properties, all)) return done;
+    const legs: Leg[] = [];
+    this.#properties.forEach((property, i) => {
+      const now = this.#moving[i];
+      let [before, after] = [this.#before[i]!, this.#after[i]!];
+      if (before === after && !now) return;
+      if (property === 'border-radius' && before.includes('/') !== after.includes('/')) {
+        if (before.includes('/')) after = `${after} / ${after}`;
+        else before = `${before} / ${before}`;
+      }
+      const to = parse(normalize(property, after));
+      const from = now?.values ?? parse(normalize(property, before)).numbers;
+      legs.push({ property, from, velocities: now?.velocities, to });
+    });
+    return run(this.#element, tracksOf(this.#element), legs, all);
+  }
 }

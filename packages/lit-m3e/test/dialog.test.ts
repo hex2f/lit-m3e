@@ -354,3 +354,23 @@ test('decides once whether it scrolls, also right at the limit', async () => {
   expect(await scrolls(room - 20)).toBe(true);
   expect(await scrolls(room - 40)).toBe(false);
 });
+
+test('the focus has a ring after a key, but not after a click', async () => {
+  const el = await fixture(
+    html`<div>
+      <m3e-button @click=${() => setTimeout(() => (dialog!.open = true), 50)}>Open</m3e-button>
+      <m3e-dialog headline="Leave?"><m3e-button slot="actions">Stay</m3e-button></m3e-dialog>
+    </div>`,
+  );
+  const [opener, dialog, stay] = ['m3e-button', 'm3e-dialog', '[slot]'].map(
+    (tag) => el.querySelector(tag) as HTMLElement & { open: boolean },
+  );
+  await userEvent.click(opener!);
+  await expect.poll(() => document.activeElement).toBe(stay);
+  expect(stay!.matches(':focus-visible')).toBe(false);
+  dialog!.open = false;
+  await expect.poll(() => document.activeElement).toBe(opener);
+  await userEvent.keyboard('{Enter}');
+  await expect.poll(() => document.activeElement).toBe(stay);
+  expect(stay!.matches(':focus-visible')).toBe(true);
+});

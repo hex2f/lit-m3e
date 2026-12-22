@@ -1,7 +1,14 @@
 import { isServer, type CSSResultGroup, type PropertyValues } from 'lit';
 import { property, query } from 'lit/decorators.js';
 import { flag, M3eElement } from './element.js';
-import { composes, deepActiveElement, flatParent, focusFirstIn, holds } from './focus.js';
+import {
+  composes,
+  deepActiveElement,
+  flatParent,
+  focusFirstIn,
+  following,
+  holds,
+} from './focus.js';
 import type { MotionHandle } from './motion.js';
 import type { Side } from './overlay-motion.js';
 import overlay from './overlay.css';
@@ -265,7 +272,7 @@ export abstract class OverlayElement extends M3eElement {
 
   /** Move the focus into the popup after it opened. By default only modals do. */
   protected focusInside(popup: HTMLElement) {
-    if (this.modal) focusFirstIn(popup, { preventScroll: true });
+    if (this.modal) focusFirstIn(popup, following());
   }
 
   /** Open it. The same as `open = true`. */
@@ -384,7 +391,7 @@ export abstract class OverlayElement extends M3eElement {
   /** Give the focus to what had it before. If that has gone, to what it was opened from. */
   #giveBack() {
     for (const element of this.#before) {
-      element.focus({ preventScroll: true });
+      element.focus(following());
       const active = deepActiveElement();
       if (active && holds(element, active)) return;
     }

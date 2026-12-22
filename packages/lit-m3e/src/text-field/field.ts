@@ -2,6 +2,7 @@ import { html, isServer, nothing, type CSSResultGroup, type PropertyValues } fro
 import { property, query, state } from 'lit/decorators.js';
 import { classMap } from 'lit/directives/class-map.js';
 import { flag, option } from '../core/element.js';
+import { lastUsed } from '../core/focus.js';
 import { FormControlElement } from '../core/form-control.js';
 import { cancelIcon, errorIcon } from '../core/icons.js';
 import { beginTransition, isMoving } from '../core/motion.js';
@@ -16,17 +17,6 @@ export type FieldVariant = 'filled' | 'outlined';
 
 /** Attributes of every HTML element that a control for typing has to know. */
 export const TYPING = ['autocapitalize', 'autocorrect', 'enterkeyhint', 'inputmode', 'spellcheck'];
-
-let keyboard = false;
-let listening = false;
-
-/** `:focus-visible` always matches in a text field, so this finds out what brought the focus. */
-function watchInput() {
-  if (listening) return;
-  listening = true;
-  document.addEventListener('keydown', () => (keyboard = true), true);
-  document.addEventListener('pointerdown', () => (keyboard = false), true);
-}
 
 /**
  * The frame that text field, select and autocomplete have in common: the container with its label,
@@ -106,7 +96,7 @@ export abstract class FieldElement extends FormControlElement {
     super();
     if (isServer) return;
     this.addEventListener('focusin', () => {
-      this.#byKeyboard = keyboard;
+      this.#byKeyboard = lastUsed() === 'keyboard';
       this.focused = true;
     });
     this.addEventListener('focusout', () => {
@@ -169,11 +159,6 @@ export abstract class FieldElement extends FormControlElement {
     if (this.label || isServed(this)) return undefined;
     const labels = [...this.labels] as HTMLElement[];
     return labels.map((label) => label.textContent!.trim()).join(' ') || undefined;
-  }
-
-  override connectedCallback() {
-    super.connectedCallback();
-    watchInput();
   }
 
   override attributeChangedCallback(name: string, old: string | null, value: string | null) {

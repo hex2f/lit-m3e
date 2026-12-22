@@ -8,7 +8,7 @@ import {
 } from 'lit';
 import { property, query, state } from 'lit/decorators.js';
 import { define, flag, option } from '../core/element.js';
-import { focusFirstIn, reachable } from '../core/focus.js';
+import { focusFirstIn, following, reachable } from '../core/focus.js';
 import { closeIcon } from '../core/icons.js';
 import {
   animate,
@@ -213,7 +213,7 @@ export class M3eDialog extends OverlayElement {
     this.body.scrollTop = 0;
     // The scrolling part takes the focus only if nothing else in it does.
     this.body.removeAttribute('tabindex');
-    focusFirstIn(popup, { preventScroll: true });
+    focusFirstIn(popup, following());
     this.#measure();
   }
 

@@ -1,3 +1,5 @@
+import { isServer } from 'lit';
+
 /** The element that has the focus, also when it is in a shadow root. */
 export function deepActiveElement(): HTMLElement | null {
   let active = document.activeElement;
@@ -16,6 +18,26 @@ export function holds(container: Node, element: Node): boolean {
   }
   return false;
 }
+
+let last: 'keyboard' | 'pointer' | undefined;
+
+if (!isServer) {
+  document.addEventListener('keydown', () => (last = 'keyboard'), true);
+  document.addEventListener('pointerdown', () => (last = 'pointer'), true);
+}
+
+/** What people used last. `:focus-visible` always matches in a text field, so it does not tell. */
+export const lastUsed = () => last;
+
+/**
+ * Options for moving the focus because of what people did: with a ring after a key, and without one
+ * after a click. Browsers do not agree on it if the focus comes later, such as after an update.
+ */
+export const following = (): FocusOptions =>
+  ({
+    preventScroll: true,
+    ...(last && { focusVisible: last === 'keyboard' }),
+  }) as FocusOptions;
 
 const FOCUSABLE =
   'a[href], button, input, select, textarea, summary, [tabindex], [contenteditable]';
