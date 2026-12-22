@@ -1,0 +1,325 @@
+{
+ "component": ".Building Blocks/Period Selector (baseline)",
+ "figmaId": "52949:28132",
+ "axes": [
+  "AM/PM",
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": 52,
+   "height": 80,
+   "layout.padding": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": "1 1 1 1",
+     "Hovered": "0 0 0 0",
+     "Enabled": "0 0 0 0"
+    }
+   },
+   "layout.gap": 0,
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high",
+   "stroke": "md.sys.color.outline",
+   "stroke.width": 1
+  },
+  "AM": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 50,
+     "Hovered": 52,
+     "Enabled": 52
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 39,
+     "Hovered": 40,
+     "Enabled": 40
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": 10,
+     "False": 0
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": "7 7 0 0",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": null,
+     "False": "md.sys.color.tertiary-container"
+    }
+   },
+   "stroke": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": null,
+     "False": "md.sys.color.outline"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": null,
+     "False": "0 0 1 0"
+    }
+   }
+  },
+  "AM/state-layer": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 50,
+     "Hovered": 52,
+     "Enabled": 52
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 39,
+     "Hovered": 40,
+     "Enabled": 40
+    }
+   },
+   "layout.padding": "8 10 8 10",
+   "layout.gap": 10,
+   "stroke": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.color.outline",
+     "False": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM",
+     "State"
+    ],
+    "values": {
+     "True | Focused": null,
+     "True | Hovered": null,
+     "True | Enabled": null,
+     "False | Focused": "md.sys.color.on-tertiary-container@10%",
+     "False | Hovered": "md.sys.color.on-tertiary-container@8%",
+     "False | Enabled": null
+    }
+   }
+  },
+  "AM/state-layer/Label": {
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.color.on-surface-variant",
+     "False": "md.sys.color.on-tertiary-container"
+    }
+   },
+   "typography": "md.sys.typescale.title-medium"
+  },
+  "PM": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 50,
+     "Hovered": 52,
+     "Enabled": 52
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 39,
+     "Hovered": 40,
+     "Enabled": 40
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": "0 0 7 7",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.color.tertiary-container",
+     "False": null
+    }
+   },
+   "stroke": "md.sys.color.outline",
+   "stroke.width": "1 0 0 0"
+  },
+  "PM/state-layer": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 50,
+     "Hovered": 52,
+     "Enabled": 52
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 39,
+     "Hovered": 40,
+     "Enabled": 40
+    }
+   },
+   "layout.padding": "8 10 8 10",
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": 10,
+     "False": 0
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM",
+     "State"
+    ],
+    "values": {
+     "True | Focused": "md.sys.color.on-tertiary-container@10%",
+     "True | Hovered": "md.sys.color.on-tertiary-container@8%",
+     "True | Enabled": null,
+     "False | Focused": null,
+     "False | Hovered": null,
+     "False | Enabled": null
+    }
+   }
+  },
+  "PM/state-layer/Label": {
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.color.on-tertiary-container",
+     "False": "md.sys.color.on-surface-variant"
+    }
+   },
+   "typography": "md.sys.typescale.title-medium"
+  },
+  "Focus indicator": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 54,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 43,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "AM/PM",
+     "State"
+    ],
+    "values": {
+     "True | Focused": "0 0 9 9",
+     "True | Hovered": null,
+     "True | Enabled": null,
+     "False | Focused": "9 9 0 0",
+     "False | Hovered": null,
+     "False | Enabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": "md.sys.color.secondary",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 3,
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  }
+ }
+}

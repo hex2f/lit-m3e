@@ -1,0 +1,53 @@
+{
+ "name": "Vertical/Inset",
+ "figma": {
+  "id": "51816:5864",
+  "key": "f71c3a930d34b9fcf2cfcd85408e61ba6b3b9a07",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51816-5864"
+ },
+ "description": "Dividers are one way to visually group components and create hierarchy. They can also be used to imply nested parent/child relationships.\n\nUse inset dividers to separate related content within a section.",
+ "docs": [
+  "https://m3.material.io/components/divider/overview"
+ ],
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "51816:5864",
+   "size": [
+    1,
+    120
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 1,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "16 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed fixed",
+   "rotation": 0,
+   "clip": true
+  },
+  "Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 16,
+   "width": 104,
+   "height": 0,
+   "sizing": "fixed fill",
+   "rotation": -90,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center"
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "name": "Building Blocks / Section header",
+ "figma": {
+  "id": "51593:5251",
+  "key": "dfbac71486d2a6ec600b6d488370e7072b6563d8",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51593-5251"
+ },
+ "section": "Deprecated",
+ "props": {
+  "Section Header": {
+   "type": "TEXT",
+   "default": "Section Header"
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "51593:5251",
+   "size": [
+    616,
+    56
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 616,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "18 16 18 16",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Left": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 18,
+   "width": 98,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Left/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 98,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Section Header",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Section Header"
+   }
+  }
+ }
+}

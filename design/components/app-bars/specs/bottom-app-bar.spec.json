@@ -1,0 +1,1946 @@
+{
+ "name": "Bottom app bar",
+ "figma": {
+  "id": "51159:5105",
+  "key": "ca4f91983b68641d1585c8da402cfb0c645e9324",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51159-5105"
+ },
+ "section": "Baseline",
+ "description": "Bottom app bars provide access to up to four actions, including the floating action button (FAB). Bottom app bars should be used for mobile devices only\n\n\n🛠 Additional options\nIcon buttons - Change Icon buttons by selecting the individual icon buttons and editing the variant properties for states and icon values.\n\n\nFAB - Change the FAB by selecting the FAB and editing the variant properties for states.",
+ "docs": [
+  "https://m3.material.io/components/bottom-app-bar/overview"
+ ],
+ "props": {
+  "Show FAB": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Icons": {
+   "type": "VARIANT",
+   "default": "1",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ },
+ "axes": [
+  "Icons"
+ ],
+ "defaultVariant": {
+  "Icons": "1"
+ },
+ "variants": [
+  {
+   "id": "51159:5121",
+   "values": {
+    "Icons": "4"
+   },
+   "size": [
+    412,
+    80
+   ]
+  },
+  {
+   "id": "51159:5115",
+   "values": {
+    "Icons": "3"
+   },
+   "size": [
+    412,
+    80
+   ]
+  },
+  {
+   "id": "51159:5110",
+   "values": {
+    "Icons": "2"
+   },
+   "size": [
+    412,
+    80
+   ]
+  },
+  {
+   "id": "51159:5106",
+   "values": {
+    "Icons": "1"
+   },
+   "size": [
+    412,
+    80
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 412,
+   "height": 80,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 4",
+   "layout.gap": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": 276,
+     "2": 220,
+     "3": 164,
+     "4": 108
+    }
+   },
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.surface-container"
+  },
+  "leading-icon": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 16,
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": 48,
+     "2": 104,
+     "3": 160,
+     "4": 216
+    }
+   },
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "leading-icon/Icon 1": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button (deprecated)",
+    "id": "51525:5218",
+    "unresolved": true
+   },
+   "component.props": {
+    "Icon": "54616:25439",
+    "Style": "Standard",
+    "State": "Enabled"
+   },
+   "exposed": true
+  },
+  "leading-icon/Icon 1/container": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "leading-icon/Icon 1/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "leading-icon/Icon 1/container/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "search",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "leading-icon/Icon 2": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "INSTANCE",
+     "3": "INSTANCE",
+     "4": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 56,
+     "3": 56,
+     "4": 56
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 0,
+     "3": 0,
+     "4": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 48,
+     "3": 48,
+     "4": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 48,
+     "3": 48,
+     "4": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "column",
+     "3": "column",
+     "4": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "0 0 0 0",
+     "3": "0 0 0 0",
+     "4": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 10,
+     "3": 10,
+     "4": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "center",
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "center",
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "fixed fixed",
+     "3": "fixed fixed",
+     "4": "fixed fixed"
+    }
+   },
+   "component": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": {
+      "ref": "Icon button (deprecated)",
+      "id": "51525:5218",
+      "unresolved": true
+     },
+     "3": {
+      "ref": "Icon button (deprecated)",
+      "id": "51525:5218",
+      "unresolved": true
+     },
+     "4": {
+      "ref": "Icon button (deprecated)",
+      "id": "51525:5218",
+      "unresolved": true
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": {
+      "Icon": "54616:25471",
+      "Style": "Standard",
+      "State": "Enabled"
+     },
+     "3": {
+      "Icon": "54616:25471",
+      "Style": "Standard",
+      "State": "Enabled"
+     },
+     "4": {
+      "Icon": "54616:25471",
+      "Style": "Standard",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "leading-icon/Icon 2/container": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "FRAME",
+     "3": "FRAME",
+     "4": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 4,
+     "3": 4,
+     "4": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 4,
+     "3": 4,
+     "4": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 40,
+     "3": 40,
+     "4": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 40,
+     "3": 40,
+     "4": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "row",
+     "3": "row",
+     "4": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "0 0 0 0",
+     "3": "0 0 0 0",
+     "4": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 10,
+     "3": 10,
+     "4": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "center",
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "center",
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "hug hug",
+     "3": "hug hug",
+     "4": "hug hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "full (100)",
+     "3": "full (100)",
+     "4": "full (100)"
+    }
+   }
+  },
+  "leading-icon/Icon 2/container/state-layer": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "FRAME",
+     "3": "FRAME",
+     "4": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 0,
+     "3": 0,
+     "4": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 0,
+     "3": 0,
+     "4": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 40,
+     "3": 40,
+     "4": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 40,
+     "3": 40,
+     "4": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "row",
+     "3": "row",
+     "4": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "8 8 8 8",
+     "3": "8 8 8 8",
+     "4": "8 8 8 8"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 10,
+     "3": 10,
+     "4": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "center",
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "center",
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "hug hug",
+     "3": "hug hug",
+     "4": "hug hug"
+    }
+   }
+  },
+  "leading-icon/Icon 2/container/state-layer/Icon": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "INSTANCE",
+     "3": "INSTANCE",
+     "4": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 8,
+     "3": 8,
+     "4": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 8,
+     "3": 8,
+     "4": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 24,
+     "3": 24,
+     "4": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": 24,
+     "3": 24,
+     "4": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "fixed fixed",
+     "3": "fixed fixed",
+     "4": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": true,
+     "3": true,
+     "4": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "delete",
+     "3": "delete",
+     "4": "delete"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": "md.sys.color.on-surface-variant",
+     "3": "md.sys.color.on-surface-variant",
+     "4": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": {
+      "mainComponent": "Icon"
+     },
+     "3": {
+      "mainComponent": "Icon"
+     },
+     "4": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "leading-icon/Icon 3": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "INSTANCE",
+     "4": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 112,
+     "4": 112
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 0,
+     "4": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 48,
+     "4": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 48,
+     "4": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "column",
+     "4": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "0 0 0 0",
+     "4": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 10,
+     "4": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "fixed fixed",
+     "4": "fixed fixed"
+    }
+   },
+   "component": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": {
+      "ref": "Icon button (deprecated)",
+      "id": "51525:5218",
+      "unresolved": true
+     },
+     "4": {
+      "ref": "Icon button (deprecated)",
+      "id": "51525:5218",
+      "unresolved": true
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": {
+      "Icon": "54624:27628",
+      "Style": "Standard",
+      "State": "Enabled"
+     },
+     "4": {
+      "Icon": "54624:27628",
+      "Style": "Standard",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": true,
+     "4": true
+    }
+   }
+  },
+  "leading-icon/Icon 3/container": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "FRAME",
+     "4": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 4,
+     "4": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 4,
+     "4": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 40,
+     "4": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 40,
+     "4": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "row",
+     "4": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "0 0 0 0",
+     "4": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 10,
+     "4": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "hug hug",
+     "4": "hug hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": true,
+     "4": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "full (100)",
+     "4": "full (100)"
+    }
+   }
+  },
+  "leading-icon/Icon 3/container/state-layer": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "FRAME",
+     "4": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 0,
+     "4": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 0,
+     "4": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 40,
+     "4": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 40,
+     "4": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "row",
+     "4": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "8 8 8 8",
+     "4": "8 8 8 8"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 10,
+     "4": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "center",
+     "4": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "hug hug",
+     "4": "hug hug"
+    }
+   }
+  },
+  "leading-icon/Icon 3/container/state-layer/Icon": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "INSTANCE",
+     "4": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 8,
+     "4": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 8,
+     "4": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 24,
+     "4": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 24,
+     "4": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "fixed fixed",
+     "4": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": true,
+     "4": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "archive",
+     "4": "archive"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "md.sys.color.on-surface-variant",
+     "4": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": {
+      "mainComponent": "Icon"
+     },
+     "4": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "leading-icon/Icon 4": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 168
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "fixed fixed"
+    }
+   },
+   "rotation": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 0
+    }
+   },
+   "component": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": {
+      "ref": "Icon button (deprecated)",
+      "id": "51525:5218",
+      "unresolved": true
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": {
+      "Icon": "54624:27616",
+      "Style": "Standard",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": true
+    }
+   }
+  },
+  "leading-icon/Icon 4/container": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "hug hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "full (100)"
+    }
+   }
+  },
+  "leading-icon/Icon 4/container/state-layer": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "8 8 8 8"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "hug hug"
+    }
+   }
+  },
+  "leading-icon/Icon 4/container/state-layer/Icon": {
+   "type": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "forward"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Icons"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": null,
+     "4": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "FAB elevation-override": {
+   "type": "FRAME",
+   "x": 340,
+   "y": 12,
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "absolute": true,
+   "constraints": "max center",
+   "clip": true,
+   "shape": 16,
+   "bindings": {
+    "visible": "Show FAB"
+   }
+  },
+  "FAB elevation-override/<Deprecated> FAB": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16,
+   "fill": "md.sys.color.secondary-container",
+   "elevation": "md.sys.elevation.level3",
+   "component": {
+    "ref": "FAB (deprecated)",
+    "id": "51655:4792",
+    "unresolved": true
+   },
+   "component.props": {
+    "Icon": "54616:25407",
+    "Style": "Secondary",
+    "State": "Enabled"
+   },
+   "exposed": true
+  },
+  "FAB elevation-override/<Deprecated> FAB/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "FAB elevation-override/<Deprecated> FAB/state-layer/icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "add",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  }
+ }
+}

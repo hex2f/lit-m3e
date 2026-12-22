@@ -1,0 +1,143 @@
+{
+ "name": ".Building Blocks/App bar/Content/Text Small",
+ "figma": {
+  "id": "58114:20537",
+  "key": "c7d4c5fa05871df38ea6bea8642bb9bc19764bbb",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58114-20537"
+ },
+ "props": {
+  "Headline": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Show-supporting-text": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Supporting Text": {
+   "type": "TEXT",
+   "default": "Supporting text"
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "Small",
+   "options": [
+    "Small"
+   ]
+  },
+  "Alignment": {
+   "type": "VARIANT",
+   "default": "Centered",
+   "options": [
+    "Centered",
+    "Left"
+   ]
+  }
+ },
+ "axes": [
+  "Size",
+  "Alignment"
+ ],
+ "defaultVariant": {
+  "Size": "Small",
+  "Alignment": "Centered"
+ },
+ "variants": [
+  {
+   "id": "58114:20538",
+   "values": {
+    "Size": "Small",
+    "Alignment": "Centered"
+   },
+   "size": [
+    528,
+    44
+   ]
+  },
+  {
+   "id": "58114:20541",
+   "values": {
+    "Size": "Small",
+    "Alignment": "Left"
+   },
+   "size": [
+    528,
+    44
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 528,
+   "height": 44,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": {
+    "by": [
+     "Alignment"
+    ],
+    "values": {
+     "Centered": "center",
+     "Left": "min"
+    }
+   },
+   "sizing": "fill hug"
+  },
+  "Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 528,
+   "height": 28,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.title-large",
+   "text.align": {
+    "by": [
+     "Alignment"
+    ],
+    "values": {
+     "Centered": "center",
+     "Left": null
+    }
+   },
+   "text.autosize": "height",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Supporting-text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 28,
+   "width": 528,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": {
+    "by": [
+     "Alignment"
+    ],
+    "values": {
+     "Centered": "center",
+     "Left": null
+    }
+   },
+   "text.autosize": "height",
+   "text.maxLines": 1,
+   "bindings": {
+    "visible": "Show-supporting-text",
+    "characters": "Supporting Text"
+   }
+  }
+ }
+}

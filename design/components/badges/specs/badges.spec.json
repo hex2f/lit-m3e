@@ -1,0 +1,308 @@
+{
+ "name": "Badges",
+ "figma": {
+  "id": "51592:4768",
+  "key": "a8345ec5d3ee9e6848fd89492861bb784a9d8e61",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51592-4768"
+ },
+ "description": "Badges are used to indicate a notification, item count, or other information relating to a navigation destination. They are placed on the ending edge of icons, typically within other components.",
+ "docs": [
+  "https://m3.material.io/components/badges/overview"
+ ],
+ "props": {
+  "Badge label": {
+   "type": "TEXT",
+   "default": "3"
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "Large",
+   "options": [
+    "Large",
+    "Small"
+   ]
+  }
+ },
+ "axes": [
+  "Size"
+ ],
+ "defaultVariant": {
+  "Size": "Large"
+ },
+ "variants": [
+  {
+   "id": "51592:4770",
+   "values": {
+    "Size": "Large"
+   },
+   "size": [
+    16,
+    16
+   ]
+  },
+  {
+   "id": "51592:4769",
+   "values": {
+    "Size": "Small"
+   },
+   "size": [
+    6,
+    6
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 16,
+     "Small": 6
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 16,
+     "Small": 6
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "0 4 0 4",
+     "Small": "2 2 2 2"
+    }
+   },
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "minWidth": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 16,
+     "Small": null
+    }
+   },
+   "maxWidth": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 34,
+     "Small": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": true,
+     "Small": null
+    }
+   },
+   "shape": "full (100)",
+   "fill": "md.sys.color.error"
+  },
+  "Spacer": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": null,
+     "Small": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": null,
+     "Small": 2
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": null,
+     "Small": 2
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": null,
+     "Small": 2
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": null,
+     "Small": 2
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": null,
+     "Small": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": null,
+     "Small": true
+    }
+   }
+  },
+  "Badge label": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "TEXT",
+     "Small": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 4,
+     "Small": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 0,
+     "Small": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 8,
+     "Small": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 16,
+     "Small": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "fill hug",
+     "Small": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "md.sys.color.on-error",
+     "Small": null
+    }
+   },
+   "text": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "3",
+     "Small": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "md.sys.typescale.label-small",
+     "Small": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "center",
+     "Small": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "center",
+     "Small": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "height",
+     "Small": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": {
+      "characters": "Badge label"
+     },
+     "Small": null
+    }
+   }
+  }
+ }
+}

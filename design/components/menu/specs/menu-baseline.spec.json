@@ -1,0 +1,2078 @@
+{
+ "name": "Menu (baseline)",
+ "figma": {
+  "id": "54061:36963",
+  "key": "2b242c30e94475dcd3fc39db27d2724acb72954a",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=54061-36963"
+ },
+ "section": "Baseline",
+ "description": "Menus display a list of choices on a temporary surface. They appear when users interact with a button, action, or other control.\n\n\n🛠 Additional options\nMenu list item - can be edited by selecting individual list item and selecting wether it is enabled, selected, and has a divider from the variant properties.",
+ "docs": [
+  "https://m3.material.io/components/menus/overview"
+ ],
+ "props": {
+  "Show scrollbar": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Density": {
+   "type": "VARIANT",
+   "default": "0",
+   "options": [
+    "0",
+    "-2",
+    "-4"
+   ]
+  }
+ },
+ "axes": [
+  "Density"
+ ],
+ "defaultVariant": {
+  "Density": "0"
+ },
+ "variants": [
+  {
+   "id": "54061:36964",
+   "values": {
+    "Density": "0"
+   },
+   "size": [
+    200,
+    688
+   ]
+  },
+  {
+   "id": "54061:36980",
+   "values": {
+    "Density": "-2"
+   },
+   "size": [
+    200,
+    592
+   ]
+  },
+  {
+   "id": "54061:36996",
+   "values": {
+    "Density": "-4"
+   },
+   "size": [
+    200,
+    496
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 688,
+     "-2": 592,
+     "-4": 496
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "minWidth": 112,
+   "maxWidth": 280,
+   "shape": 4,
+   "fill": "md.sys.color.surface-container",
+   "elevation": "md.sys.elevation.level2"
+  },
+  "Menu list": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 8,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 672,
+     "-2": 576,
+     "-4": 480
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Menu list/Menu list item 1": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-4": {
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show focus indicator": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 1/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu list/Menu list item 1/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 1/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu list/Menu list item 2": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-4": {
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show focus indicator": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 2/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu list/Menu list item 2/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 2/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu list/Menu list item 3": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 112,
+     "-2": 96,
+     "-4": 80
+    }
+   },
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-4": {
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show focus indicator": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 3/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu list/Menu list item 3/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 3/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu list/Menu list item 4": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 168,
+     "-2": 144,
+     "-4": 120
+    }
+   },
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-4": {
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show focus indicator": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 4/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu list/Menu list item 4/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 4/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu list/Menu list item 5": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 224,
+     "-2": 192,
+     "-4": 160
+    }
+   },
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-4": {
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show focus indicator": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 5/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu list/Menu list item 5/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 5/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu list/Menu list item 6": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 280,
+     "-2": 240,
+     "-4": 200
+    }
+   },
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-4": {
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show focus indicator": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 6/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu list/Menu list item 6/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 6/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu list/Menu list item 7": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 336,
+     "-2": 288,
+     "-4": 240
+    }
+   },
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-4": {
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show focus indicator": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 7/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu list/Menu list item 7/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 7/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu list/Menu list item 8": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 392,
+     "-2": 336,
+     "-4": 280
+    }
+   },
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-4": {
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show focus indicator": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 8/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu list/Menu list item 8/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 8/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu list/Menu list item 9": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 448,
+     "-2": 384,
+     "-4": 320
+    }
+   },
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-4": {
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show focus indicator": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 9/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu list/Menu list item 9/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 9/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu list/Menu list item 10": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 504,
+     "-2": 432,
+     "-4": 360
+    }
+   },
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Selected"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Selected"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Selected"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Label text": "Menu item",
+      "Show focus indicator": false,
+      "Show trailing element": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show leading element": false,
+      "Show divider": false,
+      "State": "Selected"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show divider": false,
+      "Show supporting text": false,
+      "Show focus indicator": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Label text": "Menu item",
+      "State": "Selected"
+     },
+     "-4": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Selected"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 10/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Menu list/Menu list item 10/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 10/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": null,
+     "-2": {
+      "characters": "Label text"
+     },
+     "-4": {
+      "characters": "Label text"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 11": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 560,
+     "-2": 480,
+     "-4": 400
+    }
+   },
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-4": {
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show focus indicator": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 11/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu list/Menu list item 11/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 11/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu list/Menu list item 12": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 616,
+     "-2": 528,
+     "-4": 440
+    }
+   },
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "component": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "ref": "Building Blocks/Menu list item",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-2": {
+      "ref": "Building Blocks/Menu list item: -2 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "-4": {
+      "ref": "Building Blocks/Menu list item: -4 density",
+      "page": "Menu",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": {
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-2": {
+      "Supporting text": "Supporting text",
+      "Show focus indicator": false,
+      "Show supporting text": false,
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     },
+     "-4": {
+      "Show supporting text": false,
+      "Supporting text": "Supporting text",
+      "Show trailing element": false,
+      "Show leading element": false,
+      "Show focus indicator": false,
+      "Show divider": false,
+      "Label text": "Menu item",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Menu list/Menu list item 12/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 56,
+     "-2": 48,
+     "-4": 40
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu list/Menu list item 12/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 16,
+     "-2": 12,
+     "-4": 8
+    }
+   },
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu list/Menu list item 12/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Scrollbar": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 188,
+   "y": 8,
+   "width": 12,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 672,
+     "-2": 576,
+     "-4": 480
+    }
+   },
+   "sizing": "fixed fixed",
+   "clip": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": true,
+     "-2": null,
+     "-4": true
+    }
+   },
+   "bindings": {
+    "visible": "Show scrollbar"
+   }
+  },
+  "Scrollbar/Scrollbar": {
+   "type": "RECTANGLE",
+   "x": 4,
+   "y": 0,
+   "width": 4,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 550,
+     "-2": 470,
+     "-4": 390
+    }
+   },
+   "constraints": "max stretch",
+   "shape": "full (100)",
+   "fill": "md.sys.color.outline"
+  }
+ }
+}

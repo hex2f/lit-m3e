@@ -1,0 +1,375 @@
+{
+ "name": "Circular-indeterminate progress indicator",
+ "figma": {
+  "id": "58005:8525",
+  "key": "7a6169bf86ad2fa397cbab2743eeeddf04110902",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58005-8525"
+ },
+ "description": "Indeterminate indicators express an unspecified amount of wait time. They should be used when progress isn’t detectable, or if it’s not necessary to indicate how long an activity will take.\n\n\nUse the same configuration for all instances of a process (like loading)\nThey capture attention through motion\nOption to apply a wave to the active track for use case which would benefit from increased expressiveness",
+ "docs": [
+  "https://m3.material.io/components/progress-indicators/overview"
+ ],
+ "props": {
+  "Show track": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Flat",
+   "options": [
+    "Flat",
+    "Wave"
+   ]
+  },
+  "Thickness": {
+   "type": "VARIANT",
+   "default": "4 dp",
+   "options": [
+    "4 dp",
+    "8 dp"
+   ]
+  },
+  "Step": {
+   "type": "VARIANT",
+   "default": "1",
+   "options": [
+    "1",
+    "2"
+   ]
+  }
+ },
+ "axes": [
+  "Type",
+  "Thickness",
+  "Step"
+ ],
+ "defaultVariant": {
+  "Type": "Flat",
+  "Thickness": "4 dp",
+  "Step": "1"
+ },
+ "variants": [
+  {
+   "id": "58005:8526",
+   "values": {
+    "Type": "Flat",
+    "Thickness": "4 dp",
+    "Step": "1"
+   },
+   "size": [
+    40,
+    40
+   ]
+  },
+  {
+   "id": "58005:8529",
+   "values": {
+    "Type": "Flat",
+    "Thickness": "8 dp",
+    "Step": "1"
+   },
+   "size": [
+    44,
+    44
+   ]
+  },
+  {
+   "id": "58005:8532",
+   "values": {
+    "Type": "Wave",
+    "Thickness": "4 dp",
+    "Step": "1"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "58005:8535",
+   "values": {
+    "Type": "Wave",
+    "Thickness": "8 dp",
+    "Step": "1"
+   },
+   "size": [
+    52,
+    52
+   ]
+  },
+  {
+   "id": "58005:8538",
+   "values": {
+    "Type": "Flat",
+    "Thickness": "4 dp",
+    "Step": "2"
+   },
+   "size": [
+    40,
+    40
+   ]
+  },
+  {
+   "id": "58005:8541",
+   "values": {
+    "Type": "Flat",
+    "Thickness": "8 dp",
+    "Step": "2"
+   },
+   "size": [
+    44,
+    44
+   ]
+  },
+  {
+   "id": "58005:8544",
+   "values": {
+    "Type": "Wave",
+    "Thickness": "4 dp",
+    "Step": "2"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "58005:8547",
+   "values": {
+    "Type": "Wave",
+    "Thickness": "8 dp",
+    "Step": "2"
+   },
+   "size": [
+    52,
+    52
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Type",
+     "Thickness"
+    ],
+    "values": {
+     "Flat | 4 dp": 40,
+     "Flat | 8 dp": 44,
+     "Wave | 4 dp": 48,
+     "Wave | 8 dp": 52
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness"
+    ],
+    "values": {
+     "Flat | 4 dp": 40,
+     "Flat | 8 dp": 44,
+     "Wave | 4 dp": 48,
+     "Wave | 8 dp": 52
+    }
+   },
+   "sizing": "fixed fixed"
+  },
+  "Active indicator": {
+   "type": "VECTOR",
+   "x": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Step"
+    ],
+    "values": {
+     "Flat | 4 dp | 1": 39.74,
+     "Flat | 8 dp | 1": 43.68,
+     "Wave | 4 dp | 1": 45.22,
+     "Wave | 8 dp | 1": 28.02,
+     "Flat | 4 dp | 2": 2.52,
+     "Flat | 8 dp | 2": 2.89,
+     "Wave | 4 dp | 2": 2.27,
+     "Wave | 8 dp | 2": 6.17
+    }
+   },
+   "y": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Step"
+    ],
+    "values": {
+     "Flat | 4 dp | 1": 23.08,
+     "Flat | 8 dp | 1": 25.07,
+     "Wave | 4 dp | 1": 28.2,
+     "Wave | 8 dp | 1": 28.02,
+     "Flat | 4 dp | 2": 10.41,
+     "Flat | 8 dp | 2": 11.81,
+     "Wave | 4 dp | 2": 19.69,
+     "Wave | 8 dp | 2": 0.47
+    }
+   },
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Step"
+    ],
+    "values": {
+     "Flat | 4 dp | 1": 17.18,
+     "Flat | 8 dp | 1": 15.2,
+     "Wave | 4 dp | 1": 18.12,
+     "Wave | 8 dp | 1": 21.03,
+     "Flat | 4 dp | 2": 20.43,
+     "Flat | 8 dp | 2": 22.88,
+     "Wave | 4 dp | 2": 29.13,
+     "Wave | 8 dp | 2": 45.85
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Step"
+    ],
+    "values": {
+     "Flat | 4 dp | 1": 11.61,
+     "Flat | 8 dp | 1": 10.98,
+     "Wave | 4 dp | 1": 15.84,
+     "Wave | 8 dp | 1": 21.03,
+     "Flat | 4 dp | 2": 39.86,
+     "Flat | 8 dp | 2": 43.12,
+     "Wave | 4 dp | 2": 44.54,
+     "Wave | 8 dp | 2": 41.06
+    }
+   },
+   "constraints": "scale scale",
+   "rotation": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Step"
+    ],
+    "values": {
+     "Flat | 4 dp | 1": -100,
+     "Flat | 8 dp | 1": -100,
+     "Wave | 4 dp | 1": -95,
+     "Wave | 8 dp | 1": null,
+     "Flat | 4 dp | 2": 60,
+     "Flat | 8 dp | 2": 60,
+     "Wave | 4 dp | 2": 65,
+     "Wave | 8 dp | 2": null
+    }
+   },
+   "fill": "md.sys.color.primary",
+   "pathMissing": true
+  },
+  "Track": {
+   "type": "VECTOR",
+   "x": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Step"
+    ],
+    "values": {
+     "Flat | 4 dp | 1": 42.13,
+     "Flat | 8 dp | 1": 45.25,
+     "Wave | 4 dp | 1": 49.75,
+     "Wave | 8 dp | 1": 54.18,
+     "Flat | 4 dp | 2": -6.38,
+     "Flat | 8 dp | 2": -5.82,
+     "Wave | 4 dp | 2": -7.69,
+     "Wave | 8 dp | 2": -7.84
+    }
+   },
+   "y": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Step"
+    ],
+    "values": {
+     "Flat | 4 dp | 1": 3.63,
+     "Flat | 8 dp | 1": 3.89,
+     "Wave | 4 dp | 1": 2.08,
+     "Wave | 8 dp | 1": 4.48,
+     "Flat | 4 dp | 2": 27.86,
+     "Flat | 8 dp | 2": 31.18,
+     "Wave | 4 dp | 2": 35.75,
+     "Wave | 8 dp | 2": 36.58
+    }
+   },
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Step"
+    ],
+    "values": {
+     "Flat | 4 dp | 1": 40,
+     "Flat | 8 dp | 1": 44.01,
+     "Wave | 4 dp | 1": 48.16,
+     "Wave | 8 dp | 1": 52.08,
+     "Flat | 4 dp | 2": 15.85,
+     "Flat | 8 dp | 2": 18.4,
+     "Wave | 4 dp | 2": 22.25,
+     "Wave | 8 dp | 2": 20.75
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Step"
+    ],
+    "values": {
+     "Flat | 4 dp | 1": 38.92,
+     "Flat | 8 dp | 1": 41.59,
+     "Wave | 4 dp | 1": 47.83,
+     "Wave | 8 dp | 1": 50.1,
+     "Flat | 4 dp | 2": 37.83,
+     "Flat | 8 dp | 2": 39.9,
+     "Wave | 4 dp | 2": 44.87,
+     "Wave | 8 dp | 2": 46.1
+    }
+   },
+   "constraints": "scale scale",
+   "rotation": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Step"
+    ],
+    "values": {
+     "Flat | 4 dp | 1": -100,
+     "Flat | 8 dp | 1": -100,
+     "Wave | 4 dp | 1": -95,
+     "Wave | 8 dp | 1": -100,
+     "Flat | 4 dp | 2": 60,
+     "Flat | 8 dp | 2": 60,
+     "Wave | 4 dp | 2": 65,
+     "Wave | 8 dp | 2": 60
+    }
+   },
+   "fill": "md.sys.color.secondary-container",
+   "pathMissing": true,
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Flat": null,
+     "Wave": {
+      "visible": "Show track"
+     }
+    }
+   }
+  }
+ }
+}

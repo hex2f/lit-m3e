@@ -1,0 +1,91 @@
+{
+ "name": "Carousel - Full screen",
+ "figma": {
+  "id": "54577:26060",
+  "key": "211f249df25637ae6485977209e47bfb98d47f05",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=54577-26060"
+ },
+ "description": "A Carousel contains a collection of items that can be scrolled on and off the screen.\n\n🛠️\nSelect between Uniform and Non-uniform layouts;\nChoose Mobile or Tablet context\nAn optional item-text’s visibility can be toggled on and off",
+ "docs": [
+  "https://m3.material.io/components/carousel/overview"
+ ],
+ "props": {
+  "Context": {
+   "type": "VARIANT",
+   "default": "Mobile",
+   "options": [
+    "Mobile"
+   ]
+  },
+  "Layout": {
+   "type": "VARIANT",
+   "default": "Full screen",
+   "options": [
+    "Full screen"
+   ]
+  }
+ },
+ "axes": [
+  "Context",
+  "Layout"
+ ],
+ "defaultVariant": {
+  "Context": "Mobile",
+  "Layout": "Full screen"
+ },
+ "variants": [
+  {
+   "id": "54577:26118",
+   "values": {
+    "Context": "Mobile",
+    "Layout": "Full screen"
+   },
+   "size": [
+    412,
+    892
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 412,
+   "height": 892,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Building blocks-General item": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 412,
+   "height": 892,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)",
+   "component": {
+    "ref": "Building blocks/General item",
+    "page": "Carousel"
+   },
+   "component.props": {
+    "Label text": "Label",
+    "Supporting text": "Supporting Text",
+    "Show supporting text": false,
+    "Show carousel text": false
+   }
+  }
+ }
+}

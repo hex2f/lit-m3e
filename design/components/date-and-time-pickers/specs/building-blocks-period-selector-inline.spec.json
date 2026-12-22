@@ -1,0 +1,1169 @@
+{
+ "name": "Building Blocks/Period Selector - Inline",
+ "figma": {
+  "id": "59452:5594",
+  "key": "2617e9520072b8d7baec68209b5ac1a9cb11193c",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59452-5594"
+ },
+ "description": "Period selector building block",
+ "props": {
+  "AM/PM": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "False",
+    "True"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "enabled",
+   "options": [
+    "enabled"
+   ]
+  }
+ },
+ "axes": [
+  "AM/PM",
+  "State"
+ ],
+ "defaultVariant": {
+  "AM/PM": "False",
+  "State": "enabled"
+ },
+ "variants": [
+  {
+   "id": "59452:5595",
+   "values": {
+    "AM/PM": "False",
+    "State": "enabled"
+   },
+   "size": [
+    40,
+    88
+   ]
+  },
+  {
+   "id": "59452:5616",
+   "values": {
+    "AM/PM": "True",
+    "State": "enabled"
+   },
+   "size": [
+    40,
+    88
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 40,
+   "height": 88,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "AM": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 0,
+     "True": 10
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 16,
+     "True": 52
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "md.sys.color.primary-container",
+     "True": "md.sys.color.surface-container-lowest"
+    }
+   },
+   "component": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": {
+      "ref": "Building Blocks/Period selector button",
+      "page": "Date & time pickers",
+      "variant": {
+       "State": "Enabled",
+       "Selected": "True"
+      }
+     },
+     "True": {
+      "ref": "Building Blocks/Period selector button",
+      "page": "Date & time pickers",
+      "variant": {
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": {
+      "Label Text": "AM",
+      "State": "Enabled",
+      "Selected": "True"
+     },
+     "True": {
+      "Label Text": "AM",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   }
+  },
+  "AM/Container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 9 10 9",
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 10,
+     "True": 0
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "AM/Container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "opacity": "0",
+   "clip": true,
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "md.sys.color.on-primary-container",
+     "True": "md.sys.color.on-surface-variant"
+    }
+   }
+  },
+  "AM/Container/Label": {
+   "type": "TEXT",
+   "x": 9,
+   "y": 10,
+   "width": 22,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "md.sys.color.on-primary-container",
+     "True": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": "AM",
+   "typography": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "md.sys.typescale.label-large-emphasized",
+     "True": "md.sys.typescale.label-large"
+    }
+   },
+   "text.align": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label Text"
+   }
+  },
+  "PM": {
+   "type": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 0
+    }
+   },
+   "y": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 48
+    }
+   },
+   "width": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 40
+    }
+   },
+   "height": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "hug hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": true
+    }
+   },
+   "shape": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 16
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.primary-container"
+    }
+   },
+   "component": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": {
+      "ref": "Building Blocks/Period selector button",
+      "page": "Date & time pickers",
+      "variant": {
+       "State": "Enabled",
+       "Selected": "True"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": {
+      "Label Text": "PM",
+      "State": "Enabled",
+      "Selected": "True"
+     }
+    }
+   }
+  },
+  "PM/Container": {
+   "type": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 0
+    }
+   },
+   "y": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 0
+    }
+   },
+   "width": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 40
+    }
+   },
+   "height": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "10 9 10 9"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "hug hug"
+    }
+   }
+  },
+  "PM/Container/State layer": {
+   "type": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 0
+    }
+   },
+   "y": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 0
+    }
+   },
+   "width": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 40
+    }
+   },
+   "height": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 40
+    }
+   },
+   "sizing": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "stretch stretch"
+    }
+   },
+   "opacity": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "0"
+    }
+   },
+   "clip": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": true
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.on-primary-container"
+    }
+   }
+  },
+  "PM/Container/Label": {
+   "type": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 9
+    }
+   },
+   "y": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 10
+    }
+   },
+   "width": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 22
+    }
+   },
+   "height": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.on-primary-container"
+    }
+   },
+   "text": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "PM"
+    }
+   },
+   "typography": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.typescale.label-large-emphasized"
+    }
+   },
+   "text.align": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": "width_and_height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": null,
+     "True": {
+      "characters": "Label Text"
+     }
+    }
+   }
+  },
+  "AM#2": {
+   "type": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "INSTANCE",
+     "True": null
+    }
+   },
+   "x": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 0,
+     "True": null
+    }
+   },
+   "y": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 48,
+     "True": null
+    }
+   },
+   "width": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 40,
+     "True": null
+    }
+   },
+   "height": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 40,
+     "True": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "column",
+     "True": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "0 0 0 0",
+     "True": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 10,
+     "True": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "center",
+     "True": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "center",
+     "True": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "hug hug",
+     "True": null
+    }
+   },
+   "clip": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": true,
+     "True": null
+    }
+   },
+   "shape": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 52,
+     "True": null
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "md.sys.color.surface-container-lowest",
+     "True": null
+    }
+   },
+   "component": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": {
+      "ref": "Building Blocks/Period selector button",
+      "page": "Date & time pickers",
+      "variant": {
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "True": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": {
+      "Label Text": "PM",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "True": null
+    }
+   }
+  },
+  "AM#2/Container": {
+   "type": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "FRAME",
+     "True": null
+    }
+   },
+   "x": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 0,
+     "True": null
+    }
+   },
+   "y": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 0,
+     "True": null
+    }
+   },
+   "width": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 40,
+     "True": null
+    }
+   },
+   "height": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 40,
+     "True": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "row",
+     "True": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "10 9 10 9",
+     "True": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 0,
+     "True": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "center",
+     "True": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "center",
+     "True": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "hug hug",
+     "True": null
+    }
+   }
+  },
+  "AM#2/Container/State layer": {
+   "type": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "FRAME",
+     "True": null
+    }
+   },
+   "x": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 0,
+     "True": null
+    }
+   },
+   "y": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 0,
+     "True": null
+    }
+   },
+   "width": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 40,
+     "True": null
+    }
+   },
+   "height": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 40,
+     "True": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "fixed fixed",
+     "True": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": true,
+     "True": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "stretch stretch",
+     "True": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "0",
+     "True": null
+    }
+   },
+   "clip": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": true,
+     "True": null
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": null
+    }
+   }
+  },
+  "AM#2/Container/Label": {
+   "type": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "TEXT",
+     "True": null
+    }
+   },
+   "x": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 9,
+     "True": null
+    }
+   },
+   "y": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 10,
+     "True": null
+    }
+   },
+   "width": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 22,
+     "True": null
+    }
+   },
+   "height": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 20,
+     "True": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "hug hug",
+     "True": null
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": null
+    }
+   },
+   "text": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "PM",
+     "True": null
+    }
+   },
+   "typography": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "md.sys.typescale.label-large",
+     "True": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "center",
+     "True": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "width_and_height",
+     "True": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": {
+      "characters": "Label Text"
+     },
+     "True": null
+    }
+   }
+  }
+ }
+}

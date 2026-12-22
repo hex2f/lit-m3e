@@ -1,0 +1,180 @@
+{
+ "component": "Building Blocks/Period selector button",
+ "figmaId": "59487:2888",
+ "axes": [
+  "State",
+  "Selected"
+ ],
+ "parts": {
+  "root": {
+   "width": 56,
+   "height": 56,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 0,
+     "False": 10
+    }
+   },
+   "shape": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Focused | True": 16,
+     "Pressed | True": 8,
+     "Hovered | True": 16,
+     "Enabled | True": 16,
+     "Enabled | False": 52,
+     "Hovered | False": 52,
+     "Focused | False": 52,
+     "Pressed | False": 8
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.primary-container",
+     "False": "md.sys.color.surface-container-lowest"
+    }
+   }
+  },
+  "Container": {
+   "width": 56,
+   "height": 56,
+   "layout.padding": "8 10 8 10",
+   "layout.gap": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 10,
+     "False": 0
+    }
+   },
+   "shape": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Focused | True": null,
+     "Pressed | True": 8,
+     "Hovered | True": null,
+     "Enabled | True": null,
+     "Enabled | False": null,
+     "Hovered | False": null,
+     "Focused | False": null,
+     "Pressed | False": null
+    }
+   }
+  },
+  "Container/State layer": {
+   "width": 56,
+   "height": 56,
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": "0.1 (md.sys.state.state-layer-opacity.10)",
+     "Pressed": "0.08 (md.sys.state.state-layer-opacity.8)",
+     "Hovered": "0.08 (md.sys.state.state-layer-opacity.8)",
+     "Enabled": "0"
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.on-primary-container",
+     "False": "md.sys.color.on-surface-variant"
+    }
+   }
+  },
+  "Container/Ripple": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": null,
+     "Pressed": 5,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": null,
+     "Pressed": 5,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": null,
+     "Pressed": "0.1 (md.sys.state.state-layer-opacity.10)",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": null,
+     "Pressed": "full (100)",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": null,
+     "Pressed": "md.sys.color.on-primary-container",
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  },
+  "Container/Label": {
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.on-primary-container",
+     "False": "md.sys.color.on-surface-variant"
+    }
+   },
+   "typography": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.typescale.label-large-emphasized",
+     "False": "md.sys.typescale.label-large"
+    }
+   }
+  }
+ }
+}

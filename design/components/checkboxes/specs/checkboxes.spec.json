@@ -1,0 +1,1311 @@
+{
+ "name": "Checkboxes",
+ "figma": {
+  "id": "51859:5628",
+  "key": "02922f272b7c4216e729d5d73b3b80b855619099",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51859-5628"
+ },
+ "description": "Checkboxes are a selection control which allow users to select one or more options from a set; present a list containing sub-selections; and turn an item on or off in a desktop environment",
+ "docs": [
+  "https://m3.material.io/components/checkbox/overview"
+ ],
+ "props": {
+  "Show focus indicator": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Selected",
+   "options": [
+    "Selected",
+    "Unselected",
+    "Indeterminate",
+    "Error unselected",
+    "Error indeterminate",
+    "Error selected"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed",
+    "Disabled"
+   ]
+  }
+ },
+ "axes": [
+  "Type",
+  "State"
+ ],
+ "defaultVariant": {
+  "Type": "Selected",
+  "State": "Enabled"
+ },
+ "variants": [
+  {
+   "id": "51859:5742",
+   "values": {
+    "Type": "Error unselected",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5675",
+   "values": {
+    "Type": "Error unselected",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5720",
+   "values": {
+    "Type": "Error unselected",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5714",
+   "values": {
+    "Type": "Error unselected",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5668",
+   "values": {
+    "Type": "Error unselected",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5735",
+   "values": {
+    "Type": "Error indeterminate",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5660",
+   "values": {
+    "Type": "Error indeterminate",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5707",
+   "values": {
+    "Type": "Error indeterminate",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5691",
+   "values": {
+    "Type": "Error indeterminate",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5641",
+   "values": {
+    "Type": "Error indeterminate",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5727",
+   "values": {
+    "Type": "Error selected",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5650",
+   "values": {
+    "Type": "Error selected",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5699",
+   "values": {
+    "Type": "Error selected",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5683",
+   "values": {
+    "Type": "Error selected",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5633",
+   "values": {
+    "Type": "Error selected",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5739",
+   "values": {
+    "Type": "Unselected",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5671",
+   "values": {
+    "Type": "Unselected",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5717",
+   "values": {
+    "Type": "Unselected",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5711",
+   "values": {
+    "Type": "Unselected",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5665",
+   "values": {
+    "Type": "Unselected",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5731",
+   "values": {
+    "Type": "Indeterminate",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5655",
+   "values": {
+    "Type": "Indeterminate",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5703",
+   "values": {
+    "Type": "Indeterminate",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5687",
+   "values": {
+    "Type": "Indeterminate",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5637",
+   "values": {
+    "Type": "Indeterminate",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5723",
+   "values": {
+    "Type": "Selected",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5645",
+   "values": {
+    "Type": "Selected",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5695",
+   "values": {
+    "Type": "Selected",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5679",
+   "values": {
+    "Type": "Selected",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51859:5629",
+   "values": {
+    "Type": "Selected",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  }
+ ],
+ "motion": [
+  "on press | State: Hovered → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": "0.38",
+     "Pressed": null,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": "full (100)",
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  },
+  "state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)",
+   "clip": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Error unselected | Disabled": null,
+     "Error unselected | Pressed": true,
+     "Error unselected | Focused": true,
+     "Error unselected | Hovered": true,
+     "Error unselected | Enabled": true,
+     "Error indeterminate | Disabled": null,
+     "Error indeterminate | Pressed": true,
+     "Error indeterminate | Focused": true,
+     "Error indeterminate | Hovered": true,
+     "Error indeterminate | Enabled": true,
+     "Error selected | Disabled": null,
+     "Error selected | Pressed": true,
+     "Error selected | Focused": null,
+     "Error selected | Hovered": null,
+     "Error selected | Enabled": null,
+     "Unselected | Disabled": null,
+     "Unselected | Pressed": true,
+     "Unselected | Focused": null,
+     "Unselected | Hovered": null,
+     "Unselected | Enabled": null,
+     "Indeterminate | Disabled": null,
+     "Indeterminate | Pressed": true,
+     "Indeterminate | Focused": null,
+     "Indeterminate | Hovered": null,
+     "Indeterminate | Enabled": null,
+     "Selected | Disabled": null,
+     "Selected | Pressed": true,
+     "Selected | Focused": null,
+     "Selected | Hovered": null,
+     "Selected | Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Error unselected | Disabled": null,
+     "Error unselected | Pressed": "md.sys.color.error@10%",
+     "Error unselected | Focused": "md.sys.color.error@10%",
+     "Error unselected | Hovered": "md.sys.color.error@8%",
+     "Error unselected | Enabled": null,
+     "Error indeterminate | Disabled": null,
+     "Error indeterminate | Pressed": "md.sys.color.error@10%",
+     "Error indeterminate | Focused": "md.sys.color.error@10%",
+     "Error indeterminate | Hovered": "md.sys.color.error@8%",
+     "Error indeterminate | Enabled": null,
+     "Error selected | Disabled": null,
+     "Error selected | Pressed": "md.sys.color.error@10%",
+     "Error selected | Focused": "md.sys.color.error@10%",
+     "Error selected | Hovered": "md.sys.color.error@8%",
+     "Error selected | Enabled": null,
+     "Unselected | Disabled": null,
+     "Unselected | Pressed": "md.sys.color.on-surface@10%",
+     "Unselected | Focused": "md.sys.color.on-surface@10%",
+     "Unselected | Hovered": "md.sys.color.on-surface@8%",
+     "Unselected | Enabled": null,
+     "Indeterminate | Disabled": null,
+     "Indeterminate | Pressed": "md.sys.color.primary@10%",
+     "Indeterminate | Focused": "md.sys.color.primary@10%",
+     "Indeterminate | Hovered": "md.sys.color.primary@8%",
+     "Indeterminate | Enabled": null,
+     "Selected | Disabled": null,
+     "Selected | Pressed": "md.sys.color.primary@10%",
+     "Selected | Focused": "md.sys.color.primary@10%",
+     "Selected | Hovered": "md.sys.color.primary@8%",
+     "Selected | Enabled": null
+    }
+   }
+  },
+  "state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "stroke": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Error unselected | Disabled": "md.sys.color.on-surface",
+     "Error unselected | Pressed": "md.sys.color.error",
+     "Error unselected | Focused": "md.sys.color.error",
+     "Error unselected | Hovered": "md.sys.color.error",
+     "Error unselected | Enabled": "md.sys.color.error",
+     "Error indeterminate | Disabled": null,
+     "Error indeterminate | Pressed": null,
+     "Error indeterminate | Focused": null,
+     "Error indeterminate | Hovered": null,
+     "Error indeterminate | Enabled": null,
+     "Error selected | Disabled": null,
+     "Error selected | Pressed": null,
+     "Error selected | Focused": null,
+     "Error selected | Hovered": null,
+     "Error selected | Enabled": null,
+     "Unselected | Disabled": "md.sys.color.on-surface",
+     "Unselected | Pressed": "md.sys.color.on-surface",
+     "Unselected | Focused": "md.sys.color.on-surface",
+     "Unselected | Hovered": "md.sys.color.on-surface",
+     "Unselected | Enabled": "md.sys.color.on-surface-variant",
+     "Indeterminate | Disabled": null,
+     "Indeterminate | Pressed": null,
+     "Indeterminate | Focused": null,
+     "Indeterminate | Hovered": null,
+     "Indeterminate | Enabled": null,
+     "Selected | Disabled": null,
+     "Selected | Pressed": null,
+     "Selected | Focused": null,
+     "Selected | Hovered": null,
+     "Selected | Enabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": 2,
+     "Error indeterminate": null,
+     "Error selected": null,
+     "Unselected": 2,
+     "Indeterminate": null,
+     "Selected": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": "inside",
+     "Error indeterminate": null,
+     "Error selected": null,
+     "Unselected": "inside",
+     "Indeterminate": null,
+     "Selected": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Error unselected | Disabled": null,
+     "Error unselected | Pressed": null,
+     "Error unselected | Focused": null,
+     "Error unselected | Hovered": null,
+     "Error unselected | Enabled": null,
+     "Error indeterminate | Disabled": "md.sys.color.on-surface",
+     "Error indeterminate | Pressed": "md.sys.color.error",
+     "Error indeterminate | Focused": "md.sys.color.error",
+     "Error indeterminate | Hovered": "md.sys.color.error",
+     "Error indeterminate | Enabled": "md.sys.color.error",
+     "Error selected | Disabled": "md.sys.color.on-surface",
+     "Error selected | Pressed": "md.sys.color.error",
+     "Error selected | Focused": "md.sys.color.error",
+     "Error selected | Hovered": "md.sys.color.error",
+     "Error selected | Enabled": "md.sys.color.error",
+     "Unselected | Disabled": null,
+     "Unselected | Pressed": null,
+     "Unselected | Focused": null,
+     "Unselected | Hovered": null,
+     "Unselected | Enabled": null,
+     "Indeterminate | Disabled": "md.sys.color.on-surface",
+     "Indeterminate | Pressed": "md.sys.color.primary",
+     "Indeterminate | Focused": "md.sys.color.primary",
+     "Indeterminate | Hovered": "md.sys.color.primary",
+     "Indeterminate | Enabled": "md.sys.color.primary",
+     "Selected | Disabled": "md.sys.color.on-surface",
+     "Selected | Pressed": "md.sys.color.primary",
+     "Selected | Focused": "md.sys.color.primary",
+     "Selected | Hovered": "md.sys.color.primary",
+     "Selected | Enabled": "md.sys.color.primary"
+    }
+   }
+  },
+  "state-layer/check_small": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": null,
+     "Error selected": "INSTANCE",
+     "Unselected": null,
+     "Indeterminate": null,
+     "Selected": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": null,
+     "Error selected": 8,
+     "Unselected": null,
+     "Indeterminate": null,
+     "Selected": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": null,
+     "Error selected": 8,
+     "Unselected": null,
+     "Indeterminate": null,
+     "Selected": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": null,
+     "Error selected": 24,
+     "Unselected": null,
+     "Indeterminate": null,
+     "Selected": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": null,
+     "Error selected": 24,
+     "Unselected": null,
+     "Indeterminate": null,
+     "Selected": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": null,
+     "Error selected": "fixed fixed",
+     "Unselected": null,
+     "Indeterminate": null,
+     "Selected": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": null,
+     "Error selected": true,
+     "Unselected": null,
+     "Indeterminate": null,
+     "Selected": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": null,
+     "Error selected": "center center",
+     "Unselected": null,
+     "Indeterminate": null,
+     "Selected": "center center"
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": null,
+     "Error selected": true,
+     "Unselected": null,
+     "Indeterminate": null,
+     "Selected": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": null,
+     "Error selected": "check_small",
+     "Unselected": null,
+     "Indeterminate": null,
+     "Selected": "check_small"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Error unselected | Disabled": null,
+     "Error unselected | Pressed": null,
+     "Error unselected | Focused": null,
+     "Error unselected | Hovered": null,
+     "Error unselected | Enabled": null,
+     "Error indeterminate | Disabled": null,
+     "Error indeterminate | Pressed": null,
+     "Error indeterminate | Focused": null,
+     "Error indeterminate | Hovered": null,
+     "Error indeterminate | Enabled": null,
+     "Error selected | Disabled": "md.sys.color.surface",
+     "Error selected | Pressed": "md.sys.color.on-error",
+     "Error selected | Focused": "md.sys.color.on-error",
+     "Error selected | Hovered": "md.sys.color.on-error",
+     "Error selected | Enabled": "md.sys.color.on-primary",
+     "Unselected | Disabled": null,
+     "Unselected | Pressed": null,
+     "Unselected | Focused": null,
+     "Unselected | Hovered": null,
+     "Unselected | Enabled": null,
+     "Indeterminate | Disabled": null,
+     "Indeterminate | Pressed": null,
+     "Indeterminate | Focused": null,
+     "Indeterminate | Hovered": null,
+     "Indeterminate | Enabled": null,
+     "Selected | Disabled": "md.sys.color.surface",
+     "Selected | Pressed": "md.sys.color.on-primary",
+     "Selected | Focused": "md.sys.color.on-primary",
+     "Selected | Hovered": "md.sys.color.on-primary",
+     "Selected | Enabled": "md.sys.color.on-primary"
+    }
+   }
+  },
+  "state-layer/check_indeterminate_small": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": "INSTANCE",
+     "Error selected": null,
+     "Unselected": null,
+     "Indeterminate": "INSTANCE",
+     "Selected": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": 8,
+     "Error selected": null,
+     "Unselected": null,
+     "Indeterminate": 8,
+     "Selected": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": 8,
+     "Error selected": null,
+     "Unselected": null,
+     "Indeterminate": 8,
+     "Selected": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": 24,
+     "Error selected": null,
+     "Unselected": null,
+     "Indeterminate": 24,
+     "Selected": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": 24,
+     "Error selected": null,
+     "Unselected": null,
+     "Indeterminate": 24,
+     "Selected": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": "fixed fixed",
+     "Error selected": null,
+     "Unselected": null,
+     "Indeterminate": "fixed fixed",
+     "Selected": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": true,
+     "Error selected": null,
+     "Unselected": null,
+     "Indeterminate": true,
+     "Selected": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": "center center",
+     "Error selected": null,
+     "Unselected": null,
+     "Indeterminate": "center center",
+     "Selected": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": true,
+     "Error selected": null,
+     "Unselected": null,
+     "Indeterminate": true,
+     "Selected": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Error unselected": null,
+     "Error indeterminate": "check_indeterminate_small",
+     "Error selected": null,
+     "Unselected": null,
+     "Indeterminate": "check_indeterminate_small",
+     "Selected": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Error unselected | Disabled": null,
+     "Error unselected | Pressed": null,
+     "Error unselected | Focused": null,
+     "Error unselected | Hovered": null,
+     "Error unselected | Enabled": null,
+     "Error indeterminate | Disabled": "md.sys.color.on-primary",
+     "Error indeterminate | Pressed": "md.sys.color.on-error",
+     "Error indeterminate | Focused": "md.sys.color.on-error",
+     "Error indeterminate | Hovered": "md.sys.color.on-error",
+     "Error indeterminate | Enabled": "md.sys.color.on-error",
+     "Error selected | Disabled": null,
+     "Error selected | Pressed": null,
+     "Error selected | Focused": null,
+     "Error selected | Hovered": null,
+     "Error selected | Enabled": null,
+     "Unselected | Disabled": null,
+     "Unselected | Pressed": null,
+     "Unselected | Focused": null,
+     "Unselected | Hovered": null,
+     "Unselected | Enabled": null,
+     "Indeterminate | Disabled": "md.sys.color.on-primary",
+     "Indeterminate | Pressed": "md.sys.color.on-primary",
+     "Indeterminate | Focused": "md.sys.color.on-primary",
+     "Indeterminate | Hovered": "md.sys.color.on-primary",
+     "Indeterminate | Enabled": "md.sys.color.on-primary",
+     "Selected | Disabled": null,
+     "Selected | Pressed": null,
+     "Selected | Focused": null,
+     "Selected | Hovered": null,
+     "Selected | Enabled": null
+    }
+   }
+  },
+  "Focus indicator": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "INSTANCE",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": true,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 2,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 2,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 44,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 44,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "fixed fixed",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": true,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "stretch stretch",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "full (100)",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "md.sys.color.secondary",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 3,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "outside",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "component": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": {
+      "visible": "Show focus indicator"
+     },
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  },
+  "state-layer/Ripple": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": "VECTOR",
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": -10,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": 5,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": 50,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": 35,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": "fixed fixed",
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": true,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": "scale scale",
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": "0.2",
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Error unselected | Disabled": null,
+     "Error unselected | Pressed": "md.sys.color.error",
+     "Error unselected | Focused": null,
+     "Error unselected | Hovered": null,
+     "Error unselected | Enabled": null,
+     "Error indeterminate | Disabled": null,
+     "Error indeterminate | Pressed": "md.sys.color.error",
+     "Error indeterminate | Focused": null,
+     "Error indeterminate | Hovered": null,
+     "Error indeterminate | Enabled": null,
+     "Error selected | Disabled": null,
+     "Error selected | Pressed": "md.sys.color.error",
+     "Error selected | Focused": null,
+     "Error selected | Hovered": null,
+     "Error selected | Enabled": null,
+     "Unselected | Disabled": null,
+     "Unselected | Pressed": "md.sys.color.primary",
+     "Unselected | Focused": null,
+     "Unselected | Hovered": null,
+     "Unselected | Enabled": null,
+     "Indeterminate | Disabled": null,
+     "Indeterminate | Pressed": "md.sys.color.on-surface",
+     "Indeterminate | Focused": null,
+     "Indeterminate | Hovered": null,
+     "Indeterminate | Enabled": null,
+     "Selected | Disabled": null,
+     "Selected | Pressed": "md.sys.color.on-surface",
+     "Selected | Focused": null,
+     "Selected | Hovered": null,
+     "Selected | Enabled": null
+    }
+   },
+   "pathMissing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": true,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  }
+ }
+}

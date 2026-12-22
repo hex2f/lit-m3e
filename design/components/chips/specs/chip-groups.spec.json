@@ -1,0 +1,2245 @@
+{
+ "name": "Chip groups",
+ "figma": {
+  "id": "59573:1471",
+  "key": "baf49bcd5ca09746908c8c0b063fbdf56ba69e22",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59573-1471"
+ },
+ "description": "Preconfigured layout for chips\n\n\nWhen displaying multiple chips together, place them inline as a row of options, not listed vertically. Overflowing chips should break to the next line.\n\n\nIf the field is only one row high, chip sets can scroll horizontally instead.",
+ "docs": [
+  "https://carbon.googleplex.com/google-material-3/pages/chips/overview?utm_source=android-dk&utm_medium=figma"
+ ],
+ "props": {
+  "Configuration": {
+   "type": "VARIANT",
+   "default": "Input chips",
+   "options": [
+    "Input chips",
+    "Filter chips"
+   ]
+  },
+  "Layout": {
+   "type": "VARIANT",
+   "default": "Scrollable single row",
+   "options": [
+    "Scrollable single row",
+    "Overflow multiple rows"
+   ]
+  }
+ },
+ "axes": [
+  "Configuration",
+  "Layout"
+ ],
+ "defaultVariant": {
+  "Configuration": "Input chips",
+  "Layout": "Scrollable single row"
+ },
+ "variants": [
+  {
+   "id": "59573:1472",
+   "values": {
+    "Configuration": "Input chips",
+    "Layout": "Scrollable single row"
+   },
+   "size": [
+    360,
+    48
+   ]
+  },
+  {
+   "id": "59573:1482",
+   "values": {
+    "Configuration": "Input chips",
+    "Layout": "Overflow multiple rows"
+   },
+   "size": [
+    360,
+    96
+   ]
+  },
+  {
+   "id": "59573:1492",
+   "values": {
+    "Configuration": "Filter chips",
+    "Layout": "Scrollable single row"
+   },
+   "size": [
+    360,
+    48
+   ]
+  },
+  {
+   "id": "59573:1502",
+   "values": {
+    "Configuration": "Filter chips",
+    "Layout": "Overflow multiple rows"
+   },
+   "size": [
+    360,
+    96
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 360,
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Scrollable single row": 48,
+     "Overflow multiple rows": 96
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Scrollable single row": true,
+     "Overflow multiple rows": null
+    }
+   },
+   "layout.wrap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Scrollable single row": null,
+     "Overflow multiple rows": 16
+    }
+   }
+  },
+  "Chip 01": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 8,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "shape": "md.sys.shape.corner.medium (12)",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "ref": "Input chip",
+      "page": "Chips",
+      "variant": {
+       "Configuration": "Default",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "Filter chips": {
+      "ref": "Filter chip",
+      "page": "Chips",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "Show focus indicator": false,
+      "Leading icon": "54616:25441",
+      "Avatar": ".Building Blocks/App bar/Content/Avatar",
+      "Show leading icon": false,
+      "Show closing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Configuration": "Default",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "Filter chips": {
+      "Show focus indicator": false,
+      "Trailing icon": "54616:25429",
+      "Leading icon": "54616:25441",
+      "Show leading icon": false,
+      "Show trailing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Style": "Outlined",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   },
+   "exposed": true
+  },
+  "Chip 01/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": -4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "min",
+     "Filter chips": "center"
+    }
+   },
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 01/State-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 43,
+     "Filter chips": 51
+    }
+   },
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "0 4 0 4",
+     "Filter chips": "0 8 0 8"
+    }
+   },
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Chip 01/State-layer/Text content/Label text": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": 8
+    }
+   },
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Chip 02": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 67,
+     "Filter chips": 75
+    }
+   },
+   "y": 8,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "shape": "md.sys.shape.corner.medium (12)",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "ref": "Input chip",
+      "page": "Chips",
+      "variant": {
+       "Configuration": "Default",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "Filter chips": {
+      "ref": "Filter chip",
+      "page": "Chips",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "Show focus indicator": false,
+      "Leading icon": "54616:25441",
+      "Avatar": ".Building Blocks/App bar/Content/Avatar",
+      "Show leading icon": false,
+      "Show closing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Configuration": "Default",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "Filter chips": {
+      "Show focus indicator": false,
+      "Trailing icon": "54616:25429",
+      "Leading icon": "54616:25441",
+      "Show leading icon": false,
+      "Show trailing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Style": "Outlined",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   },
+   "exposed": true
+  },
+  "Chip 02/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": -4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "min",
+     "Filter chips": "center"
+    }
+   },
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 02/State-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 43,
+     "Filter chips": 51
+    }
+   },
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "0 4 0 4",
+     "Filter chips": "0 8 0 8"
+    }
+   },
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Chip 02/State-layer/Text content/Label text": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": 8
+    }
+   },
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Chip 03": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 134,
+     "Filter chips": 150
+    }
+   },
+   "y": 8,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "shape": "md.sys.shape.corner.medium (12)",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "ref": "Input chip",
+      "page": "Chips",
+      "variant": {
+       "Configuration": "Default",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "Filter chips": {
+      "ref": "Filter chip",
+      "page": "Chips",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "Show focus indicator": false,
+      "Leading icon": "54616:25441",
+      "Avatar": ".Building Blocks/App bar/Content/Avatar",
+      "Show leading icon": false,
+      "Show closing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Configuration": "Default",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "Filter chips": {
+      "Show focus indicator": false,
+      "Trailing icon": "54616:25429",
+      "Leading icon": "54616:25441",
+      "Show leading icon": false,
+      "Show trailing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Style": "Outlined",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   },
+   "exposed": true
+  },
+  "Chip 03/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": -4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "min",
+     "Filter chips": "center"
+    }
+   },
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 03/State-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 43,
+     "Filter chips": 51
+    }
+   },
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "0 4 0 4",
+     "Filter chips": "0 8 0 8"
+    }
+   },
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Chip 03/State-layer/Text content/Label text": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": 8
+    }
+   },
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Chip 04": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 201,
+     "Filter chips": 225
+    }
+   },
+   "y": 8,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "shape": "md.sys.shape.corner.medium (12)",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "ref": "Input chip",
+      "page": "Chips",
+      "variant": {
+       "Configuration": "Default",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "Filter chips": {
+      "ref": "Filter chip",
+      "page": "Chips",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "Show focus indicator": false,
+      "Leading icon": "54616:25441",
+      "Avatar": ".Building Blocks/App bar/Content/Avatar",
+      "Show leading icon": false,
+      "Show closing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Configuration": "Default",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "Filter chips": {
+      "Show focus indicator": false,
+      "Trailing icon": "54616:25429",
+      "Leading icon": "54616:25441",
+      "Show leading icon": false,
+      "Show trailing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Style": "Outlined",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   },
+   "exposed": true
+  },
+  "Chip 04/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": -4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "min",
+     "Filter chips": "center"
+    }
+   },
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 04/State-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 43,
+     "Filter chips": 51
+    }
+   },
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "0 4 0 4",
+     "Filter chips": "0 8 0 8"
+    }
+   },
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Chip 04/State-layer/Text content/Label text": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": 8
+    }
+   },
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Chip 05": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 268,
+     "Input chips | Overflow multiple rows": 268,
+     "Filter chips | Scrollable single row": 300,
+     "Filter chips | Overflow multiple rows": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 8,
+     "Input chips | Overflow multiple rows": 8,
+     "Filter chips | Scrollable single row": 8,
+     "Filter chips | Overflow multiple rows": 56
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "shape": "md.sys.shape.corner.medium (12)",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "ref": "Input chip",
+      "page": "Chips",
+      "variant": {
+       "Configuration": "Default",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "Filter chips": {
+      "ref": "Filter chip",
+      "page": "Chips",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "Show focus indicator": false,
+      "Leading icon": "54616:25441",
+      "Avatar": ".Building Blocks/App bar/Content/Avatar",
+      "Show leading icon": false,
+      "Show closing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Configuration": "Default",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "Filter chips": {
+      "Show focus indicator": false,
+      "Trailing icon": "54616:25429",
+      "Leading icon": "54616:25441",
+      "Show leading icon": false,
+      "Show trailing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Style": "Outlined",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   },
+   "exposed": true
+  },
+  "Chip 05/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": -4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "min",
+     "Filter chips": "center"
+    }
+   },
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 05/State-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 43,
+     "Filter chips": 51
+    }
+   },
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "0 4 0 4",
+     "Filter chips": "0 8 0 8"
+    }
+   },
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Chip 05/State-layer/Text content/Label text": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": 8
+    }
+   },
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Chip 06": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 335,
+     "Input chips | Overflow multiple rows": 0,
+     "Filter chips | Scrollable single row": 375,
+     "Filter chips | Overflow multiple rows": 75
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Scrollable single row": 8,
+     "Overflow multiple rows": 56
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "shape": "md.sys.shape.corner.medium (12)",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "ref": "Input chip",
+      "page": "Chips",
+      "variant": {
+       "Configuration": "Default",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "Filter chips": {
+      "ref": "Filter chip",
+      "page": "Chips",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "Show focus indicator": false,
+      "Leading icon": "54616:25441",
+      "Avatar": ".Building Blocks/App bar/Content/Avatar",
+      "Show leading icon": false,
+      "Show closing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Configuration": "Default",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "Filter chips": {
+      "Show focus indicator": false,
+      "Trailing icon": "54616:25429",
+      "Leading icon": "54616:25441",
+      "Show leading icon": false,
+      "Show trailing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Style": "Outlined",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   },
+   "exposed": true
+  },
+  "Chip 06/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": -4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "min",
+     "Filter chips": "center"
+    }
+   },
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 06/State-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 43,
+     "Filter chips": 51
+    }
+   },
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "0 4 0 4",
+     "Filter chips": "0 8 0 8"
+    }
+   },
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Chip 06/State-layer/Text content/Label text": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": 8
+    }
+   },
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Chip 07": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 402,
+     "Input chips | Overflow multiple rows": 67,
+     "Filter chips | Scrollable single row": 450,
+     "Filter chips | Overflow multiple rows": 150
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Scrollable single row": 8,
+     "Overflow multiple rows": 56
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "shape": "md.sys.shape.corner.medium (12)",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "ref": "Input chip",
+      "page": "Chips",
+      "variant": {
+       "Configuration": "Default",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "Filter chips": {
+      "ref": "Filter chip",
+      "page": "Chips",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "Show focus indicator": false,
+      "Leading icon": "54616:25441",
+      "Avatar": ".Building Blocks/App bar/Content/Avatar",
+      "Show leading icon": false,
+      "Show closing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Configuration": "Default",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "Filter chips": {
+      "Show focus indicator": false,
+      "Trailing icon": "54616:25429",
+      "Leading icon": "54616:25441",
+      "Show leading icon": false,
+      "Show trailing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Style": "Outlined",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   },
+   "exposed": true
+  },
+  "Chip 07/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": -4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "min",
+     "Filter chips": "center"
+    }
+   },
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 07/State-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 43,
+     "Filter chips": 51
+    }
+   },
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "0 4 0 4",
+     "Filter chips": "0 8 0 8"
+    }
+   },
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Chip 07/State-layer/Text content/Label text": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": 8
+    }
+   },
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Chip 08": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 469,
+     "Input chips | Overflow multiple rows": 134,
+     "Filter chips | Scrollable single row": 525,
+     "Filter chips | Overflow multiple rows": 225
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Scrollable single row": 8,
+     "Overflow multiple rows": 56
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "shape": "md.sys.shape.corner.medium (12)",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "ref": "Input chip",
+      "page": "Chips",
+      "variant": {
+       "Configuration": "Default",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "Filter chips": {
+      "ref": "Filter chip",
+      "page": "Chips",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "Show focus indicator": false,
+      "Leading icon": "54616:25441",
+      "Avatar": ".Building Blocks/App bar/Content/Avatar",
+      "Show leading icon": false,
+      "Show closing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Configuration": "Default",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "Filter chips": {
+      "Show focus indicator": false,
+      "Trailing icon": "54616:25429",
+      "Leading icon": "54616:25441",
+      "Show leading icon": false,
+      "Show trailing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Style": "Outlined",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   },
+   "exposed": true
+  },
+  "Chip 08/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": -4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "min",
+     "Filter chips": "center"
+    }
+   },
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 08/State-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 43,
+     "Filter chips": 51
+    }
+   },
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "0 4 0 4",
+     "Filter chips": "0 8 0 8"
+    }
+   },
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Chip 08/State-layer/Text content/Label text": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 4,
+     "Filter chips": 8
+    }
+   },
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Chip 09": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 536,
+     "Input chips | Overflow multiple rows": 201,
+     "Filter chips | Scrollable single row": 600,
+     "Filter chips | Overflow multiple rows": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 8,
+     "Input chips | Overflow multiple rows": 56,
+     "Filter chips | Scrollable single row": 8,
+     "Filter chips | Overflow multiple rows": 104
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 59,
+     "Filter chips": 67
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "shape": "md.sys.shape.corner.medium (12)",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "ref": "Input chip",
+      "page": "Chips",
+      "variant": {
+       "Configuration": "Default",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "Filter chips": {
+      "ref": "Filter chip",
+      "page": "Chips",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": {
+      "Show focus indicator": false,
+      "Leading icon": "54616:25441",
+      "Avatar": ".Building Blocks/App bar/Content/Avatar",
+      "Show leading icon": false,
+      "Show closing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Configuration": "Default",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "Input chips | Overflow multiple rows": {
+      "Show focus indicator": false,
+      "Leading icon": "54616:25441",
+      "Avatar": ".Building Blocks/App bar/Content/Avatar",
+      "Show leading icon": false,
+      "Show closing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Configuration": "Default",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "Filter chips | Scrollable single row": {
+      "Show focus indicator": false,
+      "Trailing icon": "54616:25429",
+      "Leading icon": "54616:25441",
+      "Show leading icon": false,
+      "Show trailing icon": false,
+      "Show background": false,
+      "Label text": "Label",
+      "Style": "Outlined",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "Filter chips | Overflow multiple rows": {
+      "Show background": false,
+      "Show focus indicator": false,
+      "Label text": "Label",
+      "Trailing icon": "54616:25429",
+      "Show leading icon": false,
+      "Show trailing icon": false,
+      "Leading icon": "54616:25441",
+      "Style": "Outlined",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   },
+   "exposed": true,
+   "hidden": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": null,
+     "Input chips | Overflow multiple rows": null,
+     "Filter chips | Scrollable single row": null,
+     "Filter chips | Overflow multiple rows": true
+    }
+   }
+  },
+  "Chip 09/State-layer": {
+   "type": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "FRAME",
+     "Input chips | Overflow multiple rows": "FRAME",
+     "Filter chips | Scrollable single row": "FRAME",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 0,
+     "Input chips | Overflow multiple rows": 0,
+     "Filter chips | Scrollable single row": 0,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 0,
+     "Input chips | Overflow multiple rows": 0,
+     "Filter chips | Scrollable single row": 0,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 59,
+     "Input chips | Overflow multiple rows": 59,
+     "Filter chips | Scrollable single row": 67,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 32,
+     "Input chips | Overflow multiple rows": 32,
+     "Filter chips | Scrollable single row": 32,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "row",
+     "Input chips | Overflow multiple rows": "row",
+     "Filter chips | Scrollable single row": "row",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "6 8 6 8",
+     "Input chips | Overflow multiple rows": "6 8 6 8",
+     "Filter chips | Scrollable single row": "6 8 6 8",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 4,
+     "Input chips | Overflow multiple rows": 4,
+     "Filter chips | Scrollable single row": -4,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "min",
+     "Input chips | Overflow multiple rows": "min",
+     "Filter chips | Scrollable single row": "center",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "center",
+     "Input chips | Overflow multiple rows": "center",
+     "Filter chips | Scrollable single row": "center",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "layout.reverseZ": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": true,
+     "Input chips | Overflow multiple rows": true,
+     "Filter chips | Scrollable single row": true,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "hug hug",
+     "Input chips | Overflow multiple rows": "hug hug",
+     "Filter chips | Scrollable single row": "hug hug",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": true,
+     "Input chips | Overflow multiple rows": true,
+     "Filter chips | Scrollable single row": true,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "md.sys.shape.corner.medium (12)",
+     "Input chips | Overflow multiple rows": "md.sys.shape.corner.medium (12)",
+     "Filter chips | Scrollable single row": "md.sys.shape.corner.medium (12)",
+     "Filter chips | Overflow multiple rows": null
+    }
+   }
+  },
+  "Chip 09/State-layer/Text content": {
+   "type": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "FRAME",
+     "Input chips | Overflow multiple rows": "FRAME",
+     "Filter chips | Scrollable single row": "FRAME",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 8,
+     "Input chips | Overflow multiple rows": 8,
+     "Filter chips | Scrollable single row": 8,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 6,
+     "Input chips | Overflow multiple rows": 6,
+     "Filter chips | Scrollable single row": 6,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 43,
+     "Input chips | Overflow multiple rows": 43,
+     "Filter chips | Scrollable single row": 51,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 20,
+     "Input chips | Overflow multiple rows": 20,
+     "Filter chips | Scrollable single row": 20,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "row",
+     "Input chips | Overflow multiple rows": "row",
+     "Filter chips | Scrollable single row": "row",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "0 4 0 4",
+     "Input chips | Overflow multiple rows": "0 4 0 4",
+     "Filter chips | Scrollable single row": "0 8 0 8",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 0,
+     "Input chips | Overflow multiple rows": 0,
+     "Filter chips | Scrollable single row": 0,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "center",
+     "Input chips | Overflow multiple rows": "center",
+     "Filter chips | Scrollable single row": "center",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "center",
+     "Input chips | Overflow multiple rows": "center",
+     "Filter chips | Scrollable single row": "center",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "hug hug",
+     "Input chips | Overflow multiple rows": "hug hug",
+     "Filter chips | Scrollable single row": "hug hug",
+     "Filter chips | Overflow multiple rows": null
+    }
+   }
+  },
+  "Chip 09/State-layer/Text content/Label text": {
+   "type": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "TEXT",
+     "Input chips | Overflow multiple rows": "TEXT",
+     "Filter chips | Scrollable single row": "TEXT",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 4,
+     "Input chips | Overflow multiple rows": 4,
+     "Filter chips | Scrollable single row": 8,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 0,
+     "Input chips | Overflow multiple rows": 0,
+     "Filter chips | Scrollable single row": 0,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 35,
+     "Input chips | Overflow multiple rows": 35,
+     "Filter chips | Scrollable single row": 35,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": 20,
+     "Input chips | Overflow multiple rows": 20,
+     "Filter chips | Scrollable single row": 20,
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "hug hug",
+     "Input chips | Overflow multiple rows": "hug hug",
+     "Filter chips | Scrollable single row": "hug hug",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "md.sys.color.on-surface-variant",
+     "Input chips | Overflow multiple rows": "md.sys.color.on-surface-variant",
+     "Filter chips | Scrollable single row": "md.sys.color.on-surface-variant",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "text": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "Label",
+     "Input chips | Overflow multiple rows": "Label",
+     "Filter chips | Scrollable single row": "Label",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "md.sys.typescale.label-large",
+     "Input chips | Overflow multiple rows": "md.sys.typescale.label-large",
+     "Filter chips | Scrollable single row": "md.sys.typescale.label-large",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "center",
+     "Input chips | Overflow multiple rows": "center",
+     "Filter chips | Scrollable single row": "center",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "center",
+     "Input chips | Overflow multiple rows": "center",
+     "Filter chips | Scrollable single row": "center",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": "width_and_height",
+     "Input chips | Overflow multiple rows": "width_and_height",
+     "Filter chips | Scrollable single row": "width_and_height",
+     "Filter chips | Overflow multiple rows": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration",
+     "Layout"
+    ],
+    "values": {
+     "Input chips | Scrollable single row": {
+      "characters": "Label text"
+     },
+     "Input chips | Overflow multiple rows": {
+      "characters": "Label text"
+     },
+     "Filter chips | Scrollable single row": {
+      "characters": "Label text"
+     },
+     "Filter chips | Overflow multiple rows": null
+    }
+   }
+  }
+ }
+}

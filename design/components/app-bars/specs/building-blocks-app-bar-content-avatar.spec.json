@@ -1,0 +1,257 @@
+{
+ "name": ".Building Blocks/App bar/Content/Avatar",
+ "figma": {
+  "id": "58114:20560",
+  "key": "101ffa07589e7fb4b8567c23d9695dd09e4b8ec4",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58114-20560"
+ },
+ "props": {
+  "size": {
+   "type": "VARIANT",
+   "default": "Image",
+   "options": [
+    "Image",
+    "Monogram"
+   ]
+  }
+ },
+ "axes": [
+  "size"
+ ],
+ "defaultVariant": {
+  "size": "Image"
+ },
+ "variants": [
+  {
+   "id": "58114:20561",
+   "values": {
+    "size": "Image"
+   },
+   "size": [
+    32,
+    32
+   ]
+  },
+  {
+   "id": "58114:20563",
+   "values": {
+    "size": "Monogram"
+   },
+   "size": [
+    32,
+    32
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 32,
+   "height": 32,
+   "clip": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": true,
+     "Monogram": null
+    }
+   },
+   "shape": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": "full (100)",
+     "Monogram": "full (999)"
+    }
+   },
+   "fill": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": "md.sys.color.primary"
+    }
+   }
+  },
+  "Initial": {
+   "type": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": 0
+    }
+   },
+   "y": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": 0
+    }
+   },
+   "width": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": 32
+    }
+   },
+   "height": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": 32
+    }
+   },
+   "constraints": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": "center center"
+    }
+   },
+   "fill": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": "md.sys.color.on-primary"
+    }
+   },
+   "text": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": "A"
+    }
+   },
+   "typography": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": "md.sys.typescale.title-medium"
+    }
+   },
+   "text.align": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": null,
+     "Monogram": "center"
+    }
+   }
+  },
+  "Image": {
+   "type": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": "RECTANGLE",
+     "Monogram": null
+    }
+   },
+   "x": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": 0,
+     "Monogram": null
+    }
+   },
+   "y": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": 0,
+     "Monogram": null
+    }
+   },
+   "width": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": 32,
+     "Monogram": null
+    }
+   },
+   "height": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": 32,
+     "Monogram": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": "scale scale",
+     "Monogram": null
+    }
+   },
+   "shape": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": "full (400)",
+     "Monogram": null
+    }
+   },
+   "fill": {
+    "by": [
+     "size"
+    ],
+    "values": {
+     "Image": "md.sys.color.surface-container-high + image(FIT)",
+     "Monogram": null
+    }
+   }
+  }
+ }
+}

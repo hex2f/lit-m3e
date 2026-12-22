@@ -1,0 +1,200 @@
+{
+ "name": ".Building Blocks/Progress indicator/Width 8/Segment - wave",
+ "figma": {
+  "id": "58005:7976",
+  "key": "851b1825a603a0e778871bb857b7e9420ea9ff2e",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58005-7976"
+ },
+ "props": {
+  "Wave height": {
+   "type": "VARIANT",
+   "default": "12",
+   "options": [
+    "12"
+   ]
+  },
+  "Thickness": {
+   "type": "VARIANT",
+   "default": "8",
+   "options": [
+    "8"
+   ]
+  },
+  "Wavelength": {
+   "type": "VARIANT",
+   "default": "40",
+   "options": [
+    "40",
+    "20"
+   ]
+  }
+ },
+ "axes": [
+  "Wave height",
+  "Thickness",
+  "Wavelength"
+ ],
+ "defaultVariant": {
+  "Wave height": "12",
+  "Thickness": "8",
+  "Wavelength": "40"
+ },
+ "variants": [
+  {
+   "id": "58005:7977",
+   "values": {
+    "Wave height": "12",
+    "Thickness": "8",
+    "Wavelength": "40"
+   },
+   "size": [
+    40,
+    12
+   ]
+  },
+  {
+   "id": "58005:7979",
+   "values": {
+    "Wave height": "12",
+    "Thickness": "8",
+    "Wavelength": "20"
+   },
+   "size": [
+    40,
+    12
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 40,
+   "height": 12,
+   "sizing": "fixed fixed"
+  },
+  "wave-increment": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 20,
+     "40": 40
+    }
+   },
+   "height": 12,
+   "constraints": "min min",
+   "shape": 24,
+   "stroke": "md.sys.color.primary",
+   "stroke.width": 8,
+   "stroke.align": "center",
+   "pathMissing": true
+  },
+  "wave-increment#2": {
+   "type": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": "VECTOR",
+     "40": null
+    }
+   },
+   "x": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 20,
+     "40": null
+    }
+   },
+   "y": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 0,
+     "40": null
+    }
+   },
+   "width": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 20,
+     "40": null
+    }
+   },
+   "height": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 12,
+     "40": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": "min min",
+     "40": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 24,
+     "40": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": "md.sys.color.primary",
+     "40": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 8,
+     "40": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": "center",
+     "40": null
+    }
+   },
+   "pathMissing": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": true,
+     "40": null
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1304 @@
+{
+ "name": ".Building Blocks/Trailing element",
+ "figma": {
+  "id": "58966:4255",
+  "key": "9463ea10bddf6e6d5ddecd703023c7ce95dd4f98",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58966-4255"
+ },
+ "props": {
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "54616:25423"
+  },
+  "Show trailing text": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Trailing text": {
+   "type": "TEXT",
+   "default": "⌘C"
+  },
+  "Content": {
+   "type": "SLOT"
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Text",
+   "options": [
+    "Text",
+    "Icon",
+    "Slot",
+    "Badge"
+   ]
+  }
+ },
+ "axes": [
+  "Type"
+ ],
+ "defaultVariant": {
+  "Type": "Text"
+ },
+ "variants": [
+  {
+   "id": "58966:4256",
+   "values": {
+    "Type": "Text"
+   },
+   "size": [
+    21,
+    20
+   ]
+  },
+  {
+   "id": "58966:4260",
+   "values": {
+    "Type": "Icon"
+   },
+   "size": [
+    49,
+    20
+   ]
+  },
+  {
+   "id": "58966:4263",
+   "values": {
+    "Type": "Slot"
+   },
+   "size": [
+    69,
+    36
+   ]
+  },
+  {
+   "id": "58995:17677",
+   "values": {
+    "Type": "Badge"
+   },
+   "size": [
+    60,
+    36
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": 21,
+     "Icon": 49,
+     "Slot": 69,
+     "Badge": 60
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": 20,
+     "Icon": 20,
+     "Slot": 36,
+     "Badge": 36
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": 0,
+     "Icon": 8,
+     "Slot": 8,
+     "Badge": 8
+    }
+   },
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": "hug hug",
+     "Icon": "hug hug",
+     "Slot": "hug fixed",
+     "Badge": "hug fixed"
+    }
+   }
+  },
+  "Badges": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": 10
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": 31
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": 16
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "0 4 0 4"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "hug hug"
+    }
+   },
+   "minWidth": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": 16
+    }
+   },
+   "maxWidth": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": 34
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "full (100)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "md.sys.color.error"
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": {
+      "ref": "Badges",
+      "page": "Badges",
+      "variant": {
+       "Size": "Large"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": {
+      "Badge label": "New",
+      "Size": "Large"
+     }
+    }
+   },
+   "exposed": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": true
+    }
+   }
+  },
+  "Badges/Badge label": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": 23
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": 16
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "fill hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "md.sys.color.on-error"
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "New"
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "md.sys.typescale.label-small"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": "height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": null,
+     "Badge": {
+      "characters": "Badge label"
+     }
+    }
+   }
+  },
+  "Trailing text": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": 0,
+     "Icon": 0,
+     "Slot": 0,
+     "Badge": 39
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": 0,
+     "Icon": 0,
+     "Slot": 8,
+     "Badge": 8
+    }
+   },
+   "width": 21,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "⌘C",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": {
+      "characters": "Trailing text"
+     },
+     "Icon": {
+      "visible": "Show trailing text",
+      "characters": "Trailing text"
+     },
+     "Slot": {
+      "visible": "Show trailing text",
+      "characters": "Trailing text"
+     },
+     "Badge": {
+      "visible": "Show trailing text",
+      "characters": "Trailing text"
+     }
+    }
+   }
+  },
+  "Content": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "SLOT",
+     "Badge": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 29,
+     "Badge": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 0,
+     "Badge": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 40,
+     "Badge": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 36,
+     "Badge": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "row",
+     "Badge": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "0 0 0 0",
+     "Badge": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 8,
+     "Badge": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "max",
+     "Badge": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "center",
+     "Badge": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "hug hug",
+     "Badge": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": {
+      "slotContentId": "Content"
+     },
+     "Badge": null
+    }
+   }
+  },
+  "Content/Slot-component": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "INSTANCE",
+     "Badge": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 0,
+     "Badge": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 0,
+     "Badge": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 40,
+     "Badge": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 36,
+     "Badge": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "column",
+     "Badge": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "16 16 16 16",
+     "Badge": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 0,
+     "Badge": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "center",
+     "Badge": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "center",
+     "Badge": null
+    }
+   },
+   "layout.reverseZ": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": true,
+     "Badge": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "fixed hug",
+     "Badge": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": true,
+     "Badge": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 16,
+     "Badge": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "md.sys.color.primary-container",
+     "Badge": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "md.sys.color.primary",
+     "Badge": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 2,
+     "Badge": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "inside",
+     "Badge": null
+    }
+   },
+   "stroke.dash": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "8 4",
+     "Badge": null
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": {
+      "ref": "Shared Building Blocks/Slot-component",
+      "page": "Utilities"
+     },
+     "Badge": null
+    }
+   }
+  },
+  "Content/Slot-component/Text": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "FRAME",
+     "Badge": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 5.5,
+     "Badge": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 10,
+     "Badge": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 29,
+     "Badge": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 16,
+     "Badge": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "column",
+     "Badge": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "0 0 0 0",
+     "Badge": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 4,
+     "Badge": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "center",
+     "Badge": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "center",
+     "Badge": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "hug hug",
+     "Badge": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": true,
+     "Badge": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "center center",
+     "Badge": null
+    }
+   }
+  },
+  "Content/Slot-component/Text/Slot": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "TEXT",
+     "Badge": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 0,
+     "Badge": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 0,
+     "Badge": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 29,
+     "Badge": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": 16,
+     "Badge": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "hug hug",
+     "Badge": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "md.sys.color.primary",
+     "Badge": null
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "slot",
+     "Badge": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "Roboto Mono/Bold 12/16 tracking 0%",
+     "Badge": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "center",
+     "Badge": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "center",
+     "Badge": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": null,
+     "Slot": "width_and_height",
+     "Badge": null
+    }
+   }
+  },
+  "Icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": "INSTANCE",
+     "Slot": null,
+     "Badge": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": 29,
+     "Slot": null,
+     "Badge": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": 0,
+     "Slot": null,
+     "Badge": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": 20,
+     "Slot": null,
+     "Badge": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": 20,
+     "Slot": null,
+     "Badge": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": "fixed fixed",
+     "Slot": null,
+     "Badge": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": "arrow_right",
+     "Slot": null,
+     "Badge": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": "md.sys.color.on-surface-variant",
+     "Slot": null,
+     "Badge": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Text": null,
+     "Icon": {
+      "mainComponent": "Icon"
+     },
+     "Slot": null,
+     "Badge": null
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,491 @@
+{
+ "component": "Assistive chip (baseline)",
+ "figmaId": "53923:28089",
+ "axes": [
+  "Configuration",
+  "Style",
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": 67,
+     "Favicon": 85,
+     "Brand": 85
+    }
+   },
+   "height": 32,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": 8,
+   "fill": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": "md.sys.color.surface-container-low",
+     "Elevated | Hovered": "md.sys.color.surface-container-low",
+     "Elevated | Focused": "md.sys.color.surface-container-low",
+     "Elevated | Pressed": "md.sys.color.surface-container-low",
+     "Elevated | Dragged": "md.sys.color.surface-container-low",
+     "Elevated | Disabled": "md.sys.color.on-surface-variant@10%",
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": null,
+     "Outlined | Pressed": null,
+     "Outlined | Focused": null,
+     "Outlined | Hovered": null,
+     "Outlined | Enabled": null
+    }
+   },
+   "elevation": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": "md.sys.elevation.level1",
+     "Elevated | Hovered": "md.sys.elevation.level2",
+     "Elevated | Focused": "md.sys.elevation.level1",
+     "Elevated | Pressed": "md.sys.elevation.level1",
+     "Elevated | Dragged": "md.sys.elevation.level4",
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": "md.sys.elevation.level4",
+     "Outlined | Pressed": null,
+     "Outlined | Focused": null,
+     "Outlined | Hovered": null,
+     "Outlined | Enabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": "md.sys.color.on-surface@10%",
+     "Outlined | Dragged": "md.sys.color.outline-variant",
+     "Outlined | Pressed": "md.sys.color.outline-variant",
+     "Outlined | Focused": "md.sys.color.outline-variant",
+     "Outlined | Hovered": "md.sys.color.outline-variant",
+     "Outlined | Enabled": "md.sys.color.outline-variant"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Elevated": null,
+     "Outlined": 1
+    }
+   }
+  },
+  "Background": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Default | Elevated | Enabled": null,
+     "Default | Elevated | Hovered": null,
+     "Default | Elevated | Focused": null,
+     "Default | Elevated | Pressed": null,
+     "Default | Elevated | Dragged": null,
+     "Default | Elevated | Disabled": null,
+     "Default | Outlined | Disabled": null,
+     "Default | Outlined | Dragged": 65,
+     "Default | Outlined | Pressed": 65,
+     "Default | Outlined | Focused": 65,
+     "Default | Outlined | Hovered": 65,
+     "Default | Outlined | Enabled": 65,
+     "Favicon | Outlined | Enabled": 83,
+     "Favicon | Outlined | Hovered": 83,
+     "Favicon | Outlined | Focused": 83,
+     "Favicon | Outlined | Pressed": 83,
+     "Favicon | Outlined | Dragged": 83,
+     "Favicon | Outlined | Disabled": null,
+     "Favicon | Elevated | Enabled": null,
+     "Favicon | Elevated | Hovered": null,
+     "Favicon | Elevated | Focused": null,
+     "Favicon | Elevated | Pressed": null,
+     "Favicon | Elevated | Dragged": null,
+     "Favicon | Elevated | Disabled": null,
+     "Brand | Outlined | Disabled": null,
+     "Brand | Outlined | Dragged": 83,
+     "Brand | Outlined | Pressed": 83,
+     "Brand | Outlined | Focused": 83,
+     "Brand | Outlined | Hovered": 83,
+     "Brand | Outlined | Enabled": 83,
+     "Brand | Elevated | Enabled": null,
+     "Brand | Elevated | Hovered": null,
+     "Brand | Elevated | Focused": null,
+     "Brand | Elevated | Pressed": null,
+     "Brand | Elevated | Dragged": null,
+     "Brand | Elevated | Disabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": 30,
+     "Outlined | Pressed": 30,
+     "Outlined | Focused": 30,
+     "Outlined | Hovered": 30,
+     "Outlined | Enabled": 30
+    }
+   },
+   "shape": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": 7,
+     "Outlined | Pressed": 7,
+     "Outlined | Focused": 7,
+     "Outlined | Hovered": 7,
+     "Outlined | Enabled": 7
+    }
+   },
+   "fill": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": "md.sys.color.surface-container-low",
+     "Outlined | Pressed": "md.sys.color.surface-container-low",
+     "Outlined | Focused": "md.sys.color.surface-container-low",
+     "Outlined | Hovered": "md.sys.color.surface-container-low",
+     "Outlined | Enabled": "md.sys.color.surface-container-low"
+    }
+   }
+  },
+  "state-layer": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": 67,
+     "Favicon": 85,
+     "Brand": 85
+    }
+   },
+   "height": 32,
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": "md.sys.color.on-surface-variant@8%",
+     "Focused": "md.sys.color.on-surface-variant@10%",
+     "Pressed": "md.sys.color.on-surface-variant@10%",
+     "Dragged": "md.sys.color.on-surface@16%",
+     "Disabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 8,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "opacity": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Default | Enabled": null,
+     "Default | Hovered": null,
+     "Default | Focused": null,
+     "Default | Pressed": null,
+     "Default | Dragged": null,
+     "Default | Disabled": null,
+     "Favicon | Enabled": null,
+     "Favicon | Hovered": null,
+     "Favicon | Focused": null,
+     "Favicon | Pressed": null,
+     "Favicon | Dragged": null,
+     "Favicon | Disabled": null,
+     "Brand | Disabled": "0.38",
+     "Brand | Dragged": null,
+     "Brand | Pressed": null,
+     "Brand | Focused": null,
+     "Brand | Hovered": null,
+     "Brand | Enabled": null
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Favicon (baseline)": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 18,
+     "Brand": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 18,
+     "Brand": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Default | Enabled": null,
+     "Default | Hovered": null,
+     "Default | Focused": null,
+     "Default | Pressed": null,
+     "Default | Dragged": null,
+     "Default | Disabled": null,
+     "Favicon | Enabled": null,
+     "Favicon | Hovered": null,
+     "Favicon | Focused": null,
+     "Favicon | Pressed": null,
+     "Favicon | Dragged": null,
+     "Favicon | Disabled": "0.38",
+     "Brand | Disabled": null,
+     "Brand | Dragged": null,
+     "Brand | Pressed": null,
+     "Brand | Focused": null,
+     "Brand | Hovered": null,
+     "Brand | Enabled": null
+    }
+   }
+  },
+  "state-layer/Leading icon": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": 18,
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": 18,
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Default | Enabled": null,
+     "Default | Hovered": null,
+     "Default | Focused": null,
+     "Default | Pressed": null,
+     "Default | Dragged": null,
+     "Default | Disabled": "0.38",
+     "Favicon | Enabled": null,
+     "Favicon | Hovered": null,
+     "Favicon | Focused": null,
+     "Favicon | Pressed": null,
+     "Favicon | Dragged": null,
+     "Favicon | Disabled": null,
+     "Brand | Disabled": null,
+     "Brand | Dragged": null,
+     "Brand | Pressed": null,
+     "Brand | Focused": null,
+     "Brand | Hovered": null,
+     "Brand | Enabled": null
+    }
+   }
+  },
+  "state-layer/Text content": {
+   "width": 51,
+   "height": 20,
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0
+  },
+  "state-layer/Text content/label-text": {
+   "fill": "md.sys.color.on-surface",
+   "typography": "md.sys.typescale.label-large",
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": "0.38"
+    }
+   }
+  },
+  "Focus indicator": {
+   "width": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Default | Enabled": null,
+     "Default | Hovered": null,
+     "Default | Focused": 71,
+     "Default | Pressed": null,
+     "Default | Dragged": null,
+     "Default | Disabled": null,
+     "Favicon | Enabled": null,
+     "Favicon | Hovered": null,
+     "Favicon | Focused": 89,
+     "Favicon | Pressed": null,
+     "Favicon | Dragged": null,
+     "Favicon | Disabled": null,
+     "Brand | Disabled": null,
+     "Brand | Dragged": null,
+     "Brand | Pressed": null,
+     "Brand | Focused": 89,
+     "Brand | Hovered": null,
+     "Brand | Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 36,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 10,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "md.sys.color.secondary",
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 3,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   }
+  }
+ }
+}

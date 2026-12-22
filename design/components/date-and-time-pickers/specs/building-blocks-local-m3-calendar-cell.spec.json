@@ -1,0 +1,3671 @@
+{
+ "name": ".Building Blocks/Local M3 calendar cell",
+ "figma": {
+  "id": "51954:18817",
+  "key": "cbca58e0773baf846908f110f7de43f75f924d0b",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51954-18817"
+ },
+ "description": "Day cell",
+ "props": {
+  "Extra right": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Extra left": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Start range": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "End range": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Date": {
+   "type": "TEXT",
+   "default": "00"
+  },
+  "Show focus indicator": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Today",
+    "Selected",
+    "Selected (Middle)",
+    "Null",
+    "Prev/Next"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed",
+    "Disabled",
+    "Hovere"
+   ]
+  }
+ },
+ "axes": [
+  "Type",
+  "State"
+ ],
+ "defaultVariant": {
+  "Type": "Default",
+  "State": "Enabled"
+ },
+ "variants": [
+  {
+   "id": "51954:18857",
+   "values": {
+    "Type": "Today",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18836",
+   "values": {
+    "Type": "Default",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18904",
+   "values": {
+    "Type": "Selected (Middle)",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18880",
+   "values": {
+    "Type": "Selected",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18853",
+   "values": {
+    "Type": "Today",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18831",
+   "values": {
+    "Type": "Default",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18898",
+   "values": {
+    "Type": "Selected (Middle)",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18873",
+   "values": {
+    "Type": "Selected",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18848",
+   "values": {
+    "Type": "Today",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18826",
+   "values": {
+    "Type": "Default",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18892",
+   "values": {
+    "Type": "Selected (Middle)",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18867",
+   "values": {
+    "Type": "Selected",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18844",
+   "values": {
+    "Type": "Today",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18822",
+   "values": {
+    "Type": "Default",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18911",
+   "values": {
+    "Type": "Null",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18913",
+   "values": {
+    "Type": "Prev/Next",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "56878:2181",
+   "values": {
+    "Type": "Prev/Next",
+    "State": "Hovere"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "56878:2189",
+   "values": {
+    "Type": "Prev/Next",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18886",
+   "values": {
+    "Type": "Selected (Middle)",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18861",
+   "values": {
+    "Type": "Selected",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18840",
+   "values": {
+    "Type": "Today",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51954:18818",
+   "values": {
+    "Type": "Default",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  }
+ ],
+ "motion": [
+  "on press | State: Hovered → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 48,
+   "height": 48,
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "row",
+     "Default": "row",
+     "Selected (Middle)": "row",
+     "Selected": "column",
+     "Null": "row",
+     "Prev/Next": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "0 0 0 0",
+     "Default": "0 0 0 0",
+     "Selected (Middle)": "0 0 0 0",
+     "Selected": "0 0 0 0",
+     "Null": "4 4 4 4",
+     "Prev/Next": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 10,
+     "Default": 10,
+     "Selected (Middle)": 0,
+     "Selected": 10,
+     "Null": 8,
+     "Prev/Next": 10
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "fixed fixed",
+     "Default": "fixed fixed",
+     "Selected (Middle)": "fixed fixed",
+     "Selected": "fixed fixed",
+     "Null": "hug hug",
+     "Prev/Next": "fixed fixed"
+    }
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": "0.38",
+     "Pressed": null,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   }
+  },
+  "Range highlight end": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "RECTANGLE",
+     "Selected": "RECTANGLE",
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": -14.4,
+     "Selected": -13.8,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 4,
+     "Selected": 4,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 38.4,
+     "Selected": 38.4,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 40,
+     "Selected": 40,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "fixed fixed",
+     "Selected": "fixed fixed",
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": true,
+     "Selected": true,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "scale center",
+     "Selected": "scale center",
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "md.sys.color.secondary-container",
+     "Selected": "md.sys.color.secondary-container",
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": {
+      "visible": "Extra left"
+     },
+     "Selected": {
+      "visible": "End range"
+     },
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": null,
+     "Selected": true,
+     "Null": null,
+     "Prev/Next": null
+    }
+   }
+  },
+  "Range highlight middle": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "RECTANGLE",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 44,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 4,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 40,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 40,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "fixed fixed",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": true,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "center center",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "rotation": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": -180,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "md.sys.color.secondary-container",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   }
+  },
+  "Range highlight start": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "RECTANGLE",
+     "Selected": "RECTANGLE",
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 24,
+     "Selected": 24.6,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 4,
+     "Selected": 4,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 38.4,
+     "Selected": 38.4,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 40,
+     "Selected": 40,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "fixed fixed",
+     "Selected": "fixed fixed",
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": true,
+     "Selected": true,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "scale center",
+     "Selected": "scale center",
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "md.sys.color.secondary-container",
+     "Selected": "md.sys.color.secondary-container",
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": {
+      "visible": "Extra right"
+     },
+     "Selected": {
+      "visible": "Start range"
+     },
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": null,
+     "Selected": true,
+     "Null": null,
+     "Prev/Next": null
+    }
+   }
+  },
+  "state-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "FRAME",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 4,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 4,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 40,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 40,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": "row",
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": "row",
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": "row",
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": "column",
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "0 0 0 0",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 10,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "center",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "center",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "fixed fixed",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": true,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": "full (100)",
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": "full (100)",
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": "full (100)",
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": "md.sys.color.on-surface@10%",
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": "md.sys.color.on-surface@10%",
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": "md.sys.color.on-surface@8%",
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   }
+  },
+  "state-layer/Date": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "TEXT",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 10.5,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 8,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 19,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": 24,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "hug hug",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "md.sys.color.on-secondary-container",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "00",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "md.sys.typescale.body-large",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "center",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "center",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": "width_and_height",
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": {
+      "characters": "Date"
+     },
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   }
+  },
+  "Focus indicator": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "INSTANCE",
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": true,
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 2,
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 2,
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 44,
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 44,
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "fixed fixed",
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": true,
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "center center",
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "full (100)",
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "md.sys.color.secondary",
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 3,
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "outside",
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "component": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": {
+      "visible": "Show focus indicator"
+     },
+     "Hovered": null,
+     "Enabled": null,
+     "Hovere": null
+    }
+   }
+  },
+  "state-layer/Ripple": {
+   "type": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": "VECTOR",
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": -10.5,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": 5,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": 50,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": 35,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": "fixed fixed",
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": true,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": "scale scale",
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": "md.sys.color.primary@16%",
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "pathMissing": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": true,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   }
+  },
+  "container": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "FRAME",
+     "Default": "FRAME",
+     "Selected (Middle)": null,
+     "Selected": "FRAME",
+     "Null": "FRAME",
+     "Prev/Next": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 4,
+     "Default": 4,
+     "Selected (Middle)": null,
+     "Selected": 4,
+     "Null": 4,
+     "Prev/Next": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 4,
+     "Default": 4,
+     "Selected (Middle)": null,
+     "Selected": 4,
+     "Null": 4,
+     "Prev/Next": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 40,
+     "Default": 40,
+     "Selected (Middle)": null,
+     "Selected": 40,
+     "Null": 40,
+     "Prev/Next": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 40,
+     "Default": 40,
+     "Selected (Middle)": null,
+     "Selected": 40,
+     "Null": 40,
+     "Prev/Next": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "row",
+     "Default": "row",
+     "Selected (Middle)": null,
+     "Selected": "row",
+     "Null": "row",
+     "Prev/Next": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "0 0 0 0",
+     "Default": "0 0 0 0",
+     "Selected (Middle)": null,
+     "Selected": "0 0 0 0",
+     "Null": "0 0 0 0",
+     "Prev/Next": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 10,
+     "Default": 10,
+     "Selected (Middle)": null,
+     "Selected": 10,
+     "Null": 10,
+     "Prev/Next": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": "center",
+     "Default | Disabled": "center",
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": "min",
+     "Today | Pressed": "center",
+     "Default | Pressed": "center",
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "min",
+     "Today | Focused": "center",
+     "Default | Focused": "center",
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": "min",
+     "Today | Hovered": "center",
+     "Default | Hovered": "center",
+     "Null | Enabled": "center",
+     "Prev/Next | Enabled": "min",
+     "Prev/Next | Hovere": "center",
+     "Prev/Next | Focused": "center",
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": "min",
+     "Today | Enabled": "center",
+     "Default | Enabled": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": "center",
+     "Default | Disabled": "center",
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": "min",
+     "Today | Pressed": "center",
+     "Default | Pressed": "center",
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "min",
+     "Today | Focused": "center",
+     "Default | Focused": "center",
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": "min",
+     "Today | Hovered": "center",
+     "Default | Hovered": "center",
+     "Null | Enabled": "center",
+     "Prev/Next | Enabled": "min",
+     "Prev/Next | Hovere": "center",
+     "Prev/Next | Focused": "center",
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": "min",
+     "Today | Enabled": "center",
+     "Default | Enabled": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "fixed fixed",
+     "Default": "fixed fixed",
+     "Selected (Middle)": null,
+     "Selected": "fixed fixed",
+     "Null": "fixed fixed",
+     "Prev/Next": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": true,
+     "Default | Disabled": true,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": true,
+     "Today | Pressed": true,
+     "Default | Pressed": true,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": true,
+     "Today | Focused": true,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": true,
+     "Today | Hovered": true,
+     "Default | Hovered": true,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": true,
+     "Today | Enabled": true,
+     "Default | Enabled": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": "full (100)",
+     "Default | Disabled": "full (100)",
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": "full (100)",
+     "Today | Pressed": "full (100)",
+     "Default | Pressed": "full (100)",
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "full (100)",
+     "Today | Focused": "full (100)",
+     "Default | Focused": "full (100)",
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": "full (100)",
+     "Today | Hovered": "full (100)",
+     "Default | Hovered": "full (100)",
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": "full (100)",
+     "Prev/Next | Focused": "full (100)",
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": "full (100)",
+     "Today | Enabled": "full (100)",
+     "Default | Enabled": "full (100)"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": "md.sys.color.on-surface",
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": "md.sys.color.primary",
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": "md.sys.color.primary",
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": "md.sys.color.primary",
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": "md.sys.color.primary",
+     "Default | Enabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 1,
+     "Default": null,
+     "Selected (Middle)": null,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "inside",
+     "Default": null,
+     "Selected (Middle)": null,
+     "Selected": null,
+     "Null": null,
+     "Prev/Next": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": "md.sys.color.primary",
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "md.sys.color.primary",
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": "md.sys.color.primary",
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": "md.sys.color.on-surface@8%",
+     "Prev/Next | Focused": "md.sys.color.on-surface@10%",
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": "md.sys.color.primary",
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   }
+  },
+  "container/state-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "FRAME",
+     "Default": "FRAME",
+     "Selected (Middle)": null,
+     "Selected": "FRAME",
+     "Null": "FRAME",
+     "Prev/Next": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 0,
+     "Default": 0,
+     "Selected (Middle)": null,
+     "Selected": 0,
+     "Null": 0,
+     "Prev/Next": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 0,
+     "Default": 0,
+     "Selected (Middle)": null,
+     "Selected": 0,
+     "Null": 0,
+     "Prev/Next": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 40,
+     "Default": 40,
+     "Selected (Middle)": null,
+     "Selected": 40,
+     "Null": 40,
+     "Prev/Next": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 40,
+     "Default": 40,
+     "Selected (Middle)": null,
+     "Selected": 40,
+     "Null": 40,
+     "Prev/Next": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "row",
+     "Default": "row",
+     "Selected (Middle)": null,
+     "Selected": "row",
+     "Null": "row",
+     "Prev/Next": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "10 10 10 10",
+     "Default": "0 0 0 0",
+     "Selected (Middle)": null,
+     "Selected": "0 0 0 0",
+     "Null": "10 10 10 10",
+     "Prev/Next": "10 10 10 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 10,
+     "Default": 10,
+     "Selected (Middle)": null,
+     "Selected": 10,
+     "Null": 10,
+     "Prev/Next": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "center",
+     "Default": "center",
+     "Selected (Middle)": null,
+     "Selected": "center",
+     "Null": "center",
+     "Prev/Next": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "center",
+     "Default": "center",
+     "Selected (Middle)": null,
+     "Selected": "center",
+     "Null": "center",
+     "Prev/Next": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "fixed fixed",
+     "Default": "fixed fixed",
+     "Selected (Middle)": null,
+     "Selected": "fixed fixed",
+     "Null": "fixed fixed",
+     "Prev/Next": "fixed fixed"
+    }
+   },
+   "fill": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": "md.sys.color.on-primary@10%",
+     "Today | Pressed": "md.sys.color.primary@10%",
+     "Default | Pressed": "md.sys.color.on-surface@10%",
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "md.sys.color.on-primary@10%",
+     "Today | Focused": "md.sys.color.primary@10%",
+     "Default | Focused": "md.sys.color.on-surface@10%",
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": "md.sys.color.on-primary@8%",
+     "Today | Hovered": "md.sys.color.primary@8%",
+     "Default | Hovered": "md.sys.color.on-surface@8%",
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": "full (100)",
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   }
+  },
+  "container/state-layer/Empty container": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": null,
+     "Selected": null,
+     "Null": "RECTANGLE",
+     "Prev/Next": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": null,
+     "Selected": null,
+     "Null": 9,
+     "Prev/Next": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": null,
+     "Selected": null,
+     "Null": 8,
+     "Prev/Next": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": null,
+     "Selected": null,
+     "Null": 22,
+     "Prev/Next": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": null,
+     "Selected": null,
+     "Null": 24,
+     "Prev/Next": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": null,
+     "Default": null,
+     "Selected (Middle)": null,
+     "Selected": null,
+     "Null": "fixed fixed",
+     "Prev/Next": null
+    }
+   }
+  },
+  "container/state-layer/Date": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "TEXT",
+     "Default": "TEXT",
+     "Selected (Middle)": null,
+     "Selected": "TEXT",
+     "Null": null,
+     "Prev/Next": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 10.5,
+     "Default": 10.5,
+     "Selected (Middle)": null,
+     "Selected": 10.5,
+     "Null": null,
+     "Prev/Next": 10.5
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 8,
+     "Default": 8,
+     "Selected (Middle)": null,
+     "Selected": 8,
+     "Null": null,
+     "Prev/Next": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 19,
+     "Default": 19,
+     "Selected (Middle)": null,
+     "Selected": 19,
+     "Null": null,
+     "Prev/Next": 19
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": 24,
+     "Default": 24,
+     "Selected (Middle)": null,
+     "Selected": 24,
+     "Null": null,
+     "Prev/Next": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "hug hug",
+     "Default": "hug hug",
+     "Selected (Middle)": null,
+     "Selected": "hug hug",
+     "Null": null,
+     "Prev/Next": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": "md.sys.color.on-surface",
+     "Default | Disabled": "md.sys.color.on-surface",
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": "md.sys.color.on-primary",
+     "Today | Pressed": "md.sys.color.primary",
+     "Default | Pressed": "md.sys.color.on-surface",
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "md.sys.color.on-primary",
+     "Today | Focused": "md.sys.color.primary",
+     "Default | Focused": "md.sys.color.on-surface",
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": "md.sys.color.on-primary",
+     "Today | Hovered": "md.sys.color.primary",
+     "Default | Hovered": "md.sys.color.on-surface",
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": "md.sys.color.on-surface",
+     "Prev/Next | Hovere": "md.sys.color.on-surface-variant",
+     "Prev/Next | Focused": "md.sys.color.on-surface-variant",
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": "md.sys.color.on-primary",
+     "Today | Enabled": "md.sys.color.primary",
+     "Default | Enabled": "md.sys.color.on-surface"
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "00",
+     "Default": "00",
+     "Selected (Middle)": null,
+     "Selected": "00",
+     "Null": null,
+     "Prev/Next": "00"
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "md.sys.typescale.body-large",
+     "Default": "md.sys.typescale.body-large",
+     "Selected (Middle)": null,
+     "Selected": "md.sys.typescale.body-large",
+     "Null": null,
+     "Prev/Next": "md.sys.typescale.body-large"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "center",
+     "Default": "center",
+     "Selected (Middle)": null,
+     "Selected": "center",
+     "Null": null,
+     "Prev/Next": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "center",
+     "Default": "center",
+     "Selected (Middle)": null,
+     "Selected": "center",
+     "Null": null,
+     "Prev/Next": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": "width_and_height",
+     "Default": "width_and_height",
+     "Selected (Middle)": null,
+     "Selected": "width_and_height",
+     "Null": null,
+     "Prev/Next": "width_and_height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Today": {
+      "characters": "Date"
+     },
+     "Default": {
+      "characters": "Date"
+     },
+     "Selected (Middle)": null,
+     "Selected": {
+      "characters": "Date"
+     },
+     "Null": null,
+     "Prev/Next": {
+      "characters": "Date"
+     }
+    }
+   },
+   "opacity": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": "0.38",
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   }
+  },
+  "container/focus": {
+   "type": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": "RECTANGLE",
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": true,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": -2,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": -2,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": 44,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": 44,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": "fixed fixed",
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": true,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": "min min",
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": 8,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": "md.sys.color.secondary",
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": 3,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": "outside",
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   }
+  },
+  "focus": {
+   "type": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "RECTANGLE",
+     "Today | Focused": "RECTANGLE",
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": true,
+     "Today | Focused": true,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": 2.33,
+     "Today | Focused": 2.33,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": 2,
+     "Today | Focused": 2,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": 44,
+     "Today | Focused": 44,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": 44,
+     "Today | Focused": 44,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "fixed fixed",
+     "Today | Focused": "fixed fixed",
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": true,
+     "Today | Focused": true,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "center center",
+     "Today | Focused": "center center",
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "full (100)",
+     "Today | Focused": 8,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "md.sys.color.secondary",
+     "Today | Focused": "md.sys.color.secondary",
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": 3,
+     "Today | Focused": 3,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": null,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": "outside",
+     "Today | Focused": "outside",
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   }
+  },
+  "container/state-layer/Ripple": {
+   "type": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": "VECTOR",
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": -10,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": 5,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": 50,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": 35,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": "fixed fixed",
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": true,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": "max max",
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": "md.sys.color.primary@16%",
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   },
+   "pathMissing": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Today | Disabled": null,
+     "Default | Disabled": null,
+     "Selected (Middle) | Pressed": null,
+     "Selected | Pressed": null,
+     "Today | Pressed": null,
+     "Default | Pressed": true,
+     "Selected (Middle) | Focused": null,
+     "Selected | Focused": null,
+     "Today | Focused": null,
+     "Default | Focused": null,
+     "Selected (Middle) | Hovered": null,
+     "Selected | Hovered": null,
+     "Today | Hovered": null,
+     "Default | Hovered": null,
+     "Null | Enabled": null,
+     "Prev/Next | Enabled": null,
+     "Prev/Next | Hovere": null,
+     "Prev/Next | Focused": null,
+     "Selected (Middle) | Enabled": null,
+     "Selected | Enabled": null,
+     "Today | Enabled": null,
+     "Default | Enabled": null
+    }
+   }
+  }
+ }
+}

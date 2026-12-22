@@ -1,0 +1,2353 @@
+{
+ "name": "XR/XR App Bar",
+ "figma": {
+  "id": "58108:88092",
+  "key": "634cd180bbd835646977bde4a90661713f14a339",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58108-88092"
+ },
+ "description": "This version of the component has been adapted for XR.\n\n\nUse an app bar to provide content and actions related to a current screen, such as navigation, screen headlines, and actions.\n\n\nFocus on describing the current page and provide 1–2 essential actions.\nDisplays labels and page navigation controls at the top of the page. (Use a toolbar to display page actions\n\n\nGuidelines",
+ "docs": [
+  "https://m3.material.io/components/app-bars/xr"
+ ],
+ "props": {
+  "Headline": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Show 1st trailing icon": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Show 2nd trailing icon": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Show 3rd trailing icon": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Show leading icon": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Elevation": {
+   "type": "VARIANT",
+   "default": "Surface container",
+   "options": [
+    "Surface container",
+    "Surface container high",
+    "Surface container highest"
+   ]
+  },
+  "Configuration": {
+   "type": "VARIANT",
+   "default": "Center-aligned",
+   "options": [
+    "Center-aligned",
+    "Small"
+   ]
+  }
+ },
+ "axes": [
+  "Elevation",
+  "Configuration"
+ ],
+ "defaultVariant": {
+  "Elevation": "Surface container",
+  "Configuration": "Center-aligned"
+ },
+ "variants": [
+  {
+   "id": "58108:88093",
+   "values": {
+    "Elevation": "Surface container",
+    "Configuration": "Center-aligned"
+   },
+   "size": [
+    412,
+    72
+   ]
+  },
+  {
+   "id": "58108:88099",
+   "values": {
+    "Elevation": "Surface container",
+    "Configuration": "Small"
+   },
+   "size": [
+    412,
+    72
+   ]
+  },
+  {
+   "id": "58108:88107",
+   "values": {
+    "Elevation": "Surface container high",
+    "Configuration": "Center-aligned"
+   },
+   "size": [
+    412,
+    72
+   ]
+  },
+  {
+   "id": "58108:88113",
+   "values": {
+    "Elevation": "Surface container high",
+    "Configuration": "Small"
+   },
+   "size": [
+    412,
+    72
+   ]
+  },
+  {
+   "id": "58108:88121",
+   "values": {
+    "Elevation": "Surface container highest",
+    "Configuration": "Center-aligned"
+   },
+   "size": [
+    412,
+    72
+   ]
+  },
+  {
+   "id": "58108:88127",
+   "values": {
+    "Elevation": "Surface container highest",
+    "Configuration": "Small"
+   },
+   "size": [
+    412,
+    72
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 412,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "12 66 12 66",
+     "Small": "12 12 12 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 6,
+     "Small": -6
+    }
+   },
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "shape": 36,
+   "fill": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.surface-container",
+     "Surface container high": "md.sys.color.surface-container-high",
+     "Surface container highest": "md.sys.color.surface-container-highest"
+    }
+   }
+  },
+  "Text content": {
+   "type": "FRAME",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 66,
+     "Small": 54
+    }
+   },
+   "y": 22,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 280,
+     "Small": 208
+    }
+   },
+   "height": 28,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "0 0 0 0",
+     "Small": "0 12 0 12"
+    }
+   },
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug"
+  },
+  "Text content/Headline": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 0,
+     "Small": 12
+    }
+   },
+   "y": 0,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 280,
+     "Small": 184
+    }
+   },
+   "height": 28,
+   "sizing": {
+    "by": [
+     "Elevation",
+     "Configuration"
+    ],
+    "values": {
+     "Surface container | Center-aligned": "fill hug",
+     "Surface container | Small": "fill hug",
+     "Surface container high | Center-aligned": "fixed hug",
+     "Surface container high | Small": "fill hug",
+     "Surface container highest | Center-aligned": "fixed hug",
+     "Surface container highest | Small": "fill hug"
+    }
+   },
+   "rotation": {
+    "by": [
+     "Elevation",
+     "Configuration"
+    ],
+    "values": {
+     "Surface container | Center-aligned": 0,
+     "Surface container | Small": null,
+     "Surface container high | Center-aligned": null,
+     "Surface container high | Small": null,
+     "Surface container highest | Center-aligned": null,
+     "Surface container highest | Small": null
+    }
+   },
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.title-large",
+   "text.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "center",
+     "Small": null
+    }
+   },
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Leading icon": {
+   "type": "INSTANCE",
+   "x": 12,
+   "y": 12,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "absolute": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": true,
+     "Small": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "min center",
+     "Small": null
+    }
+   },
+   "component": {
+    "ref": "Icon button - standard",
+    "id": "57994:10132",
+    "unresolved": true
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": {
+      "Show focus indicator": false,
+      "Icon": "54616:25397",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "Small": {
+      "Show focus indicator": false,
+      "Icon": "54616:25399",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true,
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "visible": "Show leading icon"
+     }
+    }
+   }
+  },
+  "Leading icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Leading icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Leading icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "menu",
+     "Small": "arrow_back"
+    }
+   },
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Trailing elements": {
+   "type": "FRAME",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 352,
+     "Small": 256
+    }
+   },
+   "y": 12,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 48,
+     "Small": 144
+    }
+   },
+   "height": 48,
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "fixed fixed",
+     "Small": "hug fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": true,
+     "Small": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "max center",
+     "Small": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "max"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": true
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 1": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fixed fixed"
+    }
+   },
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "ref": "Icon button - standard",
+      "id": "57994:10132",
+      "unresolved": true
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "Show focus indicator": false,
+      "Icon": "58640:72890",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": true
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "visible": "Show 1st trailing icon"
+     }
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 1/Content": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fixed hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "full (100)"
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 1/Content/State-layer": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fill fixed"
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 1/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "attach_file"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 2": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 48
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fixed fixed"
+    }
+   },
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "ref": "Icon button - standard",
+      "id": "57994:10132",
+      "unresolved": true
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "Show focus indicator": false,
+      "Icon": "54616:25497",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": true
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "visible": "Show 2nd trailing icon"
+     }
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 2/Content": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fixed hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "full (100)"
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 2/Content/State-layer": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fill fixed"
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 2/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "today"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 3": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 96
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fixed fixed"
+    }
+   },
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "ref": "Icon button - standard",
+      "id": "57994:10132",
+      "unresolved": true
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "Show focus indicator": false,
+      "Icon": "54616:25431",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": true
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "visible": "Show 3rd trailing icon"
+     }
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 3/Content": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fixed hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "full (100)"
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 3/Content/State-layer": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fill fixed"
+    }
+   }
+  },
+  "Trailing elements/Trailing icon 3/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "more_vert"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": null,
+     "Small": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Trailing elements/Trailing icon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "INSTANCE",
+     "Small": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 0,
+     "Small": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 0,
+     "Small": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 48,
+     "Small": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 48,
+     "Small": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "row",
+     "Small": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "0 0 0 0",
+     "Small": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 0,
+     "Small": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "center",
+     "Small": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "center",
+     "Small": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "fixed fixed",
+     "Small": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "min min",
+     "Small": null
+    }
+   },
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": {
+      "ref": "Icon button - standard",
+      "id": "57994:10132",
+      "unresolved": true
+     },
+     "Small": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": {
+      "Show focus indicator": false,
+      "Icon": "54616:25459",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "Small": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": true,
+     "Small": null
+    }
+   }
+  },
+  "Trailing elements/Trailing icon/Content": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "FRAME",
+     "Small": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 4,
+     "Small": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 4,
+     "Small": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 40,
+     "Small": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 40,
+     "Small": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "column",
+     "Small": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "0 0 0 0",
+     "Small": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 0,
+     "Small": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "center",
+     "Small": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "center",
+     "Small": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "fixed hug",
+     "Small": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": true,
+     "Small": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "full (100)",
+     "Small": null
+    }
+   }
+  },
+  "Trailing elements/Trailing icon/Content/State-layer": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "FRAME",
+     "Small": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 0,
+     "Small": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 0,
+     "Small": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 40,
+     "Small": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 40,
+     "Small": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "row",
+     "Small": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "0 0 0 0",
+     "Small": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 0,
+     "Small": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "center",
+     "Small": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "center",
+     "Small": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "fill fixed",
+     "Small": null
+    }
+   }
+  },
+  "Trailing elements/Trailing icon/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "INSTANCE",
+     "Small": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 8,
+     "Small": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 8,
+     "Small": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 24,
+     "Small": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": 24,
+     "Small": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "fixed fixed",
+     "Small": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": true,
+     "Small": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "account_circle",
+     "Small": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": "md.sys.color.on-surface-variant",
+     "Small": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Center-aligned": {
+      "mainComponent": "Icon"
+     },
+     "Small": null
+    }
+   }
+  }
+ }
+}

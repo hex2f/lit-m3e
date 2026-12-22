@@ -1,0 +1,584 @@
+{
+ "name": ".Building Blocks/Input (baseline)",
+ "figma": {
+  "id": "52949:28114",
+  "key": "04637a74b9f3c397b4185ae769fa8f1a261b7182",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52949-28114"
+ },
+ "section": "Baseline",
+ "props": {
+  "Time selector label text": {
+   "type": "TEXT",
+   "default": "00"
+  },
+  "Show focus indicator": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Selected": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "False",
+    "True"
+   ]
+  }
+ },
+ "axes": [
+  "Selected"
+ ],
+ "defaultVariant": {
+  "Selected": "False"
+ },
+ "variants": [
+  {
+   "id": "52949:28118",
+   "values": {
+    "Selected": "True"
+   },
+   "size": [
+    96,
+    80
+   ]
+  },
+  {
+   "id": "52949:28115",
+   "values": {
+    "Selected": "False"
+   },
+   "size": [
+    96,
+    80
+   ]
+  }
+ ],
+ "motion": [
+  "on click | Selected: True → False | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on click | Selected: False → True | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 96,
+   "height": 80,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 7,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "shape": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 8
+    }
+   }
+  },
+  "default": {
+   "type": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 96
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 80
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "fill hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 8
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "md.sys.color.surface-container-highest"
+    }
+   }
+  },
+  "default/Time text": {
+   "type": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": -0.5
+    }
+   },
+   "y": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 97
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 80
+    }
+   },
+   "sizing": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "fixed fixed"
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "md.sys.color.on-surface"
+    }
+   },
+   "text": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "00"
+    }
+   },
+   "typography": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "md.sys.typescale.display-large"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "center"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": {
+      "characters": "Time selector label text"
+     }
+    }
+   }
+  },
+  "selected": {
+   "type": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "FRAME",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 96,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 80,
+     "False": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "column",
+     "False": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "0 0 0 0",
+     "False": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 7,
+     "False": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "min",
+     "False": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "fill hug",
+     "False": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": true,
+     "False": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 8,
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.primary-container",
+     "False": null
+    }
+   }
+  },
+  "selected/Time text": {
+   "type": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "TEXT",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 96,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 80,
+     "False": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "fixed fixed",
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.on-primary-container",
+     "False": null
+    }
+   },
+   "text": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "00",
+     "False": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.typescale.display-large",
+     "False": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": {
+      "characters": "Time selector label text"
+     },
+     "False": null
+    }
+   }
+  },
+  "Focus indicator": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": -2,
+   "y": -2,
+   "width": 100,
+   "height": 84,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 10,
+   "stroke": "md.sys.color.secondary",
+   "stroke.width": 3,
+   "stroke.align": "outside",
+   "component": {
+    "ref": "Focus indicator",
+    "page": "Utilities"
+   },
+   "bindings": {
+    "visible": "Show focus indicator"
+   }
+  }
+ }
+}

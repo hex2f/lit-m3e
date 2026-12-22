@@ -1,0 +1,123 @@
+{
+ "name": ".Building Blocks/Label-vibrant",
+ "figma": {
+  "id": "58966:4272",
+  "key": "bafc97f6a0547950a639c031f3360721f3718aa1",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58966-4272"
+ },
+ "props": {
+  "Show Icon": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show divider": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Section label": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "54616:25409"
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "58966:4272",
+   "size": [
+    119.5,
+    32
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 119.5,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 4 0 4",
+   "layout.gap": 2,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "minWidth": 48,
+   "minHeight": 32,
+   "clip": true,
+   "shape": 4,
+   "fill": "md.sys.color.tertiary-container"
+  },
+  "Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 0,
+   "width": 111.5,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 12 0 12",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minWidth": 48,
+   "clip": true
+  },
+  "Content/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 9,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "icon": "stars_filled",
+   "bindings": {
+    "visible": "Show Icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Label": {
+   "type": "TEXT",
+   "x": 12,
+   "y": 6,
+   "width": 87.5,
+   "height": 26,
+   "sizing": "fill fill",
+   "fill": "md.sys.color.on-tertiary-container",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "bindings": {
+    "characters": "Section label"
+   }
+  },
+  "Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 4,
+   "y": 34,
+   "width": 111.5,
+   "height": 4,
+   "layout.direction": "column",
+   "layout.padding": "2 8 2 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed fixed",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Middle-inset",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  }
+ }
+}

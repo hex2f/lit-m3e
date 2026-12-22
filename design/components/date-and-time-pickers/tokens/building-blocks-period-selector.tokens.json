@@ -1,0 +1,80 @@
+{
+ "component": "Building Blocks/Period Selector",
+ "figmaId": "59452:5551",
+ "axes": [
+  "AM/PM",
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": 56,
+   "height": 120,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8
+  },
+  "AM": {
+   "width": 56,
+   "height": 56,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 0,
+     "True": 10
+    }
+   },
+   "shape": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 16,
+     "True": 52
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "md.sys.color.primary-container",
+     "True": "md.sys.color.surface-container-lowest"
+    }
+   }
+  },
+  "PM": {
+   "width": 56,
+   "height": 56,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 10,
+     "True": 0
+    }
+   },
+   "shape": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": 52,
+     "True": 16
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "False": "md.sys.color.surface-container-lowest",
+     "True": "md.sys.color.primary-container"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "component": ".Building Blocks/Year",
+ "figmaId": "51954:18918",
+ "axes": [
+  "Selected",
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": 88,
+   "height": 52,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10
+  },
+  "container": {
+   "width": 72,
+   "height": 36,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "shape": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Disabled": null,
+     "True | Pressed": "full (100)",
+     "False | Pressed": "full (100)",
+     "True | Focused": "full (100)",
+     "False | Focused": "full (100)",
+     "True | Hovered": "full (100)",
+     "False | Hovered": "full (100)",
+     "True | Enabled": "full (100)",
+     "False | Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.primary"
+    }
+   }
+  },
+  "container/state-layer": {
+   "width": 72,
+   "height": 36,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": "0.38",
+     "Pressed": null,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Disabled": null,
+     "True | Pressed": "md.sys.color.on-primary@10%",
+     "False | Pressed": "md.sys.color.on-surface@10%",
+     "True | Focused": "md.sys.color.on-primary@10%",
+     "False | Focused": "md.sys.color.on-surface@10%",
+     "True | Hovered": "md.sys.color.on-primary@8%",
+     "False | Hovered": "md.sys.color.on-surface@8%",
+     "True | Enabled": null,
+     "False | Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "full (100)",
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  },
+  "container/state-layer/Year": {
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": "md.sys.color.on-primary"
+    }
+   },
+   "typography": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.typescale.body-large",
+     "True": "md.sys.typescale.title-medium"
+    }
+   }
+  },
+  "Focus indicator": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 76,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 40,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "full (100)",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "md.sys.color.secondary",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 3,
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  }
+ }
+}

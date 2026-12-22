@@ -1,0 +1,541 @@
+{
+ "name": "XR/XR Dialog",
+ "figma": {
+  "id": "58108:87558",
+  "key": "41b41df54e61f9f9dfaf1228107f9e2b6ff456df",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58108-87558"
+ },
+ "description": "This version of the component has been adapted for XR.\n\n\nA Dialog is a modal window that appears in front of app content to provide critical information or ask for a decision. They disable all app functionality when they appear, and remain on screen until a required action has been taken.\n\nBeing purposefully interruptive they should be used sparingly. To provide options without interrupting a user’s experience use a Menu.",
+ "docs": [
+  "http://m3.material.io/components/dialogs/xr"
+ ],
+ "props": {
+  "Headline text": {
+   "type": "TEXT",
+   "default": "Basic dialog title"
+  },
+  "Supporting text": {
+   "type": "TEXT",
+   "default": "A dialog is a type of modal window that appears in front of app content to provide critical information, or prompt for a decision to be made. "
+  },
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "58634:72783"
+  },
+  "Show secondary action": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Show divider": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Content": {
+   "type": "SLOT"
+  },
+  "Elevation": {
+   "type": "VARIANT",
+   "default": "Surface container high",
+   "options": [
+    "Surface container high",
+    "Surface container highest"
+   ]
+  },
+  "Show icon": {
+   "type": "VARIANT",
+   "default": "True",
+   "options": [
+    "True",
+    "False"
+   ]
+  }
+ },
+ "axes": [
+  "Elevation",
+  "Show icon"
+ ],
+ "defaultVariant": {
+  "Elevation": "Surface container high",
+  "Show icon": "True"
+ },
+ "variants": [
+  {
+   "id": "58108:87559",
+   "values": {
+    "Elevation": "Surface container high",
+    "Show icon": "True"
+   },
+   "size": [
+    312,
+    280
+   ]
+  },
+  {
+   "id": "58108:87569",
+   "values": {
+    "Elevation": "Surface container highest",
+    "Show icon": "True"
+   },
+   "size": [
+    312,
+    280
+   ]
+  },
+  {
+   "id": "58108:87579",
+   "values": {
+    "Elevation": "Surface container high",
+    "Show icon": "False"
+   },
+   "size": [
+    312,
+    240
+   ]
+  },
+  {
+   "id": "58108:87588",
+   "values": {
+    "Elevation": "Surface container highest",
+    "Show icon": "False"
+   },
+   "size": [
+    312,
+    240
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 312,
+   "height": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 280,
+     "False": 240
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "max",
+   "sizing": "fixed hug",
+   "minWidth": 280,
+   "maxWidth": 560,
+   "clip": true,
+   "shape": 28,
+   "fill": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container high": "md.sys.color.surface-container-high",
+     "Surface container highest": "md.sys.color.surface-container-highest"
+    }
+   }
+  },
+  "Content": {
+   "type": "SLOT",
+   "x": 0,
+   "y": 0,
+   "width": 312,
+   "height": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 192,
+     "False": 152
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "24 24 0 24",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "center",
+     "False": "min"
+    }
+   },
+   "sizing": "fill hug",
+   "clip": true,
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Content/Icon": {
+   "type": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "INSTANCE",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 144,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 24,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 24,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 24,
+     "False": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "fixed fixed",
+     "False": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": true,
+     "False": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "mobile_check",
+     "False": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "md.sys.color.secondary",
+     "False": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": {
+      "mainComponent": "Icon"
+     },
+     "False": null
+    }
+   }
+  },
+  "Content/headline": {
+   "type": "TEXT",
+   "x": 24,
+   "y": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 64,
+     "False": 24
+    }
+   },
+   "width": 264,
+   "height": 32,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Basic dialog title",
+   "typography": "md.sys.typescale.headline-small",
+   "text.align": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline text"
+   }
+  },
+  "Content/supporting text": {
+   "type": "TEXT",
+   "x": 24,
+   "y": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 112,
+     "False": 72
+    }
+   },
+   "width": 264,
+   "height": 80,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "A dialog is a type of modal window that appears in front of app content to provide critical information, or prompt for a decision to be made. ",
+   "typography": "md.sys.typescale.body-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "Actions": {
+   "type": "FRAME",
+   "x": 0,
+   "y": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 192,
+     "False": 152
+    }
+   },
+   "width": 312,
+   "height": 88,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "max",
+   "sizing": "fill hug",
+   "clip": true
+  },
+  "Actions/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 312,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Actions/Actions": {
+   "type": "FRAME",
+   "x": 102,
+   "y": 0,
+   "width": 210,
+   "height": 88,
+   "layout.direction": "row",
+   "layout.padding": "24 24 24 8",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "Actions/Actions/Secondary button": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 24,
+   "width": 85,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Button - text",
+    "id": "57994:2264",
+    "unresolved": true
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show icon": false,
+    "Icon": "54616:25409",
+    "Label text": "Action 2",
+    "Type": "Round",
+    "Size": "Small",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show secondary action"
+   }
+  },
+  "Actions/Actions/Secondary button/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 85,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Actions/Actions/Secondary button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 85,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Actions/Actions/Secondary button/Content/State-layer/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 53,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "Action 2",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Actions/Actions/Primary button": {
+   "type": "INSTANCE",
+   "x": 101,
+   "y": 24,
+   "width": 85,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Button - text",
+    "id": "57994:2264",
+    "unresolved": true
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show icon": false,
+    "Icon": "54616:25409",
+    "Label text": "Action 1",
+    "Type": "Round",
+    "Size": "Small",
+    "State": "Enabled"
+   },
+   "exposed": true
+  },
+  "Actions/Actions/Primary button/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 85,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Actions/Actions/Primary button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 85,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Actions/Actions/Primary button/Content/State-layer/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 53,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "Action 1",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  }
+ }
+}

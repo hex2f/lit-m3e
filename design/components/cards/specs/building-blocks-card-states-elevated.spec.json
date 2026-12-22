@@ -1,0 +1,324 @@
+{
+ "name": ".Building Blocks/Card states/Elevated",
+ "figma": {
+  "id": "52350:27635",
+  "key": "c715319b2ac28ac61e7a26bc8d6bbc683eb40048",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52350-27635"
+ },
+ "props": {
+  "Show focus indicator": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed",
+    "Dragged"
+   ]
+  }
+ },
+ "axes": [
+  "State"
+ ],
+ "defaultVariant": {
+  "State": "Enabled"
+ },
+ "variants": [
+  {
+   "id": "52350:27634",
+   "values": {
+    "State": "Enabled"
+   },
+   "size": [
+    360,
+    360
+   ]
+  },
+  {
+   "id": "52350:27636",
+   "values": {
+    "State": "Hovered"
+   },
+   "size": [
+    360,
+    360
+   ]
+  },
+  {
+   "id": "52350:27639",
+   "values": {
+    "State": "Focused"
+   },
+   "size": [
+    360,
+    360
+   ]
+  },
+  {
+   "id": "52350:27641",
+   "values": {
+    "State": "Pressed"
+   },
+   "size": [
+    360,
+    360
+   ]
+  },
+  {
+   "id": "52350:27643",
+   "values": {
+    "State": "Dragged"
+   },
+   "size": [
+    360,
+    360
+   ]
+  }
+ ],
+ "motion": [
+  "on hover | State: Enabled → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Enabled → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Hovered → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 360,
+   "height": 360,
+   "sizing": "fixed fixed",
+   "clip": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": true,
+     "Hovered": true,
+     "Focused": null,
+     "Pressed": true,
+     "Dragged": true
+    }
+   },
+   "shape": 12,
+   "fill": "md.sys.color.surface-container-low",
+   "elevation": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.elevation.level1",
+     "Hovered": "md.sys.elevation.level2",
+     "Focused": "md.sys.elevation.level1",
+     "Pressed": "md.sys.elevation.level1",
+     "Dragged": "md.sys.elevation.level4"
+    }
+   }
+  },
+  "State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 360,
+   "layout.direction": "column",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": "md.sys.color.on-surface@8%",
+     "Focused": "md.sys.color.on-surface@10%",
+     "Pressed": "md.sys.color.on-surface@10%",
+     "Dragged": "md.sys.color.on-surface@16%"
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 12,
+     "Pressed": null,
+     "Dragged": null
+    }
+   }
+  },
+  "Focus indicator": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "INSTANCE",
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": true,
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": -2,
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": -2,
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 364,
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 364,
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "scale scale",
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 14,
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "md.sys.color.secondary",
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 3,
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "outside",
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "component": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": {
+      "visible": "Show focus indicator"
+     },
+     "Pressed": null,
+     "Dragged": null
+    }
+   }
+  }
+ }
+}

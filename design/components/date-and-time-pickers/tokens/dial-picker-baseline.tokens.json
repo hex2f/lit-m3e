@@ -1,0 +1,659 @@
+{
+ "component": "Dial picker (baseline)",
+ "figmaId": "52949:27916",
+ "axes": [
+  "Format",
+  "Orientation"
+ ],
+ "parts": {
+  "root": {
+   "width": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 572,
+     "Vertical": 328
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 384,
+     "Vertical": 520
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 0,
+     "Vertical": 20
+    }
+   },
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Header": {
+   "width": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 572,
+     "Vertical": 328
+    }
+   },
+   "height": 40,
+   "layout.padding": "24 24 0 24",
+   "layout.gap": 10
+  },
+  "Header/Title": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.label-medium"
+  },
+  "Input Selection": {
+   "width": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 572,
+     "Vertical": 328
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 256,
+     "Vertical": 372
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": "0 24 0 24",
+     "24 hour | Vertical": "0 36 0 36",
+     "12 hour | Horizontal": "0 24 0 24",
+     "12 hour | Vertical": "0 24 0 24"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 52,
+     "Vertical": 36
+    }
+   }
+  },
+  "Input Selection/Input": {
+   "width": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": null,
+     "24 hour | Vertical": null,
+     "12 hour | Horizontal": 216,
+     "12 hour | Vertical": 280
+    }
+   },
+   "height": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": null,
+     "24 hour | Vertical": null,
+     "12 hour | Horizontal": 256,
+     "12 hour | Vertical": 80
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": null,
+     "24 hour | Vertical": null,
+     "12 hour | Horizontal": "72 0 50 0",
+     "12 hour | Vertical": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": null,
+     "24 hour | Vertical": null,
+     "12 hour | Horizontal": 16,
+     "12 hour | Vertical": 12
+    }
+   }
+  },
+  "Input Selection/Input/Time picker inputs": {
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 216
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 80
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   }
+  },
+  "Input Selection/Input/Time picker inputs/Hour Input": {
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 96
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 80
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 7
+    }
+   }
+  },
+  "Input Selection/Input/Time picker inputs/Separator": {
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.on-surface"
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "mixed 57/64 tracking 0"
+    }
+   }
+  },
+  "Input Selection/Input/Time picker inputs/Minute Input": {
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 96
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 80
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 7
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 8
+    }
+   }
+  },
+  "Input Selection/Input/Period Selector": {
+   "width": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": null,
+     "24 hour | Vertical": null,
+     "12 hour | Horizontal": 216,
+     "12 hour | Vertical": 52
+    }
+   },
+   "height": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": null,
+     "24 hour | Vertical": null,
+     "12 hour | Horizontal": 38,
+     "12 hour | Vertical": 80
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 8
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.surface-container-high"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.outline"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 1
+    }
+   }
+  },
+  "Input Selection/Clock face - 12 hour": {
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 256
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 256
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "full (500)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.surface-container-highest"
+    }
+   }
+  },
+  "Input Selection/Time picker inputs": {
+   "width": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": 216,
+     "24 hour | Vertical": 256,
+     "12 hour | Horizontal": null,
+     "12 hour | Vertical": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": 256,
+     "24 hour | Vertical": 80,
+     "12 hour | Horizontal": null,
+     "12 hour | Vertical": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "0 0 0 0",
+     "12 hour": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Time picker inputs/Hour Input": {
+   "width": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": 96,
+     "24 hour | Vertical": 116,
+     "12 hour | Horizontal": null,
+     "12 hour | Vertical": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 80,
+     "12 hour": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "0 0 0 0",
+     "12 hour": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 7,
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Time picker inputs/Separator": {
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.on-surface",
+     "12 hour": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "mixed 57/64 tracking 0",
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Time picker inputs/Minute Input": {
+   "width": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": 96,
+     "24 hour | Vertical": 116,
+     "12 hour | Horizontal": null,
+     "12 hour | Vertical": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 80,
+     "12 hour": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "0 0 0 0",
+     "12 hour": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 7,
+     "12 hour": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 8,
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Clock face - 24 hour": {
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 256,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 256,
+     "12 hour": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "full (500)",
+     "12 hour": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.surface-container-highest",
+     "12 hour": null
+    }
+   }
+  },
+  "Actions": {
+   "width": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 572,
+     "Vertical": 328
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 88,
+     "Vertical": 68
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": "20 24 20 12",
+     "Vertical": "0 24 20 12"
+    }
+   },
+   "layout.gap": "auto"
+  },
+  "Actions/Icon button - standard": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Actions/Actions": {
+   "width": 135,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8
+  },
+  "Actions/Actions/Secondary button": {
+   "width": 76,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Actions/Actions/Primary button": {
+   "width": 51,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  }
+ }
+}

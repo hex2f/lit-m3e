@@ -1,0 +1,545 @@
+{
+ "component": "Scroll picker",
+ "figmaId": "59452:5796",
+ "axes": [
+  "Fomat",
+  "Configuration"
+ ],
+ "parts": {
+  "root": {
+   "width": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": 304,
+     "24-hour | Dialog": 240,
+     "12-hour | Inline": 288,
+     "24-hour | Inline": 288
+    }
+   },
+   "height": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": 200,
+     "24-hour | Dialog": 200,
+     "12-hour | Inline": 164,
+     "24-hour | Inline": 144
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "12 12 12 12",
+     "Inline": "12 8 12 12"
+    }
+   },
+   "layout.gap": 8,
+   "shape": 28,
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "md.sys.color.surface-container",
+     "Inline": null
+    }
+   },
+   "minWidth": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": null,
+     "Inline": 288
+    }
+   }
+  },
+  "Numbers and toggle": {
+   "width": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": 280,
+     "24-hour | Dialog": 216,
+     "12-hour | Inline": 268,
+     "24-hour | Inline": 268
+    }
+   },
+   "height": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": 120,
+     "24-hour | Dialog": 120,
+     "12-hour | Inline": 140,
+     "24-hour | Inline": 120
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 8,
+     "Inline": 4
+    }
+   }
+  },
+  "Numbers and toggle/Hour & Minute Selector": {
+   "width": 216,
+   "height": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": 120,
+     "24-hour | Dialog": 120,
+     "12-hour | Inline": 136,
+     "24-hour | Inline": 120
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Numbers and toggle/Hour & Minute Selector/Hour scroll field": {
+   "width": 100,
+   "height": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": 120,
+     "24-hour | Dialog": 120,
+     "12-hour | Inline": 136,
+     "24-hour | Inline": 120
+    }
+   },
+   "layout.padding": "0 3 0 3",
+   "layout.gap": 10,
+   "minWidth": 100,
+   "minHeight": 120,
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Numbers and toggle/Hour & Minute Selector/Separator": {
+   "width": 16,
+   "height": 74,
+   "layout.padding": "0 0 10 0",
+   "layout.gap": 10
+  },
+  "Numbers and toggle/Hour & Minute Selector/Separator/:": {
+   "fill": "md.sys.color.on-surface",
+   "typography": "md.sys.typescale.display-large-emphasized"
+  },
+  "Numbers and toggle/Hour & Minute Selector/Minute scroll field": {
+   "width": 100,
+   "height": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": 120,
+     "24-hour | Dialog": 120,
+     "12-hour | Inline": 136,
+     "24-hour | Inline": 120
+    }
+   },
+   "layout.padding": "0 3 0 3",
+   "layout.gap": 10,
+   "minWidth": 100,
+   "minHeight": 120,
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Numbers and toggle/AM-PM": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": null,
+     "Inline": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": null,
+     "24-hour | Dialog": null,
+     "12-hour | Inline": 140,
+     "24-hour | Inline": 48
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": null,
+     "Inline": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": null,
+     "24-hour | Dialog": null,
+     "12-hour | Inline": 4,
+     "24-hour | Inline": 0
+    }
+   }
+  },
+  "Numbers and toggle/AM-PM/Building Blocks-Period Selector - Inline": {
+   "width": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": null,
+     "24-hour | Dialog": null,
+     "12-hour | Inline": 40,
+     "24-hour | Inline": null
+    }
+   },
+   "height": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": null,
+     "24-hour | Dialog": null,
+     "12-hour | Inline": 88,
+     "24-hour | Inline": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": null,
+     "24-hour | Dialog": null,
+     "12-hour | Inline": "0 0 0 0",
+     "24-hour | Inline": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": null,
+     "24-hour | Dialog": null,
+     "12-hour | Inline": 8,
+     "24-hour | Inline": null
+    }
+   }
+  },
+  "Numbers and toggle/AM-PM/Icon button - standard": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": null,
+     "Inline": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": null,
+     "Inline": 48
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": null,
+     "Inline": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": null,
+     "Inline": 0
+    }
+   }
+  },
+  "Numbers and toggle/Building Blocks-Period Selector": {
+   "width": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": 56,
+     "24-hour | Dialog": null,
+     "12-hour | Inline": null,
+     "24-hour | Inline": null
+    }
+   },
+   "height": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": 120,
+     "24-hour | Dialog": null,
+     "12-hour | Inline": null,
+     "24-hour | Inline": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": "0 0 0 0",
+     "24-hour | Dialog": null,
+     "12-hour | Inline": null,
+     "24-hour | Inline": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": 8,
+     "24-hour | Dialog": null,
+     "12-hour | Inline": null,
+     "24-hour | Inline": null
+    }
+   }
+  },
+  "Actions": {
+   "width": {
+    "by": [
+     "Fomat",
+     "Configuration"
+    ],
+    "values": {
+     "12-hour | Dialog": 280,
+     "24-hour | Dialog": 216,
+     "12-hour | Inline": null,
+     "24-hour | Inline": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 48,
+     "Inline": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "0 0 0 0",
+     "Inline": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "auto",
+     "Inline": null
+    }
+   }
+  },
+  "Actions/Icon button - standard": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 48,
+     "Inline": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 48,
+     "Inline": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "0 0 0 0",
+     "Inline": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 0,
+     "Inline": null
+    }
+   }
+  },
+  "Actions/Actions": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 135,
+     "Inline": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 48,
+     "Inline": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "0 0 0 0",
+     "Inline": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 8,
+     "Inline": null
+    }
+   }
+  },
+  "Actions/Actions/Cancel button": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 76,
+     "Inline": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 48,
+     "Inline": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "0 0 0 0",
+     "Inline": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 0,
+     "Inline": null
+    }
+   }
+  },
+  "Actions/Actions/OK button": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 51,
+     "Inline": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 48,
+     "Inline": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "0 0 0 0",
+     "Inline": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 0,
+     "Inline": null
+    }
+   }
+  }
+ }
+}

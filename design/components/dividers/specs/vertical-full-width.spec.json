@@ -1,0 +1,53 @@
+{
+ "name": "Vertical/Full-width",
+ "figma": {
+  "id": "51816:5862",
+  "key": "e0f4b76425f7dc777ccd27e054b17caa2cd3c756",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51816-5862"
+ },
+ "description": "Dividers are one way to visually group components and create hierarchy. They can also be used to imply nested parent/child relationships.\n\nUse full width dividers to separate larger sections of unrelated content. They can be used directly on a surface or inside other components like cards or lists.",
+ "docs": [
+  "https://m3.material.io/components/divider/overview"
+ ],
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "51816:5862",
+   "size": [
+    1,
+    120
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 1,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed fixed",
+   "rotation": 0,
+   "clip": true
+  },
+  "Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 0,
+   "sizing": "fixed fill",
+   "rotation": -90,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center"
+  }
+ }
+}

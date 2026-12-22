@@ -1,0 +1,654 @@
+{
+ "component": "Stacked card",
+ "figmaId": "52346:27573",
+ "axes": [
+  "Style",
+  "Layout"
+ ],
+ "parts": {
+  "root": {
+   "width": 360,
+   "height": 480,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": 12
+  },
+  "Content": {
+   "width": 360,
+   "height": 480,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": 12
+  },
+  "Content/Slot-component": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 360
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 480
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "16 16 16 16"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 0
+    }
+   },
+   "shape": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 12
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "md.sys.color.primary-container"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 2
+    }
+   }
+  },
+  "Content/Header": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 360,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 72,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "12 4 12 16",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   }
+  },
+  "Content/Header/Content": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 292,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 48,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "0 0 0 0",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 16,
+     "Slot": null
+    }
+   }
+  },
+  "Content/Header/Content/Avatar": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 40,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 40,
+     "Slot": null
+    }
+   }
+  },
+  "Content/Header/Content/Text": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 236,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 48,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "0 0 0 0",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 4,
+     "Slot": null
+    }
+   }
+  },
+  "Content/Header/Content/Text/Header": {
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.on-surface",
+     "Slot": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.typescale.title-medium",
+     "Slot": null
+    }
+   }
+  },
+  "Content/Header/Content/Text/Subhead": {
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.on-surface",
+     "Slot": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.typescale.body-medium",
+     "Slot": null
+    }
+   }
+  },
+  "Content/Header/Icon button - standard": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 48,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 48,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "0 0 0 0",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   }
+  },
+  "Content/Media": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 360,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 188,
+     "Slot": null
+    }
+   }
+  },
+  "Content/Media/Media": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 360,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 188,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.surface-container-high + image(FIT)",
+     "Slot": null
+    }
+   }
+  },
+  "Content/Text content": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 360,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 220,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "16 16 16 16",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 32,
+     "Slot": null
+    }
+   }
+  },
+  "Content/Text content/Headline": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 328,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 44,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "0 0 0 0",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   }
+  },
+  "Content/Text content/Headline/Title": {
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.on-surface",
+     "Slot": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.typescale.body-large",
+     "Slot": null
+    }
+   }
+  },
+  "Content/Text content/Headline/Subhead": {
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.on-surface-variant",
+     "Slot": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.typescale.body-medium",
+     "Slot": null
+    }
+   }
+  },
+  "Content/Text content/Supporting text": {
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.on-surface-variant",
+     "Slot": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.typescale.body-medium",
+     "Slot": null
+    }
+   }
+  },
+  "Content/Text content/Actions": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 328,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 40,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "0 0 0 0",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 8,
+     "Slot": null
+    }
+   }
+  },
+  "Content/Text content/Actions/Secondary action": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 100,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 48,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "0 0 0 0",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   }
+  },
+  "Content/Text content/Actions/Primary action": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 82,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 48,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "0 0 0 0",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   }
+  },
+  "Background": {
+   "width": 360,
+   "height": 480,
+   "shape": 12,
+   "fill": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Outlined": "md.sys.color.surface",
+     "Elevated": "md.sys.color.surface-container-low",
+     "Filled": "md.sys.color.surface-container-highest"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Outlined": "md.sys.color.outline-variant",
+     "Elevated": null,
+     "Filled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Outlined": 1,
+     "Elevated": null,
+     "Filled": null
+    }
+   },
+   "elevation": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Outlined": null,
+     "Elevated": "md.sys.elevation.level1",
+     "Filled": null
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "name": ".Building Blocks/App bar/Content/Text Large",
+ "figma": {
+  "id": "58114:20551",
+  "key": "09cdd850a9a632bf08064b6c4b8951780ab2894f",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58114-20551"
+ },
+ "props": {
+  "Headline": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Show-supporting-text": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Supporting Text": {
+   "type": "TEXT",
+   "default": "Supporting text"
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "Large",
+   "options": [
+    "Large"
+   ]
+  },
+  "Alignment": {
+   "type": "VARIANT",
+   "default": "Centered",
+   "options": [
+    "Centered",
+    "Left"
+   ]
+  }
+ },
+ "axes": [
+  "Size",
+  "Alignment"
+ ],
+ "defaultVariant": {
+  "Size": "Large",
+  "Alignment": "Centered"
+ },
+ "variants": [
+  {
+   "id": "58114:20552",
+   "values": {
+    "Size": "Large",
+    "Alignment": "Centered"
+   },
+   "size": [
+    528,
+    76
+   ]
+  },
+  {
+   "id": "58114:20555",
+   "values": {
+    "Size": "Large",
+    "Alignment": "Left"
+   },
+   "size": [
+    528,
+    76
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 528,
+   "height": 76,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug"
+  },
+  "Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 528,
+   "height": 44,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.display-small",
+   "text.align": {
+    "by": [
+     "Alignment"
+    ],
+    "values": {
+     "Centered": "center",
+     "Left": null
+    }
+   },
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Supporting-text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 52,
+   "width": 528,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": {
+    "by": [
+     "Alignment"
+    ],
+    "values": {
+     "Centered": "center",
+     "Left": null
+    }
+   },
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show-supporting-text",
+    "characters": "Supporting Text"
+   }
+  }
+ }
+}

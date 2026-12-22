@@ -1,0 +1,1672 @@
+{
+ "name": "Input chip (baseline)",
+ "figma": {
+  "id": "53923:27888",
+  "key": "f369895d5378a1424c3734c0e734ab666abe35cf",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=53923-27888"
+ },
+ "section": "Baseilne",
+ "description": "Input chips represent discrete pieces of information entered by a user, such as Gmail contacts or filter options within a search field.",
+ "docs": [
+  "https://m3.material.io/components/chips/overview"
+ ],
+ "props": {
+  "Leading icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "54616:25441"
+  },
+  "Avatar": {
+   "type": "INSTANCE_SWAP",
+   "default": "50731:13713"
+  },
+  "Label text": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Show focus indicator": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show background": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show leading icon": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show closing icon": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Configuration": {
+   "type": "VARIANT",
+   "default": "Label only",
+   "options": [
+    "Label only",
+    "Label & avatar"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed",
+    "Dragged",
+    "Disabled"
+   ]
+  },
+  "Selected": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "False",
+    "True"
+   ]
+  }
+ },
+ "axes": [
+  "Configuration",
+  "State",
+  "Selected"
+ ],
+ "defaultVariant": {
+  "Configuration": "Label only",
+  "State": "Enabled",
+  "Selected": "False"
+ },
+ "variants": [
+  {
+   "id": "53923:27936",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Focused",
+    "Selected": "True"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "53923:27961",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Hovered",
+    "Selected": "True"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "53923:27986",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Enabled",
+    "Selected": "True"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "53923:28086",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Enabled",
+    "Selected": "False"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "53923:28069",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Enabled",
+    "Selected": "False"
+   },
+   "size": [
+    83,
+    32
+   ]
+  },
+  {
+   "id": "53923:28044",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Hovered",
+    "Selected": "False"
+   },
+   "size": [
+    83,
+    32
+   ]
+  },
+  {
+   "id": "53923:28019",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Focused",
+    "Selected": "False"
+   },
+   "size": [
+    83,
+    32
+   ]
+  },
+  {
+   "id": "53923:27969",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Enabled",
+    "Selected": "True"
+   },
+   "size": [
+    83,
+    32
+   ]
+  },
+  {
+   "id": "53923:27944",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Hovered",
+    "Selected": "True"
+   },
+   "size": [
+    83,
+    32
+   ]
+  },
+  {
+   "id": "53923:27919",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Focused",
+    "Selected": "True"
+   },
+   "size": [
+    83,
+    32
+   ]
+  },
+  {
+   "id": "53923:28061",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Hovered",
+    "Selected": "False"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "53923:28036",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Focused",
+    "Selected": "False"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "53923:28011",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Dragged",
+    "Selected": "False"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "53923:27911",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Dragged",
+    "Selected": "True"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "53923:27994",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Dragged",
+    "Selected": "False"
+   },
+   "size": [
+    83,
+    32
+   ]
+  },
+  {
+   "id": "53923:27894",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Dragged",
+    "Selected": "True"
+   },
+   "size": [
+    83,
+    32
+   ]
+  },
+  {
+   "id": "59444:2783",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Pressed",
+    "Selected": "False"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "59444:2796",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Pressed",
+    "Selected": "True"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "59444:2810",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Pressed",
+    "Selected": "False"
+   },
+   "size": [
+    83,
+    32
+   ]
+  },
+  {
+   "id": "59444:2827",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Pressed",
+    "Selected": "True"
+   },
+   "size": [
+    83,
+    32
+   ]
+  },
+  {
+   "id": "59444:2843",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Disabled",
+    "Selected": "False"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "59444:2856",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Disabled",
+    "Selected": "True"
+   },
+   "size": [
+    59,
+    32
+   ]
+  },
+  {
+   "id": "59444:2870",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Disabled",
+    "Selected": "False"
+   },
+   "size": [
+    83,
+    32
+   ]
+  },
+  {
+   "id": "59444:2887",
+   "values": {
+    "Configuration": "Label & avatar",
+    "State": "Disabled",
+    "Selected": "True"
+   },
+   "size": [
+    83,
+    32
+   ]
+  }
+ ],
+ "motion": [
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": 59,
+     "Label & avatar": 83
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": "hug fixed",
+     "Hovered": "hug fixed",
+     "Enabled": "hug fixed",
+     "Dragged": "hug fixed",
+     "Pressed": "hug fixed",
+     "Disabled": "hug hug"
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": 8,
+     "Label & avatar": 30
+    }
+   },
+   "fill": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Focused | True": "md.sys.color.secondary-container",
+     "Hovered | True": "md.sys.color.secondary-container",
+     "Enabled | True": "md.sys.color.secondary-container",
+     "Enabled | False": null,
+     "Hovered | False": null,
+     "Focused | False": null,
+     "Dragged | False": null,
+     "Dragged | True": "md.sys.color.secondary-container",
+     "Pressed | False": null,
+     "Pressed | True": "md.sys.color.secondary-container",
+     "Disabled | False": null,
+     "Disabled | True": "md.sys.color.on-surface-variant@10%"
+    }
+   },
+   "clip": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": null,
+     "Hovered": true,
+     "Enabled": true,
+     "Dragged": true,
+     "Pressed": true,
+     "Disabled": true
+    }
+   },
+   "stroke": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Focused | True": null,
+     "Hovered | True": null,
+     "Enabled | True": null,
+     "Enabled | False": "md.sys.color.outline-variant",
+     "Hovered | False": "md.sys.color.outline-variant",
+     "Focused | False": "md.sys.color.outline-variant",
+     "Dragged | False": "md.sys.color.outline-variant",
+     "Dragged | True": null,
+     "Pressed | False": "md.sys.color.outline-variant",
+     "Pressed | True": null,
+     "Disabled | False": "md.sys.color.on-surface@10%",
+     "Disabled | True": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 1
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "inside"
+    }
+   },
+   "elevation": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": "md.sys.elevation.level4",
+     "Pressed": null,
+     "Disabled": null
+    }
+   }
+  },
+  "Background": {
+   "type": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "FRAME"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": true
+    }
+   },
+   "x": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 1
+    }
+   },
+   "y": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 1
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": 57,
+     "Label & avatar | False": 81,
+     "Label & avatar | True": null
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": 30
+    }
+   },
+   "sizing": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "stretch stretch"
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration",
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Label only | Focused | True": null,
+     "Label only | Hovered | True": null,
+     "Label only | Enabled | True": null,
+     "Label only | Enabled | False": 7,
+     "Label & avatar | Enabled | False": null,
+     "Label & avatar | Hovered | False": null,
+     "Label & avatar | Focused | False": "full (100)",
+     "Label & avatar | Enabled | True": null,
+     "Label & avatar | Hovered | True": null,
+     "Label & avatar | Focused | True": null,
+     "Label only | Hovered | False": 7,
+     "Label only | Focused | False": 7,
+     "Label only | Dragged | False": 7,
+     "Label only | Dragged | True": null,
+     "Label & avatar | Dragged | False": null,
+     "Label & avatar | Dragged | True": null,
+     "Label only | Pressed | False": 7,
+     "Label only | Pressed | True": null,
+     "Label & avatar | Pressed | False": null,
+     "Label & avatar | Pressed | True": null,
+     "Label only | Disabled | False": 7,
+     "Label only | Disabled | True": null,
+     "Label & avatar | Disabled | False": null,
+     "Label & avatar | Disabled | True": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": "md.sys.color.surface-container-low"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": null,
+     "False": {
+      "visible": "Show background"
+     }
+    }
+   }
+  },
+  "state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": 59,
+     "Label & avatar": 83
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Label only | Focused | True": "6 8 6 8",
+     "Label only | Hovered | True": "6 8 6 8",
+     "Label only | Enabled | True": "6 8 6 8",
+     "Label only | Enabled | False": "6 8 6 8",
+     "Label & avatar | Enabled | False": "4 8 4 4",
+     "Label & avatar | Hovered | False": "4 8 4 4",
+     "Label & avatar | Focused | False": "8 8 8 4",
+     "Label & avatar | Enabled | True": "4 8 4 4",
+     "Label & avatar | Hovered | True": "8 8 8 4",
+     "Label & avatar | Focused | True": "8 8 8 4",
+     "Label only | Hovered | False": "6 8 6 8",
+     "Label only | Focused | False": "6 8 6 8",
+     "Label only | Dragged | False": "6 8 6 8",
+     "Label only | Dragged | True": "6 8 6 8",
+     "Label & avatar | Dragged | False": "8 8 8 4",
+     "Label & avatar | Dragged | True": "8 8 8 4",
+     "Label only | Pressed | False": "6 8 6 8",
+     "Label only | Pressed | True": "6 8 6 8",
+     "Label & avatar | Pressed | False": "4 8 4 4",
+     "Label & avatar | Pressed | True": "8 8 8 4",
+     "Label only | Disabled | False": "6 8 6 8",
+     "Label only | Disabled | True": "6 8 6 8",
+     "Label & avatar | Disabled | False": "4 8 4 4",
+     "Label & avatar | Disabled | True": "4 8 4 4"
+    }
+   },
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "Configuration",
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Label only | Focused | True": "hug fill",
+     "Label only | Hovered | True": "hug fill",
+     "Label only | Enabled | True": "hug hug",
+     "Label only | Enabled | False": "hug hug",
+     "Label & avatar | Enabled | False": "hug hug",
+     "Label & avatar | Hovered | False": "hug hug",
+     "Label & avatar | Focused | False": "hug fill",
+     "Label & avatar | Enabled | True": "hug hug",
+     "Label & avatar | Hovered | True": "hug fill",
+     "Label & avatar | Focused | True": "hug fill",
+     "Label only | Hovered | False": "hug hug",
+     "Label only | Focused | False": "hug fill",
+     "Label only | Dragged | False": "hug fixed",
+     "Label only | Dragged | True": "hug fill",
+     "Label & avatar | Dragged | False": "hug fixed",
+     "Label & avatar | Dragged | True": "hug fill",
+     "Label only | Pressed | False": "hug hug",
+     "Label only | Pressed | True": "hug fill",
+     "Label & avatar | Pressed | False": "hug hug",
+     "Label & avatar | Pressed | True": "hug fill",
+     "Label only | Disabled | False": "hug hug",
+     "Label only | Disabled | True": "hug fill",
+     "Label & avatar | Disabled | False": "hug hug",
+     "Label & avatar | Disabled | True": "hug hug"
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration",
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Label only | Focused | True": 8,
+     "Label only | Hovered | True": null,
+     "Label only | Enabled | True": null,
+     "Label only | Enabled | False": null,
+     "Label & avatar | Enabled | False": null,
+     "Label & avatar | Hovered | False": null,
+     "Label & avatar | Focused | False": "full (100)",
+     "Label & avatar | Enabled | True": null,
+     "Label & avatar | Hovered | True": null,
+     "Label & avatar | Focused | True": "full (100)",
+     "Label only | Hovered | False": null,
+     "Label only | Focused | False": 8,
+     "Label only | Dragged | False": null,
+     "Label only | Dragged | True": null,
+     "Label & avatar | Dragged | False": null,
+     "Label & avatar | Dragged | True": "full (100)",
+     "Label only | Pressed | False": null,
+     "Label only | Pressed | True": null,
+     "Label & avatar | Pressed | False": null,
+     "Label & avatar | Pressed | True": null,
+     "Label only | Disabled | False": null,
+     "Label only | Disabled | True": null,
+     "Label & avatar | Disabled | False": null,
+     "Label & avatar | Disabled | True": null
+    }
+   },
+   "fill": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Focused | True": "md.sys.color.on-secondary-container@10%",
+     "Hovered | True": "md.sys.color.on-secondary-container@8%",
+     "Enabled | True": null,
+     "Enabled | False": null,
+     "Hovered | False": "md.sys.color.on-surface-variant@8%",
+     "Focused | False": "md.sys.color.on-surface-variant@10%",
+     "Dragged | False": "md.sys.color.on-surface@16%",
+     "Dragged | True": "md.sys.color.on-secondary-container@16%",
+     "Pressed | False": "md.sys.color.on-surface-variant@8%",
+     "Pressed | True": "md.sys.color.on-secondary-container@8%",
+     "Disabled | False": null,
+     "Disabled | True": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": "0.38"
+    }
+   }
+  },
+  "state-layer/Generic avatar": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": null,
+     "Label & avatar": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": null,
+     "Label & avatar": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": null,
+     "Label & avatar": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": null,
+     "Label & avatar": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": null,
+     "Label & avatar": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": null,
+     "Label & avatar": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": true,
+     "Label & avatar | True": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": null,
+     "Label & avatar": "full (100)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration",
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Label only | Focused | True": null,
+     "Label only | Hovered | True": null,
+     "Label only | Enabled | True": null,
+     "Label only | Enabled | False": null,
+     "Label & avatar | Enabled | False": "md.sys.color.on-surface-variant",
+     "Label & avatar | Hovered | False": "md.sys.color.on-surface-variant",
+     "Label & avatar | Focused | False": "md.sys.color.on-surface-variant",
+     "Label & avatar | Enabled | True": "md.sys.color.on-secondary-container",
+     "Label & avatar | Hovered | True": "md.sys.color.on-secondary-container",
+     "Label & avatar | Focused | True": "md.sys.color.on-secondary-container",
+     "Label only | Hovered | False": null,
+     "Label only | Focused | False": null,
+     "Label only | Dragged | False": null,
+     "Label only | Dragged | True": null,
+     "Label & avatar | Dragged | False": "md.sys.color.on-surface-variant",
+     "Label & avatar | Dragged | True": "md.sys.color.on-secondary-container",
+     "Label only | Pressed | False": null,
+     "Label only | Pressed | True": null,
+     "Label & avatar | Pressed | False": "md.sys.color.on-surface-variant",
+     "Label & avatar | Pressed | True": "md.sys.color.on-secondary-container",
+     "Label only | Disabled | False": null,
+     "Label only | Disabled | True": null,
+     "Label & avatar | Disabled | False": "md.sys.color.on-surface",
+     "Label & avatar | Disabled | True": "md.sys.color.on-surface"
+    }
+   },
+   "component": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": {
+      "ref": "Generic avatar",
+      "id": "50731:13713",
+      "unresolved": true
+     },
+     "Label & avatar | True": {
+      "ref": "Generic avatar",
+      "id": "50731:13723",
+      "unresolved": true
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": {
+      "Letter": "A",
+      "Style": "Avatar"
+     },
+     "Label & avatar | True": {
+      "Letter": "A",
+      "Style": "Check"
+     }
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": {
+      "mainComponent": "Avatar"
+     },
+     "Label & avatar | True": null
+    }
+   }
+  },
+  "state-layer/Generic avatar/Check": {
+   "type": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 24.21
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 24.21
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": "center center"
+    }
+   },
+   "component": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": {
+      "ref": "Check",
+      "id": "50656:8964",
+      "unresolved": true
+     }
+    }
+   }
+  },
+  "state-layer/Generic avatar/Check/icon": {
+   "type": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 3.44
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 5.64
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 17.74
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 13.53
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration",
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Label only | Focused | True": null,
+     "Label only | Hovered | True": null,
+     "Label only | Enabled | True": null,
+     "Label only | Enabled | False": null,
+     "Label & avatar | Enabled | False": null,
+     "Label & avatar | Hovered | False": null,
+     "Label & avatar | Focused | False": null,
+     "Label & avatar | Enabled | True": "md.sys.color.on-secondary",
+     "Label & avatar | Hovered | True": "md.sys.color.on-secondary",
+     "Label & avatar | Focused | True": "md.sys.color.on-secondary",
+     "Label only | Hovered | False": null,
+     "Label only | Focused | False": null,
+     "Label only | Dragged | False": null,
+     "Label only | Dragged | True": null,
+     "Label & avatar | Dragged | False": null,
+     "Label & avatar | Dragged | True": "md.sys.color.on-secondary",
+     "Label only | Pressed | False": null,
+     "Label only | Pressed | True": null,
+     "Label & avatar | Pressed | False": null,
+     "Label & avatar | Pressed | True": "md.sys.color.on-secondary",
+     "Label only | Disabled | False": null,
+     "Label only | Disabled | True": null,
+     "Label & avatar | Disabled | False": null,
+     "Label & avatar | Disabled | True": "md.sys.color.surface"
+    }
+   },
+   "pathMissing": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": true
+    }
+   }
+  },
+  "state-layer/Generic avatar/Avatar Placeholder": {
+   "type": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": "VECTOR",
+     "Label & avatar | True": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": 3.54,
+     "Label & avatar | True": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": 6,
+     "Label & avatar | True": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": 16.91,
+     "Label & avatar | True": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": 15.38,
+     "Label & avatar | True": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": "scale scale",
+     "Label & avatar | True": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration",
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Label only | Focused | True": null,
+     "Label only | Hovered | True": null,
+     "Label only | Enabled | True": null,
+     "Label only | Enabled | False": null,
+     "Label & avatar | Enabled | False": "md.sys.color.on-primary",
+     "Label & avatar | Hovered | False": "md.sys.color.on-primary",
+     "Label & avatar | Focused | False": "md.sys.color.on-primary",
+     "Label & avatar | Enabled | True": null,
+     "Label & avatar | Hovered | True": null,
+     "Label & avatar | Focused | True": null,
+     "Label only | Hovered | False": null,
+     "Label only | Focused | False": null,
+     "Label only | Dragged | False": null,
+     "Label only | Dragged | True": null,
+     "Label & avatar | Dragged | False": "md.sys.color.on-primary",
+     "Label & avatar | Dragged | True": null,
+     "Label only | Pressed | False": null,
+     "Label only | Pressed | True": null,
+     "Label & avatar | Pressed | False": "md.sys.color.on-primary",
+     "Label & avatar | Pressed | True": null,
+     "Label only | Disabled | False": null,
+     "Label only | Disabled | True": null,
+     "Label & avatar | Disabled | False": "md.sys.color.surface",
+     "Label & avatar | Disabled | True": null
+    }
+   },
+   "pathMissing": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": true,
+     "Label & avatar | True": null
+    }
+   }
+  },
+  "state-layer/Leading icon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": "INSTANCE",
+     "Label & avatar": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": true,
+     "Label & avatar": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": 8,
+     "Label & avatar": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": 7,
+     "Label & avatar": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": 18,
+     "Label & avatar": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": 18,
+     "Label & avatar": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": "fixed fixed",
+     "Label & avatar": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": true,
+     "Label & avatar": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": "local_taxi",
+     "Label & avatar": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": {
+      "visible": "Show leading icon",
+      "mainComponent": "Leading icon"
+     },
+     "Label & avatar": null
+    }
+   }
+  },
+  "state-layer/Text content": {
+   "type": "FRAME",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": 8,
+     "Label & avatar": 32
+    }
+   },
+   "y": 6,
+   "width": 43,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 4 0 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.strokesInLayout": true,
+   "sizing": "hug hug"
+  },
+  "state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 4,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Focused | True": "md.sys.color.on-secondary-container",
+     "Hovered | True": "md.sys.color.on-secondary-container",
+     "Enabled | True": "md.sys.color.on-secondary-container",
+     "Enabled | False": "md.sys.color.on-surface-variant",
+     "Hovered | False": "md.sys.color.on-surface-variant",
+     "Focused | False": "md.sys.color.on-surface-variant",
+     "Dragged | False": "md.sys.color.on-surface-variant",
+     "Dragged | True": "md.sys.color.on-secondary-container",
+     "Pressed | False": "md.sys.color.on-surface-variant",
+     "Pressed | True": "md.sys.color.on-secondary-container",
+     "Disabled | False": "md.sys.color.on-surface",
+     "Disabled | True": "md.sys.color.on-surface"
+    }
+   },
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "state-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Label only": 55,
+     "Label & avatar": 79
+    }
+   },
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "close",
+   "bindings": {
+    "visible": "Show closing icon"
+   }
+  },
+  "Focus indicator": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": "INSTANCE",
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": true,
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": -2,
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": -2,
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Label only | Focused": 63,
+     "Label only | Hovered": null,
+     "Label only | Enabled": null,
+     "Label & avatar | Enabled": null,
+     "Label & avatar | Hovered": null,
+     "Label & avatar | Focused": 87,
+     "Label only | Dragged": null,
+     "Label & avatar | Dragged": null,
+     "Label only | Pressed": null,
+     "Label & avatar | Pressed": null,
+     "Label only | Disabled": null,
+     "Label & avatar | Disabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 36,
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": "fixed fixed",
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": true,
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": "stretch stretch",
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Label only | Focused": 10,
+     "Label only | Hovered": null,
+     "Label only | Enabled": null,
+     "Label & avatar | Enabled": null,
+     "Label & avatar | Hovered": null,
+     "Label & avatar | Focused": "full (100)",
+     "Label only | Dragged": null,
+     "Label & avatar | Dragged": null,
+     "Label only | Pressed": null,
+     "Label & avatar | Pressed": null,
+     "Label only | Disabled": null,
+     "Label & avatar | Disabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": "md.sys.color.secondary",
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": 3,
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": "outside",
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "component": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Focused": {
+      "visible": "Show focus indicator"
+     },
+     "Hovered": null,
+     "Enabled": null,
+     "Dragged": null,
+     "Pressed": null,
+     "Disabled": null
+    }
+   }
+  }
+ }
+}

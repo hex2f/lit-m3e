@@ -1,0 +1,74 @@
+{
+ "name": ".Building Blocks/Favicon (baseline)",
+ "figma": {
+  "id": "52999:31408",
+  "key": "09ddf646bc87bdd7228de4b0601ec81d14a3824a",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52999-31408"
+ },
+ "section": "Baseilne",
+ "props": {
+  "Label text": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Leading icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "54616:25441"
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "52999:31408",
+   "size": [
+    18,
+    18
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed"
+  },
+  "mask": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 18,
+   "height": 18,
+   "constraints": "scale scale",
+   "mask": "ALPHA",
+   "fill": "#000000"
+  },
+  "favicon": {
+   "type": "GROUP",
+   "x": -1,
+   "y": -1,
+   "width": 20,
+   "height": 20
+  },
+  "favicon/Rectangle": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 20,
+   "height": 20,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface"
+  },
+  "favicon/Netflix_Symbol_RGB": {
+   "type": "RECTANGLE",
+   "x": 4,
+   "y": 3,
+   "width": 12,
+   "height": 14,
+   "constraints": "scale scale",
+   "fill": "image(CROP)"
+  }
+ }
+}

@@ -1,0 +1,1042 @@
+{
+ "name": "Navigation Drawer",
+ "figma": {
+  "id": "51593:5827",
+  "key": "ef62484632ed3d43fb2377378acd395546d54868",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51593-5827"
+ },
+ "section": "Deprecated",
+ "description": "Navigation drawers provide access to destinations and app functionality, such as switching accounts. They can either be permanently on-screen or opened and closed by a navigation menu icon.\n\nNavigation drawers are recommended for apps with 5 or more top-level destinations, apps with 2 or more levels of navigation hierarchy, quick navigation between unrelated destinations, or replacing the navigation rail or navigation bar on large screens.\n\n🛠 Additional options \nNav Item - Can be edited by selecting individual item and  selecting style, states, icons, and metadata from the variant properties.",
+ "docs": [
+  "https://m3.material.io/components/navigation-drawer/overview"
+ ],
+ "props": {
+  "Content": {
+   "type": "SLOT"
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "51593:5827",
+   "size": [
+    360,
+    754
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 360,
+   "height": 754,
+   "layout.direction": "column",
+   "layout.padding": "12 12 12 12",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "md.sys.shape.corner.large (16)",
+   "fill": "md.sys.color.surface-container-low"
+  },
+  "Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": 12,
+   "width": 336,
+   "height": 730,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fill",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Content/Section header 1": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "18 16 18 16",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Section header",
+    "page": "Navigation"
+   },
+   "component.props": {
+    "Section Header": "Mail"
+   }
+  },
+  "Content/Section header 1/Left": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 18,
+   "width": 28,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Section header 1/Left/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 28,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Mail",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Section Header"
+   }
+  },
+  "Content/Nav item 1": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 56,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.secondary-container",
+   "component": {
+    "ref": "Building Blocks / Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "True",
+     "State": "Enabled",
+     "Show icon": "True"
+    }
+   },
+   "component.props": {
+    "Icon": "54659:23620",
+    "Badge label text": "24",
+    "Label text": "Inbox",
+    "Show badge label": true,
+    "Selected": "True",
+    "State": "Enabled",
+    "Show icon": "True"
+   }
+  },
+  "Content/Nav item 1/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Nav item 1/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "inbox",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Nav item 1/state-layer/Label": {
+   "type": "TEXT",
+   "x": 52,
+   "y": 18,
+   "width": 231,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Inbox",
+   "typography": "md.sys.typescale.label-large-emphasized",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Nav item 1/state-layer/Badge label text": {
+   "type": "TEXT",
+   "x": 295,
+   "y": 18,
+   "width": 17,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "24",
+   "typography": "md.sys.typescale.label-large-emphasized",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show badge label",
+    "characters": "Badge label text"
+   }
+  },
+  "Content/Nav item 2": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 112,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Show icon": "True"
+    }
+   },
+   "component.props": {
+    "Label text": "Outbox",
+    "Icon": "54638:25486",
+    "Badge label text": "100+",
+    "Show badge label": false,
+    "Selected": "False",
+    "State": "Enabled",
+    "Show icon": "True"
+   }
+  },
+  "Content/Nav item 2/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Nav item 2/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "send",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Nav item 2/state-layer/Label": {
+   "type": "TEXT",
+   "x": 52,
+   "y": 18,
+   "width": 260,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Outbox",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Nav item 3": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 168,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Show icon": "True"
+    }
+   },
+   "component.props": {
+    "Label text": "Favorites",
+    "Icon": "54638:25415",
+    "Badge label text": "100+",
+    "Show badge label": false,
+    "Selected": "False",
+    "State": "Enabled",
+    "Show icon": "True"
+   }
+  },
+  "Content/Nav item 3/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Nav item 3/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "favorite",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Nav item 3/state-layer/Label": {
+   "type": "TEXT",
+   "x": 52,
+   "y": 18,
+   "width": 260,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Favorites",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Nav item 4": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 224,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Show icon": "True"
+    }
+   },
+   "component.props": {
+    "Label text": "Trash",
+    "Icon": "54616:25471",
+    "Badge label text": "100+",
+    "Show badge label": false,
+    "Selected": "False",
+    "State": "Enabled",
+    "Show icon": "True"
+   }
+  },
+  "Content/Nav item 4/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Nav item 4/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "delete",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Nav item 4/state-layer/Label": {
+   "type": "TEXT",
+   "x": 52,
+   "y": 18,
+   "width": 260,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Trash",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Divider 1": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 280,
+   "width": 336,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Middle-inset",
+    "page": "Dividers"
+   }
+  },
+  "Content/Divider 1/Divider": {
+   "type": "LINE",
+   "x": 16,
+   "y": 1,
+   "width": 304,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center"
+  },
+  "Content/Section header 2": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 281,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "18 16 18 16",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Section header",
+    "page": "Navigation"
+   },
+   "component.props": {
+    "Section Header": "Labels"
+   }
+  },
+  "Content/Section header 2/Left": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 18,
+   "width": 42,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Section header 2/Left/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 42,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Labels",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Section Header"
+   }
+  },
+  "Content/Nav item 5": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 337,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Show icon": "True"
+    }
+   },
+   "component.props": {
+    "Label text": "Label",
+    "Icon": "54616:25481",
+    "Badge label text": "100+",
+    "Show badge label": false,
+    "Selected": "False",
+    "State": "Enabled",
+    "Show icon": "True"
+   }
+  },
+  "Content/Nav item 5/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Nav item 5/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "folder",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Nav item 5/state-layer/Label": {
+   "type": "TEXT",
+   "x": 52,
+   "y": 18,
+   "width": 260,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Nav item 6": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 393,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Show icon": "True"
+    }
+   },
+   "component.props": {
+    "Label text": "Label",
+    "Icon": "54616:25481",
+    "Badge label text": "100+",
+    "Show badge label": false,
+    "Selected": "False",
+    "State": "Enabled",
+    "Show icon": "True"
+   }
+  },
+  "Content/Nav item 6/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Nav item 6/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "folder",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Nav item 6/state-layer/Label": {
+   "type": "TEXT",
+   "x": 52,
+   "y": 18,
+   "width": 260,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Nav item 7": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 449,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Show icon": "True"
+    }
+   },
+   "component.props": {
+    "Label text": "Label",
+    "Icon": "54616:25481",
+    "Badge label text": "100+",
+    "Show badge label": false,
+    "Selected": "False",
+    "State": "Enabled",
+    "Show icon": "True"
+   }
+  },
+  "Content/Nav item 7/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Nav item 7/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "folder",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Nav item 7/state-layer/Label": {
+   "type": "TEXT",
+   "x": 52,
+   "y": 18,
+   "width": 260,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Divider 2": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 505,
+   "width": 336,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Middle-inset",
+    "page": "Dividers"
+   }
+  },
+  "Content/Divider 2/Divider": {
+   "type": "LINE",
+   "x": 16,
+   "y": 1,
+   "width": 304,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center"
+  },
+  "Content/Section header 3": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 506,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "18 16 18 16",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Section header",
+    "page": "Navigation"
+   },
+   "component.props": {
+    "Section Header": "Labels"
+   }
+  },
+  "Content/Section header 3/Left": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 18,
+   "width": 42,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Section header 3/Left/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 42,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Labels",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Section Header"
+   }
+  },
+  "Content/Nav item 8": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 562,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Show icon": "True"
+    }
+   },
+   "component.props": {
+    "Label text": "Label",
+    "Icon": "54616:25481",
+    "Badge label text": "100+",
+    "Show badge label": false,
+    "Selected": "False",
+    "State": "Enabled",
+    "Show icon": "True"
+   }
+  },
+  "Content/Nav item 8/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Nav item 8/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "folder",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Nav item 8/state-layer/Label": {
+   "type": "TEXT",
+   "x": 52,
+   "y": 18,
+   "width": 260,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Nav item 9": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 618,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Show icon": "True"
+    }
+   },
+   "component.props": {
+    "Label text": "Label",
+    "Icon": "54616:25481",
+    "Badge label text": "100+",
+    "Show badge label": false,
+    "Selected": "False",
+    "State": "Enabled",
+    "Show icon": "True"
+   }
+  },
+  "Content/Nav item 9/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Nav item 9/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "folder",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Nav item 9/state-layer/Label": {
+   "type": "TEXT",
+   "x": 52,
+   "y": 18,
+   "width": 260,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Nav item 10": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 674,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "component": {
+    "ref": "Building Blocks / Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Show icon": "True"
+    }
+   },
+   "component.props": {
+    "Label text": "Label",
+    "Icon": "54616:25481",
+    "Badge label text": "100+",
+    "Show badge label": false,
+    "Selected": "False",
+    "State": "Enabled",
+    "Show icon": "True"
+   }
+  },
+  "Content/Nav item 10/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 336,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Nav item 10/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "folder",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Nav item 10/state-layer/Label": {
+   "type": "TEXT",
+   "x": 52,
+   "y": 18,
+   "width": 260,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  }
+ }
+}

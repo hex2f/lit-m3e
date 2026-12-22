@@ -1,0 +1,129 @@
+{
+ "component": "Building Blocks / Nav item",
+ "figmaId": "51593:5254",
+ "axes": [
+  "Selected",
+  "State",
+  "Show icon"
+ ],
+ "parts": {
+  "root": {
+   "width": 274,
+   "height": 56,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "shape": "full (100)",
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.secondary-container"
+    }
+   }
+  },
+  "state-layer": {
+   "width": 274,
+   "height": 56,
+   "layout.padding": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "16 24 16 16",
+     "False": "16 24 16 24"
+    }
+   },
+   "layout.gap": 12,
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Enabled": null,
+     "False | Hovered": "md.sys.color.on-surface@8%",
+     "False | Focused": "md.sys.color.on-surface@10%",
+     "False | Pressed": "md.sys.color.on-surface@10%",
+     "True | Enabled": null,
+     "True | Hovered": "md.sys.color.on-secondary-container@8%",
+     "True | Focused": "md.sys.color.on-secondary-container@10%",
+     "True | Pressed": "md.sys.color.on-secondary-container@10%"
+    }
+   }
+  },
+  "state-layer/Icon": {
+   "width": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 24,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 24,
+     "False": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Selected",
+     "Show icon"
+    ],
+    "values": {
+     "False | True": "md.sys.color.on-surface-variant",
+     "True | True": "md.sys.color.on-secondary-container",
+     "False | False": null,
+     "True | False": null
+    }
+   }
+  },
+  "state-layer/Label": {
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": "md.sys.color.on-secondary-container"
+    }
+   },
+   "typography": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.typescale.label-large",
+     "True": "md.sys.typescale.label-large-emphasized"
+    }
+   }
+  },
+  "state-layer/Badge label text": {
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": "md.sys.color.on-secondary-container"
+    }
+   },
+   "typography": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.typescale.label-large",
+     "True": "md.sys.typescale.label-large-emphasized"
+    }
+   }
+  }
+ }
+}

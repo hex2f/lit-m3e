@@ -1,0 +1,115 @@
+{
+ "name": "Building blocks/Multi-ratio items/4:3",
+ "figma": {
+  "id": "58973:3168",
+  "key": "a8ac4bd8f6ff758dd25178cca69f9a241d5770bb",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58973-3168"
+ },
+ "props": {
+  "Supporting text": {
+   "type": "TEXT",
+   "default": "Supporting Text"
+  },
+  "Label text": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Show supporting text": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show carousel text": {
+   "type": "BOOLEAN",
+   "default": false
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "58973:3168",
+   "size": [
+    271,
+    204
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 271,
+   "height": 204,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Carousel text": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 271,
+   "height": 204,
+   "sizing": "fixed fixed",
+   "bindings": {
+    "visible": "Show carousel text"
+   }
+  },
+  "Carousel text/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 271,
+   "height": 204,
+   "layout.direction": "column",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 4,
+   "layout.justify": "max",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "fill": "gradient_linear(#ffffff00 0%, #00000080 100%)"
+  },
+  "Carousel text/Content/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 164,
+   "width": 40,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "#ffffff",
+   "text": "Label",
+   "typography": "md.sys.typescale.title-medium",
+   "text.valign": "bottom",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Carousel text/Content/Supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 16,
+   "y": 172,
+   "width": 86,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "#ffffff",
+   "text": "Supporting Text",
+   "typography": "md.sys.typescale.label-small",
+   "text.valign": "bottom",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  }
+ }
+}

@@ -1,0 +1,876 @@
+{
+ "name": "Building Blocks/Generic scroll field",
+ "figma": {
+  "id": "59452:5680",
+  "key": "643a0747dfa0a5b314ef9a6a50fdb2e8c42acb75",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59452-5680"
+ },
+ "props": {
+  "Time": {
+   "type": "TEXT",
+   "default": "07"
+  },
+  "Show Cursor": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Text input": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "False",
+    "True"
+   ]
+  },
+  "Scroll wheel": {
+   "type": "VARIANT",
+   "default": "True",
+   "options": [
+    "True",
+    "False"
+   ]
+  }
+ },
+ "axes": [
+  "Text input",
+  "Scroll wheel"
+ ],
+ "defaultVariant": {
+  "Text input": "False",
+  "Scroll wheel": "True"
+ },
+ "variants": [
+  {
+   "id": "59452:5681",
+   "values": {
+    "Text input": "False",
+    "Scroll wheel": "True"
+   },
+   "size": [
+    100,
+    120
+   ]
+  },
+  {
+   "id": "59452:5686",
+   "values": {
+    "Text input": "True",
+    "Scroll wheel": "False"
+   },
+   "size": [
+    100,
+    120
+   ]
+  },
+  {
+   "id": "59452:5690",
+   "values": {
+    "Text input": "False",
+    "Scroll wheel": "False"
+   },
+   "size": [
+    100,
+    120
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 100,
+   "height": 120,
+   "layout.direction": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "row",
+     "True": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "0 3 0 3",
+     "True": "28 10 28 10"
+    }
+   },
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "fill fill",
+     "True": "fill hug"
+    }
+   },
+   "minWidth": 100,
+   "minHeight": 120,
+   "clip": true,
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-lowest",
+   "stroke": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.primary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 2
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "inside"
+    }
+   }
+  },
+  "Time": {
+   "type": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 16.5
+    }
+   },
+   "y": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 28
+    }
+   },
+   "width": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 67
+    }
+   },
+   "height": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 64
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "hug hug"
+    }
+   }
+  },
+  "Time/07": {
+   "type": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 65
+    }
+   },
+   "height": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 64
+    }
+   },
+   "sizing": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.primary"
+    }
+   },
+   "text": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "07"
+    }
+   },
+   "typography": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.typescale.display-large-emphasized"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "width_and_height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": {
+      "characters": "Time"
+     }
+    }
+   }
+  },
+  "Time/Cursor": {
+   "type": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "RECTANGLE"
+    }
+   },
+   "x": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 65
+    }
+   },
+   "y": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 2
+    }
+   },
+   "height": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": 48
+    }
+   },
+   "sizing": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "fixed fixed"
+    }
+   },
+   "fill": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.primary"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": null,
+     "True": {
+      "visible": "Show Cursor"
+     }
+    }
+   }
+  },
+  "Numbers": {
+   "type": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "FRAME",
+     "True": null
+    }
+   },
+   "x": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": 17.5,
+     "True": null
+    }
+   },
+   "y": {
+    "by": [
+     "Text input",
+     "Scroll wheel"
+    ],
+    "values": {
+     "False | True": -18,
+     "True | False": null,
+     "False | False": 28
+    }
+   },
+   "width": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": 65,
+     "True": null
+    }
+   },
+   "height": {
+    "by": [
+     "Text input",
+     "Scroll wheel"
+    ],
+    "values": {
+     "False | True": 156,
+     "True | False": null,
+     "False | False": 64
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "column",
+     "True": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "0 0 0 0",
+     "True": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": -6,
+     "True": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "center",
+     "True": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "center",
+     "True": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "hug hug",
+     "True": null
+    }
+   }
+  },
+  "Numbers/06": {
+   "type": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "TEXT",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": 7,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": 51,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": 52,
+     "False": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "hug hug",
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "md.sys.color.outline",
+     "False": null
+    }
+   },
+   "text": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "06",
+     "False": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "md.sys.typescale.display-medium",
+     "False": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "width_and_height",
+     "False": null
+    }
+   }
+  },
+  "Numbers/07": {
+   "type": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "TEXT",
+     "True": null
+    }
+   },
+   "x": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": 0,
+     "True": null
+    }
+   },
+   "y": {
+    "by": [
+     "Text input",
+     "Scroll wheel"
+    ],
+    "values": {
+     "False | True": 46,
+     "True | False": null,
+     "False | False": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": 65,
+     "True": null
+    }
+   },
+   "height": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": 64,
+     "True": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "hug hug",
+     "True": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface",
+     "True": null
+    }
+   },
+   "text": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "07",
+     "True": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "md.sys.typescale.display-large-emphasized",
+     "True": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "center",
+     "True": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": "width_and_height",
+     "True": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "False": {
+      "characters": "Time"
+     },
+     "True": null
+    }
+   }
+  },
+  "Numbers/08": {
+   "type": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "TEXT",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": 7,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": 104,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": 51,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": 52,
+     "False": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "hug hug",
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "md.sys.color.outline",
+     "False": null
+    }
+   },
+   "text": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "08",
+     "False": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "md.sys.typescale.display-medium",
+     "False": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Scroll wheel"
+    ],
+    "values": {
+     "True": "width_and_height",
+     "False": null
+    }
+   }
+  }
+ }
+}
