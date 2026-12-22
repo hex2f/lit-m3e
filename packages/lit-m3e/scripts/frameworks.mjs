@@ -6,7 +6,7 @@
 //   frameworks/svelte.d.ts       types for the plain tags in Svelte
 //   frameworks/vue.d.ts          types for the plain tags in Vue templates
 //   vscode.html-custom-data.json completion in HTML files
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const pascal = (text) => text.replace(/(^|-)(\w)/g, (_, __, c) => c.toUpperCase());
@@ -34,8 +34,11 @@ const propsOf = (element) =>
 /** The form is given by its `id`, and the property returns the element. */
 const typeOf = (element, prop) =>
   prop.name === 'form' ? 'string' : `${element.name}['${prop.name}']`;
-/** React does not know custom properties, which style the components. */
-const STYLE = `type Style = CSSProperties & { [property: \`--\${string}\`]: string | number | undefined };\n`;
+/**
+ * React does not know custom properties, which style the components. Without the empty export, all
+ * types of the file would be exported, and clash in the index.
+ */
+const STYLE = `type Style = CSSProperties & { [property: \`--\${string}\`]: string | number | undefined };\nexport {};\n`;
 
 const isOverlayEvent = (event) => event.type.text === 'OverlayEvent';
 const handler = (element, event) =>
@@ -146,23 +149,7 @@ ${elements
 }
 
 function writeReact(byModule, out) {
-  writeFileSync(
-    join(out, 'wrap.js'),
-    `'use client';
-import { createElement } from 'react';
-
-// React has own plans for \`onClose\` and \`onChange\`. In lower case they are plain listeners.
-export const wrap = (tag, name, events) => {
-  const Component = (props) => {
-    const own = {};
-    for (const key in props) own[events[key] ?? key] = props[key];
-    return createElement(tag, own);
-  };
-  Component.displayName = name;
-  return Component;
-};
-`,
-  );
+  copyFileSync(new URL('react-wrap.js', import.meta.url), join(out, 'wrap.js'));
   const files = [];
   for (const [module, group] of byModule) {
     const file = module.split('/').at(-1).replace(/\.js$/, '');
@@ -176,7 +163,12 @@ ${STYLE}`;
       const name = pascal(element.tagName.replace(/^m3e-/, ''));
       const events = element.events.map((event) => [`on${pascal(event.name)}`, `on${event.name}`]);
       const props = propsOf(element);
-      js += `export const ${name} = /* @__PURE__ */ wrap('${element.tagName}', '${name}', ${JSON.stringify(Object.fromEntries(events))});\n`;
+      const attributes = Object.fromEntries(
+        props
+          .filter((prop) => prop.attribute && prop.attribute !== prop.name)
+          .map((prop) => [prop.name, prop.attribute]),
+      );
+      js += `export const ${name} = /* @__PURE__ */ wrap('${element.tagName}', '${name}', ${JSON.stringify(Object.fromEntries(events))}, ${JSON.stringify(attributes)});\n`;
       dts += `export interface ${name}Props
   extends Omit<
     HTMLAttributes<${element.name}>,

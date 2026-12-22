@@ -2,11 +2,11 @@
 export interface RadioMember extends HTMLElement {
   checked: boolean;
   value: string;
-  /** Cannot be chosen at the moment. */
+  /** Cannot be chosen at the moment. @internal */
   readonly inactive: boolean;
   checkValidity(): boolean;
   reportValidity(): boolean;
-  /** The set has changed: tell the form, and take the given place in it. */
+  /** The set has changed: tell the form, and take the given place in it. @internal */
   setChanged(place: { tabStop: boolean; position: number; size: number }): void;
 }
 

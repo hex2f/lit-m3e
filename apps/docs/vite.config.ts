@@ -8,6 +8,6 @@ export default defineConfig({
   base: process.env['DOCS_BASE'] ?? '/',
   // The docs run on the library's source, so that a change shows up at once.
   plugins: [docsPlugin(), m3eCss(), iconFont()],
-  resolve: { conditions: ['source', 'module', 'browser', 'development|production'] },
+  resolve: { conditions: ['@lit-m3e/source', 'module', 'browser', 'development|production'] },
   build: { target: 'esnext', chunkSizeWarningLimit: 800, assetsInlineLimit: 0 },
 });

@@ -186,6 +186,7 @@ export abstract class PickerElement extends FormControlElement {
   /** The element that opens the picker. For frameworks, and for one in another shadow root. */
   @property({ attribute: false }) anchorElement: HTMLElement | null = null;
 
+  /** @internal */
   @query('m3e-picker-popup') protected readonly popup!: PickerPopup | null;
 
   /** Open the picker. */

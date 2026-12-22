@@ -257,7 +257,7 @@ export class M3eTextField extends FieldElement {
     if (control) control.selectionEnd = at;
   }
 
-  get selectionDirection() {
+  get selectionDirection(): HTMLInputElement['selectionDirection'] {
     return this.#native?.selectionDirection ?? null;
   }
 
