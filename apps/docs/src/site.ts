@@ -74,9 +74,9 @@ function update() {
   const inPane = pane();
   render(
     html`
-      <a class="skip" href="#content">Skip to the content</a>
+      <nav aria-label="Shortcuts"><a class="skip" href="#content">Skip to the content</a></nav>
       <div class="shell">
-        <m3e-navigation-rail value=${value(section())} aria-label="Main">
+        <m3e-navigation-rail value=${value(section())} aria-label="Docs">
           ${destinations()}
         </m3e-navigation-rail>
         <div class="column">
@@ -126,7 +126,7 @@ function update() {
           </div>
         </div>
       </div>
-      <m3e-navigation-bar value=${value(section())} aria-label="Main">
+      <m3e-navigation-bar value=${value(section())} aria-label="Docs">
         ${destinations()}
       </m3e-navigation-bar>
     `,

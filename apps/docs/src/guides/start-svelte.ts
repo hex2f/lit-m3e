@@ -11,6 +11,23 @@ export default page({
       <h2>Types</h2>
       <p>Add them once, for example in <code>src/app.d.ts</code>:</p>
       ${codeBlock(snippet('ts', `import 'lit-m3e/svelte';`))}
+      <p>
+        Svelte warns about a click on a tag that it does not know. The elements bring their roles
+        and keys along, so leave these warnings out in <code>svelte.config.js</code>:
+      </p>
+      ${codeBlock(
+        snippet(
+          'ts',
+          `
+          export default {
+            compilerOptions: {
+              warningFilter: ({ code, message }) =>
+                !(code.startsWith('a11y') && message.includes('<m3e-')),
+            },
+          };
+          `,
+        ),
+      )}
     </section>
 
     <section>

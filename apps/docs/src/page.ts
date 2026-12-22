@@ -8,7 +8,7 @@ export interface Code {
 
 export interface Demo {
   title: string;
-  /** What to look at, or when to use it. Markdown is not supported. */
+  /** What to look at, or when to use it. Of Markdown, only `code` is supported. */
   text?: string;
   /** The live example. Its template is also shown as the code, so keep it readable. */
   content: () => TemplateResult;

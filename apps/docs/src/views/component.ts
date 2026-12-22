@@ -11,12 +11,16 @@ import { href } from '../router.js';
 import { codeLine } from './code.js';
 import { onThisPage, slug } from './toc.js';
 
+/** Text with `code` in it. */
+const withCode = (text: string) =>
+  text.split('`').map((part, i) => (i % 2 ? html`<code>${part}</code>` : part));
+
 const SOURCE = 'https://github.com/hex2f/lit-m3e/tree/main/packages/lit-m3e/src/';
 
 const example = (demo: Demo) => html`
   <section class="example" aria-labelledby=${slug(demo.title)}>
     <h2 id=${slug(demo.title)}><a href="#${slug(demo.title)}">${demo.title}</a></h2>
-    ${demo.text ? html`<p>${demo.text}</p>` : nothing}
+    ${demo.text ? html`<p>${withCode(demo.text)}</p>` : nothing}
     <div class="frame">
       ${demoTemplate(demo)}
       ${
@@ -134,7 +138,7 @@ export function componentView(
       <header class="page-header">
         <div>
           <h1 tabindex="-1">${page.title}</h1>
-          <p>${page.summary}</p>
+          <p>${withCode(page.summary)}</p>
           ${modules.length && !guide ? codeLine(importLine) : nothing}
           <div class="links">
             ${

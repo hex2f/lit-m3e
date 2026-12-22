@@ -126,7 +126,7 @@ const alarm = (hours: string, minutes: string, half: string, on: boolean) => htm
 const alarms = html`
   <m3e-theme source="#6442d6" scheme="dark">
     <div class="tile alarms">
-      <h3>Feeding times</h3>
+      <strong class="tile-title">Feeding times</strong>
       <div>${alarm('07', '30', 'AM', true)} ${alarm('12', '30', 'PM', false)}</div>
     </div>
   </m3e-theme>
@@ -136,7 +136,7 @@ const invitation = html`
   <m3e-theme source="#b3261e" variant="expressive" scheme="light">
     <div class="tile invitation">
       <img src=${landscape(6)} alt="" />
-      <h3>Music night out</h3>
+      <strong class="tile-title">Music night out</strong>
       <dl>
         <div>
           <dt>Where</dt>
@@ -167,7 +167,7 @@ const invitation = html`
 const people = html`
   <m3e-theme source="#0b57d0" scheme="light">
     <div class="tile people">
-      <h3>Aura wave</h3>
+      <strong class="tile-title">Aura wave</strong>
       <m3e-list variant="segmented" aria-label="Messages">
         ${[
           ['Andrea', 'They’ve just announced more seats', 3],
@@ -188,7 +188,7 @@ const people = html`
 const climate = html`
   <m3e-theme source="#c25e00" variant="vibrant" scheme="light">
     <div class="tile climate">
-      <h3>Living room</h3>
+      <strong class="tile-title">Living room</strong>
       <output class="digits">21°</output>
       <m3e-slider
         size="xl"
@@ -216,7 +216,7 @@ const format = (icon: string, label: string, on = false) => html`
 const editor = html`
   <m3e-theme source="#146c2e" variant="fruit-salad" scheme="light">
     <div class="tile editor">
-      <h3>Make it lush</h3>
+      <strong class="tile-title">Make it lush</strong>
       <p>Water the monstera on Sundays, and the fern whenever it looks at you like that.</p>
       <m3e-toolbar color="vibrant" aria-label="Text style">
         ${format('format_bold', 'Bold', true)} ${format('format_italic', 'Italic')}
@@ -242,7 +242,7 @@ const timer = html`
 const recipe = html`
   <m3e-theme source="#006a6a" scheme="dark">
     <div class="tile">
-      <h3>What is for dinner?</h3>
+      <strong class="tile-title">What is for dinner?</strong>
       <m3e-chip-set selection="multiple" aria-label="Filter">
         <m3e-chip selected>Quick</m3e-chip>
         <m3e-chip>Vegan</m3e-chip>
@@ -258,7 +258,7 @@ const loading = html`
   <m3e-theme source="#7a7a00" variant="vibrant" scheme="light">
     <div class="tile loading">
       <m3e-loading-indicator label="Finding a way"></m3e-loading-indicator>
-      <h3>Finding a way…</h3>
+      <strong class="tile-title">Finding a way…</strong>
     </div>
   </m3e-theme>
 `;

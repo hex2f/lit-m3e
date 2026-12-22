@@ -2,7 +2,7 @@
 :root {
   --display: 'Roboto Flex', Roboto, system-ui, sans-serif;
   --code-foreground: var(--md-sys-color-on-surface);
-  --code-token-comment: var(--md-sys-color-outline);
+  --code-token-comment: var(--md-sys-color-on-surface-variant);
   --code-token-keyword: var(--md-sys-color-primary);
   --code-token-string: var(--md-sys-color-tertiary);
   --code-token-string-expression: var(--md-sys-color-tertiary);
@@ -197,6 +197,7 @@ body > m3e-navigation-bar {
 
 .page-header {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 32px;
   margin-block-end: 64px;
 
@@ -526,6 +527,12 @@ pre {
     margin-block-start: 16px;
     border-radius: 20px;
     background: var(--md-sys-color-surface-container);
+  }
+}
+
+@media (width < 600px) {
+  .prose > pre {
+    white-space: pre-wrap;
   }
 }
 

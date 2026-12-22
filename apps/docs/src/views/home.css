@@ -97,7 +97,7 @@
   background: var(--md-sys-color-surface-container);
   color: var(--md-sys-color-on-surface);
 
-  & h3 {
+  & .tile-title {
     font: var(--md-sys-typescale-emphasized-title-large);
   }
 }
@@ -417,6 +417,7 @@
 
 .frameworks {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
   max-inline-size: 820px;
   margin: 120px auto 0;
@@ -462,6 +463,10 @@
       margin-block-start: -60px;
       --drift: -30px;
     }
+  }
+
+  .feature > div:first-child > m3e-button {
+    margin-inline-start: -12px;
   }
 
   .feature,

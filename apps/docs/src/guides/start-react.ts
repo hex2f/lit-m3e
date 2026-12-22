@@ -40,7 +40,9 @@ export default page({
       )}
       <p>
         <code>onChange</code> is the native event, not React’s version of it: it fires when a person
-        is done. For every letter there is <code>onInput</code>.
+        is done. For every letter there is <code>onInput</code>. A <code>style</code> can have the
+        custom properties of the component, such as
+        <code>style={{ '--m3e-dialog-width': '420px' }}</code>.
       </p>
     </section>
 
