@@ -1,0 +1,371 @@
+{
+ "component": "Examples/Messaging-Web",
+ "figmaId": "56615:46667",
+ "axes": [],
+ "parts": {
+  "root": {
+   "width": 905,
+   "height": 680,
+   "shape": 18,
+   "fill": "md.sys.color.surface",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 8
+  },
+  "Messages list": {
+   "width": 321,
+   "height": 632,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Messages list/Section header": {
+   "width": 321,
+   "height": 56,
+   "layout.padding": "18 16 18 16",
+   "layout.gap": 10,
+   "shape": "full (100)"
+  },
+  "Messages list/Section header/Left": {
+   "width": 92,
+   "height": 20,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12
+  },
+  "Messages list/Section header/Left/Label": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.title-small"
+  },
+  "Messages list/List item 01": {
+   "width": 321,
+   "height": 72,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 72,
+   "fill": "md.sys.color.surface"
+  },
+  "Messages list/List item 02": {
+   "width": 321,
+   "height": 72,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface"
+  },
+  "Messages list/List item 03": {
+   "width": 321,
+   "height": 72,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface"
+  },
+  "Messages list/List item 04": {
+   "width": 321,
+   "height": 72,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)"
+  },
+  "Messages list/List item 05": {
+   "width": 321,
+   "height": 72,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface"
+  },
+  "Messages list/List item 06": {
+   "width": 321,
+   "height": 72,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface"
+  },
+  "Messages list/List item 07": {
+   "width": 321,
+   "height": 72,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface"
+  },
+  "Messages list/List item 08": {
+   "width": 321,
+   "height": 72,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface"
+  },
+  "Content": {
+   "width": 528,
+   "height": 588,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/Conversation": {
+   "width": 528,
+   "height": 666,
+   "layout.padding": "0 0 16 0",
+   "layout.gap": 0,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Content/Conversation/App bar": {
+   "width": 529,
+   "height": 64,
+   "layout.padding": "8 12 8 12",
+   "layout.gap": "auto"
+  },
+  "Content/Conversation/Message": {
+   "width": 528,
+   "height": 320,
+   "layout.padding": "8 24 8 24",
+   "layout.gap": 4,
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Content/Conversation/Message/Message card": {
+   "width": 224,
+   "height": 246,
+   "layout.padding": "12 12 12 12",
+   "layout.gap": 6,
+   "shape": 12,
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Content/Conversation/Message/Message card/Image": {
+   "width": 200,
+   "height": 176,
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Conversation/Message/Message card/Text content": {
+   "width": 200,
+   "height": 40,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/Conversation/Message/Message card/Text content/Homemade Dumplings": {
+   "fill": "md.sys.color.on-surface",
+   "typography": "md.sys.typescale.body-medium"
+  },
+  "Content/Conversation/Message/Message card/Text content/everydumplingever.com": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.body-medium"
+  },
+  "Content/Conversation/Message/Send chat bubble": {
+   "width": 206,
+   "height": 44,
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "maxWidth": 380,
+   "minHeight": 44,
+   "shape": "20 20 8 20",
+   "fill": "md.sys.color.secondary"
+  },
+  "Content/Conversation/Message/Send chat bubble/chat text": {
+   "fill": "md.sys.color.on-secondary",
+   "typography": "md.sys.typescale.body-large"
+  },
+  "Content/Conversation/Reply message": {
+   "width": 528,
+   "height": 60,
+   "layout.padding": "8 24 8 24",
+   "layout.gap": 8,
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Content/Conversation/Reply message/Image": {
+   "width": 36,
+   "height": 36,
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Conversation/Reply message/Send chat bubble": {
+   "width": 178,
+   "height": 44,
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "maxWidth": 336,
+   "minHeight": 44,
+   "shape": "20 20 20 8",
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Content/Conversation/Reply message/Send chat bubble/chat text": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.body-large"
+  },
+  "Content/Conversation/Predictive responses": {
+   "width": 528,
+   "height": 60,
+   "layout.padding": "16 24 0 24",
+   "layout.gap": 8,
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Content/Conversation/Predictive responses/Bubble 1": {
+   "width": 106,
+   "height": 44,
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "minHeight": 44,
+   "shape": "20.03 20.03 8.01 20.03",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Content/Conversation/Predictive responses/Bubble 1/Text": {
+   "fill": "md.sys.color.on-secondary-container",
+   "typography": "md.sys.typescale.body-large"
+  },
+  "Content/Conversation/Predictive responses/Bubble 2": {
+   "width": 78,
+   "height": 44,
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "minHeight": 44,
+   "shape": "20.03 20.03 8.01 20.03",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Content/Conversation/Predictive responses/Bubble 2/Text": {
+   "fill": "md.sys.color.on-secondary-container",
+   "typography": "md.sys.typescale.body-large"
+  },
+  "Content/Conversation/Predictive responses/Bubble 3": {
+   "width": 78,
+   "height": 44,
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "minHeight": 44,
+   "shape": "20.03 20.03 8.01 20.03",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Content/Conversation/Predictive responses/Bubble 3/Text": {
+   "fill": "md.sys.color.on-secondary-container",
+   "typography": "md.sys.typescale.body-large"
+  },
+  "Content/Conversation/Message Input": {
+   "width": 528,
+   "height": 80,
+   "layout.padding": "12 24 12 24",
+   "layout.gap": 16
+  },
+  "Content/Conversation/Message Input/add_circle": {
+   "width": 24,
+   "height": 24,
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Content/Conversation/Message Input/mood": {
+   "width": 24,
+   "height": 24,
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Content/Conversation/Message Input/Search bar": {
+   "width": 400,
+   "height": 56,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Chrome browser bar": {
+   "width": 905,
+   "height": 68,
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 16,
+   "fill": "md.sys.color.surface",
+   "elevation": "0px 0.59px 0px 0px #00000026, inset 0px -0.59px 0px 0px #0000000d"
+  },
+  "Chrome browser bar/Icons": {
+   "width": 96,
+   "height": 24,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12
+  },
+  "Chrome browser bar/Icons/back": {
+   "width": 24,
+   "height": 24
+  },
+  "Chrome browser bar/Icons/back/icon": {
+   "width": 16,
+   "height": 16,
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Icons/forward": {
+   "width": 24,
+   "height": 24
+  },
+  "Chrome browser bar/Icons/forward/icon": {
+   "width": 16,
+   "height": 16,
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Icons/refresh": {
+   "width": 24,
+   "height": 24
+  },
+  "Chrome browser bar/Icons/refresh/icon": {
+   "width": 15.99,
+   "height": 16,
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Address Bar": {
+   "width": 677,
+   "height": 36,
+   "layout.padding": "6 16 6 16",
+   "layout.gap": "auto",
+   "shape": 46.08,
+   "fill": "md.sys.color.surface-container"
+  },
+  "Chrome browser bar/Address Bar/URL": {
+   "width": 625,
+   "height": 24,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8
+  },
+  "Chrome browser bar/Address Bar/URL/lock": {
+   "width": 15.36,
+   "height": 15.36
+  },
+  "Chrome browser bar/Address Bar/URL/lock/icon": {
+   "width": 10.24,
+   "height": 13.44,
+   "opacity": "0.65",
+   "fill": "md.sys.color.on-surface-variant"
+  },
+  "Chrome browser bar/Address Bar/URL/Text": {
+   "fill": "md.sys.color.on-surface",
+   "typography": "md.sys.typescale.body-large"
+  },
+  "Chrome browser bar/Address Bar/star": {
+   "width": 20,
+   "height": 20
+  },
+  "Chrome browser bar/Address Bar/star/icon": {
+   "width": 16.67,
+   "height": 15.83,
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Avatar": {
+   "width": 28,
+   "height": 28,
+   "shape": "full (109.09)",
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Avatar/M": {
+   "fill": "#ffffff",
+   "typography": "mixed 16/24 tracking 0.5"
+  },
+  "Chrome browser bar/more": {
+   "width": 24,
+   "height": 24
+  },
+  "Chrome browser bar/more/icon": {
+   "width": 4,
+   "height": 16,
+   "fill": "md.sys.color.outline"
+  }
+ }
+}

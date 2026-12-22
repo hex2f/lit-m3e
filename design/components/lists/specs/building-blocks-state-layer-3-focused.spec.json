@@ -1,0 +1,64 @@
+{
+ "name": "Building Blocks/state-layer/3. focused",
+ "figma": {
+  "id": "51964:70958",
+  "key": "0263567bf7eb41da21cac6de87e7b3d9e640e0ad",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51964-70958"
+ },
+ "section": "Baseline",
+ "props": {
+  "Show focus indicator": {
+   "type": "BOOLEAN",
+   "default": false
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "51964:70958",
+   "size": [
+    40,
+    40
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 40,
+   "height": 40
+  },
+  "Rectangle 2": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface@10%"
+  },
+  "Focus indicator": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 3,
+   "y": 3,
+   "width": 34,
+   "height": 34,
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 12,
+   "stroke": "md.sys.color.secondary",
+   "stroke.width": 3,
+   "stroke.align": "outside",
+   "component": {
+    "ref": "Focus indicator",
+    "page": "Utilities"
+   },
+   "bindings": {
+    "visible": "Show focus indicator"
+   }
+  }
+ }
+}

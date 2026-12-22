@@ -1,0 +1,108 @@
+{
+ "component": "Building blocks/List item/Accordion buttton",
+ "figmaId": "59106:13414",
+ "axes": [
+  "Type",
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": 32,
+   "height": 40,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "minWidth": 32,
+   "shape": 60,
+   "fill": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Expand | Enabled": "md.sys.color.surface",
+     "Expand | Hovered": null,
+     "Expand | Focused": null,
+     "Expand | Pressed": null,
+     "Collapse | Enabled": "md.sys.color.surface-container",
+     "Collapse | Hovered": null,
+     "Collapse | Focused": null,
+     "Collapse | Pressed": null
+    }
+   }
+  },
+  "Content": {
+   "width": 32,
+   "height": 32,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "full (100)",
+     "Hovered": "full (100)",
+     "Focused": "full (100)",
+     "Pressed": 8
+    }
+   }
+  },
+  "Content/State-layer": {
+   "width": 32,
+   "height": 32,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": "md.sys.color.on-surface-variant@8%",
+     "Focused": "md.sys.color.on-surface-variant@10%",
+     "Pressed": "md.sys.color.on-surface-variant@8%"
+    }
+   }
+  },
+  "Content/State-layer/Ripple": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 34
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 22
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": "md.sys.color.on-surface-variant@10%"
+    }
+   }
+  },
+  "Content/State-layer/Icon": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.on-surface-variant"
+  }
+ }
+}

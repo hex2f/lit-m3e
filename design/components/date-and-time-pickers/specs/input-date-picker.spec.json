@@ -447,8 +447,13 @@
      "Range": null,
      "Single input": {
       "ref": "Icon button - standard",
-      "id": "57994:10130",
-      "unresolved": true
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Wide",
+       "State": "Enabled"
+      }
      }
     }
    },
@@ -460,7 +465,7 @@
      "Range": null,
      "Single input": {
       "Show focus indicator": false,
-      "Icon": "54616:25497",
+      "Icon": "today",
       "Type": "Round",
       "Size": "Small",
       "Width": "Wide",
@@ -1001,8 +1006,14 @@
      "Range": null,
      "Single input": {
       "ref": "Text field",
-      "id": "52798:24683",
-      "unresolved": true
+      "page": "Text fields",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Focused",
+       "Configuration": "Input text",
+       "Leading icon": "False",
+       "Trailing icon": "False"
+      }
      }
     }
    },
@@ -1588,6 +1599,118 @@
     }
    }
   },
+  "Date/Text field/Text field/State-layer/Content/Input text container/Caret": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "VECTOR"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": true
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 39
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 0
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 16
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "fixed fixed"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "md.sys.color.primary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 1
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "center"
+    }
+   },
+   "stroke.cap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "square"
+    }
+   },
+   "path.stroke": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": [
+      "M0.5 0 L0.5 -0.5 L-0.5 -0.5 L-0.5 0 L0 0 L0.5 0 Z M-0.5 16 L-0.5 16.5 L0.5 16.5 L0.5 16 L0 16 L-0.5 16 Z M0 0 L-0.5 0 L-0.5 16 L0 16 L0.5 16 L0.5 0 L0 0 Z"
+     ]
+    }
+   }
+  },
   "Date/Text field/Text field/State-layer/Content/Label text container": {
    "type": {
     "by": [
@@ -1815,6 +1938,248 @@
      "Range": null,
      "Single input": {
       "characters": "Label text"
+     }
+    }
+   }
+  },
+  "Date/Text field/Supporting text": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "FRAME"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": true
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 56
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 280
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 20
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "4 16 0 16"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "min"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "stretch max"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": {
+      "visible": "Show supporting text"
+     }
+    }
+   }
+  },
+  "Date/Text field/Supporting text/supporting-text": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 16
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 248
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": 16
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "fill hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "Supporting text"
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "md.sys.typescale.body-small"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": "height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": null,
+     "Single input": {
+      "characters": "Supporting text"
      }
     }
    }
@@ -2130,8 +2495,13 @@
     "values": {
      "Range": {
       "ref": "Icon button - standard",
-      "id": "57994:10130",
-      "unresolved": true
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Wide",
+       "State": "Enabled"
+      }
      },
      "Single input": null
     }
@@ -2143,7 +2513,7 @@
     "values": {
      "Range": {
       "Show focus indicator": false,
-      "Icon": "54616:25497",
+      "Icon": "today",
       "Type": "Round",
       "Size": "Small",
       "Width": "Wide",
@@ -2684,8 +3054,14 @@
     "values": {
      "Range": {
       "ref": "Text field",
-      "id": "52798:24683",
-      "unresolved": true
+      "page": "Text fields",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Focused",
+       "Configuration": "Input text",
+       "Leading icon": "False",
+       "Trailing icon": "False"
+      }
      },
      "Single input": null
     }
@@ -3272,6 +3648,118 @@
     }
    }
   },
+  "Date return/Text field/Text field/State-layer/Content/Input text container/Caret": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "VECTOR",
+     "Single input": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": true,
+     "Single input": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 39,
+     "Single input": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 4,
+     "Single input": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 0,
+     "Single input": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 16,
+     "Single input": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "fixed fixed",
+     "Single input": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "md.sys.color.primary",
+     "Single input": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 1,
+     "Single input": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "center",
+     "Single input": null
+    }
+   },
+   "stroke.cap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "square",
+     "Single input": null
+    }
+   },
+   "path.stroke": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": [
+      "M0.5 0 L0.5 -0.5 L-0.5 -0.5 L-0.5 0 L0 0 L0.5 0 Z M-0.5 16 L-0.5 16.5 L0.5 16.5 L0.5 16 L0 16 L-0.5 16 Z M0 0 L-0.5 0 L-0.5 16 L0 16 L0.5 16 L0.5 0 L0 0 Z"
+     ],
+     "Single input": null
+    }
+   }
+  },
   "Date return/Text field/Text field/State-layer/Content/Label text container": {
    "type": {
     "by": [
@@ -3503,6 +3991,248 @@
     }
    }
   },
+  "Date return/Text field/Supporting text": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "FRAME",
+     "Single input": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": true,
+     "Single input": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 0,
+     "Single input": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 56,
+     "Single input": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 134,
+     "Single input": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 20,
+     "Single input": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "row",
+     "Single input": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "4 16 0 16",
+     "Single input": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 10,
+     "Single input": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "min",
+     "Single input": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "min",
+     "Single input": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "fixed fixed",
+     "Single input": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": true,
+     "Single input": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "stretch max",
+     "Single input": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": {
+      "visible": "Show supporting text"
+     },
+     "Single input": null
+    }
+   }
+  },
+  "Date return/Text field/Supporting text/supporting-text": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "TEXT",
+     "Single input": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 16,
+     "Single input": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 4,
+     "Single input": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 102,
+     "Single input": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 16,
+     "Single input": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "fill hug",
+     "Single input": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "md.sys.color.on-surface-variant",
+     "Single input": null
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "Supporting text",
+     "Single input": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "md.sys.typescale.body-small",
+     "Single input": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "height",
+     "Single input": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": {
+      "characters": "Supporting text"
+     },
+     "Single input": null
+    }
+   }
+  },
   "Date return/Text field#2": {
    "type": {
     "by": [
@@ -3619,8 +4349,14 @@
     "values": {
      "Range": {
       "ref": "Text field",
-      "id": "52798:25345",
-      "unresolved": true
+      "page": "Text fields",
+      "variant": {
+       "Style": "Outlined",
+       "State": "Enabled",
+       "Configuration": "Label text",
+       "Leading icon": "False",
+       "Trailing icon": "False"
+      }
      },
      "Single input": null
     }
@@ -4198,6 +4934,248 @@
     }
    }
   },
+  "Date return/Text field#2/Supporting text": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "FRAME",
+     "Single input": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": true,
+     "Single input": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 0,
+     "Single input": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 56,
+     "Single input": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 134,
+     "Single input": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 20,
+     "Single input": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "row",
+     "Single input": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "4 16 0 16",
+     "Single input": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 10,
+     "Single input": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "min",
+     "Single input": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "min",
+     "Single input": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "fixed fixed",
+     "Single input": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": true,
+     "Single input": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "stretch max",
+     "Single input": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": {
+      "visible": "Show supporting text"
+     },
+     "Single input": null
+    }
+   }
+  },
+  "Date return/Text field#2/Supporting text/supporting-text": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "TEXT",
+     "Single input": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 16,
+     "Single input": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 4,
+     "Single input": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 102,
+     "Single input": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": 16,
+     "Single input": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "fill hug",
+     "Single input": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "md.sys.color.on-surface-variant",
+     "Single input": null
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "Supporting text",
+     "Single input": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "md.sys.typescale.body-small",
+     "Single input": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": "height",
+     "Single input": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Range": {
+      "characters": "Supporting text"
+     },
+     "Single input": null
+    }
+   }
+  },
   "Local Actions": {
    "type": "FRAME",
    "x": 0,
@@ -4226,13 +5204,17 @@
    "sizing": "hug fixed",
    "component": {
     "ref": "Button - text",
-    "id": "57994:2264",
-    "unresolved": true
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
    },
    "component.props": {
     "Show focus indicator": false,
     "Show icon": true,
-    "Icon": "54616:25409",
+    "Icon": "stars_filled",
     "Label text": "Label",
     "Type": "Round",
     "Size": "Small",
@@ -4240,6 +5222,65 @@
    },
    "bindings": {
     "visible": "Show clear button"
+   }
+  },
+  "Local Actions/Clear button/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4,
+   "width": 95,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Local Actions/Clear button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 95,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Local Actions/Clear button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Local Actions/Clear button/Content/State-layer/Label": {
+   "type": "TEXT",
+   "x": 44,
+   "y": 10,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
    }
   },
   "Local Actions/Button container": {
@@ -4269,13 +5310,17 @@
    "sizing": "hug fixed",
    "component": {
     "ref": "Button - text",
-    "id": "57994:2264",
-    "unresolved": true
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
    },
    "component.props": {
     "Show focus indicator": false,
     "Show icon": false,
-    "Icon": "54616:25409",
+    "Icon": "stars_filled",
     "Label text": "Cancel",
     "Type": "Round",
     "Size": "Small",
@@ -4310,6 +5355,22 @@
    "layout.align": "center",
    "sizing": "hug hug"
   },
+  "Local Actions/Button container/Secondary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
   "Local Actions/Button container/Secondary button/Content/State-layer/Label": {
    "type": "TEXT",
    "x": 16,
@@ -4340,13 +5401,17 @@
    "sizing": "hug fixed",
    "component": {
     "ref": "Button - text",
-    "id": "57994:2264",
-    "unresolved": true
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
    },
    "component.props": {
     "Show focus indicator": false,
     "Show icon": false,
-    "Icon": "54616:25409",
+    "Icon": "stars_filled",
     "Label text": "OK",
     "Type": "Round",
     "Size": "Small",
@@ -4380,6 +5445,22 @@
    "layout.justify": "center",
    "layout.align": "center",
    "sizing": "hug hug"
+  },
+  "Local Actions/Button container/Primary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
   },
   "Local Actions/Button container/Primary button/Content/State-layer/Label": {
    "type": "TEXT",

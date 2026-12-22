@@ -1,0 +1,654 @@
+{
+ "component": "Toolbar",
+ "figmaId": "58467:8206",
+ "axes": [
+  "Configuration",
+  "Orientation",
+  "Color"
+ ],
+ "parts": {
+  "root": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Orientation"
+    ],
+    "values": {
+     "Floating | Horizontal": 168,
+     "Docked | Horizontal": 412,
+     "Floating | Vertical": 64
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 64,
+     "Vertical": 168
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "Orientation"
+    ],
+    "values": {
+     "Floating | Horizontal": "12 8 12 8",
+     "Docked | Horizontal": "12 16 12 16",
+     "Floating | Vertical": "8 12 8 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Floating": 4,
+     "Docked": "auto"
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Floating": 32,
+     "Docked": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "md.sys.color.surface-container",
+     "Vibrant": "md.sys.color.primary-container"
+    }
+   },
+   "elevation": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Floating": "md.sys.elevation.level3",
+     "Docked": null
+    }
+   }
+  },
+  "Content (vibrant)": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": null,
+     "Docked | Horizontal | Standard": null,
+     "Floating | Horizontal | Vibrant": 152,
+     "Docked | Horizontal | Vibrant": 380,
+     "Floating | Vertical | Standard": null,
+     "Floating | Vertical | Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": null,
+     "Horizontal | Vibrant": 48,
+     "Vertical | Standard": null,
+     "Vertical | Vibrant": 152
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": null,
+     "Docked | Standard": null,
+     "Floating | Vibrant": 4,
+     "Docked | Vibrant": 118
+    }
+   }
+  },
+  "Content (vibrant)/Slot 01": {
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   }
+  },
+  "Content (vibrant)/Slot 02": {
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   }
+  },
+  "Content (vibrant)/Slot 03": {
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   }
+  },
+  "Content (vibrant)/Slot 04": {
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   }
+  },
+  "Content (vibrant)/Slot 05": {
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   }
+  },
+  "Content (vibrant)/Slot 06": {
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   }
+  },
+  "Content (standard)": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": 152,
+     "Docked | Horizontal | Standard": 356,
+     "Floating | Horizontal | Vibrant": null,
+     "Docked | Horizontal | Vibrant": null,
+     "Floating | Vertical | Standard": 48,
+     "Floating | Vertical | Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": 48,
+     "Horizontal | Vibrant": null,
+     "Vertical | Standard": 152,
+     "Vertical | Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 4,
+     "Docked | Standard": 106,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 01": {
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 02": {
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 03": {
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 04": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 05": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 06": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   }
+  }
+ }
+}

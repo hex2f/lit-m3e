@@ -1,0 +1,6105 @@
+{
+ "name": "Toolbar",
+ "figma": {
+  "id": "58467:8206",
+  "key": "18c5307e1beee1139e24264061c964d798988fcc",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58467-8206"
+ },
+ "description": "Use a toolbar to provide actions related to the current page. Toolbars can contain many actions and can scale to show more actions in larger windows.\n\n\nTwo types: docked (formerly bottom app bar) and floating\nUse the vibrant color style for greater emphasis\nCan display a wide variety of control types, like buttons, icon buttons, and text fields\nCan be paired with FABs to emphasize certain actions\nDon’t show at the same time as a navigation bar",
+ "docs": [
+  "http://m3.material.io/components/toolbars/overview"
+ ],
+ "props": {
+  "Content (standard)": {
+   "type": "SLOT"
+  },
+  "Content (vibrant)": {
+   "type": "SLOT"
+  },
+  "Configuration": {
+   "type": "VARIANT",
+   "default": "Floating",
+   "options": [
+    "Floating",
+    "Docked"
+   ]
+  },
+  "Orientation": {
+   "type": "VARIANT",
+   "default": "Horizontal",
+   "options": [
+    "Horizontal",
+    "Vertical"
+   ]
+  },
+  "Color": {
+   "type": "VARIANT",
+   "default": "Standard",
+   "options": [
+    "Vibrant",
+    "Standard"
+   ]
+  }
+ },
+ "axes": [
+  "Configuration",
+  "Orientation",
+  "Color"
+ ],
+ "defaultVariant": {
+  "Configuration": "Floating",
+  "Orientation": "Horizontal",
+  "Color": "Standard"
+ },
+ "variants": [
+  {
+   "id": "58467:8210",
+   "values": {
+    "Configuration": "Floating",
+    "Orientation": "Horizontal",
+    "Color": "Standard"
+   },
+   "size": [
+    168,
+    64
+   ]
+  },
+  {
+   "id": "58467:8235",
+   "values": {
+    "Configuration": "Docked",
+    "Orientation": "Horizontal",
+    "Color": "Standard"
+   },
+   "size": [
+    412,
+    64
+   ]
+  },
+  {
+   "id": "58467:8260",
+   "values": {
+    "Configuration": "Floating",
+    "Orientation": "Horizontal",
+    "Color": "Vibrant"
+   },
+   "size": [
+    168,
+    64
+   ]
+  },
+  {
+   "id": "58467:8285",
+   "values": {
+    "Configuration": "Docked",
+    "Orientation": "Horizontal",
+    "Color": "Vibrant"
+   },
+   "size": [
+    412,
+    64
+   ]
+  },
+  {
+   "id": "58467:8325",
+   "values": {
+    "Configuration": "Floating",
+    "Orientation": "Vertical",
+    "Color": "Standard"
+   },
+   "size": [
+    64,
+    168
+   ]
+  },
+  {
+   "id": "58467:8350",
+   "values": {
+    "Configuration": "Floating",
+    "Orientation": "Vertical",
+    "Color": "Vibrant"
+   },
+   "size": [
+    64,
+    168
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Configuration",
+     "Orientation"
+    ],
+    "values": {
+     "Floating | Horizontal": 168,
+     "Docked | Horizontal": 412,
+     "Floating | Vertical": 64
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 64,
+     "Vertical": 168
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": "row",
+     "Vertical": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "Orientation"
+    ],
+    "values": {
+     "Floating | Horizontal": "12 8 12 8",
+     "Docked | Horizontal": "12 16 12 16",
+     "Floating | Vertical": "8 12 8 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Floating": 4,
+     "Docked": "auto"
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Floating": "center",
+     "Docked": "space_between"
+    }
+   },
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "Configuration",
+     "Orientation"
+    ],
+    "values": {
+     "Floating | Horizontal": "hug fixed",
+     "Docked | Horizontal": "fixed fixed",
+     "Floating | Vertical": "fixed hug"
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Floating": 32,
+     "Docked": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "md.sys.color.surface-container",
+     "Vibrant": "md.sys.color.primary-container"
+    }
+   },
+   "elevation": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Floating": "md.sys.elevation.level3",
+     "Docked": null
+    }
+   }
+  },
+  "Content (vibrant)": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "SLOT"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": null,
+     "Docked | Standard": null,
+     "Floating | Vibrant": 8,
+     "Docked | Vibrant": 16
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": null,
+     "Docked | Horizontal | Standard": null,
+     "Floating | Horizontal | Vibrant": 152,
+     "Docked | Horizontal | Vibrant": 380,
+     "Floating | Vertical | Standard": null,
+     "Floating | Vertical | Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": null,
+     "Horizontal | Vibrant": 48,
+     "Vertical | Standard": null,
+     "Vertical | Vibrant": 152
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": null,
+     "Horizontal | Vibrant": "row",
+     "Vertical | Standard": null,
+     "Vertical | Vibrant": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": null,
+     "Docked | Standard": null,
+     "Floating | Vibrant": 4,
+     "Docked | Vibrant": 118
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": null,
+     "Horizontal | Vibrant": "center",
+     "Vertical | Standard": null,
+     "Vertical | Vibrant": "min"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": null,
+     "Docked | Horizontal | Standard": null,
+     "Floating | Horizontal | Vibrant": "hug fixed",
+     "Docked | Horizontal | Vibrant": "hug hug",
+     "Floating | Vertical | Standard": null,
+     "Floating | Vertical | Vibrant": "hug hug"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "slotContentId": "Content (vibrant)"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 01": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "ref": "Building Blocks/Vibrant/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "Show focus indicator": false,
+      "Icon": "share",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 01/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "full (100)"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 01/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "10 10 10 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fill fill"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 01/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "share-2"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 02": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": null,
+     "Docked | Horizontal | Standard": null,
+     "Floating | Horizontal | Vibrant": 52,
+     "Docked | Horizontal | Vibrant": 166,
+     "Floating | Vertical | Standard": null,
+     "Floating | Vertical | Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": null,
+     "Horizontal | Vibrant": 0,
+     "Vertical | Standard": null,
+     "Vertical | Vibrant": 52
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "ref": "Building Blocks/Vibrant/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "Show focus indicator": false,
+      "Icon": "comment",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 02/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "full (100)"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 02/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "10 10 10 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fill fill"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 02/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "comment"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 03": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": null,
+     "Docked | Horizontal | Standard": null,
+     "Floating | Horizontal | Vibrant": 104,
+     "Docked | Horizontal | Vibrant": 332,
+     "Floating | Vertical | Standard": null,
+     "Floating | Vertical | Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": null,
+     "Horizontal | Vibrant": 0,
+     "Vertical | Standard": null,
+     "Vertical | Vibrant": 104
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "ref": "Building Blocks/Vibrant/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "Show focus indicator": false,
+      "Icon": "download",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 03/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "full (100)"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 03/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "10 10 10 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fill fill"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 03/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "download"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 04": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": null,
+     "Docked | Horizontal | Standard": null,
+     "Floating | Horizontal | Vibrant": 156,
+     "Docked | Horizontal | Vibrant": 199.2,
+     "Floating | Vertical | Standard": null,
+     "Floating | Vertical | Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": null,
+     "Horizontal | Vibrant": 0,
+     "Vertical | Standard": null,
+     "Vertical | Vibrant": 156
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "ref": "Building Blocks/Vibrant/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "Show focus indicator": false,
+      "Icon": "edit",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 04/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "full (100)"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 04/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "10 10 10 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fill fill"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 04/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "edit-2"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 05": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": null,
+     "Docked | Horizontal | Standard": null,
+     "Floating | Horizontal | Vibrant": 156,
+     "Docked | Horizontal | Vibrant": 249,
+     "Floating | Vertical | Standard": null,
+     "Floating | Vertical | Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": null,
+     "Horizontal | Vibrant": 0,
+     "Vertical | Standard": null,
+     "Vertical | Vibrant": 156
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "ref": "Building Blocks/Vibrant/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "Show focus indicator": false,
+      "Icon": "more_vert",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 05/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "full (100)"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 05/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "10 10 10 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fill fill"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 05/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "more_vert"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 06": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": null,
+     "Docked | Horizontal | Standard": null,
+     "Floating | Horizontal | Vibrant": 156,
+     "Docked | Horizontal | Vibrant": 332,
+     "Floating | Vertical | Standard": null,
+     "Floating | Vertical | Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": null,
+     "Horizontal | Vibrant": 0,
+     "Vertical | Standard": null,
+     "Vertical | Vibrant": 156
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "ref": "Building Blocks/Vibrant/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "Show focus indicator": false,
+      "Icon": "image",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Content (vibrant)/Slot 06/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "full (100)"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 06/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "10 10 10 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fill fill"
+    }
+   }
+  },
+  "Content (vibrant)/Slot 06/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "image"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": null,
+     "Vibrant": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Content (standard)": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "SLOT",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 8,
+     "Docked | Standard": 28,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": 152,
+     "Docked | Horizontal | Standard": 356,
+     "Floating | Horizontal | Vibrant": null,
+     "Docked | Horizontal | Vibrant": null,
+     "Floating | Vertical | Standard": 48,
+     "Floating | Vertical | Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": 48,
+     "Horizontal | Vibrant": null,
+     "Vertical | Standard": 152,
+     "Vertical | Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": "row",
+     "Horizontal | Vibrant": null,
+     "Vertical | Standard": "column",
+     "Vertical | Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 4,
+     "Docked | Standard": 106,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "min",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": "center",
+     "Horizontal | Vibrant": null,
+     "Vertical | Standard": "min",
+     "Vertical | Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": "hug fixed",
+     "Docked | Horizontal | Standard": "hug hug",
+     "Floating | Horizontal | Vibrant": null,
+     "Docked | Horizontal | Vibrant": null,
+     "Floating | Vertical | Standard": "hug hug",
+     "Floating | Vertical | Vibrant": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "slotContentId": "Content (standard)"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 01": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "ref": "Building Blocks/Standard/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Vibrant": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "Show focus indicator": false,
+      "Icon": "share",
+      "State": "Enabled"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 01/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "column",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed hug",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "full (100)",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 01/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "10 10 10 10",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fill fixed",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 01/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "share-2",
+     "Vibrant": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "md.sys.color.on-surface-variant",
+     "Vibrant": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "mainComponent": "Icon"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 02": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": 52,
+     "Docked | Horizontal | Standard": 154,
+     "Floating | Horizontal | Vibrant": null,
+     "Docked | Horizontal | Vibrant": null,
+     "Floating | Vertical | Standard": 0,
+     "Floating | Vertical | Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": 0,
+     "Horizontal | Vibrant": null,
+     "Vertical | Standard": 52,
+     "Vertical | Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "ref": "Building Blocks/Standard/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Vibrant": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "Show focus indicator": false,
+      "Icon": "comment",
+      "State": "Enabled"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 02/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "column",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed hug",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "full (100)",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 02/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "10 10 10 10",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fill fixed",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 02/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "comment",
+     "Vibrant": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "md.sys.color.on-surface-variant",
+     "Vibrant": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "mainComponent": "Icon"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 03": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": 104,
+     "Docked | Horizontal | Standard": 308,
+     "Floating | Horizontal | Vibrant": null,
+     "Docked | Horizontal | Vibrant": null,
+     "Floating | Vertical | Standard": 0,
+     "Floating | Vertical | Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Horizontal | Standard": 0,
+     "Horizontal | Vibrant": null,
+     "Vertical | Standard": 104,
+     "Vertical | Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 48,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "ref": "Building Blocks/Standard/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Vibrant": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "Show focus indicator": false,
+      "Icon": "download",
+      "State": "Enabled"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 03/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "column",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed hug",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "full (100)",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 03/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "10 10 10 10",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fill fixed",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 03/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "download",
+     "Vibrant": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "md.sys.color.on-surface-variant",
+     "Vibrant": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "mainComponent": "Icon"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 04": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": 180,
+     "Docked | Horizontal | Standard": 187.2,
+     "Floating | Horizontal | Vibrant": null,
+     "Docked | Horizontal | Vibrant": null,
+     "Floating | Vertical | Standard": 0,
+     "Floating | Vertical | Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": -6,
+     "Docked | Horizontal | Standard": 0,
+     "Floating | Horizontal | Vibrant": null,
+     "Docked | Horizontal | Vibrant": null,
+     "Floating | Vertical | Standard": 156,
+     "Floating | Vertical | Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "ref": "Building Blocks/Standard/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Vibrant": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "Show focus indicator": false,
+      "Icon": "edit",
+      "State": "Enabled"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 04/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "column",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed hug",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "full (100)",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 04/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "10 10 10 10",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fill fixed",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 04/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "edit-2",
+     "Vibrant": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "md.sys.color.on-surface-variant",
+     "Vibrant": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "mainComponent": "Icon"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 05": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": 180,
+     "Docked | Horizontal | Standard": 237,
+     "Floating | Horizontal | Vibrant": null,
+     "Docked | Horizontal | Vibrant": null,
+     "Floating | Vertical | Standard": 0,
+     "Floating | Vertical | Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": -6,
+     "Docked | Horizontal | Standard": 0,
+     "Floating | Horizontal | Vibrant": null,
+     "Docked | Horizontal | Vibrant": null,
+     "Floating | Vertical | Standard": 156,
+     "Floating | Vertical | Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "ref": "Building Blocks/Standard/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Vibrant": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "Show focus indicator": false,
+      "Icon": "more_vert",
+      "State": "Enabled"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 05/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "column",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed hug",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "full (100)",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 05/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "10 10 10 10",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fill fixed",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 05/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "more_vert",
+     "Vibrant": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "md.sys.color.on-surface-variant",
+     "Vibrant": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "mainComponent": "Icon"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 06": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": 180,
+     "Docked | Horizontal | Standard": 320,
+     "Floating | Horizontal | Vibrant": null,
+     "Docked | Horizontal | Vibrant": null,
+     "Floating | Vertical | Standard": 0,
+     "Floating | Vertical | Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Orientation",
+     "Color"
+    ],
+    "values": {
+     "Floating | Horizontal | Standard": -6,
+     "Docked | Horizontal | Standard": 0,
+     "Floating | Horizontal | Vibrant": null,
+     "Docked | Horizontal | Vibrant": null,
+     "Floating | Vertical | Standard": 156,
+     "Floating | Vertical | Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Color"
+    ],
+    "values": {
+     "Floating | Standard": 48,
+     "Docked | Standard": 60,
+     "Floating | Vibrant": null,
+     "Docked | Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "ref": "Building Blocks/Standard/Icon button",
+      "page": "Toolbars",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Vibrant": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "Show focus indicator": false,
+      "Icon": "image",
+      "State": "Enabled"
+     },
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 06/Content": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 4,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "column",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "0 0 0 0",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed hug",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "full (100)",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 06/Content/State-layer": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "FRAME",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 40,
+     "Vibrant": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "row",
+     "Vibrant": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "10 10 10 10",
+     "Vibrant": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 0,
+     "Vibrant": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "center",
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fill fixed",
+     "Vibrant": null
+    }
+   }
+  },
+  "Content (standard)/Slot 06/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "INSTANCE",
+     "Vibrant": null
+    }
+   },
+   "x": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "y": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 8,
+     "Vibrant": null
+    }
+   },
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "height": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": 24,
+     "Vibrant": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "fixed fixed",
+     "Vibrant": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": true,
+     "Vibrant": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "image",
+     "Vibrant": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": "md.sys.color.on-surface-variant",
+     "Vibrant": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Standard": {
+      "mainComponent": "Icon"
+     },
+     "Vibrant": null
+    }
+   }
+  }
+ }
+}

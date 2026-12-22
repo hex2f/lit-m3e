@@ -1,0 +1,1441 @@
+{
+ "name": "Examples/Messaging-Mobile",
+ "figma": {
+  "id": "56615:46684",
+  "key": "d91352df01dfd483c94f36d8e9d9b00c483b5b44",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=56615-46684"
+ },
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "56615:46684",
+   "size": [
+    412,
+    910
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 412,
+   "height": 910,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": 28,
+   "fill": "md.sys.color.surface",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 8,
+   "stroke.align": "outside"
+  },
+  "Status bar": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 412,
+   "height": 52,
+   "layout.direction": "row",
+   "layout.padding": "10 24 10 24",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "max",
+   "sizing": "fill fixed",
+   "component": {
+    "ref": "Building Blocks/status-bar",
+    "page": "Utilities"
+   },
+   "component.props": {
+    "Camera Cutout": true
+   }
+  },
+  "Status bar/Time": {
+   "type": "TEXT",
+   "x": 24,
+   "y": 22,
+   "width": 29,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "9:30",
+   "typography": "mixed 14/20 tracking 1%",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Status bar/right icons": {
+   "type": "GROUP",
+   "x": 342,
+   "y": 25,
+   "width": 46,
+   "height": 17,
+   "sizing": "fixed fixed"
+  },
+  "Status bar/right icons/Wifi": {
+   "type": "GROUP",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17
+  },
+  "Status bar/right icons/Wifi/Path": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Wifi/Rectangle": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Wifi/Path#2": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Wifi/Path#3": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 1.42,
+   "width": 17,
+   "height": 14.17,
+   "constraints": "scale scale",
+   "opacity": "0.1",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M8.5 0 C5.1 0 2.125 1.4875 0 3.825 L8.5 14.1667 L17 3.825 C14.875 1.4875 11.9 0 8.5 0 Z"
+   ]
+  },
+  "Status bar/right icons/Signal": {
+   "type": "GROUP",
+   "x": 16,
+   "y": 0,
+   "width": 17,
+   "height": 17
+  },
+  "Status bar/right icons/Signal/Path": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Signal/Path#2": {
+   "type": "VECTOR",
+   "x": 1.42,
+   "y": 1.42,
+   "width": 14.17,
+   "height": 14.17,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M14.1667 0 L0 14.1667 L14.1667 14.1667 L14.1667 0 L14.1667 0 Z"
+   ]
+  },
+  "Status bar/right icons/Battery": {
+   "type": "FRAME",
+   "x": 38,
+   "y": 1,
+   "width": 8,
+   "height": 15,
+   "constraints": "min min"
+  },
+  "Status bar/right icons/Battery/Base": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 8,
+   "height": 15,
+   "constraints": "min min",
+   "opacity": "0.3",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M5.5 0 L2.5 0 L2.5 1.5 L1 1.5 C0.447715 1.5 0 2.00368 0 2.625 L0 13.875 C0 14.4963 0.447715 15 1 15 L7 15 C7.55228 15 8 14.4963 8 13.875 L8 2.625 C8 2.00368 7.55228 1.5 7 1.5 L5.5 1.5 L5.5 0 Z"
+   ]
+  },
+  "Status bar/right icons/Battery/Charge": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 8,
+   "width": 8,
+   "height": 7,
+   "constraints": "min min",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M6.17902e-06 0 C-1.48833e-06 0.583333 1.46004e-07 5.36667 1.46004e-07 5.95 C1.46004e-07 6.5299 0.447715 7 1 7 L7 7 C7.55228 7 8 6.5299 8 5.95 C8 5.36667 8 0.583333 8 0 L6.17902e-06 0 Z"
+   ]
+  },
+  "Status bar/Camera Cutout": {
+   "type": "VECTOR",
+   "x": 194,
+   "y": 18,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center min",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M12 0 C5.37313 0 0 5.37313 0 12 C0 18.6269 5.37313 24 12 24 C18.6269 24 24 18.6269 24 12 C24 5.37313 18.6269 0 12 0 Z"
+   ],
+   "bindings": {
+    "visible": "Camera Cutout"
+   }
+  },
+  "App bar": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 52,
+   "width": 412,
+   "height": 64,
+   "layout.direction": "row",
+   "layout.padding": "8 4 8 4",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "App bar",
+    "page": "App bars",
+    "variant": {
+     "Configuration": "Small",
+     "Elevation": "Flat"
+    }
+   },
+   "component.props": {
+    "Image": ".Building Blocks/App bar/Content/Thumbnail",
+    "Show 3rd trailing action": true,
+    "Show 2nd trailing action": false,
+    "Show 1st trailing action": true,
+    "Configuration": "Small",
+    "Elevation": "Flat"
+   }
+  },
+  "App bar/Leading icon": {
+   "type": "INSTANCE",
+   "x": 4,
+   "y": 8,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "arrow_back",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true
+  },
+  "App bar/Leading icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Leading icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Leading icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_back",
+   "icon.color": "md.sys.color.on-surface",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "App bar/Text content": {
+   "type": "INSTANCE",
+   "x": 56,
+   "y": 18,
+   "width": 300,
+   "height": 28,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "absolute": true,
+   "constraints": "stretch center",
+   "component": {
+    "ref": ".Building Blocks/App bar/Content/Text Small",
+    "page": "App bars",
+    "variant": {
+     "Size": "Small",
+     "Alignment": "Left"
+    }
+   },
+   "component.props": {
+    "Supporting Text": "Supporting text",
+    "Show-supporting-text": false,
+    "Headline": "Name",
+    "Size": "Small",
+    "Alignment": "Left"
+   },
+   "exposed": true
+  },
+  "App bar/Text content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 300,
+   "height": 28,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Name",
+   "typography": "md.sys.typescale.title-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "App bar/Text content/Supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 28,
+   "width": 528,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.label-medium",
+   "text.autosize": "height",
+   "text.maxLines": 1,
+   "bindings": {
+    "visible": "Show-supporting-text",
+    "characters": "Supporting Text"
+   }
+  },
+  "App bar/Trailing elements": {
+   "type": "FRAME",
+   "x": 312,
+   "y": 8,
+   "width": 96,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true
+  },
+  "App bar/Trailing elements/Trailing action 3": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "attach_file",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 3rd trailing action"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 3/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Trailing elements/Trailing action 3/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Trailing elements/Trailing action 3/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "attach_file",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 2": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 48,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 2nd trailing action"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 2/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Trailing elements/Trailing action 2/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Trailing elements/Trailing action 2/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 1": {
+   "type": "INSTANCE",
+   "x": 48,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "more_vert",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 1st trailing action"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 1/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Trailing elements/Trailing action 1/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Trailing elements/Trailing action 1/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "more_vert",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Reply message": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 116,
+   "width": 412,
+   "height": 68,
+   "layout.direction": "row",
+   "layout.padding": "16 16 8 16",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface"
+  },
+  "Reply message/Image": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 20,
+   "width": 36,
+   "height": 36,
+   "sizing": "fixed fixed",
+   "shape": 36,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Reply message/Send chat bubble": {
+   "type": "FRAME",
+   "x": 60,
+   "y": 16,
+   "width": 115,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "maxWidth": 336,
+   "minHeight": 44,
+   "shape": "20 20 20 8",
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Reply message/Send chat bubble/chat text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 83,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "So excited!",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "height"
+  },
+  "Subhead": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 184,
+   "width": 412,
+   "height": 28,
+   "layout.direction": "row",
+   "layout.padding": "4 16 4 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface"
+  },
+  "Subhead/Subhead": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 4,
+   "width": 380,
+   "height": 20,
+   "sizing": "fixed hug",
+   "fill": "md.sys.color.outline",
+   "text": "Yesterday",
+   "typography": "md.sys.typescale.body-medium",
+   "text.align": "center",
+   "text.autosize": "height"
+  },
+  "Reply message#2": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 212,
+   "width": 412,
+   "height": 60,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface"
+  },
+  "Reply message#2/Image": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 12,
+   "width": 36,
+   "height": 36,
+   "sizing": "fixed fixed",
+   "shape": 36,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Reply message#2/Send chat bubble": {
+   "type": "FRAME",
+   "x": 60,
+   "y": 8,
+   "width": 206,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "maxWidth": 336,
+   "minHeight": 44,
+   "shape": "20 20 20 8",
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Reply message#2/Send chat bubble/chat text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 174,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "What should we make?",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "height"
+  },
+  "Reply message#3": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 272,
+   "width": 412,
+   "height": 60,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface"
+  },
+  "Reply message#3/Image": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 12,
+   "width": 36,
+   "height": 36,
+   "sizing": "fixed fixed",
+   "shape": 36,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Reply message#3/Send chat bubble": {
+   "type": "FRAME",
+   "x": 60,
+   "y": 8,
+   "width": 83,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "maxWidth": 336,
+   "minHeight": 44,
+   "shape": "20 20 20 8",
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Reply message#3/Send chat bubble/chat text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 51,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Pasta?",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "height"
+  },
+  "Message wth link": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 332,
+   "width": 412,
+   "height": 334,
+   "layout.direction": "column",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "max",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface"
+  },
+  "Message wth link/Message card": {
+   "type": "FRAME",
+   "x": 172,
+   "y": 8,
+   "width": 224,
+   "height": 270,
+   "layout.direction": "column",
+   "layout.padding": "12 12 12 12",
+   "layout.gap": 6,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 12,
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Message wth link/Message card/Image": {
+   "type": "FRAME",
+   "x": 12,
+   "y": 12,
+   "width": 200,
+   "height": 200,
+   "sizing": "fixed fixed",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Message wth link/Message card/Text content": {
+   "type": "FRAME",
+   "x": 12,
+   "y": 218,
+   "width": 200,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Message wth link/Message card/Text content/Homemade Dumplings": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": 20,
+   "sizing": "fixed hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Homemade Dumplings",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Message wth link/Message card/Text content/everydumplingever.com": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 200,
+   "height": 20,
+   "sizing": "fixed hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "everydumplingever.com",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Message wth link/Send chat bubble": {
+   "type": "FRAME",
+   "x": 190,
+   "y": 282,
+   "width": 206,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "maxWidth": 380,
+   "minHeight": 44,
+   "shape": "20 20 8 20",
+   "fill": "md.sys.color.secondary"
+  },
+  "Message wth link/Send chat bubble/chat text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 174,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-secondary",
+   "text": "or we could make this?",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "height"
+  },
+  "Reply message#4": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 666,
+   "width": 412,
+   "height": 60,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface"
+  },
+  "Reply message#4/Image": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 12,
+   "width": 36,
+   "height": 36,
+   "sizing": "fixed fixed",
+   "shape": 36,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Reply message#4/Send chat bubble": {
+   "type": "FRAME",
+   "x": 60,
+   "y": 8,
+   "width": 136,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "maxWidth": 336,
+   "minHeight": 44,
+   "shape": "20 20 20 8",
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Reply message#4/Send chat bubble/chat text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 104,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Sounds good!",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "height"
+  },
+  "Predicitive responses": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 726,
+   "width": 412,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "16 16 12 16",
+   "layout.gap": 8,
+   "layout.justify": "max",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface"
+  },
+  "Predicitive responses/Bubble 1": {
+   "type": "FRAME",
+   "x": 118,
+   "y": 16,
+   "width": 106,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "minHeight": 44,
+   "shape": "20.03 20.03 8.01 20.03",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Predicitive responses/Bubble 1/Text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 74,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Let’s do it",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "width_and_height"
+  },
+  "Predicitive responses/Bubble 2": {
+   "type": "FRAME",
+   "x": 232,
+   "y": 16,
+   "width": 78,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "minHeight": 44,
+   "shape": "20.03 20.03 8.01 20.03",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Predicitive responses/Bubble 2/Text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 46,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Great!",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "width_and_height"
+  },
+  "Predicitive responses/Bubble 3": {
+   "type": "FRAME",
+   "x": 318,
+   "y": 16,
+   "width": 78,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "minHeight": 44,
+   "shape": "20.03 20.03 8.01 20.03",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Predicitive responses/Bubble 3/Text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 46,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Great!",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "width_and_height"
+  },
+  "Bar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 798,
+   "width": 412,
+   "height": 88,
+   "layout.direction": "row",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "shape": "12 12 0 0",
+   "fill": "md.sys.color.surface-container"
+  },
+  "Bar/add_circle": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 32,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "add_circle",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Bar/mood": {
+   "type": "INSTANCE",
+   "x": 56,
+   "y": 32,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "mood",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Bar/Search bar": {
+   "type": "INSTANCE",
+   "x": 96,
+   "y": 16,
+   "width": 300,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "clip": true,
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-high",
+   "component": {
+    "ref": "Search bar",
+    "page": "Search",
+    "variant": {
+     "State": "Enabled",
+     "Show avatar": "False"
+    }
+   },
+   "component.props": {
+    "Show leading icon": true,
+    "Placeholder text": "Hinted search text",
+    "Show 1st trailing icon": true,
+    "Show 2nd trailing icon": false,
+    "State": "Enabled",
+    "Show avatar": "False"
+   }
+  },
+  "Bar/Search bar/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 300,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": -16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Bar/Search bar/state-layer/Leading-icon": {
+   "type": "INSTANCE",
+   "x": 4,
+   "y": 4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "menu",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "bindings": {
+    "visible": "Show leading icon"
+   }
+  },
+  "Bar/Search bar/state-layer/Leading-icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Bar/Search bar/state-layer/Leading-icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Bar/Search bar/state-layer/Leading-icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "menu",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Bar/Search bar/state-layer/Content": {
+   "type": "FRAME",
+   "x": 36,
+   "y": 4,
+   "width": 260,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 20 0 20",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Bar/Search bar/state-layer/Content/supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 20,
+   "y": 12,
+   "width": 139,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Hinted search text",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Placeholder text"
+   }
+  },
+  "Bar/Search bar/state-layer/Trailing-Elements": {
+   "type": "FRAME",
+   "x": 248,
+   "y": 4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "absolute": true,
+   "constraints": "max center"
+  },
+  "Bar/Search bar/state-layer/Trailing-Elements/1st trailing-icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "search",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "bindings": {
+    "visible": "Show 1st trailing icon"
+   }
+  },
+  "Bar/Search bar/state-layer/Trailing-Elements/1st trailing-icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Bar/Search bar/state-layer/Trailing-Elements/1st trailing-icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Bar/Search bar/state-layer/Trailing-Elements/1st trailing-icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "search",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Bar/Search bar/state-layer/Trailing-Elements/2nd trailing-icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 48,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "bindings": {
+    "visible": "Show 2nd trailing icon"
+   }
+  },
+  "Bar/Search bar/state-layer/Trailing-Elements/2nd trailing-icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Bar/Search bar/state-layer/Trailing-Elements/2nd trailing-icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Bar/Search bar/state-layer/Trailing-Elements/2nd trailing-icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Gesture bar": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 886,
+   "width": 412,
+   "height": 24,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.surface-container",
+   "component": {
+    "ref": "Building Blocks/navigation",
+    "page": "Utilities"
+   }
+  },
+  "Gesture bar/handle": {
+   "type": "RECTANGLE",
+   "x": 152,
+   "y": 10,
+   "width": 108,
+   "height": 4,
+   "constraints": "center center",
+   "shape": 12,
+   "fill": "md.sys.color.on-surface"
+  }
+ }
+}

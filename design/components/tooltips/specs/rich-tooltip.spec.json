@@ -1,0 +1,310 @@
+{
+ "name": "Rich Tooltip",
+ "figma": {
+  "id": "54061:33872",
+  "key": "284c0b92d21dc412734052dacd8b79ed3ed41e24",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=54061-33872"
+ },
+ "description": "Rich tooltips provide additional context about a UI element. They can optionally contain a subhead, buttons, and hyperlinks.\n\n\nRich tooltips are best used for longer text like definitions or explanations.",
+ "docs": [
+  "https://m3.material.io/components/tooltips/overview"
+ ],
+ "props": {
+  "Supporting text": {
+   "type": "TEXT",
+   "default": "Supporting line text lorem ipsum dolor sit amet, consectetur"
+  },
+  "Subhead text": {
+   "type": "TEXT",
+   "default": "Title"
+  },
+  "Show actions": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Show secondary button": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Show subhead": {
+   "type": "BOOLEAN",
+   "default": true
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "54061:33872",
+   "size": [
+    312,
+    136
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 312,
+   "height": 136,
+   "layout.direction": "column",
+   "layout.padding": "0 0 8 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 12,
+   "fill": "md.sys.color.surface-container",
+   "elevation": "md.sys.elevation.level2"
+  },
+  "Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 312,
+   "height": 80,
+   "layout.direction": "column",
+   "layout.padding": "12 16 4 16",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Content/Subhead": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 12,
+   "width": 280,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show subhead",
+    "characters": "Subhead text"
+   }
+  },
+  "Content/Supporting text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 36,
+   "width": 280,
+   "height": 40,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "Actions": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 88,
+   "width": 312,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 4 0 4",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "bindings": {
+    "visible": "Show actions"
+   }
+  },
+  "Actions/Primary button": {
+   "type": "INSTANCE",
+   "x": 4,
+   "y": 0,
+   "width": 74,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "component": {
+    "ref": "Button - text",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show icon": false,
+    "Icon": "stars_filled",
+    "Label text": "Action",
+    "Type": "Round",
+    "Size": "Small",
+    "State": "Enabled"
+   },
+   "exposed": true
+  },
+  "Actions/Primary button/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 74,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Actions/Primary button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 74,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Actions/Primary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Actions/Primary button/Content/State-layer/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 42,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "Action",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Actions/Secondary button": {
+   "type": "INSTANCE",
+   "x": 86,
+   "y": 0,
+   "width": 74,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "component": {
+    "ref": "Button - text",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show icon": false,
+    "Icon": "stars_filled",
+    "Label text": "Action",
+    "Type": "Round",
+    "Size": "Small",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show secondary button"
+   }
+  },
+  "Actions/Secondary button/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 74,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Actions/Secondary button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 74,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Actions/Secondary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Actions/Secondary button/Content/State-layer/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 42,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "Action",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  }
+ }
+}

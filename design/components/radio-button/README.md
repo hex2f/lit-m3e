@@ -16,6 +16,8 @@ Radio buttons are the recommended way to allow users to make a single selection 
 
 ![Radio buttons](renders/radio-buttons.png)
 
+[Dark, redrawn](renders/radio-buttons.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |

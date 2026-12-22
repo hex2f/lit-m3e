@@ -843,6 +843,148 @@
     }
    }
   },
+  "Input Selection/Input/Time picker inputs/Hour Input/Focus indicator": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "INSTANCE"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": true
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": -2
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": -2
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 100
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 84
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "stretch stretch"
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 10
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.secondary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 3
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "outside"
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     }
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "visible": "Show focus indicator"
+     }
+    }
+   }
+  },
   "Input Selection/Input/Time picker inputs/Separator": {
    "type": {
     "by": [
@@ -1318,6 +1460,148 @@
      "24 hour": null,
      "12 hour": {
       "characters": "Time selector label text"
+     }
+    }
+   }
+  },
+  "Input Selection/Input/Time picker inputs/Minute Input/Focus indicator": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "INSTANCE"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": true
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": -2
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": -2
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 100
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 84
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "stretch stretch"
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 10
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.secondary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 3
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "outside"
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     }
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "visible": "Show focus indicator"
      }
     }
    }
@@ -5501,6 +5785,15 @@
      "12 hour": -120
     }
    },
+   "mirrored": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": true
+    }
+   },
    "fill": {
     "by": [
      "Format"
@@ -5535,6 +5828,17 @@
     "values": {
      "24 hour": null,
      "12 hour": "center"
+    }
+   },
+   "path.stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": [
+      "M0 -1 L0 0 L104 0 L104 -1 L104 -2 L0 -2 L0 -1 Z"
+     ]
     }
    }
   },
@@ -9169,6 +9473,151 @@
     }
    }
   },
+  "Input Selection/Time picker inputs/Hour Input/Focus indicator": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "INSTANCE",
+     "12 hour": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": true,
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": -2,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": -2,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": 100,
+     "24 hour | Vertical": 120,
+     "12 hour | Horizontal": null,
+     "12 hour | Vertical": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 84,
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fixed fixed",
+     "12 hour": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": true,
+     "12 hour": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "stretch stretch",
+     "12 hour": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 10,
+     "12 hour": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.secondary",
+     "12 hour": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 3,
+     "12 hour": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "outside",
+     "12 hour": null
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "12 hour": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "visible": "Show focus indicator"
+     },
+     "12 hour": null
+    }
+   }
+  },
   "Input Selection/Time picker inputs/Separator": {
    "type": {
     "by": [
@@ -9667,6 +10116,151 @@
     "values": {
      "24 hour": {
       "characters": "Time selector label text"
+     },
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Time picker inputs/Minute Input/Focus indicator": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "INSTANCE",
+     "12 hour": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": true,
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": -2,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": -2,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format",
+     "Orientation"
+    ],
+    "values": {
+     "24 hour | Horizontal": 100,
+     "24 hour | Vertical": 120,
+     "12 hour | Horizontal": null,
+     "12 hour | Vertical": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 84,
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fixed fixed",
+     "12 hour": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": true,
+     "12 hour": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "stretch stretch",
+     "12 hour": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 10,
+     "12 hour": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.secondary",
+     "12 hour": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 3,
+     "12 hour": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "outside",
+     "12 hour": null
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "12 hour": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "visible": "Show focus indicator"
      },
      "12 hour": null
     }
@@ -11964,6 +12558,17 @@
     ],
     "values": {
      "24 hour": "center",
+     "12 hour": null
+    }
+   },
+   "path.stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": [
+      "M0 -1 L0 0 L75.8024 0 L75.8024 -1 L75.8024 -2 L0 -2 L0 -1 Z"
+     ],
      "12 hour": null
     }
    }
@@ -21283,12 +21888,17 @@
    "sizing": "fixed fixed",
    "component": {
     "ref": "Icon button - standard",
-    "id": "57994:10132",
-    "unresolved": true
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
    },
    "component.props": {
     "Show focus indicator": false,
-    "Icon": "58715:16451",
+    "Icon": "keyboard_filled",
     "Type": "Round",
     "Size": "Small",
     "Width": "Default",
@@ -21379,13 +21989,17 @@
    "sizing": "hug fixed",
    "component": {
     "ref": "Button - text",
-    "id": "57994:2264",
-    "unresolved": true
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
    },
    "component.props": {
     "Show focus indicator": false,
     "Show icon": false,
-    "Icon": "54616:25409",
+    "Icon": "stars_filled",
     "Label text": "Cancel",
     "Type": "Round",
     "Size": "Small",
@@ -21420,6 +22034,22 @@
    "layout.align": "center",
    "sizing": "hug hug"
   },
+  "Actions/Actions/Secondary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
   "Actions/Actions/Secondary button/Content/State-layer/Label": {
    "type": "TEXT",
    "x": 16,
@@ -21450,13 +22080,17 @@
    "sizing": "hug fixed",
    "component": {
     "ref": "Button - text",
-    "id": "57994:2264",
-    "unresolved": true
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
    },
    "component.props": {
     "Show focus indicator": false,
     "Show icon": false,
-    "Icon": "54616:25409",
+    "Icon": "stars_filled",
     "Label text": "OK",
     "Type": "Round",
     "Size": "Small",
@@ -21490,6 +22124,22 @@
    "layout.justify": "center",
    "layout.align": "center",
    "sizing": "hug hug"
+  },
+  "Actions/Actions/Primary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
   },
   "Actions/Actions/Primary button/Content/State-layer/Label": {
    "type": "TEXT",

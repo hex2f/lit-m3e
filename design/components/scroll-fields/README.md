@@ -22,6 +22,8 @@ Scroll fields can be combined to select different measurements and include multi
 
 ![Scroll field](renders/scroll-field.png)
 
+[Dark, redrawn](renders/scroll-field.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |

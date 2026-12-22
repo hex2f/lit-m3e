@@ -3555,8 +3555,13 @@
      "12 hour | Dialog": null,
      "12 hour | Inline": {
       "ref": "Icon button - standard",
-      "id": "57994:10132",
-      "unresolved": true
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
      }
     }
    },
@@ -3571,7 +3576,7 @@
      "12 hour | Dialog": null,
      "12 hour | Inline": {
       "Show focus indicator": false,
-      "Icon": "59455:6587",
+      "Icon": "swipe_vertical",
       "Type": "Round",
       "Size": "Small",
       "Width": "Default",
@@ -8583,8 +8588,13 @@
      "24 hour | Dialog": null,
      "24 hour | Inline": {
       "ref": "Icon button - standard",
-      "id": "57994:10132",
-      "unresolved": true
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
      },
      "12 hour | Dialog": null,
      "12 hour | Inline": null
@@ -8599,7 +8609,7 @@
      "24 hour | Dialog": null,
      "24 hour | Inline": {
       "Show focus indicator": false,
-      "Icon": "59455:6587",
+      "Icon": "swipe_vertical",
       "Type": "Round",
       "Size": "Small",
       "Width": "Default",
@@ -9237,8 +9247,13 @@
     "values": {
      "Dialog": {
       "ref": "Icon button - standard",
-      "id": "57994:10132",
-      "unresolved": true
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
      },
      "Inline": null
     }
@@ -9250,7 +9265,7 @@
     "values": {
      "Dialog": {
       "Show focus indicator": false,
-      "Icon": "54616:25517",
+      "Icon": "schedule",
       "Type": "Round",
       "Size": "Small",
       "Width": "Default",
@@ -9785,8 +9800,12 @@
     "values": {
      "Dialog": {
       "ref": "Button - text",
-      "id": "57994:2264",
-      "unresolved": true
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "State": "Enabled"
+      }
      },
      "Inline": null
     }
@@ -9799,7 +9818,7 @@
      "Dialog": {
       "Show focus indicator": false,
       "Show icon": false,
-      "Icon": "54616:25409",
+      "Icon": "stars_filled",
       "Label text": "Cancel",
       "Type": "Round",
       "Size": "Small",
@@ -10029,6 +10048,110 @@
     }
    }
   },
+  "Actions/Actions/Cancel button/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "INSTANCE",
+     "Inline": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": true,
+     "Inline": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 16,
+     "Inline": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 10,
+     "Inline": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 20,
+     "Inline": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 20,
+     "Inline": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "fixed fixed",
+     "Inline": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": true,
+     "Inline": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "stars_filled",
+     "Inline": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "md.sys.color.primary",
+     "Inline": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Inline": null
+    }
+   }
+  },
   "Actions/Actions/Cancel button/Content/State-layer/Label": {
    "type": {
     "by": [
@@ -10248,8 +10371,12 @@
     "values": {
      "Dialog": {
       "ref": "Button - text",
-      "id": "57994:2264",
-      "unresolved": true
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "State": "Enabled"
+      }
      },
      "Inline": null
     }
@@ -10262,7 +10389,7 @@
      "Dialog": {
       "Show focus indicator": false,
       "Show icon": false,
-      "Icon": "54616:25409",
+      "Icon": "stars_filled",
       "Label text": "OK",
       "Type": "Round",
       "Size": "Small",
@@ -10488,6 +10615,110 @@
     ],
     "values": {
      "Dialog": "hug hug",
+     "Inline": null
+    }
+   }
+  },
+  "Actions/Actions/OK button/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "INSTANCE",
+     "Inline": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": true,
+     "Inline": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 16,
+     "Inline": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 10,
+     "Inline": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 20,
+     "Inline": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": 20,
+     "Inline": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "fixed fixed",
+     "Inline": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": true,
+     "Inline": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "stars_filled",
+     "Inline": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": "md.sys.color.primary",
+     "Inline": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Dialog": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
      "Inline": null
     }
    }

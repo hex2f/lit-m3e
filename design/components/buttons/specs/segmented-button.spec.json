@@ -1,0 +1,2514 @@
+{
+ "name": "Segmented button",
+ "figma": {
+  "id": "53923:36615",
+  "key": "709e5e10da2c787148ee289d3baf7bd2b3f5a65f",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=53923-36615"
+ },
+ "section": "Baseline",
+ "description": "Segmented buttons help people select options, switch views or sort elements. \n\n🛠 Additional options\nButton segment - edit the states, style and icon options of button segments by selecting the individual segment and editing the variant properties.",
+ "docs": [
+  "https://m3.material.io/components/segmented-buttons/overview"
+ ],
+ "props": {
+  "Segments": {
+   "type": "VARIANT",
+   "default": "2",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  "Density": {
+   "type": "VARIANT",
+   "default": "0",
+   "options": [
+    "0",
+    "-1",
+    "-2",
+    "-3"
+   ]
+  }
+ },
+ "axes": [
+  "Segments",
+  "Density"
+ ],
+ "defaultVariant": {
+  "Segments": "2",
+  "Density": "0"
+ },
+ "variants": [
+  {
+   "id": "53923:36616",
+   "values": {
+    "Segments": "5",
+    "Density": "-3"
+   },
+   "size": [
+    516,
+    36
+   ]
+  },
+  {
+   "id": "53923:36622",
+   "values": {
+    "Segments": "5",
+    "Density": "-2"
+   },
+   "size": [
+    516,
+    40
+   ]
+  },
+  {
+   "id": "53923:36628",
+   "values": {
+    "Segments": "5",
+    "Density": "-1"
+   },
+   "size": [
+    516,
+    44
+   ]
+  },
+  {
+   "id": "53923:36634",
+   "values": {
+    "Segments": "4",
+    "Density": "-3"
+   },
+   "size": [
+    413,
+    36
+   ]
+  },
+  {
+   "id": "53923:36639",
+   "values": {
+    "Segments": "4",
+    "Density": "-2"
+   },
+   "size": [
+    413,
+    40
+   ]
+  },
+  {
+   "id": "53923:36644",
+   "values": {
+    "Segments": "4",
+    "Density": "-1"
+   },
+   "size": [
+    413,
+    44
+   ]
+  },
+  {
+   "id": "53923:36649",
+   "values": {
+    "Segments": "3",
+    "Density": "-3"
+   },
+   "size": [
+    310,
+    36
+   ]
+  },
+  {
+   "id": "53923:36653",
+   "values": {
+    "Segments": "3",
+    "Density": "-2"
+   },
+   "size": [
+    310,
+    40
+   ]
+  },
+  {
+   "id": "53923:36657",
+   "values": {
+    "Segments": "3",
+    "Density": "-1"
+   },
+   "size": [
+    310,
+    44
+   ]
+  },
+  {
+   "id": "53923:36661",
+   "values": {
+    "Segments": "2",
+    "Density": "-1"
+   },
+   "size": [
+    207,
+    44
+   ]
+  },
+  {
+   "id": "53923:36664",
+   "values": {
+    "Segments": "2",
+    "Density": "-2"
+   },
+   "size": [
+    207,
+    40
+   ]
+  },
+  {
+   "id": "53923:36667",
+   "values": {
+    "Segments": "2",
+    "Density": "-3"
+   },
+   "size": [
+    207,
+    36
+   ]
+  },
+  {
+   "id": "53923:36670",
+   "values": {
+    "Segments": "5",
+    "Density": "0"
+   },
+   "size": [
+    516,
+    48
+   ]
+  },
+  {
+   "id": "53923:36676",
+   "values": {
+    "Segments": "4",
+    "Density": "0"
+   },
+   "size": [
+    413,
+    48
+   ]
+  },
+  {
+   "id": "53923:36681",
+   "values": {
+    "Segments": "3",
+    "Density": "0"
+   },
+   "size": [
+    310,
+    48
+   ]
+  },
+  {
+   "id": "53923:36685",
+   "values": {
+    "Segments": "2",
+    "Density": "0"
+   },
+   "size": [
+    207,
+    48
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": 207,
+     "3": 310,
+     "4": 413,
+     "5": 516
+    }
+   },
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 48,
+     "-3": 36,
+     "-2": 40,
+     "-1": 44
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": -1,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Segment-start": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 104,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 48,
+     "-3": 36,
+     "-2": 40,
+     "-1": 44
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "component": {
+    "ref": "Building Blocks/Segmented button/Button segment (start)",
+    "page": "Buttons",
+    "variant": {
+     "Configuration": "Label only",
+     "State": "Enabled",
+     "Selected": "True"
+    }
+   },
+   "component.props": {
+    "Icon": "stars",
+    "Label text": "Label",
+    "Configuration": "Label only",
+    "State": "Enabled",
+    "Selected": "True"
+   }
+  },
+  "Segment-start/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4,
+   "width": 104,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 40,
+     "-3": 28,
+     "-2": 32,
+     "-1": 36
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "clip": true,
+   "shape": "100 0 0 100",
+   "fill": "md.sys.color.secondary-container",
+   "stroke": "md.sys.color.outline",
+   "stroke.width": 1,
+   "stroke.align": "inside"
+  },
+  "Segment-start/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 104,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 40,
+     "-3": 28,
+     "-2": 32,
+     "-1": 36
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "10 12 10 12",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Segment-start/container/state-layer/Selected icon": {
+   "type": "INSTANCE",
+   "x": 21.5,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 11,
+     "-3": 5,
+     "-2": 7,
+     "-1": 9
+    }
+   },
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "check",
+   "icon.color": "md.sys.color.on-secondary-container"
+  },
+  "Segment-start/container/state-layer/label-text": {
+   "type": "TEXT",
+   "x": 47.5,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 10,
+     "-3": 4,
+     "-2": 6,
+     "-1": 8
+    }
+   },
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Segment-2": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "INSTANCE",
+     "4": "INSTANCE",
+     "5": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 103,
+     "4": 103,
+     "5": 103
+    }
+   },
+   "y": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 0,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 104,
+     "4": 104,
+     "5": 104
+    }
+   },
+   "height": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 36,
+     "5 | -2": 40,
+     "5 | -1": 44,
+     "4 | -3": 36,
+     "4 | -2": 40,
+     "4 | -1": 44,
+     "3 | -3": 36,
+     "3 | -2": 40,
+     "3 | -1": 44,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 48,
+     "4 | 0": 48,
+     "3 | 0": 48,
+     "2 | 0": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "row",
+     "4": "row",
+     "5": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "4 0 4 0",
+     "4": "4 0 4 0",
+     "5": "4 0 4 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 0,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "center",
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "center",
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "fill fixed",
+     "4": "fill fixed",
+     "5": "fill fixed"
+    }
+   },
+   "component": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": {
+      "ref": "Building Blocks/Segmented button/Button segment (middle)",
+      "page": "Buttons",
+      "variant": {
+       "Configuration": "Label only",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "4": {
+      "ref": "Building Blocks/Segmented button/Button segment (middle)",
+      "page": "Buttons",
+      "variant": {
+       "Configuration": "Label only",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "5": {
+      "ref": "Building Blocks/Segmented button/Button segment (middle)",
+      "page": "Buttons",
+      "variant": {
+       "Configuration": "Label only",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": {
+      "Icon": "stars",
+      "Label text": "Label",
+      "Configuration": "Label only",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "4": {
+      "Icon": "stars",
+      "Label text": "Label",
+      "Configuration": "Label only",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "5": {
+      "Icon": "stars",
+      "Label text": "Label",
+      "Configuration": "Label only",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   }
+  },
+  "Segment-2/container": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "FRAME",
+     "4": "FRAME",
+     "5": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 0,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 4,
+     "4": 4,
+     "5": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 104,
+     "4": 104,
+     "5": 104
+    }
+   },
+   "height": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 28,
+     "5 | -2": 32,
+     "5 | -1": 36,
+     "4 | -3": 28,
+     "4 | -2": 32,
+     "4 | -1": 36,
+     "3 | -3": 28,
+     "3 | -2": 32,
+     "3 | -1": 36,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 40,
+     "4 | 0": 40,
+     "3 | 0": 40,
+     "2 | 0": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "column",
+     "4": "column",
+     "5": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "0 0 0 0",
+     "4": "0 0 0 0",
+     "5": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 0,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "center",
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "center",
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "fill fill",
+     "4": "fill fill",
+     "5": "fill fill"
+    }
+   },
+   "clip": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": true,
+     "4": true,
+     "5": true
+    }
+   },
+   "stroke": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "md.sys.color.outline",
+     "4": "md.sys.color.outline",
+     "5": "md.sys.color.outline"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 1,
+     "4": 1,
+     "5": 1
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "inside",
+     "4": "inside",
+     "5": "inside"
+    }
+   }
+  },
+  "Segment-2/container/state-layer": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "FRAME",
+     "4": "FRAME",
+     "5": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 0,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 0,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 104,
+     "4": 104,
+     "5": 104
+    }
+   },
+   "height": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 28,
+     "5 | -2": 32,
+     "5 | -1": 36,
+     "4 | -3": 28,
+     "4 | -2": 32,
+     "4 | -1": 36,
+     "3 | -3": 28,
+     "3 | -2": 32,
+     "3 | -1": 36,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 40,
+     "4 | 0": 40,
+     "3 | 0": 40,
+     "2 | 0": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "row",
+     "4": "row",
+     "5": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "10 12 10 12",
+     "4": "10 12 10 12",
+     "5": "10 12 10 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 8,
+     "4": 8,
+     "5": 8
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "center",
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "center",
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "fill fill",
+     "4": "fill fill",
+     "5": "fill fill"
+    }
+   }
+  },
+  "Segment-2/container/state-layer/label-text": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "TEXT",
+     "4": "TEXT",
+     "5": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 34.5,
+     "4": 34.5,
+     "5": 34.5
+    }
+   },
+   "y": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 4,
+     "5 | -2": 6,
+     "5 | -1": 8,
+     "4 | -3": 4,
+     "4 | -2": 6,
+     "4 | -1": 8,
+     "3 | -3": 4,
+     "3 | -2": 6,
+     "3 | -1": 8,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 10,
+     "4 | 0": 10,
+     "3 | 0": 10,
+     "2 | 0": null
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 35,
+     "4": 35,
+     "5": 35
+    }
+   },
+   "height": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": 20,
+     "4": 20,
+     "5": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "hug hug",
+     "4": "hug hug",
+     "5": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "md.sys.color.on-surface",
+     "4": "md.sys.color.on-surface",
+     "5": "md.sys.color.on-surface"
+    }
+   },
+   "text": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "Label",
+     "4": "Label",
+     "5": "Label"
+    }
+   },
+   "typography": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "md.sys.typescale.label-large",
+     "4": "md.sys.typescale.label-large",
+     "5": "md.sys.typescale.label-large"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "center",
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "center",
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": "width_and_height",
+     "4": "width_and_height",
+     "5": "width_and_height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": {
+      "characters": "Label text"
+     },
+     "4": {
+      "characters": "Label text"
+     },
+     "5": {
+      "characters": "Label text"
+     }
+    }
+   }
+  },
+  "Segment-3": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "INSTANCE",
+     "5": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 206,
+     "5": 206
+    }
+   },
+   "y": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 104,
+     "5": 104
+    }
+   },
+   "height": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 36,
+     "5 | -2": 40,
+     "5 | -1": 44,
+     "4 | -3": 36,
+     "4 | -2": 40,
+     "4 | -1": 44,
+     "3 | -3": null,
+     "3 | -2": null,
+     "3 | -1": null,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 48,
+     "4 | 0": 48,
+     "3 | 0": null,
+     "2 | 0": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "row",
+     "5": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "4 0 4 0",
+     "5": "4 0 4 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "fill fixed",
+     "5": "fill fixed"
+    }
+   },
+   "component": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": {
+      "ref": "Building Blocks/Segmented button/Button segment (middle)",
+      "page": "Buttons",
+      "variant": {
+       "Configuration": "Label only",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "5": {
+      "ref": "Building Blocks/Segmented button/Button segment (middle)",
+      "page": "Buttons",
+      "variant": {
+       "Configuration": "Label only",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": {
+      "Icon": "stars",
+      "Label text": "Label",
+      "Configuration": "Label only",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "5": {
+      "Icon": "stars",
+      "Label text": "Label",
+      "Configuration": "Label only",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   }
+  },
+  "Segment-3/container": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "FRAME",
+     "5": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 4,
+     "5": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 104,
+     "5": 104
+    }
+   },
+   "height": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 28,
+     "5 | -2": 32,
+     "5 | -1": 36,
+     "4 | -3": 28,
+     "4 | -2": 32,
+     "4 | -1": 36,
+     "3 | -3": null,
+     "3 | -2": null,
+     "3 | -1": null,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 40,
+     "4 | 0": 40,
+     "3 | 0": null,
+     "2 | 0": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "column",
+     "5": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "0 0 0 0",
+     "5": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "fill fill",
+     "5": "fill fill"
+    }
+   },
+   "clip": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": true,
+     "5": true
+    }
+   },
+   "stroke": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "md.sys.color.outline",
+     "5": "md.sys.color.outline"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 1,
+     "5": 1
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "inside",
+     "5": "inside"
+    }
+   }
+  },
+  "Segment-3/container/state-layer": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "FRAME",
+     "5": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 104,
+     "5": 104
+    }
+   },
+   "height": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 28,
+     "5 | -2": 32,
+     "5 | -1": 36,
+     "4 | -3": 28,
+     "4 | -2": 32,
+     "4 | -1": 36,
+     "3 | -3": null,
+     "3 | -2": null,
+     "3 | -1": null,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 40,
+     "4 | 0": 40,
+     "3 | 0": null,
+     "2 | 0": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "row",
+     "5": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "10 12 10 12",
+     "5": "10 12 10 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 8,
+     "5": 8
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "fill fill",
+     "5": "fill fill"
+    }
+   }
+  },
+  "Segment-3/container/state-layer/label-text": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "TEXT",
+     "5": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 34.5,
+     "5": 34.5
+    }
+   },
+   "y": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 4,
+     "5 | -2": 6,
+     "5 | -1": 8,
+     "4 | -3": 4,
+     "4 | -2": 6,
+     "4 | -1": 8,
+     "3 | -3": null,
+     "3 | -2": null,
+     "3 | -1": null,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 10,
+     "4 | 0": 10,
+     "3 | 0": null,
+     "2 | 0": null
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 35,
+     "5": 35
+    }
+   },
+   "height": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": 20,
+     "5": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "hug hug",
+     "5": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "md.sys.color.on-surface",
+     "5": "md.sys.color.on-surface"
+    }
+   },
+   "text": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "Label",
+     "5": "Label"
+    }
+   },
+   "typography": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "md.sys.typescale.label-large",
+     "5": "md.sys.typescale.label-large"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": "width_and_height",
+     "5": "width_and_height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": {
+      "characters": "Label text"
+     },
+     "5": {
+      "characters": "Label text"
+     }
+    }
+   }
+  },
+  "Segment-4": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 309
+    }
+   },
+   "y": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 104
+    }
+   },
+   "height": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 36,
+     "5 | -2": 40,
+     "5 | -1": 44,
+     "4 | -3": null,
+     "4 | -2": null,
+     "4 | -1": null,
+     "3 | -3": null,
+     "3 | -2": null,
+     "3 | -1": null,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 48,
+     "4 | 0": null,
+     "3 | 0": null,
+     "2 | 0": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "4 0 4 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "fill fill"
+    }
+   },
+   "component": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": {
+      "ref": "Building Blocks/Segmented button/Button segment (middle)",
+      "page": "Buttons",
+      "variant": {
+       "Configuration": "Label only",
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": {
+      "Icon": "stars",
+      "Label text": "Label",
+      "Configuration": "Label only",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   }
+  },
+  "Segment-4/container": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 104
+    }
+   },
+   "height": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 28,
+     "5 | -2": 32,
+     "5 | -1": 36,
+     "4 | -3": null,
+     "4 | -2": null,
+     "4 | -1": null,
+     "3 | -3": null,
+     "3 | -2": null,
+     "3 | -1": null,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 40,
+     "4 | 0": null,
+     "3 | 0": null,
+     "2 | 0": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "fill fill"
+    }
+   },
+   "clip": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": true
+    }
+   },
+   "stroke": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "md.sys.color.outline"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 1
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "inside"
+    }
+   }
+  },
+  "Segment-4/container/state-layer": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 104
+    }
+   },
+   "height": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 28,
+     "5 | -2": 32,
+     "5 | -1": 36,
+     "4 | -3": null,
+     "4 | -2": null,
+     "4 | -1": null,
+     "3 | -3": null,
+     "3 | -2": null,
+     "3 | -1": null,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 40,
+     "4 | 0": null,
+     "3 | 0": null,
+     "2 | 0": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "10 12 10 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 8
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "fill fill"
+    }
+   }
+  },
+  "Segment-4/container/state-layer/label-text": {
+   "type": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 34.5
+    }
+   },
+   "y": {
+    "by": [
+     "Segments",
+     "Density"
+    ],
+    "values": {
+     "5 | -3": 4,
+     "5 | -2": 6,
+     "5 | -1": 8,
+     "4 | -3": null,
+     "4 | -2": null,
+     "4 | -1": null,
+     "3 | -3": null,
+     "3 | -2": null,
+     "3 | -1": null,
+     "2 | -1": null,
+     "2 | -2": null,
+     "2 | -3": null,
+     "5 | 0": 10,
+     "4 | 0": null,
+     "3 | 0": null,
+     "2 | 0": null
+    }
+   },
+   "width": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 35
+    }
+   },
+   "height": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "md.sys.color.on-surface"
+    }
+   },
+   "text": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "Label"
+    }
+   },
+   "typography": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "md.sys.typescale.label-large"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": "width_and_height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": null,
+     "3": null,
+     "4": null,
+     "5": {
+      "characters": "Label text"
+     }
+    }
+   }
+  },
+  "Segment-end": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Segments"
+    ],
+    "values": {
+     "2": 103,
+     "3": 206,
+     "4": 309,
+     "5": 412
+    }
+   },
+   "y": 0,
+   "width": 104,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 48,
+     "-3": 36,
+     "-2": 40,
+     "-1": 44
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "component": {
+    "ref": "Building Blocks/Segmented button/Button segment (end)",
+    "page": "Buttons",
+    "variant": {
+     "Configuration": "Label only",
+     "State": "Enabled",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Icon": "stars",
+    "Label text": "Label",
+    "Configuration": "Label only",
+    "State": "Enabled",
+    "Selected": "False"
+   }
+  },
+  "Segment-end/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4,
+   "width": 104,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 40,
+     "-3": 28,
+     "-2": 32,
+     "-1": 36
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "clip": true,
+   "shape": "0 100 100 0",
+   "stroke": "md.sys.color.outline",
+   "stroke.width": 1,
+   "stroke.align": "inside"
+  },
+  "Segment-end/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 104,
+   "height": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 40,
+     "-3": 28,
+     "-2": 32,
+     "-1": 36
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "10 12 10 12",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Segment-end/container/state-layer/label-text": {
+   "type": "TEXT",
+   "x": 34.5,
+   "y": {
+    "by": [
+     "Density"
+    ],
+    "values": {
+     "0": 10,
+     "-3": 4,
+     "-2": 6,
+     "-1": 8
+    }
+   },
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  }
+ }
+}

@@ -16,6 +16,8 @@ Badges are used to indicate a notification, item count, or other information rel
 
 ![Badges](renders/badges.png)
 
+[Dark, redrawn](renders/badges.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |

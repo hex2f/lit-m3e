@@ -35,6 +35,8 @@ Guidelines
 
 ![App bar](renders/app-bar.png)
 
+[Dark, redrawn](renders/app-bar.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -151,6 +153,8 @@ Guidelines
 
 ![XR/XR App Bar](renders/xr-xr-app-bar.png)
 
+[Dark, redrawn](renders/xr-xr-app-bar.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -231,6 +235,8 @@ FAB - Change the FAB by selecting the FAB and editing the variant properties for
 
 ![Bottom app bar](renders/bottom-app-bar.png)
 
+[Dark, redrawn](renders/bottom-app-bar.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -245,9 +251,9 @@ Default variant (Icons=1), sizes are width × height.
 ```text
 Bottom app bar 412×80 [row, padding 0 16 0 4, gap 276]
   leading-icon 48×48 [row, padding 0 0 0 0, gap 8]
-    Icon 1 48×48 → Icon button (deprecated) [column, padding 0 0 0 0, gap 10]
+    Icon 1 48×48 → <Deprecated> Icon button [column, padding 0 0 0 0, gap 10]
   FAB elevation-override 56×56 [row, padding 0 0 0 0, gap 10]
-    <Deprecated> FAB 56×56 → FAB (deprecated) [row, padding 0 0 0 0, gap 0]
+    <Deprecated> FAB 56×56 → <Deprecated> FAB [row, padding 0 0 0 0, gap 0]
 ```
 
 ### Design tokens
@@ -292,6 +298,8 @@ Bottom app bar 412×80 [row, padding 0 16 0 4, gap 276]
 
 ![.Building Blocks/Flat/Search bar - Modified](renders/building-blocks-flat-search-bar-modified.png)
 
+[Dark, redrawn](renders/building-blocks-flat-search-bar-modified.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -326,6 +334,8 @@ Default variant (Alignment=Left aligned), sizes are width × height.
 
 ![.Building Blocks/On-scroll/Search bar - Modified](renders/building-blocks-on-scroll-search-bar-modified.png)
 
+[Dark, redrawn](renders/building-blocks-on-scroll-search-bar-modified.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -359,6 +369,8 @@ Default variant (Alignment=Left aligned), sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58114-20537)
 
 ![.Building Blocks/App bar/Content/Text Small](renders/building-blocks-app-bar-content-text-small.png)
+
+[Dark, redrawn](renders/building-blocks-app-bar-content-text-small.dark.png)
 
 ### Properties
 
@@ -399,6 +411,8 @@ Default variant (Size=Small, Alignment=Centered), sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58114-20544)
 
 ![.Building Blocks/App bar/Content/Text Medium](renders/building-blocks-app-bar-content-text-medium.png)
+
+[Dark, redrawn](renders/building-blocks-app-bar-content-text-medium.dark.png)
 
 ### Properties
 
@@ -441,6 +455,8 @@ Default variant (Size=Medium, Alignment=Centered), sizes are width × height.
 
 ![.Building Blocks/App bar/Content/Text Large](renders/building-blocks-app-bar-content-text-large.png)
 
+[Dark, redrawn](renders/building-blocks-app-bar-content-text-large.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -482,6 +498,8 @@ Default variant (Size=Large, Alignment=Centered), sizes are width × height.
 
 ![.Building Blocks/App bar/Content/Thumbnail](renders/building-blocks-app-bar-content-thumbnail.png)
 
+[Dark, redrawn](renders/building-blocks-app-bar-content-thumbnail.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -507,6 +525,8 @@ Default variant, sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58114-20560)
 
 ![.Building Blocks/App bar/Content/Avatar](renders/building-blocks-app-bar-content-avatar.png)
+
+[Dark, redrawn](renders/building-blocks-app-bar-content-avatar.dark.png)
 
 ### Properties
 

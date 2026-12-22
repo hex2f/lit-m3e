@@ -1,0 +1,199 @@
+{
+ "component": "Search bar",
+ "figmaId": "52977:33813",
+ "axes": [
+  "State",
+  "Show avatar"
+ ],
+ "parts": {
+  "root": {
+   "width": 360,
+   "height": 56,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "maxWidth": 720,
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "state-layer": {
+   "width": 360,
+   "height": 56,
+   "layout.padding": "4 4 4 4",
+   "layout.gap": -16,
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "md.sys.color.on-surface@8%",
+     "Hovered": "md.sys.color.on-surface@8%",
+     "Enabled": null
+    }
+   }
+  },
+  "state-layer/Ripple": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": 178,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": 125,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "md.sys.color.on-surface@10%",
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  },
+  "state-layer/Leading-icon": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "state-layer/Content": {
+   "width": 320,
+   "height": 48,
+   "layout.padding": "0 20 0 20",
+   "layout.gap": 10
+  },
+  "state-layer/Content/supporting-text": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.body-large"
+  },
+  "state-layer/Trailing-Elements": {
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 98,
+     "False": 48
+    }
+   },
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "state-layer/Trailing-Elements/1st trailing-icon": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "state-layer/Trailing-Elements/2nd trailing-icon": {
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 48
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 0
+    }
+   }
+  },
+  "state-layer/Trailing-Elements/Avatar-target": {
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 50,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 48,
+     "False": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "0 12 0 8",
+     "False": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 10,
+     "False": null
+    }
+   }
+  },
+  "state-layer/Trailing-Elements/Avatar-target/Avatar": {
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 30,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 30,
+     "False": null
+    }
+   }
+  }
+ }
+}

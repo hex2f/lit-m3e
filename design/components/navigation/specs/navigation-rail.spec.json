@@ -243,8 +243,8 @@
    },
    "component.props": {
     "Show focus indicator": false,
-    "Icon": "54616:25411",
-    "Icon (selected)": "54616:25409",
+    "Icon": "stars",
+    "Icon (selected)": "stars_filled",
     "Label text": "Label",
     "State": "Enabled",
     "Badge": "None",
@@ -351,9 +351,9 @@
     }
    },
    "component.props": {
-    "Icon": "54616:25411",
+    "Icon": "stars",
     "Show focus indicator": false,
-    "Icon (selected)": "54616:25409",
+    "Icon (selected)": "stars_filled",
     "Label text": "Label",
     "State": "Enabled",
     "Badge": "None",
@@ -459,9 +459,9 @@
     }
    },
    "component.props": {
-    "Icon": "54616:25411",
+    "Icon": "stars",
     "Show focus indicator": false,
-    "Icon (selected)": "54616:25409",
+    "Icon (selected)": "stars_filled",
     "Label text": "Label",
     "State": "Enabled",
     "Badge": "None",
@@ -711,9 +711,9 @@
     "values": {
      "3": null,
      "4": {
-      "Icon": "54616:25411",
+      "Icon": "stars",
       "Show focus indicator": false,
-      "Icon (selected)": "54616:25409",
+      "Icon (selected)": "stars_filled",
       "Label text": "Label",
       "State": "Enabled",
       "Badge": "None",
@@ -721,9 +721,9 @@
       "Show label": "True"
      },
      "5": {
-      "Icon": "54616:25411",
+      "Icon": "stars",
       "Show focus indicator": false,
-      "Icon (selected)": "54616:25409",
+      "Icon (selected)": "stars_filled",
       "Label text": "Label",
       "State": "Enabled",
       "Badge": "None",
@@ -731,9 +731,9 @@
       "Show label": "True"
      },
      "6": {
-      "Icon": "54616:25411",
+      "Icon": "stars",
       "Show focus indicator": false,
-      "Icon (selected)": "54616:25409",
+      "Icon (selected)": "stars_filled",
       "Label text": "Label",
       "State": "Enabled",
       "Badge": "None",
@@ -1579,9 +1579,9 @@
      "3": null,
      "4": null,
      "5": {
-      "Icon": "54616:25411",
+      "Icon": "stars",
       "Show focus indicator": false,
-      "Icon (selected)": "54616:25409",
+      "Icon (selected)": "stars_filled",
       "Label text": "Label",
       "State": "Enabled",
       "Badge": "None",
@@ -1589,9 +1589,9 @@
       "Show label": "True"
      },
      "6": {
-      "Icon": "54616:25411",
+      "Icon": "stars",
       "Show focus indicator": false,
-      "Icon (selected)": "54616:25409",
+      "Icon (selected)": "stars_filled",
       "Label text": "Label",
       "State": "Enabled",
       "Badge": "None",
@@ -2423,9 +2423,9 @@
      "4": null,
      "5": null,
      "6": {
-      "Icon": "54616:25411",
+      "Icon": "stars",
       "Show focus indicator": false,
-      "Icon (selected)": "54616:25409",
+      "Icon (selected)": "stars_filled",
       "Label text": "Label",
       "State": "Enabled",
       "Badge": "None",
@@ -3145,12 +3145,17 @@
    "sizing": "hug hug",
    "component": {
     "ref": "Icon button - standard",
-    "id": "57994:10096",
-    "unresolved": true
+    "page": "Buttons",
+    "variant": {
+     "Type": "Square",
+     "Size": "Medium",
+     "Width": "Default",
+     "State": "Enabled"
+    }
    },
    "component.props": {
     "Show focus indicator": false,
-    "Icon": "54616:25397",
+    "Icon": "menu",
     "Type": "Square",
     "Size": "Medium",
     "Width": "Default",
@@ -3219,12 +3224,16 @@
    "fill": "md.sys.color.primary-container",
    "component": {
     "ref": "FAB",
-    "id": "57998:43658",
-    "unresolved": true
+    "page": "Buttons",
+    "variant": {
+     "Size": "Default",
+     "Color": "Primary container",
+     "State": "Enabled"
+    }
    },
    "component.props": {
     "Show focus indicator": false,
-    "Icon": "58031:80739",
+    "Icon": "edit",
     "Size": "Default",
     "Color": "Primary container",
     "State": "Enabled"
@@ -3256,7 +3265,7 @@
    "width": 24,
    "height": 24,
    "sizing": "fixed fixed",
-   "icon": "edit",
+   "icon": "edit-2",
    "icon.color": "md.sys.color.on-primary-container",
    "bindings": {
     "mainComponent": "Icon"

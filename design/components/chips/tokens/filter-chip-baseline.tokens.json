@@ -352,6 +352,26 @@
      "Hovered | False": null,
      "Enabled | False": null
     }
+   },
+   "icon.color": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Disabled | True": null,
+     "Dragged | True": null,
+     "Pressed | True": null,
+     "Focused | True": null,
+     "Hovered | True": null,
+     "Enabled | True": null,
+     "Disabled | False": "md.sys.color.on-surface",
+     "Dragged | False": "md.sys.color.primary",
+     "Pressed | False": "md.sys.color.primary",
+     "Focused | False": "md.sys.color.primary",
+     "Hovered | False": "md.sys.color.primary",
+     "Enabled | False": "md.sys.color.primary"
+    }
    }
   },
   "state-layer/Selected icon": {
@@ -438,7 +458,27 @@
   },
   "state-layer/Trailing icon": {
    "width": 18,
-   "height": 18
+   "height": 18,
+   "icon.color": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Disabled | True": "md.sys.color.on-surface",
+     "Dragged | True": "md.sys.color.on-secondary-container",
+     "Pressed | True": "md.sys.color.on-secondary-container",
+     "Focused | True": "md.sys.color.on-secondary-container",
+     "Hovered | True": "md.sys.color.on-secondary-container",
+     "Enabled | True": "md.sys.color.on-secondary-container",
+     "Disabled | False": "md.sys.color.on-surface",
+     "Dragged | False": "md.sys.color.on-surface-variant",
+     "Pressed | False": "md.sys.color.on-surface-variant",
+     "Focused | False": "md.sys.color.on-surface-variant",
+     "Hovered | False": "md.sys.color.on-surface-variant",
+     "Enabled | False": "md.sys.color.on-surface-variant"
+    }
+   }
   },
   "Focus indicator": {
    "width": {

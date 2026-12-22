@@ -177,7 +177,7 @@
     "values": {
      "Input chips": {
       "Show focus indicator": false,
-      "Leading icon": "54616:25441",
+      "Leading icon": "local_taxi",
       "Avatar": ".Building Blocks/App bar/Content/Avatar",
       "Show leading icon": false,
       "Show closing icon": false,
@@ -189,8 +189,8 @@
      },
      "Filter chips": {
       "Show focus indicator": false,
-      "Trailing icon": "54616:25429",
-      "Leading icon": "54616:25441",
+      "Trailing icon": "arrow_drop_down",
+      "Leading icon": "local_taxi",
       "Show leading icon": false,
       "Show trailing icon": false,
       "Show background": false,
@@ -202,6 +202,38 @@
     }
    },
    "exposed": true
+  },
+  "Chip 01/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 57,
+     "Filter chips": 65
+    }
+   },
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "md.sys.shape.corner.medium (12)",
+     "Filter chips": 7
+    }
+   },
+   "fill": "var(f06992a85cc75489b3ea2e24536aaea6ba3b6110/513069:30004)",
+   "bindings": {
+    "visible": "Show background"
+   }
   },
   "Chip 01/State-layer": {
    "type": "FRAME",
@@ -242,6 +274,22 @@
    "sizing": "hug hug",
    "clip": true,
    "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 01/State-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
   },
   "Chip 01/State-layer/Text content": {
    "type": "FRAME",
@@ -295,6 +343,48 @@
    "text.autosize": "width_and_height",
    "bindings": {
     "characters": "Label text"
+   }
+  },
+  "Chip 01/State-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 79,
+     "Filter chips": 71
+    }
+   },
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "close",
+     "Filter chips": "arrow_drop_down"
+    }
+   },
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "visible": "Show closing icon"
+     },
+     "Filter chips": {
+      "visible": "Show trailing icon",
+      "mainComponent": "Trailing icon"
+     }
+    }
    }
   },
   "Chip 02": {
@@ -361,7 +451,7 @@
     "values": {
      "Input chips": {
       "Show focus indicator": false,
-      "Leading icon": "54616:25441",
+      "Leading icon": "local_taxi",
       "Avatar": ".Building Blocks/App bar/Content/Avatar",
       "Show leading icon": false,
       "Show closing icon": false,
@@ -373,8 +463,8 @@
      },
      "Filter chips": {
       "Show focus indicator": false,
-      "Trailing icon": "54616:25429",
-      "Leading icon": "54616:25441",
+      "Trailing icon": "arrow_drop_down",
+      "Leading icon": "local_taxi",
       "Show leading icon": false,
       "Show trailing icon": false,
       "Show background": false,
@@ -386,6 +476,38 @@
     }
    },
    "exposed": true
+  },
+  "Chip 02/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 57,
+     "Filter chips": 65
+    }
+   },
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "md.sys.shape.corner.medium (12)",
+     "Filter chips": 7
+    }
+   },
+   "fill": "var(f06992a85cc75489b3ea2e24536aaea6ba3b6110/513069:30004)",
+   "bindings": {
+    "visible": "Show background"
+   }
   },
   "Chip 02/State-layer": {
    "type": "FRAME",
@@ -426,6 +548,22 @@
    "sizing": "hug hug",
    "clip": true,
    "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 02/State-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
   },
   "Chip 02/State-layer/Text content": {
    "type": "FRAME",
@@ -479,6 +617,48 @@
    "text.autosize": "width_and_height",
    "bindings": {
     "characters": "Label text"
+   }
+  },
+  "Chip 02/State-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 79,
+     "Filter chips": 71
+    }
+   },
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "close",
+     "Filter chips": "arrow_drop_down"
+    }
+   },
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "visible": "Show closing icon"
+     },
+     "Filter chips": {
+      "visible": "Show trailing icon",
+      "mainComponent": "Trailing icon"
+     }
+    }
    }
   },
   "Chip 03": {
@@ -545,7 +725,7 @@
     "values": {
      "Input chips": {
       "Show focus indicator": false,
-      "Leading icon": "54616:25441",
+      "Leading icon": "local_taxi",
       "Avatar": ".Building Blocks/App bar/Content/Avatar",
       "Show leading icon": false,
       "Show closing icon": false,
@@ -557,8 +737,8 @@
      },
      "Filter chips": {
       "Show focus indicator": false,
-      "Trailing icon": "54616:25429",
-      "Leading icon": "54616:25441",
+      "Trailing icon": "arrow_drop_down",
+      "Leading icon": "local_taxi",
       "Show leading icon": false,
       "Show trailing icon": false,
       "Show background": false,
@@ -570,6 +750,38 @@
     }
    },
    "exposed": true
+  },
+  "Chip 03/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 57,
+     "Filter chips": 65
+    }
+   },
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "md.sys.shape.corner.medium (12)",
+     "Filter chips": 7
+    }
+   },
+   "fill": "var(f06992a85cc75489b3ea2e24536aaea6ba3b6110/513069:30004)",
+   "bindings": {
+    "visible": "Show background"
+   }
   },
   "Chip 03/State-layer": {
    "type": "FRAME",
@@ -610,6 +822,22 @@
    "sizing": "hug hug",
    "clip": true,
    "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 03/State-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
   },
   "Chip 03/State-layer/Text content": {
    "type": "FRAME",
@@ -663,6 +891,48 @@
    "text.autosize": "width_and_height",
    "bindings": {
     "characters": "Label text"
+   }
+  },
+  "Chip 03/State-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 79,
+     "Filter chips": 71
+    }
+   },
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "close",
+     "Filter chips": "arrow_drop_down"
+    }
+   },
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "visible": "Show closing icon"
+     },
+     "Filter chips": {
+      "visible": "Show trailing icon",
+      "mainComponent": "Trailing icon"
+     }
+    }
    }
   },
   "Chip 04": {
@@ -729,7 +999,7 @@
     "values": {
      "Input chips": {
       "Show focus indicator": false,
-      "Leading icon": "54616:25441",
+      "Leading icon": "local_taxi",
       "Avatar": ".Building Blocks/App bar/Content/Avatar",
       "Show leading icon": false,
       "Show closing icon": false,
@@ -741,8 +1011,8 @@
      },
      "Filter chips": {
       "Show focus indicator": false,
-      "Trailing icon": "54616:25429",
-      "Leading icon": "54616:25441",
+      "Trailing icon": "arrow_drop_down",
+      "Leading icon": "local_taxi",
       "Show leading icon": false,
       "Show trailing icon": false,
       "Show background": false,
@@ -754,6 +1024,38 @@
     }
    },
    "exposed": true
+  },
+  "Chip 04/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 57,
+     "Filter chips": 65
+    }
+   },
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "md.sys.shape.corner.medium (12)",
+     "Filter chips": 7
+    }
+   },
+   "fill": "var(f06992a85cc75489b3ea2e24536aaea6ba3b6110/513069:30004)",
+   "bindings": {
+    "visible": "Show background"
+   }
   },
   "Chip 04/State-layer": {
    "type": "FRAME",
@@ -794,6 +1096,22 @@
    "sizing": "hug hug",
    "clip": true,
    "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 04/State-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
   },
   "Chip 04/State-layer/Text content": {
    "type": "FRAME",
@@ -847,6 +1165,48 @@
    "text.autosize": "width_and_height",
    "bindings": {
     "characters": "Label text"
+   }
+  },
+  "Chip 04/State-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 79,
+     "Filter chips": 71
+    }
+   },
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "close",
+     "Filter chips": "arrow_drop_down"
+    }
+   },
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "visible": "Show closing icon"
+     },
+     "Filter chips": {
+      "visible": "Show trailing icon",
+      "mainComponent": "Trailing icon"
+     }
+    }
    }
   },
   "Chip 05": {
@@ -927,7 +1287,7 @@
     "values": {
      "Input chips": {
       "Show focus indicator": false,
-      "Leading icon": "54616:25441",
+      "Leading icon": "local_taxi",
       "Avatar": ".Building Blocks/App bar/Content/Avatar",
       "Show leading icon": false,
       "Show closing icon": false,
@@ -939,8 +1299,8 @@
      },
      "Filter chips": {
       "Show focus indicator": false,
-      "Trailing icon": "54616:25429",
-      "Leading icon": "54616:25441",
+      "Trailing icon": "arrow_drop_down",
+      "Leading icon": "local_taxi",
       "Show leading icon": false,
       "Show trailing icon": false,
       "Show background": false,
@@ -952,6 +1312,38 @@
     }
    },
    "exposed": true
+  },
+  "Chip 05/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 57,
+     "Filter chips": 65
+    }
+   },
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "md.sys.shape.corner.medium (12)",
+     "Filter chips": 7
+    }
+   },
+   "fill": "var(f06992a85cc75489b3ea2e24536aaea6ba3b6110/513069:30004)",
+   "bindings": {
+    "visible": "Show background"
+   }
   },
   "Chip 05/State-layer": {
    "type": "FRAME",
@@ -992,6 +1384,22 @@
    "sizing": "hug hug",
    "clip": true,
    "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 05/State-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
   },
   "Chip 05/State-layer/Text content": {
    "type": "FRAME",
@@ -1045,6 +1453,48 @@
    "text.autosize": "width_and_height",
    "bindings": {
     "characters": "Label text"
+   }
+  },
+  "Chip 05/State-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 79,
+     "Filter chips": 71
+    }
+   },
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "close",
+     "Filter chips": "arrow_drop_down"
+    }
+   },
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "visible": "Show closing icon"
+     },
+     "Filter chips": {
+      "visible": "Show trailing icon",
+      "mainComponent": "Trailing icon"
+     }
+    }
    }
   },
   "Chip 06": {
@@ -1122,7 +1572,7 @@
     "values": {
      "Input chips": {
       "Show focus indicator": false,
-      "Leading icon": "54616:25441",
+      "Leading icon": "local_taxi",
       "Avatar": ".Building Blocks/App bar/Content/Avatar",
       "Show leading icon": false,
       "Show closing icon": false,
@@ -1134,8 +1584,8 @@
      },
      "Filter chips": {
       "Show focus indicator": false,
-      "Trailing icon": "54616:25429",
-      "Leading icon": "54616:25441",
+      "Trailing icon": "arrow_drop_down",
+      "Leading icon": "local_taxi",
       "Show leading icon": false,
       "Show trailing icon": false,
       "Show background": false,
@@ -1147,6 +1597,38 @@
     }
    },
    "exposed": true
+  },
+  "Chip 06/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 57,
+     "Filter chips": 65
+    }
+   },
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "md.sys.shape.corner.medium (12)",
+     "Filter chips": 7
+    }
+   },
+   "fill": "var(f06992a85cc75489b3ea2e24536aaea6ba3b6110/513069:30004)",
+   "bindings": {
+    "visible": "Show background"
+   }
   },
   "Chip 06/State-layer": {
    "type": "FRAME",
@@ -1187,6 +1669,22 @@
    "sizing": "hug hug",
    "clip": true,
    "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 06/State-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
   },
   "Chip 06/State-layer/Text content": {
    "type": "FRAME",
@@ -1240,6 +1738,48 @@
    "text.autosize": "width_and_height",
    "bindings": {
     "characters": "Label text"
+   }
+  },
+  "Chip 06/State-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 79,
+     "Filter chips": 71
+    }
+   },
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "close",
+     "Filter chips": "arrow_drop_down"
+    }
+   },
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "visible": "Show closing icon"
+     },
+     "Filter chips": {
+      "visible": "Show trailing icon",
+      "mainComponent": "Trailing icon"
+     }
+    }
    }
   },
   "Chip 07": {
@@ -1317,7 +1857,7 @@
     "values": {
      "Input chips": {
       "Show focus indicator": false,
-      "Leading icon": "54616:25441",
+      "Leading icon": "local_taxi",
       "Avatar": ".Building Blocks/App bar/Content/Avatar",
       "Show leading icon": false,
       "Show closing icon": false,
@@ -1329,8 +1869,8 @@
      },
      "Filter chips": {
       "Show focus indicator": false,
-      "Trailing icon": "54616:25429",
-      "Leading icon": "54616:25441",
+      "Trailing icon": "arrow_drop_down",
+      "Leading icon": "local_taxi",
       "Show leading icon": false,
       "Show trailing icon": false,
       "Show background": false,
@@ -1342,6 +1882,38 @@
     }
    },
    "exposed": true
+  },
+  "Chip 07/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 57,
+     "Filter chips": 65
+    }
+   },
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "md.sys.shape.corner.medium (12)",
+     "Filter chips": 7
+    }
+   },
+   "fill": "var(f06992a85cc75489b3ea2e24536aaea6ba3b6110/513069:30004)",
+   "bindings": {
+    "visible": "Show background"
+   }
   },
   "Chip 07/State-layer": {
    "type": "FRAME",
@@ -1382,6 +1954,22 @@
    "sizing": "hug hug",
    "clip": true,
    "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 07/State-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
   },
   "Chip 07/State-layer/Text content": {
    "type": "FRAME",
@@ -1435,6 +2023,48 @@
    "text.autosize": "width_and_height",
    "bindings": {
     "characters": "Label text"
+   }
+  },
+  "Chip 07/State-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 79,
+     "Filter chips": 71
+    }
+   },
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "close",
+     "Filter chips": "arrow_drop_down"
+    }
+   },
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "visible": "Show closing icon"
+     },
+     "Filter chips": {
+      "visible": "Show trailing icon",
+      "mainComponent": "Trailing icon"
+     }
+    }
    }
   },
   "Chip 08": {
@@ -1512,7 +2142,7 @@
     "values": {
      "Input chips": {
       "Show focus indicator": false,
-      "Leading icon": "54616:25441",
+      "Leading icon": "local_taxi",
       "Avatar": ".Building Blocks/App bar/Content/Avatar",
       "Show leading icon": false,
       "Show closing icon": false,
@@ -1524,8 +2154,8 @@
      },
      "Filter chips": {
       "Show focus indicator": false,
-      "Trailing icon": "54616:25429",
-      "Leading icon": "54616:25441",
+      "Trailing icon": "arrow_drop_down",
+      "Leading icon": "local_taxi",
       "Show leading icon": false,
       "Show trailing icon": false,
       "Show background": false,
@@ -1537,6 +2167,38 @@
     }
    },
    "exposed": true
+  },
+  "Chip 08/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 57,
+     "Filter chips": 65
+    }
+   },
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "md.sys.shape.corner.medium (12)",
+     "Filter chips": 7
+    }
+   },
+   "fill": "var(f06992a85cc75489b3ea2e24536aaea6ba3b6110/513069:30004)",
+   "bindings": {
+    "visible": "Show background"
+   }
   },
   "Chip 08/State-layer": {
    "type": "FRAME",
@@ -1577,6 +2239,22 @@
    "sizing": "hug hug",
    "clip": true,
    "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 08/State-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
   },
   "Chip 08/State-layer/Text content": {
    "type": "FRAME",
@@ -1630,6 +2308,48 @@
    "text.autosize": "width_and_height",
    "bindings": {
     "characters": "Label text"
+   }
+  },
+  "Chip 08/State-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": 79,
+     "Filter chips": 71
+    }
+   },
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": "close",
+     "Filter chips": "arrow_drop_down"
+    }
+   },
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input chips": {
+      "visible": "Show closing icon"
+     },
+     "Filter chips": {
+      "visible": "Show trailing icon",
+      "mainComponent": "Trailing icon"
+     }
+    }
    }
   },
   "Chip 09": {
@@ -1705,13 +2425,12 @@
    },
    "component.props": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": {
+     "Input chips": {
       "Show focus indicator": false,
-      "Leading icon": "54616:25441",
+      "Leading icon": "local_taxi",
       "Avatar": ".Building Blocks/App bar/Content/Avatar",
       "Show leading icon": false,
       "Show closing icon": false,
@@ -1721,38 +2440,14 @@
       "State": "Enabled",
       "Selected": "False"
      },
-     "Input chips | Overflow multiple rows": {
+     "Filter chips": {
       "Show focus indicator": false,
-      "Leading icon": "54616:25441",
-      "Avatar": ".Building Blocks/App bar/Content/Avatar",
-      "Show leading icon": false,
-      "Show closing icon": false,
-      "Show background": false,
-      "Label text": "Label",
-      "Configuration": "Default",
-      "State": "Enabled",
-      "Selected": "False"
-     },
-     "Filter chips | Scrollable single row": {
-      "Show focus indicator": false,
-      "Trailing icon": "54616:25429",
-      "Leading icon": "54616:25441",
+      "Trailing icon": "arrow_drop_down",
+      "Leading icon": "local_taxi",
       "Show leading icon": false,
       "Show trailing icon": false,
       "Show background": false,
       "Label text": "Label",
-      "Style": "Outlined",
-      "State": "Enabled",
-      "Selected": "False"
-     },
-     "Filter chips | Overflow multiple rows": {
-      "Show background": false,
-      "Show focus indicator": false,
-      "Label text": "Label",
-      "Trailing icon": "54616:25429",
-      "Show leading icon": false,
-      "Show trailing icon": false,
-      "Leading icon": "54616:25441",
       "Style": "Outlined",
       "State": "Enabled",
       "Selected": "False"
@@ -1773,471 +2468,187 @@
     }
    }
   },
-  "Chip 09/State-layer": {
-   "type": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "FRAME",
-     "Input chips | Overflow multiple rows": "FRAME",
-     "Filter chips | Scrollable single row": "FRAME",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "x": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": 0,
-     "Input chips | Overflow multiple rows": 0,
-     "Filter chips | Scrollable single row": 0,
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "y": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": 0,
-     "Input chips | Overflow multiple rows": 0,
-     "Filter chips | Scrollable single row": 0,
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
+  "Chip 09/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
    "width": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": 59,
-     "Input chips | Overflow multiple rows": 59,
-     "Filter chips | Scrollable single row": 67,
-     "Filter chips | Overflow multiple rows": null
+     "Input chips": 57,
+     "Filter chips": 65
     }
    },
-   "height": {
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": 32,
-     "Input chips | Overflow multiple rows": 32,
-     "Filter chips | Scrollable single row": 32,
-     "Filter chips | Overflow multiple rows": null
+     "Input chips": "md.sys.shape.corner.medium (12)",
+     "Filter chips": 7
     }
    },
-   "layout.direction": {
+   "fill": "var(f06992a85cc75489b3ea2e24536aaea6ba3b6110/513069:30004)",
+   "bindings": {
+    "visible": "Show background"
+   }
+  },
+  "Chip 09/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": "row",
-     "Input chips | Overflow multiple rows": "row",
-     "Filter chips | Scrollable single row": "row",
-     "Filter chips | Overflow multiple rows": null
+     "Input chips": 59,
+     "Filter chips": 67
     }
    },
-   "layout.padding": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "6 8 6 8",
-     "Input chips | Overflow multiple rows": "6 8 6 8",
-     "Filter chips | Scrollable single row": "6 8 6 8",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
    "layout.gap": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": 4,
-     "Input chips | Overflow multiple rows": 4,
-     "Filter chips | Scrollable single row": -4,
-     "Filter chips | Overflow multiple rows": null
+     "Input chips": 4,
+     "Filter chips": -4
     }
    },
    "layout.justify": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": "min",
-     "Input chips | Overflow multiple rows": "min",
-     "Filter chips | Scrollable single row": "center",
-     "Filter chips | Overflow multiple rows": null
+     "Input chips": "min",
+     "Filter chips": "center"
     }
    },
-   "layout.align": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "center",
-     "Input chips | Overflow multiple rows": "center",
-     "Filter chips | Scrollable single row": "center",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "layout.reverseZ": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": true,
-     "Input chips | Overflow multiple rows": true,
-     "Filter chips | Scrollable single row": true,
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "sizing": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "hug hug",
-     "Input chips | Overflow multiple rows": "hug hug",
-     "Filter chips | Scrollable single row": "hug hug",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "clip": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": true,
-     "Input chips | Overflow multiple rows": true,
-     "Filter chips | Scrollable single row": true,
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "shape": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "md.sys.shape.corner.medium (12)",
-     "Input chips | Overflow multiple rows": "md.sys.shape.corner.medium (12)",
-     "Filter chips | Scrollable single row": "md.sys.shape.corner.medium (12)",
-     "Filter chips | Overflow multiple rows": null
-    }
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "Chip 09/State-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
    }
   },
   "Chip 09/State-layer/Text content": {
-   "type": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "FRAME",
-     "Input chips | Overflow multiple rows": "FRAME",
-     "Filter chips | Scrollable single row": "FRAME",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "x": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": 8,
-     "Input chips | Overflow multiple rows": 8,
-     "Filter chips | Scrollable single row": 8,
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "y": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": 6,
-     "Input chips | Overflow multiple rows": 6,
-     "Filter chips | Scrollable single row": 6,
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
    "width": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": 43,
-     "Input chips | Overflow multiple rows": 43,
-     "Filter chips | Scrollable single row": 51,
-     "Filter chips | Overflow multiple rows": null
+     "Input chips": 43,
+     "Filter chips": 51
     }
    },
-   "height": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": 20,
-     "Input chips | Overflow multiple rows": 20,
-     "Filter chips | Scrollable single row": 20,
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "layout.direction": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "row",
-     "Input chips | Overflow multiple rows": "row",
-     "Filter chips | Scrollable single row": "row",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
+   "height": 20,
+   "layout.direction": "row",
    "layout.padding": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": "0 4 0 4",
-     "Input chips | Overflow multiple rows": "0 4 0 4",
-     "Filter chips | Scrollable single row": "0 8 0 8",
-     "Filter chips | Overflow multiple rows": null
+     "Input chips": "0 4 0 4",
+     "Filter chips": "0 8 0 8"
     }
    },
-   "layout.gap": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": 0,
-     "Input chips | Overflow multiple rows": 0,
-     "Filter chips | Scrollable single row": 0,
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "layout.justify": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "center",
-     "Input chips | Overflow multiple rows": "center",
-     "Filter chips | Scrollable single row": "center",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "layout.align": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "center",
-     "Input chips | Overflow multiple rows": "center",
-     "Filter chips | Scrollable single row": "center",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "sizing": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "hug hug",
-     "Input chips | Overflow multiple rows": "hug hug",
-     "Filter chips | Scrollable single row": "hug hug",
-     "Filter chips | Overflow multiple rows": null
-    }
-   }
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
   },
   "Chip 09/State-layer/Text content/Label text": {
-   "type": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "TEXT",
-     "Input chips | Overflow multiple rows": "TEXT",
-     "Filter chips | Scrollable single row": "TEXT",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
+   "type": "TEXT",
    "x": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": 4,
-     "Input chips | Overflow multiple rows": 4,
-     "Filter chips | Scrollable single row": 8,
-     "Filter chips | Overflow multiple rows": null
+     "Input chips": 4,
+     "Filter chips": 8
     }
    },
-   "y": {
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Chip 09/State-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": 0,
-     "Input chips | Overflow multiple rows": 0,
-     "Filter chips | Scrollable single row": 0,
-     "Filter chips | Overflow multiple rows": null
+     "Input chips": 79,
+     "Filter chips": 71
     }
    },
-   "width": {
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": 35,
-     "Input chips | Overflow multiple rows": 35,
-     "Filter chips | Scrollable single row": 35,
-     "Filter chips | Overflow multiple rows": null
+     "Input chips": "close",
+     "Filter chips": "arrow_drop_down"
     }
    },
-   "height": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": 20,
-     "Input chips | Overflow multiple rows": 20,
-     "Filter chips | Scrollable single row": 20,
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "sizing": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "hug hug",
-     "Input chips | Overflow multiple rows": "hug hug",
-     "Filter chips | Scrollable single row": "hug hug",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "fill": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "md.sys.color.on-surface-variant",
-     "Input chips | Overflow multiple rows": "md.sys.color.on-surface-variant",
-     "Filter chips | Scrollable single row": "md.sys.color.on-surface-variant",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "text": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "Label",
-     "Input chips | Overflow multiple rows": "Label",
-     "Filter chips | Scrollable single row": "Label",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "typography": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "md.sys.typescale.label-large",
-     "Input chips | Overflow multiple rows": "md.sys.typescale.label-large",
-     "Filter chips | Scrollable single row": "md.sys.typescale.label-large",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "text.align": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "center",
-     "Input chips | Overflow multiple rows": "center",
-     "Filter chips | Scrollable single row": "center",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "text.valign": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "center",
-     "Input chips | Overflow multiple rows": "center",
-     "Filter chips | Scrollable single row": "center",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
-   "text.autosize": {
-    "by": [
-     "Configuration",
-     "Layout"
-    ],
-    "values": {
-     "Input chips | Scrollable single row": "width_and_height",
-     "Input chips | Overflow multiple rows": "width_and_height",
-     "Filter chips | Scrollable single row": "width_and_height",
-     "Filter chips | Overflow multiple rows": null
-    }
-   },
+   "icon.color": "md.sys.color.on-surface-variant",
    "bindings": {
     "by": [
-     "Configuration",
-     "Layout"
+     "Configuration"
     ],
     "values": {
-     "Input chips | Scrollable single row": {
-      "characters": "Label text"
+     "Input chips": {
+      "visible": "Show closing icon"
      },
-     "Input chips | Overflow multiple rows": {
-      "characters": "Label text"
-     },
-     "Filter chips | Scrollable single row": {
-      "characters": "Label text"
-     },
-     "Filter chips | Overflow multiple rows": null
+     "Filter chips": {
+      "visible": "Show trailing icon",
+      "mainComponent": "Trailing icon"
+     }
     }
    }
   }

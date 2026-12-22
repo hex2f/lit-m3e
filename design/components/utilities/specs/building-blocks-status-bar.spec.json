@@ -1,0 +1,181 @@
+{
+ "name": "Building Blocks/status-bar",
+ "figma": {
+  "id": "50758:11369",
+  "key": "8ab08711104074444e86bfed0ff9b32cda01a676",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=50758-11369"
+ },
+ "props": {
+  "Camera Cutout": {
+   "type": "BOOLEAN",
+   "default": true
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "50758:11369",
+   "size": [
+    412,
+    52
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 412,
+   "height": 52,
+   "layout.direction": "row",
+   "layout.padding": "10 24 10 24",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "max",
+   "sizing": "fixed fixed"
+  },
+  "Time": {
+   "type": "TEXT",
+   "x": 24,
+   "y": 22,
+   "width": 29,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "9:30",
+   "typography": "mixed 14/20 tracking 1%",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "right icons": {
+   "type": "GROUP",
+   "x": 342,
+   "y": 25,
+   "width": 46,
+   "height": 17,
+   "sizing": "fixed fixed"
+  },
+  "right icons/Wifi": {
+   "type": "GROUP",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17
+  },
+  "right icons/Wifi/Path": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "right icons/Wifi/Rectangle": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "right icons/Wifi/Path#2": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "right icons/Wifi/Path#3": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 1.42,
+   "width": 17,
+   "height": 14.17,
+   "constraints": "scale scale",
+   "opacity": "0.1",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M8.5 0 C5.1 0 2.125 1.4875 0 3.825 L8.5 14.1667 L17 3.825 C14.875 1.4875 11.9 0 8.5 0 Z"
+   ]
+  },
+  "right icons/Signal": {
+   "type": "GROUP",
+   "x": 16,
+   "y": 0,
+   "width": 17,
+   "height": 17
+  },
+  "right icons/Signal/Path": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "right icons/Signal/Path#2": {
+   "type": "VECTOR",
+   "x": 1.42,
+   "y": 1.42,
+   "width": 14.17,
+   "height": 14.17,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M14.1667 0 L0 14.1667 L14.1667 14.1667 L14.1667 0 L14.1667 0 Z"
+   ]
+  },
+  "right icons/Battery": {
+   "type": "FRAME",
+   "x": 38,
+   "y": 1,
+   "width": 8,
+   "height": 15,
+   "constraints": "min min"
+  },
+  "right icons/Battery/Base": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 8,
+   "height": 15,
+   "constraints": "min min",
+   "opacity": "0.3",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M5.5 0 L2.5 0 L2.5 1.5 L1 1.5 C0.447715 1.5 0 2.00368 0 2.625 L0 13.875 C0 14.4963 0.447715 15 1 15 L7 15 C7.55228 15 8 14.4963 8 13.875 L8 2.625 C8 2.00368 7.55228 1.5 7 1.5 L5.5 1.5 L5.5 0 Z"
+   ]
+  },
+  "right icons/Battery/Charge": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 8,
+   "width": 8,
+   "height": 7,
+   "constraints": "min min",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M6.17902e-06 0 C-1.48833e-06 0.583333 1.46004e-07 5.36667 1.46004e-07 5.95 C1.46004e-07 6.5299 0.447715 7 1 7 L7 7 C7.55228 7 8 6.5299 8 5.95 C8 5.36667 8 0.583333 8 0 L6.17902e-06 0 Z"
+   ]
+  },
+  "Camera Cutout": {
+   "type": "VECTOR",
+   "x": 194,
+   "y": 18,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center min",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M12 0 C5.37313 0 0 5.37313 0 12 C0 18.6269 5.37313 24 12 24 C18.6269 24 24 18.6269 24 12 C24 5.37313 18.6269 0 12 0 Z"
+   ],
+   "bindings": {
+    "visible": "Camera Cutout"
+   }
+  }
+ }
+}

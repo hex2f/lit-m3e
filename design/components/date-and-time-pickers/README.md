@@ -48,6 +48,8 @@ Menu button - edit menu button states by selecting and editing variant propertie
 
 ![Docked input date picker [desktop]](renders/docked-input-date-picker-desktop.png)
 
+[Dark, redrawn](renders/docked-input-date-picker-desktop.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -224,6 +226,8 @@ Fields - edit the states of the fields by selecting the individual field and edi
 
 ![Input date picker](renders/input-date-picker.png)
 
+[Dark, redrawn](renders/input-date-picker.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -332,6 +336,8 @@ Menu button - edit menu button states by selecting and editing variant propertie
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51954-18136) · [Guidelines](https://m3.material.io/components/date-pickers/overview)
 
 ![Modal date picker](renders/modal-date-picker.png)
+
+[Dark, redrawn](renders/modal-date-picker.dark.png)
 
 ### Properties
 
@@ -515,6 +521,8 @@ Period selector - You can change between AM or PM as well as states by selecting
 
 ![Input picker](renders/input-picker.png)
 
+[Dark, redrawn](renders/input-picker.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -651,6 +659,8 @@ Hour Line - Change angle of hour and time highlighted by selecting the hour line
 
 ![Dial picker](renders/dial-picker.png)
 
+[Dark, redrawn](renders/dial-picker.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -776,6 +786,8 @@ Dial picker 304×472 [column, padding 12 0 12 0, gap 12]
 
 ![Scroll picker](renders/scroll-picker.png)
 
+[Dark, redrawn](renders/scroll-picker.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -890,6 +902,8 @@ Hour Line - Change angle of hour and time highlighted by selecting the hour line
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52949-27916) · [Guidelines](https://m3.material.io/components/time-pickers/overview)
 
 ![Dial picker (baseline)](renders/dial-picker-baseline.png)
+
+[Dark, redrawn](renders/dial-picker-baseline.dark.png)
 
 ### Properties
 
@@ -1014,6 +1028,8 @@ Period selector - You can change between AM or PM as well as states by selecting
 
 ![Keyboard picker (baseline)](renders/keyboard-picker-baseline.png)
 
+[Dark, redrawn](renders/keyboard-picker-baseline.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -1116,6 +1132,8 @@ Day cell
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51954-18817)
 
 ![.Building Blocks/Local M3 calendar cell](renders/building-blocks-local-m3-calendar-cell.png)
+
+[Dark, redrawn](renders/building-blocks-local-m3-calendar-cell.dark.png)
 
 ### Properties
 
@@ -1225,6 +1243,8 @@ Year cell
 
 ![.Building Blocks/Year](renders/building-blocks-year.png)
 
+[Dark, redrawn](renders/building-blocks-year.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -1288,6 +1308,8 @@ Default variant (Selected=False, State=Enabled), sizes are width × height.
 
 ![.Building Blocks/Menu button](renders/building-blocks-menu-button.png)
 
+[Dark, redrawn](renders/building-blocks-menu-button.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -1349,6 +1371,8 @@ Hour line building block
 
 ![Building Blocks/Hour](renders/building-blocks-hour.png)
 
+[Dark, redrawn](renders/building-blocks-hour.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -1396,6 +1420,8 @@ Building Blocks/Hour 48×48 [row, padding 0 0 0 0, gap 0]
 
 ![Building Blocks/Hour line](renders/building-blocks-hour-line.png)
 
+[Dark, redrawn](renders/building-blocks-hour-line.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -1430,6 +1456,8 @@ Building Blocks/Hour line 48×48
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59452-5511)
 
 ![Building Blocks/Clock face - 12 hour](renders/building-blocks-clock-face-12-hour.png)
+
+[Dark, redrawn](renders/building-blocks-clock-face-12-hour.dark.png)
 
 ### Anatomy
 
@@ -1472,6 +1500,8 @@ Building Blocks/Clock face - 12 hour 256×256
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59452-5525)
 
 ![Building Blocks/Clock face - 24 hour](renders/building-blocks-clock-face-24-hour.png)
+
+[Dark, redrawn](renders/building-blocks-clock-face-24-hour.dark.png)
 
 ### Anatomy
 
@@ -1529,6 +1559,8 @@ Period selector building block
 
 ![Building Blocks/Period Selector](renders/building-blocks-period-selector.png)
 
+[Dark, redrawn](renders/building-blocks-period-selector.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -1570,6 +1602,8 @@ Period selector building block
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59452-5594)
 
 ![Building Blocks/Period Selector - Inline](renders/building-blocks-period-selector-inline.png)
+
+[Dark, redrawn](renders/building-blocks-period-selector-inline.dark.png)
 
 ### Properties
 
@@ -1622,6 +1656,8 @@ Period selector building block
 
 ![Building Blocks/Period Selector - Horizontal](renders/building-blocks-period-selector-horizontal.png)
 
+[Dark, redrawn](renders/building-blocks-period-selector-horizontal.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -1662,6 +1698,8 @@ Building Blocks/Period Selector - Horizontal 216×40 [row, padding 0 0 0 0, gap 
 
 ![Building Blocks/Period selector button](renders/building-blocks-period-selector-button.png)
 
+[Dark, redrawn](renders/building-blocks-period-selector-button.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -1697,11 +1735,11 @@ Building Blocks/Period selector button 56×56 [column, padding 0 0 0 0, gap 10]
 | Container | shape | State × Selected | `none`: 7 combinations<br>`8`: Pressed \| True |
 | Container/State layer | width |  | `56` |
 | Container/State layer | height |  | `56` |
-| Container/State layer | opacity | State | `0.1 (md.sys.state.state-layer-opacity.10)`: Focused<br>`0.08 (md.sys.state.state-layer-opacity.8)`: Pressed; Hovered<br>`0`: Enabled |
+| Container/State layer | opacity | State | `0.1 (md.sys.state.focus.state-layer-opacity)`: Focused<br>`0.08 (md.sys.state.hover.state-layer-opacity)`: Pressed; Hovered<br>`0`: Enabled |
 | Container/State layer | fill | Selected | `md.sys.color.on-primary-container`: True<br>`md.sys.color.on-surface-variant`: False |
 | Container/Ripple | width | State | `none`: Focused; Hovered; Enabled<br>`5`: Pressed |
 | Container/Ripple | height | State | `none`: Focused; Hovered; Enabled<br>`5`: Pressed |
-| Container/Ripple | opacity | State | `none`: Focused; Hovered; Enabled<br>`0.1 (md.sys.state.state-layer-opacity.10)`: Pressed |
+| Container/Ripple | opacity | State | `none`: Focused; Hovered; Enabled<br>`0.1 (md.sys.state.pressed.state-layer-opacity)`: Pressed |
 | Container/Ripple | shape | State | `none`: Focused; Hovered; Enabled<br>`full (100)`: Pressed |
 | Container/Ripple | fill | State | `none`: Focused; Hovered; Enabled<br>`md.sys.color.on-primary-container`: Pressed |
 | Container/Label | fill | Selected | `md.sys.color.on-primary-container`: True<br>`md.sys.color.on-surface-variant`: False |
@@ -1722,6 +1760,8 @@ Building Blocks/Period selector button 56×56 [column, padding 0 0 0 0, gap 10]
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59452-5680)
 
 ![Building Blocks/Generic scroll field](renders/building-blocks-generic-scroll-field.png)
+
+[Dark, redrawn](renders/building-blocks-generic-scroll-field.dark.png)
 
 ### Properties
 
@@ -1789,6 +1829,8 @@ Hour line building block
 
 ![.Building Blocks/Hour (baseline)](renders/building-blocks-hour-baseline.png)
 
+[Dark, redrawn](renders/building-blocks-hour-baseline.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -1842,6 +1884,8 @@ Default variant (Selected=False, State=Enabled), sizes are width × height.
 
 ![.Building Blocks/Clock face - 12 hour (baseline)](renders/building-blocks-clock-face-12-hour-baseline.png)
 
+[Dark, redrawn](renders/building-blocks-clock-face-12-hour-baseline.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -1883,6 +1927,8 @@ Default variant, sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=54504-34071)
 
 ![.Building Blocks/Clock face - 24 hour (baseline)](renders/building-blocks-clock-face-24-hour-baseline.png)
+
+[Dark, redrawn](renders/building-blocks-clock-face-24-hour-baseline.dark.png)
 
 ### Anatomy
 
@@ -1937,6 +1983,8 @@ Default variant, sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52949-28114)
 
 ![.Building Blocks/Input (baseline)](renders/building-blocks-input-baseline.png)
+
+[Dark, redrawn](renders/building-blocks-input-baseline.dark.png)
 
 ### Properties
 
@@ -2002,6 +2050,8 @@ Default variant (Selected=False), sizes are width × height.
 
 ![.Building Blocks/Direct Input (keyboard) input (baseline)](renders/building-blocks-direct-input-keyboard-input-baseline.png)
 
+[Dark, redrawn](renders/building-blocks-direct-input-keyboard-input-baseline.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -2064,6 +2114,8 @@ Period selector building block
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52949-28132)
 
 ![.Building Blocks/Period Selector (baseline)](renders/building-blocks-period-selector-baseline.png)
+
+[Dark, redrawn](renders/building-blocks-period-selector-baseline.dark.png)
 
 ### Properties
 
@@ -2145,6 +2197,8 @@ Period selector building block
 
 ![.Building Blocks/Period Selector - Horizontal (baseline)](renders/building-blocks-period-selector-horizontal-baseline.png)
 
+[Dark, redrawn](renders/building-blocks-period-selector-horizontal-baseline.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -2218,6 +2272,8 @@ Default variant (AM/PM=False, State=Enabled), sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52949-28218)
 
 ![.Building Blocks/hour-line (baseline)](renders/building-blocks-hour-line-baseline.png)
+
+[Dark, redrawn](renders/building-blocks-hour-line-baseline.dark.png)
 
 ### Properties
 

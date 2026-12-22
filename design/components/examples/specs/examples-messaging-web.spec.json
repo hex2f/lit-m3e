@@ -1,0 +1,3323 @@
+{
+ "name": "Examples/Messaging-Web",
+ "figma": {
+  "id": "56615:46667",
+  "key": "2706168d986e204c59e40a7b66017f5f13e543e7",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=56615-46667"
+ },
+ "description": "Layout template with app bar and navigation regions.",
+ "docs": [
+  "http://goo.gle/material-large-screens"
+ ],
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "56615:46667",
+   "size": [
+    905,
+    680
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 905,
+   "height": 680,
+   "clip": true,
+   "shape": 18,
+   "fill": "md.sys.color.surface",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 8,
+   "stroke.align": "outside"
+  },
+  "Messages list": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 92,
+   "width": 321,
+   "height": 632,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "constraints": "min min"
+  },
+  "Messages list/Section header": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "18 16 18 16",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Messages list/Section header/Left": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 18,
+   "width": 92,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Messages list/Section header/Left/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 92,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Conversations",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "width_and_height"
+  },
+  "Messages list/List item 01": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 56,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minHeight": 72,
+   "fill": "md.sys.color.surface",
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "10 min",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "Name",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": true,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "Messages list/List item 01/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "Messages list/List item 01/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Messages list/List item 01/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "Messages list/List item 01/state-layer/Leading element/.Building Blocks-image-Thumbnail": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/image-Thumbnail",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "Messages list/List item 01/state-layer/Leading element/.Building Blocks-image-Thumbnail/Thumbnail": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fill fill",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Messages list/List item 01/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 180,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "Messages list/List item 01/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "Messages list/List item 01/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 180,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Name",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Messages list/List item 01/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 180,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "Messages list/List item 01/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "x": 268,
+   "y": 28,
+   "width": 37,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "10 min",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "Messages list/List item 01/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "Messages list/List item 01/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Messages list/List item 02": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 128,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface",
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "10 min",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "Name",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": true,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "Messages list/List item 02/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "Messages list/List item 02/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Messages list/List item 02/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "Messages list/List item 02/state-layer/Leading element/.Building Blocks-image-Thumbnail": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/image-Thumbnail",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "Messages list/List item 02/state-layer/Leading element/.Building Blocks-image-Thumbnail/Thumbnail": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fill fill",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Messages list/List item 02/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 180,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "Messages list/List item 02/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "Messages list/List item 02/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 180,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Name",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Messages list/List item 02/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 180,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "Messages list/List item 02/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "x": 268,
+   "y": 28,
+   "width": 37,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "10 min",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "Messages list/List item 02/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "Messages list/List item 02/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Messages list/List item 03": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 200,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface",
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "10 min",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "Name",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": true,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "Messages list/List item 03/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "Messages list/List item 03/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Messages list/List item 03/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "Messages list/List item 03/state-layer/Leading element/.Building Blocks-image-Thumbnail": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/image-Thumbnail",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "Messages list/List item 03/state-layer/Leading element/.Building Blocks-image-Thumbnail/Thumbnail": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fill fill",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Messages list/List item 03/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 180,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "Messages list/List item 03/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "Messages list/List item 03/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 180,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Name",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Messages list/List item 03/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 180,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "Messages list/List item 03/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "x": 268,
+   "y": 28,
+   "width": 37,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "10 min",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "Messages list/List item 03/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "Messages list/List item 03/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Messages list/List item 04": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 272,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "10 min",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "Name",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": true,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "Messages list/List item 04/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "Messages list/List item 04/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Messages list/List item 04/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "Messages list/List item 04/state-layer/Leading element/.Building Blocks-image-Thumbnail": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/image-Thumbnail",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "Messages list/List item 04/state-layer/Leading element/.Building Blocks-image-Thumbnail/Thumbnail": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fill fill",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Messages list/List item 04/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 180,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "Messages list/List item 04/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "Messages list/List item 04/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 180,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Name",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Messages list/List item 04/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 180,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "Messages list/List item 04/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "x": 268,
+   "y": 28,
+   "width": 37,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "10 min",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "Messages list/List item 04/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "Messages list/List item 04/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Messages list/List item 05": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 344,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface",
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "10 min",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "Name",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": true,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "Messages list/List item 05/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "Messages list/List item 05/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Messages list/List item 05/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "Messages list/List item 05/state-layer/Leading element/.Building Blocks-image-Thumbnail": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/image-Thumbnail",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "Messages list/List item 05/state-layer/Leading element/.Building Blocks-image-Thumbnail/Thumbnail": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fill fill",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Messages list/List item 05/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 180,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "Messages list/List item 05/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "Messages list/List item 05/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 180,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Name",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Messages list/List item 05/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 180,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "Messages list/List item 05/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "x": 268,
+   "y": 28,
+   "width": 37,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "10 min",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "Messages list/List item 05/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "Messages list/List item 05/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Messages list/List item 06": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 416,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface",
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "10 min",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "Name",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": true,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "Messages list/List item 06/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "Messages list/List item 06/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Messages list/List item 06/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "Messages list/List item 06/state-layer/Leading element/.Building Blocks-image-Thumbnail": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/image-Thumbnail",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "Messages list/List item 06/state-layer/Leading element/.Building Blocks-image-Thumbnail/Thumbnail": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fill fill",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Messages list/List item 06/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 180,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "Messages list/List item 06/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "Messages list/List item 06/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 180,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Name",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Messages list/List item 06/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 180,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "Messages list/List item 06/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "x": 268,
+   "y": 28,
+   "width": 37,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "10 min",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "Messages list/List item 06/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "Messages list/List item 06/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Messages list/List item 07": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 488,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface",
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "10 min",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "Name",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": true,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "Messages list/List item 07/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "Messages list/List item 07/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Messages list/List item 07/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "Messages list/List item 07/state-layer/Leading element/.Building Blocks-image-Thumbnail": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/image-Thumbnail",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "Messages list/List item 07/state-layer/Leading element/.Building Blocks-image-Thumbnail/Thumbnail": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fill fill",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Messages list/List item 07/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 180,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "Messages list/List item 07/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "Messages list/List item 07/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 180,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Name",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Messages list/List item 07/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 180,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "Messages list/List item 07/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "x": 268,
+   "y": 28,
+   "width": 37,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "10 min",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "Messages list/List item 07/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "Messages list/List item 07/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Messages list/List item 08": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 560,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minHeight": 72,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16 16 0 0)",
+   "fill": "md.sys.color.surface",
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "10 min",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "Name",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": true,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "Messages list/List item 08/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "Messages list/List item 08/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 321,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Messages list/List item 08/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "Messages list/List item 08/state-layer/Leading element/.Building Blocks-image-Thumbnail": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/image-Thumbnail",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "Messages list/List item 08/state-layer/Leading element/.Building Blocks-image-Thumbnail/Thumbnail": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fill fill",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Messages list/List item 08/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 180,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "Messages list/List item 08/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "Messages list/List item 08/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 180,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Name",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Messages list/List item 08/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 180,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "Messages list/List item 08/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "x": 268,
+   "y": 28,
+   "width": 37,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "10 min",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "Messages list/List item 08/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "Messages list/List item 08/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Content": {
+   "type": "FRAME",
+   "x": 361,
+   "y": 92,
+   "width": 528,
+   "height": 588,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "constraints": "stretch max"
+  },
+  "Content/Conversation": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 528,
+   "height": 666,
+   "layout.direction": "column",
+   "layout.padding": "0 0 16 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Content/Conversation/App bar": {
+   "type": "INSTANCE",
+   "x": -0.5,
+   "y": 0,
+   "width": 529,
+   "height": 64,
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "App bar",
+    "page": "App bars",
+    "variant": {
+     "Configuration": "Small",
+     "Elevation": "Flat"
+    }
+   },
+   "component.props": {
+    "Image": ".Building Blocks/App bar/Content/Thumbnail",
+    "Show 3rd trailing action": true,
+    "Show 2nd trailing action": false,
+    "Show 1st trailing action": true,
+    "Configuration": "Small",
+    "Elevation": "Flat"
+   }
+  },
+  "Content/Conversation/App bar/Leading icon": {
+   "type": "INSTANCE",
+   "x": 12,
+   "y": 8,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "arrow_back",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true
+  },
+  "Content/Conversation/App bar/Leading icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/Conversation/App bar/Leading icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Conversation/App bar/Leading icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_back",
+   "icon.color": "md.sys.color.on-surface",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Conversation/App bar/Text content": {
+   "type": "INSTANCE",
+   "x": 56,
+   "y": 18,
+   "width": 417,
+   "height": 28,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "absolute": true,
+   "constraints": "stretch center",
+   "component": {
+    "ref": ".Building Blocks/App bar/Content/Text Small",
+    "page": "App bars",
+    "variant": {
+     "Size": "Small",
+     "Alignment": "Left"
+    }
+   },
+   "component.props": {
+    "Supporting Text": "Supporting text",
+    "Show-supporting-text": false,
+    "Headline": "Name",
+    "Size": "Small",
+    "Alignment": "Left"
+   },
+   "exposed": true
+  },
+  "Content/Conversation/App bar/Text content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 417,
+   "height": 28,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Name",
+   "typography": "md.sys.typescale.title-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Content/Conversation/App bar/Text content/Supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 28,
+   "width": 528,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.label-medium",
+   "text.autosize": "height",
+   "text.maxLines": 1,
+   "bindings": {
+    "visible": "Show-supporting-text",
+    "characters": "Supporting Text"
+   }
+  },
+  "Content/Conversation/App bar/Trailing elements": {
+   "type": "FRAME",
+   "x": 421,
+   "y": 8,
+   "width": 96,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 3": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "attach_file",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 3rd trailing action"
+   }
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 3/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 3/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 3/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "attach_file",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 2": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 48,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 2nd trailing action"
+   }
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 2/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 2/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 2/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 1": {
+   "type": "INSTANCE",
+   "x": 48,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "more_vert",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 1st trailing action"
+   }
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 1/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 1/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Conversation/App bar/Trailing elements/Trailing action 1/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "more_vert",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Conversation/Message": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 64,
+   "width": 528,
+   "height": 320,
+   "layout.direction": "column",
+   "layout.padding": "8 24 8 24",
+   "layout.gap": 4,
+   "layout.justify": "max",
+   "layout.align": "max",
+   "sizing": "fill fixed",
+   "clip": true,
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Content/Conversation/Message/Message card": {
+   "type": "FRAME",
+   "x": 280,
+   "y": 18,
+   "width": 224,
+   "height": 246,
+   "layout.direction": "column",
+   "layout.padding": "12 12 12 12",
+   "layout.gap": 6,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 12,
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Content/Conversation/Message/Message card/Image": {
+   "type": "FRAME",
+   "x": 12,
+   "y": 12,
+   "width": 200,
+   "height": 176,
+   "sizing": "fixed fixed",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Conversation/Message/Message card/Text content": {
+   "type": "FRAME",
+   "x": 12,
+   "y": 194,
+   "width": 200,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Content/Conversation/Message/Message card/Text content/Homemade Dumplings": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": 20,
+   "sizing": "fixed hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Homemade Dumplings",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Conversation/Message/Message card/Text content/everydumplingever.com": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 200,
+   "height": 20,
+   "sizing": "fixed hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "everydumplingever.com",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Conversation/Message/Send chat bubble": {
+   "type": "FRAME",
+   "x": 298,
+   "y": 268,
+   "width": 206,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "maxWidth": 380,
+   "minHeight": 44,
+   "shape": "20 20 8 20",
+   "fill": "md.sys.color.secondary"
+  },
+  "Content/Conversation/Message/Send chat bubble/chat text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 174,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-secondary",
+   "text": "or we could make this?",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "height"
+  },
+  "Content/Conversation/Reply message": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 384,
+   "width": 528,
+   "height": 60,
+   "layout.direction": "row",
+   "layout.padding": "8 24 8 24",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Content/Conversation/Reply message/Image": {
+   "type": "FRAME",
+   "x": 24,
+   "y": 12,
+   "width": 36,
+   "height": 36,
+   "sizing": "fixed fixed",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Conversation/Reply message/Send chat bubble": {
+   "type": "FRAME",
+   "x": 68,
+   "y": 8,
+   "width": 178,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "maxWidth": 336,
+   "minHeight": 44,
+   "shape": "20 20 20 8",
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Content/Conversation/Reply message/Send chat bubble/chat text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 146,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "that looks so good!",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "height"
+  },
+  "Content/Conversation/Predictive responses": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 444,
+   "width": 528,
+   "height": 60,
+   "layout.direction": "row",
+   "layout.padding": "16 24 0 24",
+   "layout.gap": 8,
+   "layout.justify": "max",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Content/Conversation/Predictive responses/Bubble 1": {
+   "type": "FRAME",
+   "x": 226,
+   "y": 16,
+   "width": 106,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "minHeight": 44,
+   "shape": "20.03 20.03 8.01 20.03",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Content/Conversation/Predictive responses/Bubble 1/Text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 74,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Let’s do it",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "width_and_height"
+  },
+  "Content/Conversation/Predictive responses/Bubble 2": {
+   "type": "FRAME",
+   "x": 340,
+   "y": 16,
+   "width": 78,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "minHeight": 44,
+   "shape": "20.03 20.03 8.01 20.03",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Content/Conversation/Predictive responses/Bubble 2/Text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 46,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Great!",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "width_and_height"
+  },
+  "Content/Conversation/Predictive responses/Bubble 3": {
+   "type": "FRAME",
+   "x": 426,
+   "y": 16,
+   "width": 78,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "minHeight": 44,
+   "shape": "20.03 20.03 8.01 20.03",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Content/Conversation/Predictive responses/Bubble 3/Text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 46,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Great!",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "width_and_height"
+  },
+  "Content/Conversation/Message Input": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 504,
+   "width": 528,
+   "height": 80,
+   "layout.direction": "row",
+   "layout.padding": "12 24 12 24",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug"
+  },
+  "Content/Conversation/Message Input/add_circle": {
+   "type": "INSTANCE",
+   "x": 24,
+   "y": 28,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "add_circle",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Content/Conversation/Message Input/mood": {
+   "type": "INSTANCE",
+   "x": 64,
+   "y": 28,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "mood",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Content/Conversation/Message Input/Search bar": {
+   "type": "INSTANCE",
+   "x": 104,
+   "y": 12,
+   "width": 400,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "clip": true,
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-high",
+   "component": {
+    "ref": "Search bar",
+    "page": "Search",
+    "variant": {
+     "State": "Enabled",
+     "Show avatar": "False"
+    }
+   },
+   "component.props": {
+    "Show leading icon": true,
+    "Placeholder text": "Hinted search text",
+    "Show 1st trailing icon": true,
+    "Show 2nd trailing icon": false,
+    "State": "Enabled",
+    "Show avatar": "False"
+   }
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 400,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": -16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Leading-icon": {
+   "type": "INSTANCE",
+   "x": 4,
+   "y": 4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "menu",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "bindings": {
+    "visible": "Show leading icon"
+   }
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Leading-icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Leading-icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Leading-icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "menu",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Content": {
+   "type": "FRAME",
+   "x": 36,
+   "y": 4,
+   "width": 360,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 20 0 20",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Content/supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 20,
+   "y": 12,
+   "width": 139,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Hinted search text",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Placeholder text"
+   }
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Trailing-Elements": {
+   "type": "FRAME",
+   "x": 348,
+   "y": 4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "absolute": true,
+   "constraints": "max center"
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Trailing-Elements/1st trailing-icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "search",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "bindings": {
+    "visible": "Show 1st trailing icon"
+   }
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Trailing-Elements/1st trailing-icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Trailing-Elements/1st trailing-icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Trailing-Elements/1st trailing-icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "search",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Trailing-Elements/2nd trailing-icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 48,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "bindings": {
+    "visible": "Show 2nd trailing icon"
+   }
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Trailing-Elements/2nd trailing-icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Trailing-Elements/2nd trailing-icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Conversation/Message Input/Search bar/state-layer/Trailing-Elements/2nd trailing-icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Chrome browser bar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 905,
+   "height": 68,
+   "layout.direction": "row",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "constraints": "stretch min",
+   "fill": "md.sys.color.surface",
+   "elevation": "0px 0.59px 0px 0px #00000026, inset 0px -0.59px 0px 0px #0000000d"
+  },
+  "Chrome browser bar/Icons": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 22,
+   "width": 96,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Chrome browser bar/Icons/back": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/Icons/back/icon": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 4,
+   "width": 16,
+   "height": 16,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.outline",
+   "path.fill": [
+    "M16 7 L3.83 7 L9.42 1.41 L8 0 L0 8 L8 16 L9.41 14.59 L3.83 9 L16 9 L16 7 Z"
+   ]
+  },
+  "Chrome browser bar/Icons/forward": {
+   "type": "FRAME",
+   "x": 36,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/Icons/forward/icon": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 4,
+   "width": 16,
+   "height": 16,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.outline",
+   "path.fill": [
+    "M8 0 L6.59 1.41 L12.17 7 L0 7 L0 9 L12.17 9 L6.59 14.59 L8 16 L16 8 L8 0 Z"
+   ]
+  },
+  "Chrome browser bar/Icons/refresh": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/Icons/refresh/icon": {
+   "type": "VECTOR",
+   "x": 4.01,
+   "y": 4,
+   "width": 15.99,
+   "height": 16,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.outline",
+   "path.fill": [
+    "M13.64 2.35 C12.19 0.9 10.2 0 7.99 0 C3.57 0 0 3.58 0 8 C0 12.42 3.57 16 7.99 16 C11.72 16 14.83 13.45 15.72 10 L13.64 10 C12.82 12.33 10.6 14 7.99 14 C4.68 14 1.99 11.31 1.99 8 C1.99 4.69 4.68 2 7.99 2 C9.65 2 11.13 2.69 12.21 3.78 L8.99 7 L15.99 7 L15.99 0 L13.64 2.35 Z"
+   ]
+  },
+  "Chrome browser bar/Address Bar": {
+   "type": "FRAME",
+   "x": 128,
+   "y": 16,
+   "width": 677,
+   "height": 36,
+   "layout.direction": "row",
+   "layout.padding": "6 16 6 16",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "clip": true,
+   "shape": 46.08,
+   "fill": "md.sys.color.surface-container"
+  },
+  "Chrome browser bar/Address Bar/URL": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 6,
+   "width": 625,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug"
+  },
+  "Chrome browser bar/Address Bar/URL/lock": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4.32,
+   "width": 15.36,
+   "height": 15.36,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/Address Bar/URL/lock/icon": {
+   "type": "VECTOR",
+   "x": 2.56,
+   "y": 0.64,
+   "width": 10.24,
+   "height": 13.44,
+   "constraints": "scale scale",
+   "opacity": "0.65",
+   "fill": "md.sys.color.on-surface-variant",
+   "path.fill": [
+    "M8.96 4.48 L8.32 4.48 L8.32 3.2 C8.32 1.4336 6.8864 0 5.12 0 C3.3536 0 1.92 1.4336 1.92 3.2 L1.92 4.48 L1.28 4.48 C0.576 4.48 0 5.056 0 5.76 L0 12.16 C0 12.864 0.576 13.44 1.28 13.44 L8.96 13.44 C9.664 13.44 10.24 12.864 10.24 12.16 L10.24 5.76 C10.24 5.056 9.664 4.48 8.96 4.48 Z M5.12 10.24 C4.416 10.24 3.84 9.664 3.84 8.96 C3.84 8.256 4.416 7.68 5.12 7.68 C5.824 7.68 6.4 8.256 6.4 8.96 C6.4 9.664 5.824 10.24 5.12 10.24 Z M7.104 4.48 L3.136 4.48 L3.136 3.2 C3.136 2.1056 4.0256 1.216 5.12 1.216 C6.2144 1.216 7.104 2.1056 7.104 3.2 L7.104 4.48 Z"
+   ]
+  },
+  "Chrome browser bar/Address Bar/URL/Text": {
+   "type": "TEXT",
+   "x": 23.36,
+   "y": 0,
+   "width": 601.64,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "www.url.com",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "height"
+  },
+  "Chrome browser bar/Address Bar/star": {
+   "type": "FRAME",
+   "x": 641,
+   "y": 8,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/Address Bar/star/icon": {
+   "type": "VECTOR",
+   "x": 1.67,
+   "y": 1.67,
+   "width": 16.67,
+   "height": 15.83,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.outline",
+   "path.fill": [
+    "M16.6667 6.03333 L10.675 5.51667 L8.33333 0 L5.99167 5.525 L0 6.03333 L4.55 9.975 L3.18333 15.8333 L8.33333 12.725 L13.4833 15.8333 L12.125 9.975 L16.6667 6.03333 Z M8.33333 11.1667 L5.2 13.0583 L6.03333 9.49167 L3.26667 7.09167 L6.91667 6.775 L8.33333 3.41667 L9.75833 6.78333 L13.4083 7.1 L10.6417 9.5 L11.475 13.0667 L8.33333 11.1667 Z"
+   ]
+  },
+  "Chrome browser bar/Avatar": {
+   "type": "FRAME",
+   "x": 821,
+   "y": 20,
+   "width": 28,
+   "height": 28,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (109.09)",
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Avatar/M": {
+   "type": "TEXT",
+   "x": 7.18,
+   "y": 2.82,
+   "width": 14,
+   "height": 24,
+   "constraints": "center center",
+   "fill": "#ffffff",
+   "text": "M",
+   "typography": "mixed 16/24 tracking 0.5",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Chrome browser bar/more": {
+   "type": "FRAME",
+   "x": 865,
+   "y": 22,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/more/icon": {
+   "type": "VECTOR",
+   "x": 10,
+   "y": 4,
+   "width": 4,
+   "height": 16,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.outline",
+   "path.fill": [
+    "M2 4 C3.1 4 4 3.1 4 2 C4 0.9 3.1 0 2 0 C0.9 0 0 0.9 0 2 C0 3.1 0.9 4 2 4 Z M2 6 C0.9 6 0 6.9 0 8 C0 9.1 0.9 10 2 10 C3.1 10 4 9.1 4 8 C4 6.9 3.1 6 2 6 Z M2 12 C0.9 12 0 12.9 0 14 C0 15.1 0.9 16 2 16 C3.1 16 4 15.1 4 14 C4 12.9 3.1 12 2 12 Z"
+   ]
+  }
+ }
+}

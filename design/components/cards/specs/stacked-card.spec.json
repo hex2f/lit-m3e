@@ -613,13 +613,15 @@
      "Slot": "md.sys.color.primary"
     }
    },
-   "pathMissing": {
+   "path.fill": {
     "by": [
      "Layout"
     ],
     "values": {
      "Media & text": null,
-     "Slot": true
+     "Slot": [
+      "M8.125 26.6667 L0 18.5417 L8.125 10.375 L10.0833 12.3333 L5.29167 17.125 L18.0417 17.125 L18.0417 19.9167 L5.29167 19.9167 L10.0833 24.7083 L8.125 26.6667 Z M25.2083 16.2917 L23.25 14.3333 L28.0417 9.54167 L15.2917 9.54167 L15.2917 6.75 L28.0417 6.75 L23.25 1.95833 L25.2083 0 L33.3333 8.125 L25.2083 16.2917 Z"
+     ]
     }
    }
   },
@@ -1426,8 +1428,10 @@
     "values": {
      "Media & text": {
       "ref": "Generic avatar",
-      "id": "50731:13717",
-      "unresolved": true
+      "page": "Avatars",
+      "variant": {
+       "Style": "Monogram"
+      }
      },
      "Slot": null
     }
@@ -2036,8 +2040,13 @@
     "values": {
      "Media & text": {
       "ref": "Icon button - standard",
-      "id": "57994:10132",
-      "unresolved": true
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
      },
      "Slot": null
     }
@@ -2049,7 +2058,7 @@
     "values": {
      "Media & text": {
       "Show focus indicator": false,
-      "Icon": "54616:25431",
+      "Icon": "more_vert",
       "Type": "Round",
       "Size": "Small",
       "Width": "Default",
@@ -3212,9 +3221,13 @@
     ],
     "values": {
      "Media & text": {
-      "ref": "Button (secondary action)",
-      "id": "57994:2284",
-      "unresolved": true
+      "ref": "Button - outline",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "State": "Enabled"
+      }
      },
      "Slot": null
     }
@@ -3227,7 +3240,7 @@
      "Media & text": {
       "Show focus indicator": false,
       "Show icon": false,
-      "Icon": "54616:25409",
+      "Icon": "stars_filled",
       "Label text": "Secondary",
       "Type": "Round",
       "Size": "Small",
@@ -3495,6 +3508,110 @@
     }
    }
   },
+  "Content/Text content/Actions/Secondary action/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "INSTANCE",
+     "Slot": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": true,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 16,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 10,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 20,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 20,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "fixed fixed",
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": true,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "stars_filled",
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.on-surface-variant",
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Slot": null
+    }
+   }
+  },
   "Content/Text content/Actions/Secondary action/Content/State-layer/Label": {
    "type": {
     "by": [
@@ -3713,9 +3830,13 @@
     ],
     "values": {
      "Media & text": {
-      "ref": "Button (primary action)",
-      "id": "57994:2324",
-      "unresolved": true
+      "ref": "Button",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "State": "Enabled"
+      }
      },
      "Slot": null
     }
@@ -3727,7 +3848,7 @@
     "values": {
      "Media & text": {
       "Show focus indicator": false,
-      "Icon": "54616:25409",
+      "Icon": "stars_filled",
       "Show icon": false,
       "Label text": "Primary",
       "Type": "Round",
@@ -3963,6 +4084,110 @@
     ],
     "values": {
      "Media & text": "hug hug",
+     "Slot": null
+    }
+   }
+  },
+  "Content/Text content/Actions/Primary action/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "INSTANCE",
+     "Slot": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": true,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 16,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 10,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 20,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 20,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "fixed fixed",
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": true,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "stars_filled",
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.on-primary",
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
      "Slot": null
     }
    }

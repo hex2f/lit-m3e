@@ -31,6 +31,8 @@ Figma page: [Menu](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=
 
 ![Menu](renders/menu.png)
 
+[Dark, redrawn](renders/menu.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -164,6 +166,8 @@ Menu 208×292 [row, padding 0 0 0 0, gap 0]
 
 ![Menu item/Standard](renders/menu-item-standard.png)
 
+[Dark, redrawn](renders/menu-item-standard.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -244,6 +248,8 @@ Menu item/Standard 228×48 [column, padding 2 4 2 4, gap 4]
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58966-4171)
 
 ![Menu item/Vibrant](renders/menu-item-vibrant.png)
+
+[Dark, redrawn](renders/menu-item-vibrant.dark.png)
 
 ### Properties
 
@@ -332,6 +338,8 @@ Menu list item - can be edited by selecting individual list item and  selecting 
 
 ![Menu with Text field - Example 1](renders/menu-with-text-field-example-1.png)
 
+[Dark, redrawn](renders/menu-with-text-field-example-1.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -370,6 +378,8 @@ Menu list item - can be edited by selecting individual list item and  selecting 
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=54061-37016) · [Guidelines](https://m3.material.io/components/menus/overview)
 
 ![Menu with Text field - Example 2](renders/menu-with-text-field-example-2.png)
+
+[Dark, redrawn](renders/menu-with-text-field-example-2.dark.png)
 
 ### Anatomy
 
@@ -410,13 +420,15 @@ Menu list item - can be edited by selecting individual list item and  selecting 
 
 ![Menu - Icon button Example](renders/menu-icon-button-example.png)
 
+[Dark, redrawn](renders/menu-icon-button-example.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
 
 ```text
 Menu - Icon button Example 200×288 [column, padding 0 0 0 0, gap 0]
-  Icon button 48×48 → Icon button - tonal [row, padding 0 0 0 0, gap 0]
+  Icon button 48×48 → Icon button [row, padding 0 0 0 0, gap 0]
   Menu (baseline) 200×240 → Menu (baseline) [row, padding 8 0 8 0, gap 0]
 ```
 
@@ -449,6 +461,8 @@ Menu list item - can be edited by selecting individual list item and selecting w
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=54061-36963) · [Guidelines](https://m3.material.io/components/menus/overview)
 
 ![Menu (baseline)](renders/menu-baseline.png)
+
+[Dark, redrawn](renders/menu-baseline.dark.png)
 
 ### Properties
 
@@ -519,11 +533,13 @@ Menu (baseline) 200×688 [row, padding 8 0 8 0, gap 0]
 
 ![.Building Blocks/Leading element](renders/building-blocks-leading-element-2.png)
 
+[Dark, redrawn](renders/building-blocks-leading-element-2.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Icon | instance_swap | 54616:25411 |  |
+| Icon | instance_swap | stars |  |
 | Content | slot |  |  |
 | Type | variant | Indent | Icon, Indent, Slot |
 
@@ -567,6 +583,8 @@ Default variant (Type=Indent), sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58966-4249)
 
 ![.Building Blocks/Content](renders/building-blocks-content.png)
+
+[Dark, redrawn](renders/building-blocks-content.dark.png)
 
 ### Properties
 
@@ -620,11 +638,13 @@ Default variant (Type=Text), sizes are width × height.
 
 ![.Building Blocks/Trailing element](renders/building-blocks-trailing-element-2.png)
 
+[Dark, redrawn](renders/building-blocks-trailing-element-2.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Icon | instance_swap | 54616:25423 |  |
+| Icon | instance_swap | arrow_right |  |
 | Show trailing text | boolean | true |  |
 | Trailing text | text | ⌘C |  |
 | Content | slot |  |  |
@@ -681,6 +701,8 @@ Default variant (Type=Text), sizes are width × height.
 
 ![.Building Blocks/Label-basic](renders/building-blocks-label-basic.png)
 
+[Dark, redrawn](renders/building-blocks-label-basic.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -688,7 +710,7 @@ Default variant (Type=Text), sizes are width × height.
 | Show icon | boolean | false |  |
 | Show divider | boolean | false |  |
 | Section label | text | Label |  |
-| Icon | instance_swap | 54616:25409 |  |
+| Icon | instance_swap | stars_filled |  |
 
 ### Anatomy
 
@@ -719,6 +741,7 @@ Default variant, sizes are width × height.
 | Content | minWidth |  | `48` |
 | Content/Icon | width |  | `20` |
 | Content/Icon | height |  | `20` |
+| Content/Icon | icon.color |  | `md.sys.color.on-surface-variant` |
 | Content/Label | fill |  | `md.sys.color.on-surface-variant` |
 | Content/Label | typography |  | `md.sys.typescale.label-large` |
 | Divider | width |  | `111.5` |
@@ -734,6 +757,8 @@ Default variant, sizes are width × height.
 
 ![.Building Blocks/Label-vibrant](renders/building-blocks-label-vibrant.png)
 
+[Dark, redrawn](renders/building-blocks-label-vibrant.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -741,7 +766,7 @@ Default variant, sizes are width × height.
 | Show Icon | boolean | false |  |
 | Show divider | boolean | false |  |
 | Section label | text | Label |  |
-| Icon | instance_swap | 54616:25409 |  |
+| Icon | instance_swap | stars_filled |  |
 
 ### Anatomy
 
@@ -772,6 +797,7 @@ Default variant, sizes are width × height.
 | Content | minWidth |  | `48` |
 | Content/Icon | width |  | `20` |
 | Content/Icon | height |  | `20` |
+| Content/Icon | icon.color |  | `md.sys.color.tertiary` |
 | Content/Label | fill |  | `md.sys.color.on-tertiary-container` |
 | Content/Label | typography |  | `md.sys.typescale.label-large` |
 | Divider | width |  | `111.5` |
@@ -786,6 +812,8 @@ Default variant, sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=54061-37026)
 
 ![Building Blocks/Menu list item](renders/building-blocks-menu-list-item.png)
+
+[Dark, redrawn](renders/building-blocks-menu-list-item.dark.png)
 
 ### Properties
 
@@ -855,6 +883,8 @@ Building Blocks/Menu list item 200×73 [column, padding 0 0 0 0, gap 0]
 
 ![Building Blocks/Menu list item: -2 density](renders/building-blocks-menu-list-item-2-density.png)
 
+[Dark, redrawn](renders/building-blocks-menu-list-item-2-density.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -922,6 +952,8 @@ Building Blocks/Menu list item: -2 density 200×65 [column, padding 0 0 0 0, gap
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=54061-37076)
 
 ![Building Blocks/Menu list item: -4 density](renders/building-blocks-menu-list-item-4-density.png)
+
+[Dark, redrawn](renders/building-blocks-menu-list-item-4-density.dark.png)
 
 ### Properties
 
@@ -991,11 +1023,13 @@ Building Blocks/Menu list item: -4 density 200×57 [column, padding 0 0 0 0, gap
 
 ![Building Blocks/Leading element](renders/building-blocks-leading-element.png)
 
+[Dark, redrawn](renders/building-blocks-leading-element.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Leading icon | instance_swap | 54616:25533 |  |
+| Leading icon | instance_swap | content_cut |  |
 | Content | slot |  |  |
 | Type | variant | Icon | Icon, Indent, Slot |
 
@@ -1033,11 +1067,13 @@ Building Blocks/Leading element 24×24
 
 ![Building Blocks/Trailing element](renders/building-blocks-trailing-element.png)
 
+[Dark, redrawn](renders/building-blocks-trailing-element.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Trailing icon | instance_swap | 54616:25423 |  |
+| Trailing icon | instance_swap | arrow_right |  |
 | Trailing text | text | ⌘C |  |
 | Content | slot |  |  |
 | Type | variant | Icon | Icon, Text, Slot |
@@ -1078,11 +1114,13 @@ Building Blocks/Trailing element 24×24
 
 ![Building Blocks/Trailing element-selected](renders/building-blocks-trailing-element-selected.png)
 
+[Dark, redrawn](renders/building-blocks-trailing-element-selected.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Trailing icon | instance_swap | 54616:25423 |  |
+| Trailing icon | instance_swap | arrow_right |  |
 | Trailing text | text | ⌘C |  |
 | Content | slot |  |  |
 | Type | variant | Icon | Icon, Text, Slot |

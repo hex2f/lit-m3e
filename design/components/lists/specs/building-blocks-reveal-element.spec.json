@@ -1,0 +1,2718 @@
+{
+ "name": "Building blocks/Reveal element",
+ "figma": {
+  "id": "59106:13386",
+  "key": "2394cf36621c0ee16e4ce013cba65ad2ad4c471e",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59106-13386"
+ },
+ "props": {
+  "Actions": {
+   "type": "VARIANT",
+   "default": "1",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ]
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Initiate reveal",
+   "options": [
+    "Initiate reveal",
+    "Revealed",
+    "Swipe action"
+   ]
+  }
+ },
+ "axes": [
+  "Actions",
+  "Type"
+ ],
+ "defaultVariant": {
+  "Actions": "1",
+  "Type": "Initiate reveal"
+ },
+ "variants": [
+  {
+   "id": "59106:13387",
+   "values": {
+    "Actions": "1",
+    "Type": "Initiate reveal"
+   },
+   "size": [
+    8,
+    48
+   ]
+  },
+  {
+   "id": "59106:13389",
+   "values": {
+    "Actions": "1",
+    "Type": "Revealed"
+   },
+   "size": [
+    52,
+    48
+   ]
+  },
+  {
+   "id": "59106:13391",
+   "values": {
+    "Actions": "1",
+    "Type": "Swipe action"
+   },
+   "size": [
+    120,
+    48
+   ]
+  },
+  {
+   "id": "59106:13393",
+   "values": {
+    "Actions": "2",
+    "Type": "Revealed"
+   },
+   "size": [
+    98,
+    48
+   ]
+  },
+  {
+   "id": "59106:13396",
+   "values": {
+    "Actions": "2",
+    "Type": "Swipe action"
+   },
+   "size": [
+    130,
+    48
+   ]
+  },
+  {
+   "id": "59106:13399",
+   "values": {
+    "Actions": "3",
+    "Type": "Revealed"
+   },
+   "size": [
+    148,
+    48
+   ]
+  },
+  {
+   "id": "59106:13403",
+   "values": {
+    "Actions": "3",
+    "Type": "Swipe action"
+   },
+   "size": [
+    140,
+    48
+   ]
+  },
+  {
+   "id": "59106:13407",
+   "values": {
+    "Actions": "2",
+    "Type": "Initiate reveal"
+   },
+   "size": [
+    18,
+    48
+   ]
+  },
+  {
+   "id": "59106:13410",
+   "values": {
+    "Actions": "3",
+    "Type": "Initiate reveal"
+   },
+   "size": [
+    28,
+    48
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": 8,
+     "1 | Revealed": 52,
+     "1 | Swipe action": 120,
+     "2 | Revealed": 98,
+     "2 | Swipe action": 130,
+     "3 | Revealed": 148,
+     "3 | Swipe action": 140,
+     "2 | Initiate reveal": 18,
+     "3 | Initiate reveal": 28
+    }
+   },
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed"
+  },
+  "Reveal element 03": {
+   "type": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "INSTANCE",
+     "3 | Swipe action": "FRAME",
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 48,
+     "3 | Swipe action": 8,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": 8
+    }
+   },
+   "height": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "0 0 0 0",
+     "3 | Swipe action": "10 10 10 10",
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": "10 10 10 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": 10,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": null,
+     "3": "fixed fill"
+    }
+   },
+   "component": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": {
+      "ref": "Icon button togglable - tonal",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "star",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": null,
+     "3 | Swipe action": true,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": null,
+     "3 | Swipe action": 30,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": 30
+    }
+   },
+   "fill": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": null,
+     "3 | Swipe action": "md.sys.color.secondary-container",
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": "md.sys.color.secondary-container"
+    }
+   }
+  },
+  "Reveal element 03/Content": {
+   "type": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "FRAME",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "x": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "y": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 48,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "height": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 48,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "column",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "0 0 0 0",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "center",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "center",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "fill fill",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": true,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "full (100)",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "md.sys.color.secondary-container",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   }
+  },
+  "Reveal element 03/Content/State-layer": {
+   "type": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "FRAME",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "x": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "y": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 4,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 48,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "height": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 40,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "row",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "10 10 10 10",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "center",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "center",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "fill fixed",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   }
+  },
+  "Reveal element 03/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "INSTANCE",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "x": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 12,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "y": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 8,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 24,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "height": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 24,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "fixed fixed",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": true,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "star",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "md.sys.color.on-secondary-container",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": {
+      "mainComponent": "Icon"
+     },
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   }
+  },
+  "Reveal element 03/Icon": {
+   "type": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "INSTANCE",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "x": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 12,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "y": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 12,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 24,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "height": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": 24,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "fixed fixed",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": true,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "center center",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "0",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": true,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": "stars_filled",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": null,
+     "3 | Revealed": {
+      "mainComponent": "Icon (selected)"
+     },
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   }
+  },
+  "Reveal element 02": {
+   "type": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "INSTANCE",
+     "2 | Swipe action": "FRAME",
+     "3 | Revealed": "INSTANCE",
+     "3 | Swipe action": "FRAME",
+     "2 | Initiate reveal": "FRAME",
+     "3 | Initiate reveal": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 0,
+     "2 | Swipe action": 0,
+     "3 | Revealed": 50,
+     "3 | Swipe action": 10,
+     "2 | Initiate reveal": 0,
+     "3 | Initiate reveal": 10
+    }
+   },
+   "y": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": 0,
+     "3": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 48,
+     "2 | Swipe action": 8,
+     "3 | Revealed": 48,
+     "3 | Swipe action": 8,
+     "2 | Initiate reveal": 8,
+     "3 | Initiate reveal": 8
+    }
+   },
+   "height": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": 48,
+     "3": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": "row",
+     "3": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "0 0 0 0",
+     "2 | Swipe action": "10 10 10 10",
+     "3 | Revealed": "0 0 0 0",
+     "3 | Swipe action": "10 10 10 10",
+     "2 | Initiate reveal": "10 10 10 10",
+     "3 | Initiate reveal": "10 10 10 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 0,
+     "2 | Swipe action": 10,
+     "3 | Revealed": 0,
+     "3 | Swipe action": 10,
+     "2 | Initiate reveal": 10,
+     "3 | Initiate reveal": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": "center",
+     "3": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": "center",
+     "3": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Actions"
+    ],
+    "values": {
+     "1": null,
+     "2": "fixed fill",
+     "3": "fixed fill"
+    }
+   },
+   "component": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": {
+      "ref": "Icon button - tonal",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     },
+     "2 | Swipe action": null,
+     "3 | Revealed": {
+      "ref": "Icon button - tonal",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     },
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": {
+      "Show focus indicator": false,
+      "Icon": "move_item",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "2 | Swipe action": null,
+     "3 | Revealed": {
+      "Show focus indicator": false,
+      "Icon": "move_item",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": true,
+     "3 | Revealed": null,
+     "3 | Swipe action": true,
+     "2 | Initiate reveal": true,
+     "3 | Initiate reveal": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": 30,
+     "3 | Revealed": null,
+     "3 | Swipe action": 30,
+     "2 | Initiate reveal": 30,
+     "3 | Initiate reveal": 30
+    }
+   },
+   "fill": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": null,
+     "2 | Swipe action": "md.sys.color.secondary-container",
+     "3 | Revealed": null,
+     "3 | Swipe action": "md.sys.color.secondary-container",
+     "2 | Initiate reveal": "md.sys.color.secondary-container",
+     "3 | Initiate reveal": "md.sys.color.secondary-container"
+    }
+   }
+  },
+  "Reveal element 02/Content": {
+   "type": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "FRAME",
+     "2 | Swipe action": null,
+     "3 | Revealed": "FRAME",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "x": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 0,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "y": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 0,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 48,
+     "2 | Swipe action": null,
+     "3 | Revealed": 48,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "height": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 48,
+     "2 | Swipe action": null,
+     "3 | Revealed": 48,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "column",
+     "2 | Swipe action": null,
+     "3 | Revealed": "column",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "0 0 0 0",
+     "2 | Swipe action": null,
+     "3 | Revealed": "0 0 0 0",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 0,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "center",
+     "2 | Swipe action": null,
+     "3 | Revealed": "center",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "center",
+     "2 | Swipe action": null,
+     "3 | Revealed": "center",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "fill fill",
+     "2 | Swipe action": null,
+     "3 | Revealed": "fill fill",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": true,
+     "2 | Swipe action": null,
+     "3 | Revealed": true,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "full (100)",
+     "2 | Swipe action": null,
+     "3 | Revealed": "full (100)",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "md.sys.color.secondary-container",
+     "2 | Swipe action": null,
+     "3 | Revealed": "md.sys.color.secondary-container",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   }
+  },
+  "Reveal element 02/Content/State-layer": {
+   "type": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "FRAME",
+     "2 | Swipe action": null,
+     "3 | Revealed": "FRAME",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "x": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 0,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "y": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 0,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 48,
+     "2 | Swipe action": null,
+     "3 | Revealed": 48,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "height": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 48,
+     "2 | Swipe action": null,
+     "3 | Revealed": 48,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "row",
+     "2 | Swipe action": null,
+     "3 | Revealed": "row",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "10 10 10 10",
+     "2 | Swipe action": null,
+     "3 | Revealed": "10 10 10 10",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 0,
+     "2 | Swipe action": null,
+     "3 | Revealed": 0,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "center",
+     "2 | Swipe action": null,
+     "3 | Revealed": "center",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "center",
+     "2 | Swipe action": null,
+     "3 | Revealed": "center",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "fill fill",
+     "2 | Swipe action": null,
+     "3 | Revealed": "fill fill",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   }
+  },
+  "Reveal element 02/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "INSTANCE",
+     "2 | Swipe action": null,
+     "3 | Revealed": "INSTANCE",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "x": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 12,
+     "2 | Swipe action": null,
+     "3 | Revealed": 12,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "y": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 12,
+     "2 | Swipe action": null,
+     "3 | Revealed": 12,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 24,
+     "2 | Swipe action": null,
+     "3 | Revealed": 24,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "height": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": 24,
+     "2 | Swipe action": null,
+     "3 | Revealed": 24,
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "fixed fixed",
+     "2 | Swipe action": null,
+     "3 | Revealed": "fixed fixed",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "move_item",
+     "2 | Swipe action": null,
+     "3 | Revealed": "move_item",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": "md.sys.color.on-secondary-container",
+     "2 | Swipe action": null,
+     "3 | Revealed": "md.sys.color.on-secondary-container",
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": null,
+     "1 | Swipe action": null,
+     "2 | Revealed": {
+      "mainComponent": "Icon"
+     },
+     "2 | Swipe action": null,
+     "3 | Revealed": {
+      "mainComponent": "Icon"
+     },
+     "3 | Swipe action": null,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   }
+  },
+  "Reveal element 01": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": "FRAME",
+     "Revealed": "INSTANCE",
+     "Swipe action": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": 0,
+     "1 | Revealed": 0,
+     "1 | Swipe action": 0,
+     "2 | Revealed": 50,
+     "2 | Swipe action": 10,
+     "3 | Revealed": 100,
+     "3 | Swipe action": 20,
+     "2 | Initiate reveal": 10,
+     "3 | Initiate reveal": 20
+    }
+   },
+   "y": 0,
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": 8,
+     "1 | Revealed": 52,
+     "1 | Swipe action": 120,
+     "2 | Revealed": 48,
+     "2 | Swipe action": 120,
+     "3 | Revealed": 48,
+     "3 | Swipe action": 120,
+     "2 | Initiate reveal": 8,
+     "3 | Initiate reveal": 8
+    }
+   },
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": "10 10 10 10",
+     "Revealed": "0 0 0 0",
+     "Swipe action": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": 10,
+     "Revealed": 0,
+     "Swipe action": 0
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": "fixed fill",
+     "1 | Revealed": "fixed fixed",
+     "1 | Swipe action": "fixed fill",
+     "2 | Revealed": "fixed fill",
+     "2 | Swipe action": "fixed fill",
+     "3 | Revealed": "fixed fill",
+     "3 | Swipe action": "fixed fill",
+     "2 | Initiate reveal": "fixed fill",
+     "3 | Initiate reveal": "fixed fill"
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": true,
+     "Revealed": null,
+     "Swipe action": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": 30,
+     "Revealed": null,
+     "Swipe action": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": "md.sys.color.primary",
+     "Revealed": null,
+     "Swipe action": null
+    }
+   },
+   "component": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": {
+      "ref": "Icon button",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Wide",
+       "State": "Enabled"
+      }
+     },
+     "1 | Swipe action": {
+      "ref": "Icon button",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     },
+     "2 | Revealed": {
+      "ref": "Icon button",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     },
+     "2 | Swipe action": {
+      "ref": "Icon button",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     },
+     "3 | Revealed": {
+      "ref": "Icon button",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     },
+     "3 | Swipe action": {
+      "ref": "Icon button",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     },
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": {
+      "Show focus indicator": false,
+      "Icon": "edit",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Wide",
+      "State": "Enabled"
+     },
+     "1 | Swipe action": {
+      "Show focus indicator": false,
+      "Icon": "archive",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "2 | Revealed": {
+      "Show focus indicator": false,
+      "Icon": "edit",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "2 | Swipe action": {
+      "Show focus indicator": false,
+      "Icon": "archive",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "3 | Revealed": {
+      "Show focus indicator": false,
+      "Icon": "edit",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "3 | Swipe action": {
+      "Show focus indicator": false,
+      "Icon": "archive",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   }
+  },
+  "Reveal element 01/Content": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "FRAME",
+     "Swipe action": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": 0,
+     "1 | Swipe action": 0,
+     "2 | Revealed": 4,
+     "2 | Swipe action": 0,
+     "3 | Revealed": 0,
+     "3 | Swipe action": 0,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe action": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": 52,
+     "1 | Swipe action": 120,
+     "2 | Revealed": 40,
+     "2 | Swipe action": 120,
+     "3 | Revealed": 48,
+     "3 | Swipe action": 120,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": 48,
+     "Swipe action": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "column",
+     "Swipe action": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "0 0 0 0",
+     "Swipe action": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe action": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe action": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe action": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": "fixed fill",
+     "1 | Swipe action": "fill fill",
+     "2 | Revealed": "fixed fill",
+     "2 | Swipe action": "fill fill",
+     "3 | Revealed": "fill fill",
+     "3 | Swipe action": "fill fill",
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": true,
+     "Swipe action": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "full (100)",
+     "Swipe action": "full (100)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "md.sys.color.primary",
+     "Swipe action": "md.sys.color.primary"
+    }
+   }
+  },
+  "Reveal element 01/Content/State-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "FRAME",
+     "Swipe action": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe action": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": 4,
+     "Swipe action": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": 52,
+     "1 | Swipe action": 120,
+     "2 | Revealed": 40,
+     "2 | Swipe action": 120,
+     "3 | Revealed": 48,
+     "3 | Swipe action": 120,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": 40,
+     "Swipe action": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "row",
+     "Swipe action": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "0 0 0 0",
+     "Swipe action": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe action": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe action": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe action": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "fill fixed",
+     "Swipe action": "fill fixed"
+    }
+   }
+  },
+  "Reveal element 01/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "INSTANCE",
+     "Swipe action": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Actions",
+     "Type"
+    ],
+    "values": {
+     "1 | Initiate reveal": null,
+     "1 | Revealed": 14,
+     "1 | Swipe action": 48,
+     "2 | Revealed": 8,
+     "2 | Swipe action": 48,
+     "3 | Revealed": 12,
+     "3 | Swipe action": 48,
+     "2 | Initiate reveal": null,
+     "3 | Initiate reveal": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": 8,
+     "Swipe action": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": 24,
+     "Swipe action": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": 24,
+     "Swipe action": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "fixed fixed",
+     "Swipe action": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": true,
+     "Swipe action": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "edit-2",
+     "Swipe action": "archive-2"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": "md.sys.color.on-primary",
+     "Swipe action": "md.sys.color.on-primary"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Initiate reveal": null,
+     "Revealed": {
+      "mainComponent": "Icon"
+     },
+     "Swipe action": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  }
+ }
+}

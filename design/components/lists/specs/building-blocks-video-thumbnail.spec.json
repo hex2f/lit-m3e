@@ -1,0 +1,45 @@
+{
+ "name": ".Building Blocks/video-Thumbnail",
+ "figma": {
+  "id": "51964:70968",
+  "key": "cc781d04e34bb7df8a544d36bef4d2f2ca430a27",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51964-70968"
+ },
+ "section": "Baseline",
+ "description": "Image thumbnail \n-- \nReplace fill with Image Fill of your choice",
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "51964:70968",
+   "size": [
+    114,
+    64
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 114,
+   "height": 64,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Thumbnail": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 114,
+   "height": 64,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  }
+ }
+}

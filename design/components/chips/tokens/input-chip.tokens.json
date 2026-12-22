@@ -511,6 +511,39 @@
      "Default": 18,
      "Avatar": null
     }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration",
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Default | Disabled | False": "md.sys.color.on-surface",
+     "Default | Dragged | False": "md.sys.color.on-surface-variant",
+     "Default | Pressed | False": "md.sys.color.on-surface-variant",
+     "Default | Focused | False": "md.sys.color.on-surface-variant",
+     "Default | Hovered | False": "md.sys.color.on-surface-variant",
+     "Default | Enabled | False": "md.sys.color.on-surface-variant",
+     "Avatar | Enabled | true": null,
+     "Avatar | Hovered | true": null,
+     "Avatar | Focused | true": null,
+     "Avatar | Pressed | true": null,
+     "Avatar | Dragged | true": null,
+     "Avatar | Disabled | true": null,
+     "Avatar | Enabled | False": null,
+     "Avatar | Hovered | False": null,
+     "Avatar | Focused | False": null,
+     "Avatar | Pressed | False": null,
+     "Avatar | Dragged | False": null,
+     "Avatar | Disabled | False": null,
+     "Default | Enabled | true": "md.sys.color.on-secondary-container",
+     "Default | Hovered | true": "md.sys.color.on-secondary-container",
+     "Default | Focused | true": "md.sys.color.on-secondary-container",
+     "Default | Pressed | true": "md.sys.color.on-secondary-container",
+     "Default | Dragged | true": "md.sys.color.on-secondary-container",
+     "Default | Disabled | true": "md.sys.color.on-surface"
+    }
    }
   },
   "State-layer/Text content": {
@@ -558,6 +591,26 @@
   "State-layer/Trailing icon": {
    "width": 18,
    "height": 18,
+   "icon.color": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Disabled | False": "md.sys.color.on-surface",
+     "Dragged | False": "md.sys.color.on-surface-variant",
+     "Pressed | False": "md.sys.color.on-surface-variant",
+     "Focused | False": "md.sys.color.on-surface-variant",
+     "Hovered | False": "md.sys.color.on-surface-variant",
+     "Enabled | False": "md.sys.color.on-surface-variant",
+     "Enabled | true": "md.sys.color.on-secondary-container",
+     "Hovered | true": "md.sys.color.on-secondary-container",
+     "Focused | true": "md.sys.color.on-secondary-container",
+     "Pressed | true": "md.sys.color.on-secondary-container",
+     "Dragged | true": "md.sys.color.on-secondary-container",
+     "Disabled | true": "md.sys.color.on-surface"
+    }
+   },
    "opacity": {
     "by": [
      "Configuration",

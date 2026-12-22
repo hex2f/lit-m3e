@@ -1,0 +1,3232 @@
+{
+ "name": "Examples/Library-Mobile",
+ "figma": {
+  "id": "56615:48333",
+  "key": "c2e992137d8e0ee100f1e0353ddc93c95d74a470",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=56615-48333"
+ },
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "56615:48333",
+   "size": [
+    412,
+    1020
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 412,
+   "height": 1020,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": 28,
+   "fill": "md.sys.color.surface",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 8,
+   "stroke.align": "outside"
+  },
+  "Status bar": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 412,
+   "height": 52,
+   "layout.direction": "row",
+   "layout.padding": "10 24 10 24",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "max",
+   "sizing": "fill fixed",
+   "component": {
+    "ref": "Building Blocks/status-bar",
+    "page": "Utilities"
+   },
+   "component.props": {
+    "Camera Cutout": true
+   }
+  },
+  "Status bar/Time": {
+   "type": "TEXT",
+   "x": 24,
+   "y": 22,
+   "width": 29,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "9:30",
+   "typography": "mixed 14/20 tracking 1%",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Status bar/right icons": {
+   "type": "GROUP",
+   "x": 342,
+   "y": 25,
+   "width": 46,
+   "height": 17,
+   "sizing": "fixed fixed"
+  },
+  "Status bar/right icons/Wifi": {
+   "type": "GROUP",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17
+  },
+  "Status bar/right icons/Wifi/Path": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Wifi/Rectangle": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Wifi/Path#2": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Wifi/Path#3": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 1.42,
+   "width": 17,
+   "height": 14.17,
+   "constraints": "scale scale",
+   "opacity": "0.1",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M8.5 0 C5.1 0 2.125 1.4875 0 3.825 L8.5 14.1667 L17 3.825 C14.875 1.4875 11.9 0 8.5 0 Z"
+   ]
+  },
+  "Status bar/right icons/Signal": {
+   "type": "GROUP",
+   "x": 16,
+   "y": 0,
+   "width": 17,
+   "height": 17
+  },
+  "Status bar/right icons/Signal/Path": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Signal/Path#2": {
+   "type": "VECTOR",
+   "x": 1.42,
+   "y": 1.42,
+   "width": 14.17,
+   "height": 14.17,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M14.1667 0 L0 14.1667 L14.1667 14.1667 L14.1667 0 L14.1667 0 Z"
+   ]
+  },
+  "Status bar/right icons/Battery": {
+   "type": "FRAME",
+   "x": 38,
+   "y": 1,
+   "width": 8,
+   "height": 15,
+   "constraints": "min min"
+  },
+  "Status bar/right icons/Battery/Base": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 8,
+   "height": 15,
+   "constraints": "min min",
+   "opacity": "0.3",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M5.5 0 L2.5 0 L2.5 1.5 L1 1.5 C0.447715 1.5 0 2.00368 0 2.625 L0 13.875 C0 14.4963 0.447715 15 1 15 L7 15 C7.55228 15 8 14.4963 8 13.875 L8 2.625 C8 2.00368 7.55228 1.5 7 1.5 L5.5 1.5 L5.5 0 Z"
+   ]
+  },
+  "Status bar/right icons/Battery/Charge": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 8,
+   "width": 8,
+   "height": 7,
+   "constraints": "min min",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M6.17902e-06 0 C-1.48833e-06 0.583333 1.46004e-07 5.36667 1.46004e-07 5.95 C1.46004e-07 6.5299 0.447715 7 1 7 L7 7 C7.55228 7 8 6.5299 8 5.95 C8 5.36667 8 0.583333 8 0 L6.17902e-06 0 Z"
+   ]
+  },
+  "Status bar/Camera Cutout": {
+   "type": "VECTOR",
+   "x": 194,
+   "y": 18,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center min",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M12 0 C5.37313 0 0 5.37313 0 12 C0 18.6269 5.37313 24 12 24 C18.6269 24 24 18.6269 24 12 C24 5.37313 18.6269 0 12 0 Z"
+   ],
+   "bindings": {
+    "visible": "Camera Cutout"
+   }
+  },
+  "App bar": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 52,
+   "width": 412,
+   "height": 64,
+   "layout.direction": "row",
+   "layout.padding": "8 4 8 4",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "App bar",
+    "page": "App bars",
+    "variant": {
+     "Configuration": "Small",
+     "Elevation": "Flat"
+    }
+   },
+   "component.props": {
+    "Image": ".Building Blocks/App bar/Content/Thumbnail",
+    "Show 3rd trailing action": false,
+    "Show 2nd trailing action": false,
+    "Show 1st trailing action": true,
+    "Configuration": "Small",
+    "Elevation": "Flat"
+   }
+  },
+  "App bar/Leading icon": {
+   "type": "INSTANCE",
+   "x": 4,
+   "y": 8,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "arrow_back",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true
+  },
+  "App bar/Leading icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Leading icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Leading icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_back",
+   "icon.color": "md.sys.color.on-surface",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "App bar/Text content": {
+   "type": "INSTANCE",
+   "x": 56,
+   "y": 18,
+   "width": 300,
+   "height": 28,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "absolute": true,
+   "constraints": "stretch center",
+   "component": {
+    "ref": ".Building Blocks/App bar/Content/Text Small",
+    "page": "App bars",
+    "variant": {
+     "Size": "Small",
+     "Alignment": "Left"
+    }
+   },
+   "component.props": {
+    "Supporting Text": "Supporting text",
+    "Show-supporting-text": false,
+    "Headline": "Label",
+    "Size": "Small",
+    "Alignment": "Left"
+   },
+   "exposed": true
+  },
+  "App bar/Text content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 300,
+   "height": 28,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.title-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "App bar/Text content/Supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 28,
+   "width": 528,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.label-medium",
+   "text.autosize": "height",
+   "text.maxLines": 1,
+   "bindings": {
+    "visible": "Show-supporting-text",
+    "characters": "Supporting Text"
+   }
+  },
+  "App bar/Trailing elements": {
+   "type": "FRAME",
+   "x": 360,
+   "y": 8,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true
+  },
+  "App bar/Trailing elements/Trailing action 3": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 3rd trailing action"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 3/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Trailing elements/Trailing action 3/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Trailing elements/Trailing action 3/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 2": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 48,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 2nd trailing action"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 2/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Trailing elements/Trailing action 2/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Trailing elements/Trailing action 2/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 1": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "more_vert",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 1st trailing action"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 1/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Trailing elements/Trailing action 1/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Trailing elements/Trailing action 1/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "more_vert",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Filter chips carousel": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 116,
+   "width": 412,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "clip": true,
+   "fill": "md.sys.color.surface"
+  },
+  "Filter chips carousel/Filter chip 01": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": 8,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "ref": "Filter chip (baseline)",
+    "page": "Chips",
+    "variant": {
+     "Style": "Outlined",
+     "State": "Enabled",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Leading icon": "local_taxi",
+    "Show background": false,
+    "Show leading icon": false,
+    "Show trailing icon": false,
+    "Trailing icon": "arrow_drop_down",
+    "Label text": "Label",
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Selected": "False"
+   }
+  },
+  "Filter chips carousel/Filter chip 01/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": 65,
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 7,
+   "fill": "md.sys.color.surface-container-low",
+   "bindings": {
+    "visible": "Show background"
+   }
+  },
+  "Filter chips carousel/Filter chip 01/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed"
+  },
+  "Filter chips carousel/Filter chip 01/state-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 01/state-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": 51,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Filter chips carousel/Filter chip 01/state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Filter chips carousel/Filter chip 01/state-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 77,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_drop_down",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show trailing icon",
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 02": {
+   "type": "INSTANCE",
+   "x": 79,
+   "y": 8,
+   "width": 85,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": 8,
+   "fill": "md.sys.color.secondary-container",
+   "component": {
+    "ref": "Filter chip (baseline)",
+    "page": "Chips",
+    "variant": {
+     "Style": "Outlined",
+     "State": "Enabled",
+     "Selected": "True"
+    }
+   },
+   "component.props": {
+    "Trailing icon": "arrow_drop_down",
+    "Show background": false,
+    "Show focus indicator": false,
+    "Leading icon": "local_taxi",
+    "Show leading icon": false,
+    "Show trailing icon": false,
+    "Label text": "Label",
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Selected": "True"
+   }
+  },
+  "Filter chips carousel/Filter chip 02/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 85,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed"
+  },
+  "Filter chips carousel/Filter chip 02/state-layer/Selected icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "check",
+   "icon.color": "md.sys.color.on-secondary-container"
+  },
+  "Filter chips carousel/Filter chip 02/state-layer/Text content": {
+   "type": "FRAME",
+   "x": 26,
+   "y": 6,
+   "width": 51,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Filter chips carousel/Filter chip 02/state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Filter chips carousel/Filter chip 02/state-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 77,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_drop_down",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "visible": "Show trailing icon",
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 03": {
+   "type": "INSTANCE",
+   "x": 168,
+   "y": 8,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": 8,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "ref": "Filter chip (baseline)",
+    "page": "Chips",
+    "variant": {
+     "Style": "Outlined",
+     "State": "Enabled",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Leading icon": "local_taxi",
+    "Show background": false,
+    "Show leading icon": false,
+    "Show trailing icon": false,
+    "Trailing icon": "arrow_drop_down",
+    "Label text": "Label",
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Selected": "False"
+   }
+  },
+  "Filter chips carousel/Filter chip 03/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": 65,
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 7,
+   "fill": "md.sys.color.surface-container-low",
+   "bindings": {
+    "visible": "Show background"
+   }
+  },
+  "Filter chips carousel/Filter chip 03/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed"
+  },
+  "Filter chips carousel/Filter chip 03/state-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 03/state-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": 51,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Filter chips carousel/Filter chip 03/state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Filter chips carousel/Filter chip 03/state-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 77,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_drop_down",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show trailing icon",
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 04": {
+   "type": "INSTANCE",
+   "x": 239,
+   "y": 8,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": 8,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "ref": "Filter chip (baseline)",
+    "page": "Chips",
+    "variant": {
+     "Style": "Outlined",
+     "State": "Enabled",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Leading icon": "local_taxi",
+    "Show background": false,
+    "Show leading icon": false,
+    "Show trailing icon": false,
+    "Trailing icon": "arrow_drop_down",
+    "Label text": "Label",
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Selected": "False"
+   }
+  },
+  "Filter chips carousel/Filter chip 04/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": 65,
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 7,
+   "fill": "md.sys.color.surface-container-low",
+   "bindings": {
+    "visible": "Show background"
+   }
+  },
+  "Filter chips carousel/Filter chip 04/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed"
+  },
+  "Filter chips carousel/Filter chip 04/state-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 04/state-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": 51,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Filter chips carousel/Filter chip 04/state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Filter chips carousel/Filter chip 04/state-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 77,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_drop_down",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show trailing icon",
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 05": {
+   "type": "INSTANCE",
+   "x": 310,
+   "y": 8,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": 8,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "ref": "Filter chip (baseline)",
+    "page": "Chips",
+    "variant": {
+     "Style": "Outlined",
+     "State": "Enabled",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Leading icon": "local_taxi",
+    "Show background": false,
+    "Show leading icon": false,
+    "Show trailing icon": false,
+    "Trailing icon": "arrow_drop_down",
+    "Label text": "Label",
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Selected": "False"
+   }
+  },
+  "Filter chips carousel/Filter chip 05/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": 65,
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 7,
+   "fill": "md.sys.color.surface-container-low",
+   "bindings": {
+    "visible": "Show background"
+   }
+  },
+  "Filter chips carousel/Filter chip 05/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed"
+  },
+  "Filter chips carousel/Filter chip 05/state-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 05/state-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": 51,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Filter chips carousel/Filter chip 05/state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Filter chips carousel/Filter chip 05/state-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 77,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_drop_down",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show trailing icon",
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 06": {
+   "type": "INSTANCE",
+   "x": 381,
+   "y": 8,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": 8,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "ref": "Filter chip (baseline)",
+    "page": "Chips",
+    "variant": {
+     "Style": "Outlined",
+     "State": "Enabled",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Leading icon": "local_taxi",
+    "Show background": false,
+    "Show leading icon": false,
+    "Show trailing icon": false,
+    "Trailing icon": "arrow_drop_down",
+    "Label text": "Label",
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Selected": "False"
+   }
+  },
+  "Filter chips carousel/Filter chip 06/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": 65,
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 7,
+   "fill": "md.sys.color.surface-container-low",
+   "bindings": {
+    "visible": "Show background"
+   }
+  },
+  "Filter chips carousel/Filter chip 06/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed"
+  },
+  "Filter chips carousel/Filter chip 06/state-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 06/state-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": 51,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Filter chips carousel/Filter chip 06/state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Filter chips carousel/Filter chip 06/state-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 77,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_drop_down",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show trailing icon",
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 07": {
+   "type": "INSTANCE",
+   "x": 452,
+   "y": 8,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": 8,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "ref": "Filter chip (baseline)",
+    "page": "Chips",
+    "variant": {
+     "Style": "Outlined",
+     "State": "Enabled",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Leading icon": "local_taxi",
+    "Show background": false,
+    "Show leading icon": false,
+    "Show trailing icon": false,
+    "Trailing icon": "arrow_drop_down",
+    "Label text": "Label",
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Selected": "False"
+   }
+  },
+  "Filter chips carousel/Filter chip 07/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": 65,
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 7,
+   "fill": "md.sys.color.surface-container-low",
+   "bindings": {
+    "visible": "Show background"
+   }
+  },
+  "Filter chips carousel/Filter chip 07/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed"
+  },
+  "Filter chips carousel/Filter chip 07/state-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 07/state-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": 51,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Filter chips carousel/Filter chip 07/state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Filter chips carousel/Filter chip 07/state-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 77,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_drop_down",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show trailing icon",
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 08": {
+   "type": "INSTANCE",
+   "x": 523,
+   "y": 8,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": 8,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "ref": "Filter chip (baseline)",
+    "page": "Chips",
+    "variant": {
+     "Style": "Outlined",
+     "State": "Enabled",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Leading icon": "local_taxi",
+    "Show background": false,
+    "Show leading icon": false,
+    "Show trailing icon": false,
+    "Trailing icon": "arrow_drop_down",
+    "Label text": "Label",
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Selected": "False"
+   }
+  },
+  "Filter chips carousel/Filter chip 08/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": 65,
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 7,
+   "fill": "md.sys.color.surface-container-low",
+   "bindings": {
+    "visible": "Show background"
+   }
+  },
+  "Filter chips carousel/Filter chip 08/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed"
+  },
+  "Filter chips carousel/Filter chip 08/state-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 08/state-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": 51,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Filter chips carousel/Filter chip 08/state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Filter chips carousel/Filter chip 08/state-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 77,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_drop_down",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show trailing icon",
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 09": {
+   "type": "INSTANCE",
+   "x": 594,
+   "y": 8,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": 8,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "ref": "Filter chip (baseline)",
+    "page": "Chips",
+    "variant": {
+     "Style": "Outlined",
+     "State": "Enabled",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Leading icon": "local_taxi",
+    "Show background": false,
+    "Show leading icon": false,
+    "Show trailing icon": false,
+    "Trailing icon": "arrow_drop_down",
+    "Label text": "Label",
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Selected": "False"
+   }
+  },
+  "Filter chips carousel/Filter chip 09/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": 65,
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 7,
+   "fill": "md.sys.color.surface-container-low",
+   "bindings": {
+    "visible": "Show background"
+   }
+  },
+  "Filter chips carousel/Filter chip 09/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed"
+  },
+  "Filter chips carousel/Filter chip 09/state-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 09/state-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": 51,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Filter chips carousel/Filter chip 09/state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Filter chips carousel/Filter chip 09/state-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 77,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_drop_down",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show trailing icon",
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 10": {
+   "type": "INSTANCE",
+   "x": 665,
+   "y": 8,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": 8,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "component": {
+    "ref": "Filter chip (baseline)",
+    "page": "Chips",
+    "variant": {
+     "Style": "Outlined",
+     "State": "Enabled",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Leading icon": "local_taxi",
+    "Show background": false,
+    "Show leading icon": false,
+    "Show trailing icon": false,
+    "Trailing icon": "arrow_drop_down",
+    "Label text": "Label",
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Selected": "False"
+   }
+  },
+  "Filter chips carousel/Filter chip 10/Background": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 1,
+   "y": 1,
+   "width": 65,
+   "height": 30,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 7,
+   "fill": "md.sys.color.surface-container-low",
+   "bindings": {
+    "visible": "Show background"
+   }
+  },
+  "Filter chips carousel/Filter chip 10/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 67,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed"
+  },
+  "Filter chips carousel/Filter chip 10/state-layer/Leading icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 8,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "local_taxi",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Filter chips carousel/Filter chip 10/state-layer/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 6,
+   "width": 51,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Filter chips carousel/Filter chip 10/state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Filter chips carousel/Filter chip 10/state-layer/Trailing icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 77,
+   "y": 7,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_drop_down",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "visible": "Show trailing icon",
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Sorting controls": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 164,
+   "width": 412,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface"
+  },
+  "Sorting controls/Container": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 8,
+   "width": 396,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fill hug"
+  },
+  "Sorting controls/Container/Button - text": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 8,
+   "width": 95,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "component": {
+    "ref": "Button - text",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show icon": true,
+    "Icon": "swap_vert",
+    "Label text": "Label",
+    "Type": "Round",
+    "Size": "Small",
+    "State": "Enabled"
+   }
+  },
+  "Sorting controls/Container/Button - text/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 95,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Sorting controls/Container/Button - text/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 95,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Sorting controls/Container/Button - text/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "icon": "swap_vert",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Sorting controls/Container/Button - text/Content/State-layer/Label": {
+   "type": "TEXT",
+   "x": 44,
+   "y": 10,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Sorting controls/Container/Button 2": {
+   "type": "INSTANCE",
+   "x": 356,
+   "y": 8,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "list",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   }
+  },
+  "Sorting controls/Container/Button 2/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Sorting controls/Container/Button 2/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Sorting controls/Container/Button 2/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "list",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Card grid": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 236,
+   "width": 412,
+   "height": 696,
+   "layout.direction": "row",
+   "layout.padding": "0 16 32 16",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "layout.wrap": 8,
+   "sizing": "fill hug"
+  },
+  "Card grid/Card 01": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 01/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 01/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 01/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 01/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated today",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 02": {
+   "type": "FRAME",
+   "x": 145.33,
+   "y": 0,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 02/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 02/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 02/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 02/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated yesterday",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 03": {
+   "type": "FRAME",
+   "x": 274.67,
+   "y": 0,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 03/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 03/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 03/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 03/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated 2 days ago",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 04": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 168,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 04/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 04/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 04/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 04/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated today",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 05": {
+   "type": "FRAME",
+   "x": 145.33,
+   "y": 168,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 05/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 05/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 05/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 05/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated yesterday",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 06": {
+   "type": "FRAME",
+   "x": 274.67,
+   "y": 168,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 06/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 06/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 06/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 06/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated 2 days ago",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 07": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 336,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 07/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 07/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 07/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 07/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated today",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 08": {
+   "type": "FRAME",
+   "x": 145.33,
+   "y": 336,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 08/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 08/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 08/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 08/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated yesterday",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 09": {
+   "type": "FRAME",
+   "x": 274.67,
+   "y": 336,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 09/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 09/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 09/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 09/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated 2 days ago",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 10": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 504,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 10/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 10/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 10/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 10/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated today",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 11": {
+   "type": "FRAME",
+   "x": 145.33,
+   "y": 504,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 11/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 11/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 11/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 11/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated yesterday",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 12": {
+   "type": "FRAME",
+   "x": 274.67,
+   "y": 504,
+   "width": 121.33,
+   "height": 160,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed"
+  },
+  "Card grid/Card 12/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 121.33,
+   "height": 120,
+   "sizing": "fill fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Card grid/Card 12/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 124,
+   "width": 120,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Card grid/Card 12/Content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Card grid/Card 12/Content/Date": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 120,
+   "height": 16,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Updated 2 days ago",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1
+  },
+  "Navigation Bar: Vertical items": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 932,
+   "width": 412,
+   "height": 64,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "clip": true,
+   "fill": "md.sys.color.surface-container",
+   "component": {
+    "ref": "Navigation Bar: Vertical items",
+    "page": "Navigation",
+    "variant": {
+     "Nav items": "3"
+    }
+   },
+   "component.props": {
+    "Nav items": "3"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 01": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 137.33,
+   "height": 64,
+   "layout.direction": "column",
+   "layout.padding": "6 0 6 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "component": {
+    "ref": "Building Blocks/Navigation bars/Vertical nav item",
+    "page": "Navigation",
+    "variant": {
+     "State": "Enabled",
+     "Badge": "None",
+     "Selected": "True"
+    }
+   },
+   "component.props": {
+    "Icon": "stars",
+    "Icon (selected)": "stars_filled",
+    "Label text": "Label",
+    "Show focus indicator": false,
+    "Show Label Text": true,
+    "State": "Enabled",
+    "Badge": "None",
+    "Selected": "True"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 01/Icon container": {
+   "type": "FRAME",
+   "x": 40.67,
+   "y": 6,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16,
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Navigation Bar: Vertical items/Nav item 01/Icon container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Navigation Bar: Vertical items/Nav item 01/Icon container/State layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "opacity": "0",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 01/Icon container/State layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon (selected)"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 01/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 42,
+   "width": 137.33,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.secondary",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show Label Text",
+    "characters": "Label text"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 02": {
+   "type": "INSTANCE",
+   "x": 137.33,
+   "y": 0,
+   "width": 137.33,
+   "height": 64,
+   "layout.direction": "column",
+   "layout.padding": "6 0 6 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "component": {
+    "ref": "Building Blocks/Navigation bars/Vertical nav item",
+    "page": "Navigation",
+    "variant": {
+     "State": "Enabled",
+     "Badge": "None",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Icon": "stars",
+    "Show focus indicator": false,
+    "Icon (selected)": "stars_filled",
+    "Label text": "Label",
+    "Show Label Text": true,
+    "State": "Enabled",
+    "Badge": "None",
+    "Selected": "False"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 02/Icon container": {
+   "type": "FRAME",
+   "x": 40.67,
+   "y": 6,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "Navigation Bar: Vertical items/Nav item 02/Icon container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fixed fixed"
+  },
+  "Navigation Bar: Vertical items/Nav item 02/Icon container/State layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "opacity": "0",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon (selected)"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 02/Icon container/State layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 02/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 42,
+   "width": 137.33,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show Label Text",
+    "characters": "Label text"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 03": {
+   "type": "INSTANCE",
+   "x": 274.67,
+   "y": 0,
+   "width": 137.33,
+   "height": 64,
+   "layout.direction": "column",
+   "layout.padding": "6 0 6 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "component": {
+    "ref": "Building Blocks/Navigation bars/Vertical nav item",
+    "page": "Navigation",
+    "variant": {
+     "State": "Enabled",
+     "Badge": "None",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Icon": "stars",
+    "Show focus indicator": false,
+    "Icon (selected)": "stars_filled",
+    "Label text": "Label",
+    "Show Label Text": true,
+    "State": "Enabled",
+    "Badge": "None",
+    "Selected": "False"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 03/Icon container": {
+   "type": "FRAME",
+   "x": 40.67,
+   "y": 6,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "Navigation Bar: Vertical items/Nav item 03/Icon container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fixed fixed"
+  },
+  "Navigation Bar: Vertical items/Nav item 03/Icon container/State layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "opacity": "0",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon (selected)"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 03/Icon container/State layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Navigation Bar: Vertical items/Nav item 03/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 42,
+   "width": 137.33,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show Label Text",
+    "characters": "Label text"
+   }
+  },
+  "Gesture bar": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 996,
+   "width": 412,
+   "height": 24,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.surface-container",
+   "component": {
+    "ref": "Building Blocks/navigation",
+    "page": "Utilities"
+   }
+  },
+  "Gesture bar/handle": {
+   "type": "RECTANGLE",
+   "x": 152,
+   "y": 10,
+   "width": 108,
+   "height": 4,
+   "constraints": "center center",
+   "shape": 12,
+   "fill": "md.sys.color.on-surface"
+  }
+ }
+}

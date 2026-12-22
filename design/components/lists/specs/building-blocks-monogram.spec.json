@@ -1,0 +1,47 @@
+{
+ "name": ".Building Blocks/Monogram",
+ "figma": {
+  "id": "51964:70952",
+  "key": "6e2d69e3fa2d1dbd97589d67b48f145a1c1740d4",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51964-70952"
+ },
+ "section": "Baseline",
+ "description": "Profile avatar \n-- \nTo use an image, hide the Initial layer and insert an image fill into the Background",
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "51964:70952",
+   "size": [
+    40,
+    40
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 40,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container"
+  },
+  "Initial": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "constraints": "center center",
+   "fill": "md.sys.color.on-primary-container",
+   "text": "A",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "center",
+   "text.valign": "center"
+  }
+ }
+}

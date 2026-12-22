@@ -1,0 +1,2461 @@
+{
+ "name": "List Item - Swipe",
+ "figma": {
+  "id": "59106:13321",
+  "key": "de404c963e5626f327514daf8ecf12e7a8564dd2",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59106-13321"
+ },
+ "props": {
+  "Swipe state": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Initiate reveal",
+    "Swipe Action",
+    "Revealed"
+   ]
+  }
+ },
+ "axes": [
+  "Swipe state"
+ ],
+ "defaultVariant": {
+  "Swipe state": "Default"
+ },
+ "variants": [
+  {
+   "id": "59106:13322",
+   "values": {
+    "Swipe state": "Default"
+   },
+   "size": [
+    280,
+    52
+   ]
+  },
+  {
+   "id": "59106:13324",
+   "values": {
+    "Swipe state": "Initiate reveal"
+   },
+   "size": [
+    280,
+    52
+   ]
+  },
+  {
+   "id": "59106:13327",
+   "values": {
+    "Swipe state": "Revealed"
+   },
+   "size": [
+    280,
+    52
+   ]
+  },
+  {
+   "id": "59106:13330",
+   "values": {
+    "Swipe state": "Swipe Action"
+   },
+   "size": [
+    280,
+    52
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 280,
+   "height": 52,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true
+  },
+  "List item": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": 0,
+     "Initiate reveal": -30,
+     "Revealed": -150,
+     "Swipe Action": -142
+    }
+   },
+   "y": 0,
+   "width": 280,
+   "height": 52,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": "fill hug",
+     "Initiate reveal": "fixed hug",
+     "Revealed": "fixed hug",
+     "Swipe Action": "fixed hug"
+    }
+   },
+   "minHeight": 48,
+   "shape": "md.sys.shape.corner.extra-small (4)",
+   "fill": "md.sys.color.surface",
+   "component": {
+    "ref": "List item",
+    "page": "Lists",
+    "variant": {
+     "Alignment": "Middle-aligned",
+     "State": "Enabled",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show leading element": true,
+    "Show trailing element": true,
+    "Alignment": "Middle-aligned",
+    "State": "Enabled",
+    "Selected": "False"
+   },
+   "exposed": true
+  },
+  "List item/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 52,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fill hug",
+   "shape": "md.sys.shape.corner.medium (12)"
+  },
+  "List item/State layer/Leading element": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 12,
+   "width": 20,
+   "height": 28,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "minHeight": 28,
+   "component": {
+    "ref": "Building blocks/Leading element",
+    "page": "Lists",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Selected": true,
+    "Icon": "stars",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "List item/State layer/Leading element/Icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 4,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "List item/State layer/Content": {
+   "type": "SLOT",
+   "x": 48,
+   "y": 10,
+   "width": 155,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "List item/State layer/Content/Content": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 155,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "minHeight": 32,
+   "component": {
+    "ref": "Building blocks/Content",
+    "page": "Lists",
+    "variant": {
+     "Type": "Text"
+    }
+   },
+   "component.props": {
+    "Supporting text": "Supporting line text, lorem ipsum dolor",
+    "Label text": "Label text",
+    "Overline text": "Overline",
+    "Show supporting text": false,
+    "Show overline text": false,
+    "Type": "Text"
+   }
+  },
+  "List item/State layer/Content/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 155,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show overline text",
+    "characters": "Overline text"
+   }
+  },
+  "List item/State layer/Content/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 155,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label text",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "List item/State layer/Content/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 40,
+   "width": 155,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text, lorem ipsum dolor",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "List item/State layer/Trailing element": {
+   "type": "INSTANCE",
+   "x": 215,
+   "y": 12,
+   "width": 49,
+   "height": 28,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "minHeight": 28,
+   "component": {
+    "ref": "Building blocks/Trailing element",
+    "page": "Lists",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Icon": "more_vert",
+    "Trailing text": "⌘C",
+    "Show trailing text": true,
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "List item/State layer/Trailing element/Trailing text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 4,
+   "width": 21,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "⌘C",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing text",
+    "characters": "Trailing text"
+   }
+  },
+  "List item/State layer/Trailing element/Icon": {
+   "type": "INSTANCE",
+   "x": 29,
+   "y": 4,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "more_vert"
+   },
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "List item/State layer/Trailing element/Icon/icon": {
+   "type": "VECTOR",
+   "x": 8.33,
+   "y": 3.33,
+   "width": 3.33,
+   "height": 13.33,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface-variant",
+   "path.fill": [
+    "M1.66667 13.3333 C1.20833 13.3333 0.815972 13.1701 0.489583 12.8438 C0.163194 12.5174 0 12.125 0 11.6667 C0 11.2083 0.163194 10.816 0.489583 10.4896 C0.815972 10.1632 1.20833 10 1.66667 10 C2.125 10 2.51736 10.1632 2.84375 10.4896 C3.17014 10.816 3.33333 11.2083 3.33333 11.6667 C3.33333 12.125 3.17014 12.5174 2.84375 12.8438 C2.51736 13.1701 2.125 13.3333 1.66667 13.3333 Z M1.66667 8.33333 C1.20833 8.33333 0.815972 8.17014 0.489583 7.84375 C0.163194 7.51736 0 7.125 0 6.66667 C0 6.20833 0.163194 5.81597 0.489583 5.48958 C0.815972 5.16319 1.20833 5 1.66667 5 C2.125 5 2.51736 5.16319 2.84375 5.48958 C3.17014 5.81597 3.33333 6.20833 3.33333 6.66667 C3.33333 7.125 3.17014 7.51736 2.84375 7.84375 C2.51736 8.17014 2.125 8.33333 1.66667 8.33333 Z M1.66667 3.33333 C1.20833 3.33333 0.815972 3.17014 0.489583 2.84375 C0.163194 2.51736 0 2.125 0 1.66667 C0 1.20833 0.163194 0.815972 0.489583 0.489583 C0.815972 0.163194 1.20833 0 1.66667 0 C2.125 0 2.51736 0.163194 2.84375 0.489583 C3.17014 0.815972 3.33333 1.20833 3.33333 1.66667 C3.33333 2.125 3.17014 2.51736 2.84375 2.84375 C2.51736 3.17014 2.125 3.33333 1.66667 3.33333 Z"
+   ]
+  },
+  "Reveal element": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "INSTANCE",
+     "Revealed": "INSTANCE",
+     "Swipe Action": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 252,
+     "Revealed": 132,
+     "Swipe Action": 140
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 0,
+     "Revealed": 0,
+     "Swipe Action": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 28,
+     "Revealed": 148,
+     "Swipe Action": 140
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 52,
+     "Revealed": 52,
+     "Swipe Action": 52
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "row",
+     "Revealed": "row",
+     "Swipe Action": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "0 0 0 0",
+     "Revealed": "0 0 0 0",
+     "Swipe Action": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 2,
+     "Revealed": 2,
+     "Swipe Action": 2
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "center",
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "center",
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "hug fill",
+     "Revealed": "hug fill",
+     "Swipe Action": "hug fill"
+    }
+   },
+   "component": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": {
+      "ref": "Building blocks/Reveal element",
+      "page": "Lists",
+      "variant": {
+       "Actions": "3",
+       "Type": "Initiate reveal"
+      }
+     },
+     "Revealed": {
+      "ref": "Building blocks/Reveal element",
+      "page": "Lists",
+      "variant": {
+       "Actions": "3",
+       "Type": "Revealed"
+      }
+     },
+     "Swipe Action": {
+      "ref": "Building blocks/Reveal element",
+      "page": "Lists",
+      "variant": {
+       "Actions": "3",
+       "Type": "Swipe action"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": {
+      "Actions": "3",
+      "Type": "Initiate reveal"
+     },
+     "Revealed": {
+      "Actions": "3",
+      "Type": "Revealed"
+     },
+     "Swipe Action": {
+      "Actions": "3",
+      "Type": "Swipe action"
+     }
+    }
+   },
+   "exposed": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": true,
+     "Revealed": true,
+     "Swipe Action": true
+    }
+   }
+  },
+  "Reveal element/Reveal element 03": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "FRAME",
+     "Revealed": "INSTANCE",
+     "Swipe Action": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 0,
+     "Revealed": 0,
+     "Swipe Action": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 0,
+     "Revealed": 0,
+     "Swipe Action": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 8,
+     "Revealed": 48,
+     "Swipe Action": 8
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 52,
+     "Revealed": 52,
+     "Swipe Action": 52
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "row",
+     "Revealed": "row",
+     "Swipe Action": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "10 10 10 10",
+     "Revealed": "0 0 0 0",
+     "Swipe Action": "10 10 10 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 10,
+     "Revealed": 0,
+     "Swipe Action": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "center",
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "center",
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "fixed fill",
+     "Revealed": "fixed fill",
+     "Swipe Action": "fixed fill"
+    }
+   },
+   "clip": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": true,
+     "Revealed": null,
+     "Swipe Action": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 30,
+     "Revealed": null,
+     "Swipe Action": 30
+    }
+   },
+   "fill": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "md.sys.color.secondary-container",
+     "Revealed": null,
+     "Swipe Action": "md.sys.color.secondary-container"
+    }
+   },
+   "component": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": {
+      "ref": "Icon button togglable - tonal",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Swipe Action": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "star",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Swipe Action": null
+    }
+   }
+  },
+  "Reveal element/Reveal element 03/Content": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "FRAME",
+     "Swipe Action": null
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": null
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": null
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 48,
+     "Swipe Action": null
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 52,
+     "Swipe Action": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "column",
+     "Swipe Action": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "0 0 0 0",
+     "Swipe Action": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "fill fill",
+     "Swipe Action": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": true,
+     "Swipe Action": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "full (100)",
+     "Swipe Action": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "md.sys.color.secondary-container",
+     "Swipe Action": null
+    }
+   }
+  },
+  "Reveal element/Reveal element 03/Content/State-layer": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "FRAME",
+     "Swipe Action": null
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": null
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 6,
+     "Swipe Action": null
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 48,
+     "Swipe Action": null
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 40,
+     "Swipe Action": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "row",
+     "Swipe Action": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "10 10 10 10",
+     "Swipe Action": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "fill fixed",
+     "Swipe Action": null
+    }
+   }
+  },
+  "Reveal element/Reveal element 03/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "INSTANCE",
+     "Swipe Action": null
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 12,
+     "Swipe Action": null
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 8,
+     "Swipe Action": null
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 24,
+     "Swipe Action": null
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 24,
+     "Swipe Action": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "fixed fixed",
+     "Swipe Action": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": true,
+     "Swipe Action": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "star",
+     "Swipe Action": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "md.sys.color.on-secondary-container",
+     "Swipe Action": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": {
+      "mainComponent": "Icon"
+     },
+     "Swipe Action": null
+    }
+   }
+  },
+  "Reveal element/Reveal element 03/Icon": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "INSTANCE",
+     "Swipe Action": null
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 12,
+     "Swipe Action": null
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 14,
+     "Swipe Action": null
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 24,
+     "Swipe Action": null
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 24,
+     "Swipe Action": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "fixed fixed",
+     "Swipe Action": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": true,
+     "Swipe Action": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center center",
+     "Swipe Action": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "0",
+     "Swipe Action": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": true,
+     "Swipe Action": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "stars_filled",
+     "Swipe Action": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Swipe Action": null
+    }
+   }
+  },
+  "Reveal element/Reveal element 02": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "FRAME",
+     "Revealed": "INSTANCE",
+     "Swipe Action": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 10,
+     "Revealed": 50,
+     "Swipe Action": 10
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 0,
+     "Revealed": 0,
+     "Swipe Action": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 8,
+     "Revealed": 48,
+     "Swipe Action": 8
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 52,
+     "Revealed": 52,
+     "Swipe Action": 52
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "row",
+     "Revealed": "row",
+     "Swipe Action": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "10 10 10 10",
+     "Revealed": "0 0 0 0",
+     "Swipe Action": "10 10 10 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 10,
+     "Revealed": 0,
+     "Swipe Action": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "center",
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "center",
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "fixed fill",
+     "Revealed": "fixed fill",
+     "Swipe Action": "fixed fill"
+    }
+   },
+   "clip": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": true,
+     "Revealed": null,
+     "Swipe Action": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 30,
+     "Revealed": null,
+     "Swipe Action": 30
+    }
+   },
+   "fill": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "md.sys.color.secondary-container",
+     "Revealed": null,
+     "Swipe Action": "md.sys.color.secondary-container"
+    }
+   },
+   "component": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": {
+      "ref": "Icon button - tonal",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     },
+     "Swipe Action": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": {
+      "Show focus indicator": false,
+      "Icon": "move_item",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "Swipe Action": null
+    }
+   }
+  },
+  "Reveal element/Reveal element 02/Content": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "FRAME",
+     "Swipe Action": null
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": null
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": null
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 48,
+     "Swipe Action": null
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 52,
+     "Swipe Action": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "column",
+     "Swipe Action": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "0 0 0 0",
+     "Swipe Action": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "fill fill",
+     "Swipe Action": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": true,
+     "Swipe Action": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "full (100)",
+     "Swipe Action": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "md.sys.color.secondary-container",
+     "Swipe Action": null
+    }
+   }
+  },
+  "Reveal element/Reveal element 02/Content/State-layer": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "FRAME",
+     "Swipe Action": null
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": null
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": null
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 48,
+     "Swipe Action": null
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 52,
+     "Swipe Action": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "row",
+     "Swipe Action": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "10 10 10 10",
+     "Swipe Action": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "fill fill",
+     "Swipe Action": null
+    }
+   }
+  },
+  "Reveal element/Reveal element 02/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "INSTANCE",
+     "Swipe Action": null
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 12,
+     "Swipe Action": null
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 14,
+     "Swipe Action": null
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 24,
+     "Swipe Action": null
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 24,
+     "Swipe Action": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "fixed fixed",
+     "Swipe Action": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "move_item",
+     "Swipe Action": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "md.sys.color.on-secondary-container",
+     "Swipe Action": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": {
+      "mainComponent": "Icon"
+     },
+     "Swipe Action": null
+    }
+   }
+  },
+  "Reveal element/Reveal element 01": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "FRAME",
+     "Revealed": "INSTANCE",
+     "Swipe Action": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 20,
+     "Revealed": 100,
+     "Swipe Action": 20
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 0,
+     "Revealed": 0,
+     "Swipe Action": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 8,
+     "Revealed": 48,
+     "Swipe Action": 120
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 52,
+     "Revealed": 52,
+     "Swipe Action": 52
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "row",
+     "Revealed": "row",
+     "Swipe Action": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "10 10 10 10",
+     "Revealed": "0 0 0 0",
+     "Swipe Action": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 10,
+     "Revealed": 0,
+     "Swipe Action": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "center",
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "center",
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "fixed fill",
+     "Revealed": "fixed fill",
+     "Swipe Action": "fixed fill"
+    }
+   },
+   "clip": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": true,
+     "Revealed": null,
+     "Swipe Action": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 30,
+     "Revealed": null,
+     "Swipe Action": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "md.sys.color.primary",
+     "Revealed": null,
+     "Swipe Action": null
+    }
+   },
+   "component": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": {
+      "ref": "Icon button",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     },
+     "Swipe Action": {
+      "ref": "Icon button",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": {
+      "Show focus indicator": false,
+      "Icon": "edit",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "Swipe Action": {
+      "Show focus indicator": false,
+      "Icon": "archive",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Reveal element/Reveal element 01/Content": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "FRAME",
+     "Swipe Action": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 48,
+     "Swipe Action": 120
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 52,
+     "Swipe Action": 52
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "column",
+     "Swipe Action": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "0 0 0 0",
+     "Swipe Action": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "fill fill",
+     "Swipe Action": "fill fill"
+    }
+   },
+   "clip": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": true,
+     "Swipe Action": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "full (100)",
+     "Swipe Action": "full (100)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "md.sys.color.primary",
+     "Swipe Action": "md.sys.color.primary"
+    }
+   }
+  },
+  "Reveal element/Reveal element 01/Content/State-layer": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "FRAME",
+     "Swipe Action": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 6,
+     "Swipe Action": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 48,
+     "Swipe Action": 120
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 40,
+     "Swipe Action": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "row",
+     "Swipe Action": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "0 0 0 0",
+     "Swipe Action": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 0,
+     "Swipe Action": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "center",
+     "Swipe Action": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "fill fixed",
+     "Swipe Action": "fill fixed"
+    }
+   }
+  },
+  "Reveal element/Reveal element 01/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "INSTANCE",
+     "Swipe Action": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 12,
+     "Swipe Action": 48
+    }
+   },
+   "y": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 8,
+     "Swipe Action": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 24,
+     "Swipe Action": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": 24,
+     "Swipe Action": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "fixed fixed",
+     "Swipe Action": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": true,
+     "Swipe Action": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "edit-2",
+     "Swipe Action": "archive-2"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": "md.sys.color.on-primary",
+     "Swipe Action": "md.sys.color.on-primary"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": null,
+     "Revealed": {
+      "mainComponent": "Icon"
+     },
+     "Swipe Action": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  }
+ }
+}

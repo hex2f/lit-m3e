@@ -1,0 +1,610 @@
+{
+ "component": "Text field",
+ "figmaId": "59576:11076",
+ "axes": [
+  "Style",
+  "State",
+  "Configuration"
+ ],
+ "parts": {
+  "root": {
+   "width": 210,
+   "height": 70,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2
+  },
+  "Container": {
+   "width": 210,
+   "height": 56,
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16
+  },
+  "Container/Shape": {
+   "width": 210,
+   "height": 56,
+   "shape": "md.sys.shape.corner.medium (12)",
+   "fill": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": "md.sys.color.surface-container",
+     "Filled | Hovered": "md.sys.color.surface-container",
+     "Filled | Error": "md.sys.color.error-container",
+     "Filled | Disabled": "md.sys.color.on-surface",
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": "md.sys.color.on-surface@8%",
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": "md.sys.color.surface-container",
+     "Outlined | Focused": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": "0.04",
+     "Focused": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": null,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": "md.sys.color.outline-variant",
+     "Outlined | Hovered": "md.sys.color.outline-variant",
+     "Outlined | Error": "md.sys.color.error",
+     "Outlined | Disabled": "md.sys.color.on-surface",
+     "Filled | Focused": null,
+     "Outlined | Focused": "md.sys.color.outline-variant"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Filled": null,
+     "Outlined": 1
+    }
+   }
+  },
+  "Container/Shape/State": {
+   "width": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": 210,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   },
+   "height": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": 56,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": "md.sys.shape.corner.medium (12)",
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": "md.sys.color.on-surface@8%",
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   }
+  },
+  "Container/Leading icon": {
+   "width": 24,
+   "height": 24,
+   "icon.color": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.color.on-surface-variant",
+     "Hovered": "md.sys.color.on-surface-variant",
+     "Error": "md.sys.color.on-surface-variant",
+     "Disabled": "md.sys.color.on-surface",
+     "Focused": "md.sys.color.on-surface-variant"
+    }
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": "0.38",
+     "Focused": null
+    }
+   }
+  },
+  "Container/Body": {
+   "width": 98,
+   "height": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 40,
+     "Hovered | Input text": 40,
+     "Error | Input text": 40,
+     "Disabled | Input text": 40,
+     "Enabled | Label text": 24,
+     "Hovered | Label text": 24,
+     "Error | Label text": 24,
+     "Disabled | Label text": 24,
+     "Enabled | Placeholder text": 40,
+     "Hovered | Placeholder text": 40,
+     "Error | Placeholder text": 40,
+     "Disabled | Placeholder text": 40,
+     "Focused | Input text": 40,
+     "Focused | Placeholder text": 40,
+     "Focused | Label text": 40
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": "0.38",
+     "Focused": null
+    }
+   }
+  },
+  "Container/Body/Label text": {
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.color.on-surface-variant",
+     "Hovered": "md.sys.color.on-surface-variant",
+     "Error": "md.sys.color.error",
+     "Disabled": "md.sys.color.on-surface",
+     "Focused": "md.sys.color.on-surface-variant"
+    }
+   },
+   "typography": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "md.sys.typescale.label-small",
+     "Hovered | Input text": "md.sys.typescale.label-small",
+     "Error | Input text": "md.sys.typescale.label-small",
+     "Disabled | Input text": "md.sys.typescale.label-small",
+     "Enabled | Label text": "md.sys.typescale.body-large",
+     "Hovered | Label text": "md.sys.typescale.body-large",
+     "Error | Label text": "md.sys.typescale.body-large",
+     "Disabled | Label text": "md.sys.typescale.body-large",
+     "Enabled | Placeholder text": "md.sys.typescale.label-small",
+     "Hovered | Placeholder text": "md.sys.typescale.label-small",
+     "Error | Placeholder text": "md.sys.typescale.label-small",
+     "Disabled | Placeholder text": "md.sys.typescale.label-small",
+     "Focused | Input text": "md.sys.typescale.label-small",
+     "Focused | Placeholder text": "md.sys.typescale.label-small",
+     "Focused | Label text": "md.sys.typescale.label-small"
+    }
+   }
+  },
+  "Container/Body/Configuration": {
+   "width": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 98,
+     "Hovered | Input text": 98,
+     "Error | Input text": 98,
+     "Disabled | Input text": 98,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": 98,
+     "Hovered | Placeholder text": 98,
+     "Error | Placeholder text": 98,
+     "Disabled | Placeholder text": 98,
+     "Focused | Input text": 98,
+     "Focused | Placeholder text": 98,
+     "Focused | Label text": 98
+    }
+   },
+   "height": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 24,
+     "Hovered | Input text": 24,
+     "Error | Input text": 24,
+     "Disabled | Input text": 24,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": 24,
+     "Hovered | Placeholder text": 24,
+     "Error | Placeholder text": 24,
+     "Disabled | Placeholder text": 24,
+     "Focused | Input text": 24,
+     "Focused | Placeholder text": 24,
+     "Focused | Label text": 24
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "0 0 0 0",
+     "Hovered | Input text": "0 0 0 0",
+     "Error | Input text": "0 0 0 0",
+     "Disabled | Input text": "0 0 0 0",
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": "0 0 0 0",
+     "Hovered | Placeholder text": "0 0 0 0",
+     "Error | Placeholder text": "0 0 0 0",
+     "Disabled | Placeholder text": "0 0 0 0",
+     "Focused | Input text": "0 0 0 0",
+     "Focused | Placeholder text": "0 0 0 0",
+     "Focused | Label text": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 0,
+     "Hovered | Input text": 0,
+     "Error | Input text": 0,
+     "Disabled | Input text": 0,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": 0,
+     "Hovered | Placeholder text": 0,
+     "Error | Placeholder text": 0,
+     "Disabled | Placeholder text": 0,
+     "Focused | Input text": 0,
+     "Focused | Placeholder text": 0,
+     "Focused | Label text": 0
+    }
+   }
+  },
+  "Container/Body/Configuration/Placeholder text": {
+   "fill": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": null,
+     "Hovered | Input text": null,
+     "Error | Input text": null,
+     "Disabled | Input text": null,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": "md.sys.color.on-surface-variant",
+     "Hovered | Placeholder text": "md.sys.color.on-surface-variant",
+     "Error | Placeholder text": "md.sys.color.on-surface-variant",
+     "Disabled | Placeholder text": "md.sys.color.on-surface",
+     "Focused | Input text": null,
+     "Focused | Placeholder text": "md.sys.color.on-surface-variant",
+     "Focused | Label text": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Label text": null,
+     "Placeholder text": "md.sys.typescale.body-large"
+    }
+   }
+  },
+  "Container/Body/Configuration/Input text": {
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "md.sys.color.on-surface",
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "md.sys.typescale.body-large",
+     "Label text": null,
+     "Placeholder text": null
+    }
+   }
+  },
+  "Container/Body/Configuration/Caret": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": null,
+     "Focused": 1
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": null,
+     "Focused": 20
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": null,
+     "Focused": "md.sys.color.primary"
+    }
+   }
+  },
+  "Container/Trailing icon wrapper": {
+   "width": 24,
+   "height": 24,
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": "0.38",
+     "Focused": null
+    }
+   }
+  },
+  "Container/Trailing icon wrapper/Trailing icon target": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": null,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": "0 0 0 0",
+     "Outlined | Hovered": "0 0 0 0",
+     "Outlined | Error": null,
+     "Outlined | Disabled": "0 0 0 0",
+     "Filled | Focused": null,
+     "Outlined | Focused": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": null,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": 0,
+     "Outlined | Hovered": 0,
+     "Outlined | Error": null,
+     "Outlined | Disabled": 0,
+     "Filled | Focused": null,
+     "Outlined | Focused": 0
+    }
+   }
+  },
+  "Container/Trailing icon wrapper/Trailing icon target/Icon": {
+   "width": 24,
+   "height": 24,
+   "icon.color": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.color.on-surface-variant",
+     "Hovered": "md.sys.color.on-surface-variant",
+     "Error": "md.sys.color.error",
+     "Disabled": "md.sys.color.on-surface",
+     "Focused": "md.sys.color.on-surface-variant"
+    }
+   }
+  },
+  "Supporting text container": {
+   "width": 210,
+   "height": 12,
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": "0.38",
+     "Focused": null
+    }
+   }
+  },
+  "Supporting text container/Error text": {
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": "md.sys.color.error",
+     "Disabled": null,
+     "Focused": null
+    }
+   },
+   "typography": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": "md.sys.typescale.label-small",
+     "Disabled": null,
+     "Focused": null
+    }
+   }
+  },
+  "Supporting text container/Supporting text": {
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.color.on-surface-variant",
+     "Hovered": "md.sys.color.on-surface-variant",
+     "Error": null,
+     "Disabled": "md.sys.color.on-surface",
+     "Focused": "md.sys.color.on-surface-variant"
+    }
+   },
+   "typography": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.typescale.label-small",
+     "Hovered": "md.sys.typescale.label-small",
+     "Error": null,
+     "Disabled": "md.sys.typescale.label-small",
+     "Focused": "md.sys.typescale.label-small"
+    }
+   }
+  },
+  "Supporting text container/Character count text": {
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.color.on-surface-variant",
+     "Hovered": "md.sys.color.on-surface-variant",
+     "Error": "md.sys.color.error",
+     "Disabled": "md.sys.color.on-surface",
+     "Focused": "md.sys.color.on-surface-variant"
+    }
+   },
+   "typography": "md.sys.typescale.label-small"
+  }
+ }
+}

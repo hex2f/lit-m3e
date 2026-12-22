@@ -13,7 +13,7 @@
  "props": {
   "Leading icon": {
    "type": "INSTANCE_SWAP",
-   "default": "54616:25441"
+   "default": "local_taxi"
   },
   "Avatar": {
    "type": "INSTANCE_SWAP",
@@ -1521,17 +1521,45 @@
      "Disabled | true": null
     }
    },
-   "pathMissing": {
+   "path.fill": {
     "by": [
-     "State"
+     "Configuration",
+     "State",
+     "Selected"
     ],
     "values": {
-     "Disabled": null,
-     "Dragged": null,
-     "Pressed": true,
-     "Focused": null,
-     "Hovered": null,
-     "Enabled": null
+     "Default | Disabled | False": null,
+     "Default | Dragged | False": null,
+     "Default | Pressed | False": [
+      "M52 23.9162 C52 26.7356 51.5666 29.4519 50.7639 32 L26 32 L1.23612 32 C0.433405 29.4519 0 26.7356 0 23.9162 C0 13.3574 6.07902 4.24334 14.8701 0 C14.8701 0 22.0174 2.46442e-05 26 2.46442e-05 C29.9826 2.46442e-05 37.1299 0 37.1299 0 C45.921 4.24334 52 13.3574 52 23.9162 Z"
+     ],
+     "Default | Focused | False": null,
+     "Default | Hovered | False": null,
+     "Default | Enabled | False": null,
+     "Avatar | Enabled | true": null,
+     "Avatar | Hovered | true": null,
+     "Avatar | Focused | true": null,
+     "Avatar | Pressed | true": [
+      "M50.7765 23.9162 C50.7765 26.7356 50.3533 29.4519 49.5694 32 L25.3882 32 L1.20703 32 C0.423207 29.4519 0 26.7356 0 23.9162 C0 13.3574 5.93598 4.24334 14.5202 0 C14.5202 0 21.4994 2.46442e-05 25.3882 2.46442e-05 C29.2771 2.46442e-05 36.2563 0 36.2563 0 C44.8405 4.24334 50.7765 13.3574 50.7765 23.9162 Z"
+     ],
+     "Avatar | Dragged | true": null,
+     "Avatar | Disabled | true": null,
+     "Avatar | Enabled | False": null,
+     "Avatar | Hovered | False": null,
+     "Avatar | Focused | False": null,
+     "Avatar | Pressed | False": [
+      "M52 23.9162 C52 26.7356 51.5666 29.4519 50.7639 32 L26 32 L1.23612 32 C0.433405 29.4519 0 26.7356 0 23.9162 C0 13.3574 6.07902 4.24334 14.8701 0 C14.8701 0 22.0174 2.46442e-05 26 2.46442e-05 C29.9826 2.46442e-05 37.1299 0 37.1299 0 C45.921 4.24334 52 13.3574 52 23.9162 Z"
+     ],
+     "Avatar | Dragged | False": null,
+     "Avatar | Disabled | False": null,
+     "Default | Enabled | true": null,
+     "Default | Hovered | true": null,
+     "Default | Focused | true": null,
+     "Default | Pressed | true": [
+      "M52 23.9162 C52 26.7356 51.5666 29.4519 50.7639 32 L26 32 L1.23612 32 C0.433405 29.4519 0 26.7356 0 23.9162 C0 13.3574 6.07902 4.24334 14.8701 0 C14.8701 0 22.0174 2.46442e-05 26 2.46442e-05 C29.9826 2.46442e-05 37.1299 0 37.1299 0 C45.921 4.24334 52 13.3574 52 23.9162 Z"
+     ],
+     "Default | Dragged | true": null,
+     "Default | Disabled | true": null
     }
    }
   },
@@ -1615,6 +1643,39 @@
     "values": {
      "Default": "local_taxi",
      "Avatar": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration",
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Default | Disabled | False": "md.sys.color.on-surface",
+     "Default | Dragged | False": "md.sys.color.on-surface-variant",
+     "Default | Pressed | False": "md.sys.color.on-surface-variant",
+     "Default | Focused | False": "md.sys.color.on-surface-variant",
+     "Default | Hovered | False": "md.sys.color.on-surface-variant",
+     "Default | Enabled | False": "md.sys.color.on-surface-variant",
+     "Avatar | Enabled | true": null,
+     "Avatar | Hovered | true": null,
+     "Avatar | Focused | true": null,
+     "Avatar | Pressed | true": null,
+     "Avatar | Dragged | true": null,
+     "Avatar | Disabled | true": null,
+     "Avatar | Enabled | False": null,
+     "Avatar | Hovered | False": null,
+     "Avatar | Focused | False": null,
+     "Avatar | Pressed | False": null,
+     "Avatar | Dragged | False": null,
+     "Avatar | Disabled | False": null,
+     "Default | Enabled | true": "md.sys.color.on-secondary-container",
+     "Default | Hovered | true": "md.sys.color.on-secondary-container",
+     "Default | Focused | true": "md.sys.color.on-secondary-container",
+     "Default | Pressed | true": "md.sys.color.on-secondary-container",
+     "Default | Dragged | true": "md.sys.color.on-secondary-container",
+     "Default | Disabled | true": "md.sys.color.on-surface"
     }
    },
    "bindings": {
@@ -1718,6 +1779,26 @@
    "sizing": "fixed fixed",
    "clip": true,
    "icon": "close",
+   "icon.color": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Disabled | False": "md.sys.color.on-surface",
+     "Dragged | False": "md.sys.color.on-surface-variant",
+     "Pressed | False": "md.sys.color.on-surface-variant",
+     "Focused | False": "md.sys.color.on-surface-variant",
+     "Hovered | False": "md.sys.color.on-surface-variant",
+     "Enabled | False": "md.sys.color.on-surface-variant",
+     "Enabled | true": "md.sys.color.on-secondary-container",
+     "Hovered | true": "md.sys.color.on-secondary-container",
+     "Focused | true": "md.sys.color.on-secondary-container",
+     "Pressed | true": "md.sys.color.on-secondary-container",
+     "Dragged | true": "md.sys.color.on-secondary-container",
+     "Disabled | true": "md.sys.color.on-surface"
+    }
+   },
    "bindings": {
     "visible": "Show closing icon"
    },

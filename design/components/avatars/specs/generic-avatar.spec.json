@@ -1,0 +1,552 @@
+{
+ "name": "Generic avatar",
+ "figma": {
+  "id": "50731:13725",
+  "key": "7957dbb0adeec418abf8241c86d1978b482a3064",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=50731-13725"
+ },
+ "props": {
+  "Letter": {
+   "type": "TEXT",
+   "default": "A"
+  },
+  "Style": {
+   "type": "VARIANT",
+   "default": "Avatar",
+   "options": [
+    "Check",
+    "Monogram",
+    "Avatar"
+   ]
+  }
+ },
+ "axes": [
+  "Style"
+ ],
+ "defaultVariant": {
+  "Style": "Avatar"
+ },
+ "variants": [
+  {
+   "id": "50731:13713",
+   "values": {
+    "Style": "Avatar"
+   },
+   "size": [
+    40,
+    40
+   ]
+  },
+  {
+   "id": "50731:13717",
+   "values": {
+    "Style": "Monogram"
+   },
+   "size": [
+    40,
+    40
+   ]
+  },
+  {
+   "id": "50731:13723",
+   "values": {
+    "Style": "Check"
+   },
+   "size": [
+    40,
+    40
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 40,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "clip": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": true,
+     "Monogram": true,
+     "Check": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": "full (100)",
+     "Monogram": null,
+     "Check": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": "md.sys.color.primary-container",
+     "Monogram": null,
+     "Check": null
+    }
+   }
+  },
+  "Background": {
+   "type": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": "ELLIPSE",
+     "Check": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": 0,
+     "Check": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": 0,
+     "Check": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": 40,
+     "Check": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": 40,
+     "Check": 40
+    }
+   },
+   "constraints": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": "scale scale",
+     "Check": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": "md.sys.color.primary-container",
+     "Check": "md.sys.color.primary-container"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": [
+      "M20 40 C31.0457 40 40 31.0457 40 20 C40 8.9543 31.0457 0 20 0 C8.9543 0 0 8.9543 0 20 C0 31.0457 8.9543 40 20 40 Z"
+     ]
+    }
+   }
+  },
+  "Check": {
+   "type": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": 24.21
+    }
+   },
+   "height": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": 24.21
+    }
+   },
+   "constraints": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": "center center"
+    }
+   },
+   "component": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": {
+      "ref": "Icons/check_24px"
+     }
+    }
+   }
+  },
+  "Check/icon": {
+   "type": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": 3.44
+    }
+   },
+   "y": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": 5.64
+    }
+   },
+   "width": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": 17.74
+    }
+   },
+   "height": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": 13.53
+    }
+   },
+   "constraints": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": "md.sys.color.on-primary-container"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": null,
+     "Check": [
+      "M5.63856 10.6719 L1.43234 6.46569 L0 7.88793 L5.63856 13.5265 L17.7428 1.42225 L16.3206 0 L5.63856 10.6719 Z"
+     ]
+    }
+   }
+  },
+  "Initial": {
+   "type": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": "TEXT",
+     "Check": null
+    }
+   },
+   "x": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": 0,
+     "Check": null
+    }
+   },
+   "y": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": 0,
+     "Check": null
+    }
+   },
+   "width": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": 40,
+     "Check": null
+    }
+   },
+   "height": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": 40,
+     "Check": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": "center center",
+     "Check": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": "md.sys.color.on-primary-container",
+     "Check": null
+    }
+   },
+   "text": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": "A",
+     "Check": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": "mixed 16/24 tracking 0.1",
+     "Check": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": "center",
+     "Check": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": "center",
+     "Check": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": null,
+     "Monogram": {
+      "characters": "Letter"
+     },
+     "Check": null
+    }
+   }
+  },
+  "Avatar Placeholder": {
+   "type": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": "VECTOR",
+     "Monogram": null,
+     "Check": null
+    }
+   },
+   "x": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": 5.91,
+     "Monogram": null,
+     "Check": null
+    }
+   },
+   "y": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": 10,
+     "Monogram": null,
+     "Check": null
+    }
+   },
+   "width": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": 28.18,
+     "Monogram": null,
+     "Check": null
+    }
+   },
+   "height": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": 25.63,
+     "Monogram": null,
+     "Check": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": "scale scale",
+     "Monogram": null,
+     "Check": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": "md.sys.color.on-primary-container",
+     "Monogram": null,
+     "Check": null
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Avatar": [
+      "M20.092 6 C20.092 9.31371 17.4058 12 14.092 12 C10.7783 12 8.09204 9.31371 8.09204 6 C8.09204 2.68629 10.7783 0 14.092 0 C17.4058 0 20.092 2.68629 20.092 6 Z M18.092 6 C18.092 8.20914 16.3012 10 14.092 10 C11.8829 10 10.092 8.20914 10.092 6 C10.092 3.79086 11.8829 2 14.092 2 C16.3012 2 18.092 3.79086 18.092 6 Z",
+      "M14.092 15 C7.61766 15 2.10132 18.8284 0 24.192 C0.511895 24.7004 1.05114 25.1812 1.61533 25.6321 C3.18007 20.7077 8.08876 17 14.092 17 C20.0953 17 25.004 20.7077 26.5688 25.6321 C27.133 25.1812 27.6722 24.7004 28.1841 24.1921 C26.0828 18.8284 20.5664 15 14.092 15 Z"
+     ],
+     "Monogram": null,
+     "Check": null
+    }
+   }
+  }
+ }
+}

@@ -14,11 +14,11 @@
  "props": {
   "Leading icon": {
    "type": "INSTANCE_SWAP",
-   "default": "54616:25441"
+   "default": "local_taxi"
   },
   "Avatar": {
    "type": "INSTANCE_SWAP",
-   "default": "50731:13713"
+   "default": "Generic avatar"
   },
   "Label text": {
    "type": "TEXT",
@@ -906,13 +906,17 @@
      "Label only | False": null,
      "Label & avatar | False": {
       "ref": "Generic avatar",
-      "id": "50731:13713",
-      "unresolved": true
+      "page": "Avatars",
+      "variant": {
+       "Style": "Avatar"
+      }
      },
      "Label & avatar | True": {
       "ref": "Generic avatar",
-      "id": "50731:13723",
-      "unresolved": true
+      "page": "Avatars",
+      "variant": {
+       "Style": "Check"
+      }
      }
     }
    },
@@ -946,6 +950,118 @@
       "mainComponent": "Avatar"
      },
      "Label & avatar | True": null
+    }
+   }
+  },
+  "state-layer/Generic avatar/Background": {
+   "type": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": "VECTOR"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": true
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": 24
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": "md.sys.color.primary-container"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Label only | True": null,
+     "Label only | False": null,
+     "Label & avatar | False": null,
+     "Label & avatar | True": [
+      "M12 24 C18.6274 24 24 18.6274 24 12 C24 5.37258 18.6274 0 12 0 C5.37258 0 0 5.37258 0 12 C0 18.6274 5.37258 24 12 24 Z"
+     ]
     }
    }
   },
@@ -1032,9 +1148,7 @@
      "Label only | False": null,
      "Label & avatar | False": null,
      "Label & avatar | True": {
-      "ref": "Check",
-      "id": "50656:8964",
-      "unresolved": true
+      "ref": "Icons/check_24px"
      }
     }
    }
@@ -1145,7 +1259,7 @@
      "Label & avatar | Disabled | True": "md.sys.color.surface"
     }
    },
-   "pathMissing": {
+   "path.fill": {
     "by": [
      "Configuration",
      "Selected"
@@ -1154,7 +1268,9 @@
      "Label only | True": null,
      "Label only | False": null,
      "Label & avatar | False": null,
-     "Label & avatar | True": true
+     "Label & avatar | True": [
+      "M5.63856 10.6719 L1.43234 6.46569 L0 7.88793 L5.63856 13.5265 L17.7428 1.42225 L16.3206 0 L5.63856 10.6719 Z"
+     ]
     }
    }
   },
@@ -1264,7 +1380,7 @@
      "Label & avatar | Disabled | True": null
     }
    },
-   "pathMissing": {
+   "path.fill": {
     "by": [
      "Configuration",
      "Selected"
@@ -1272,7 +1388,10 @@
     "values": {
      "Label only | True": null,
      "Label only | False": null,
-     "Label & avatar | False": true,
+     "Label & avatar | False": [
+      "M12.0552 3.6 C12.0552 5.58823 10.4435 7.2 8.45522 7.2 C6.467 7.2 4.85522 5.58823 4.85522 3.6 C4.85522 1.61177 6.467 0 8.45522 0 C10.4435 0 12.0552 1.61177 12.0552 3.6 Z M10.8552 3.6 C10.8552 4.92548 9.78071 6 8.45522 6 C7.12974 6 6.05522 4.92548 6.05522 3.6 C6.05522 2.27452 7.12974 1.2 8.45522 1.2 C9.78071 1.2 10.8552 2.27452 10.8552 3.6 Z",
+      "M8.45523 9 C4.57059 9 1.26079 11.297 0 14.5152 C0.307137 14.8202 0.630683 15.1087 0.969197 15.3792 C1.90804 12.4246 4.85326 10.2 8.45523 10.2 C12.0572 10.2 15.0024 12.4246 15.9413 15.3792 C16.2798 15.1087 16.6033 14.8202 16.9105 14.5152 C15.6497 11.2971 12.3399 9 8.45523 9 Z"
+     ],
      "Label & avatar | True": null
     }
    }
@@ -1357,6 +1476,26 @@
     "values": {
      "Label only": "local_taxi",
      "Label & avatar": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Label only | Focused": "md.sys.color.primary",
+     "Label only | Hovered": "md.sys.color.primary",
+     "Label only | Enabled": "md.sys.color.primary",
+     "Label & avatar | Enabled": null,
+     "Label & avatar | Hovered": null,
+     "Label & avatar | Focused": null,
+     "Label only | Dragged": "md.sys.color.primary",
+     "Label & avatar | Dragged": null,
+     "Label only | Pressed": "md.sys.color.primary",
+     "Label & avatar | Pressed": null,
+     "Label only | Disabled": "md.sys.color.on-surface",
+     "Label & avatar | Disabled": null
     }
    },
    "bindings": {
@@ -1448,6 +1587,26 @@
    "sizing": "fixed fixed",
    "clip": true,
    "icon": "close",
+   "icon.color": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Focused | True": "md.sys.color.on-secondary-container",
+     "Hovered | True": "md.sys.color.on-secondary-container",
+     "Enabled | True": "md.sys.color.on-secondary-container",
+     "Enabled | False": "md.sys.color.on-surface-variant",
+     "Hovered | False": "md.sys.color.on-surface-variant",
+     "Focused | False": "md.sys.color.on-surface-variant",
+     "Dragged | False": "md.sys.color.on-surface-variant",
+     "Dragged | True": "md.sys.color.on-secondary-container",
+     "Pressed | False": "md.sys.color.on-surface-variant",
+     "Pressed | True": "md.sys.color.on-secondary-container",
+     "Disabled | False": "md.sys.color.on-surface",
+     "Disabled | True": "md.sys.color.on-surface"
+    }
+   },
    "bindings": {
     "visible": "Show closing icon"
    }

@@ -21,7 +21,7 @@
   },
   "Icon": {
    "type": "INSTANCE_SWAP",
-   "default": "58634:72783"
+   "default": "mobile_check"
   },
   "Show secondary action": {
    "type": "BOOLEAN",
@@ -376,6 +376,21 @@
     "visible": "Show divider"
    }
   },
+  "Actions/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 312,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L312 0 L312 -0.5 L312 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
   "Actions/Actions": {
    "type": "FRAME",
    "x": 102,
@@ -404,13 +419,17 @@
    "sizing": "hug hug",
    "component": {
     "ref": "Button - text",
-    "id": "57994:2264",
-    "unresolved": true
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
    },
    "component.props": {
     "Show focus indicator": false,
     "Show icon": false,
-    "Icon": "54616:25409",
+    "Icon": "stars_filled",
     "Label text": "Action 2",
     "Type": "Round",
     "Size": "Small",
@@ -449,6 +468,22 @@
    "layout.align": "center",
    "sizing": "hug hug"
   },
+  "Actions/Actions/Secondary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
   "Actions/Actions/Secondary button/Content/State-layer/Label": {
    "type": "TEXT",
    "x": 16,
@@ -479,13 +514,17 @@
    "sizing": "hug hug",
    "component": {
     "ref": "Button - text",
-    "id": "57994:2264",
-    "unresolved": true
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
    },
    "component.props": {
     "Show focus indicator": false,
     "Show icon": false,
-    "Icon": "54616:25409",
+    "Icon": "stars_filled",
     "Label text": "Action 1",
     "Type": "Round",
     "Size": "Small",
@@ -520,6 +559,22 @@
    "layout.justify": "center",
    "layout.align": "center",
    "sizing": "hug hug"
+  },
+  "Actions/Actions/Primary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
   },
   "Actions/Actions/Primary button/Content/State-layer/Label": {
    "type": "TEXT",

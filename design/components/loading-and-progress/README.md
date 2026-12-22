@@ -33,6 +33,8 @@ Option to apply a wave to the active track for use case which would benefit from
 
 ![Linear-determinate progress indicator](renders/linear-determinate-progress-indicator.png)
 
+[Dark, redrawn](renders/linear-determinate-progress-indicator.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -155,6 +157,8 @@ Option to apply a wave to the active track for use case which would benefit from
 
 ![Linear-indeterminate progress indicator](renders/linear-indeterminate-progress-indicator.png)
 
+[Dark, redrawn](renders/linear-indeterminate-progress-indicator.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -276,6 +280,8 @@ Option to apply a wave to the active track for use case which would benefit from
 
 ![Circular-determinate progress indicator](renders/circular-determinate-progress-indicator.png)
 
+[Dark, redrawn](renders/circular-determinate-progress-indicator.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -326,6 +332,8 @@ Option to apply a wave to the active track for use case which would benefit from
 
 ![Circular-indeterminate progress indicator](renders/circular-indeterminate-progress-indicator.png)
 
+[Dark, redrawn](renders/circular-indeterminate-progress-indicator.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -374,6 +382,8 @@ Capture attention through motion
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58005-8555) · [Guidelines](https://m3.material.io/components/loading-indicator/overview)
 
 ![Loading indicator](renders/loading-indicator.png)
+
+[Dark, redrawn](renders/loading-indicator.dark.png)
 
 ### Properties
 
@@ -428,6 +438,8 @@ Loading indicator 48×48
 
 ![.Building Blocks/Progress indicator/Width 4/Segment - wave](renders/building-blocks-progress-indicator-width-4-segment-wave.png)
 
+[Dark, redrawn](renders/building-blocks-progress-indicator-width-4-segment-wave.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -469,6 +481,8 @@ Default variant (Wave height=12, Thickness=4, Wavelength=40), sizes are width ×
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58005-7976)
 
 ![.Building Blocks/Progress indicator/Width 8/Segment - wave](renders/building-blocks-progress-indicator-width-8-segment-wave.png)
+
+[Dark, redrawn](renders/building-blocks-progress-indicator-width-8-segment-wave.dark.png)
 
 ### Properties
 
@@ -512,6 +526,8 @@ Default variant (Wave height=12, Thickness=8, Wavelength=40), sizes are width ×
 
 ![.Building Blocks/Progress indicator/Width 8/Stop](renders/building-blocks-progress-indicator-width-8-stop.png)
 
+[Dark, redrawn](renders/building-blocks-progress-indicator-width-8-stop.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -539,6 +555,8 @@ Default variant, sizes are width × height.
 
 ![.Building Blocks/Progress indicator/Width 4/Stop](renders/building-blocks-progress-indicator-width-4-stop.png)
 
+[Dark, redrawn](renders/building-blocks-progress-indicator-width-4-stop.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -565,6 +583,8 @@ Default variant, sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58005-7986)
 
 ![.Building Blocks/Progress indicator/Width 8/ Segment - flat](renders/building-blocks-progress-indicator-width-8-segment-flat.png)
+
+[Dark, redrawn](renders/building-blocks-progress-indicator-width-8-segment-flat.dark.png)
 
 ### Anatomy
 
@@ -594,6 +614,8 @@ Default variant, sizes are width × height.
 
 ![.Building Blocks/Progress indicator/Width 4/Segment - flat](renders/building-blocks-progress-indicator-width-4-segment-flat.png)
 
+[Dark, redrawn](renders/building-blocks-progress-indicator-width-4-segment-flat.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -622,6 +644,8 @@ Default variant, sizes are width × height.
 
 ![.Building Blocks/Progress indicator/Width 4/Track](renders/building-blocks-progress-indicator-width-4-track.png)
 
+[Dark, redrawn](renders/building-blocks-progress-indicator-width-4-track.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -648,6 +672,8 @@ Default variant, sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58005-7992)
 
 ![.Building Blocks/Progress indicator/Width 8/Track](renders/building-blocks-progress-indicator-width-8-track.png)
+
+[Dark, redrawn](renders/building-blocks-progress-indicator-width-8-track.dark.png)
 
 ### Anatomy
 

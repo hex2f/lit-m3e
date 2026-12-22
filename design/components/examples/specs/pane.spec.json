@@ -1,0 +1,98 @@
+{
+ "name": "Pane",
+ "figma": {
+  "id": "59503:26252",
+  "key": "6ac3ff22578cd0d698877dabb37beb2ad49a6af1",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59503-26252"
+ },
+ "description": "Use layout to organize all elements in a screen, signal hierarchy, and draw attention to key actions\nAdapt layouts to compact, medium, expanded, large, and extra-large breakpoints(previously window size classes)\nBuild from an established canonical layout example\nDesign for bidirectionality to support both left-to-right (LTR) and right-to-left (RTL) languages\nApply consistent arrangement, sizing, and spacing to create a functional layout structure\nMaterial layout guidance is implemented on Android and applies to web",
+ "docs": [
+  "https://m3.material.io/foundations/adaptive-design/canonical-layouts"
+ ],
+ "props": {
+  "Content": {
+   "type": "SLOT"
+  },
+  "Layout": {
+   "type": "VARIANT",
+   "default": "Basic",
+   "options": [
+    "Rhythm grid",
+    "App bar",
+    "Basic"
+   ]
+  }
+ },
+ "axes": [
+  "Layout"
+ ],
+ "defaultVariant": {
+  "Layout": "Basic"
+ },
+ "variants": [
+  {
+   "id": "59503:26253",
+   "values": {
+    "Layout": "Basic"
+   },
+   "size": [
+    398,
+    592
+   ]
+  },
+  {
+   "id": "59503:26255",
+   "values": {
+    "Layout": "App bar"
+   },
+   "size": [
+    398,
+    592
+   ]
+  },
+  {
+   "id": "59503:26257",
+   "values": {
+    "Layout": "Rhythm grid"
+   },
+   "size": [
+    398,
+    592
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 398,
+   "height": 592,
+   "layout.direction": "grid",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": 16,
+   "fill": "md.sys.color.surface"
+  },
+  "Content": {
+   "type": "SLOT",
+   "x": 0,
+   "y": 0,
+   "width": 398,
+   "height": 592,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  }
+ }
+}

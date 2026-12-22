@@ -28,6 +28,8 @@ An optional item-text’s visibility can be toggled on and off
 
 ![Carousel - Full screen](renders/carousel-full-screen.png)
 
+[Dark, redrawn](renders/carousel-full-screen.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -70,6 +72,8 @@ An optional item-text’s visibility can be toggled on and off
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=53912-27480) · [Guidelines](https://m3.material.io/components/carousel/overview)
 
 ![Carousel](renders/carousel.png)
+
+[Dark, redrawn](renders/carousel.dark.png)
 
 ### Properties
 
@@ -161,6 +165,8 @@ Carousel 412×221 [row, padding 8 16 8 16, gap 8]
 
 ![Building blocks/General item](renders/building-blocks-general-item.png)
 
+[Dark, redrawn](renders/building-blocks-general-item.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -207,6 +213,8 @@ Building blocks/General item 316×204 [column, padding 0 0 0 0, gap 10]
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58973-3163)
 
 ![Building blocks/Multi-ratio items/16:9](renders/building-blocks-multi-ratio-items-16-9.png)
+
+[Dark, redrawn](renders/building-blocks-multi-ratio-items-16-9.dark.png)
 
 ### Properties
 
@@ -255,6 +263,8 @@ Building blocks/Multi-ratio items/16:9 362×204 [column, padding 0 0 0 0, gap 10
 
 ![Building blocks/Multi-ratio items/4:3](renders/building-blocks-multi-ratio-items-4-3.png)
 
+[Dark, redrawn](renders/building-blocks-multi-ratio-items-4-3.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -301,6 +311,8 @@ Building blocks/Multi-ratio items/4:3 271×204 [column, padding 0 0 0 0, gap 10]
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58973-3173)
 
 ![Building blocks/Multi-ratio items/1:1](renders/building-blocks-multi-ratio-items-1-1.png)
+
+[Dark, redrawn](renders/building-blocks-multi-ratio-items-1-1.dark.png)
 
 ### Properties
 
@@ -349,6 +361,8 @@ Building blocks/Multi-ratio items/1:1 204×204 [column, padding 0 0 0 0, gap 10]
 
 ![Building blocks/Multi-ratio items/9:16](renders/building-blocks-multi-ratio-items-9-16.png)
 
+[Dark, redrawn](renders/building-blocks-multi-ratio-items-9-16.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -395,6 +409,8 @@ Building blocks/Multi-ratio items/9:16 116×204 [row, padding 0 0 0 0, gap 10]
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58973-3183)
 
 ![Building blocks/Multi-ratio items/3:4](renders/building-blocks-multi-ratio-items-3-4.png)
+
+[Dark, redrawn](renders/building-blocks-multi-ratio-items-3-4.dark.png)
 
 ### Properties
 

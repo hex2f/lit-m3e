@@ -34,6 +34,8 @@ The rail is a side navigation component that displays three to seven app destina
 
 ![XR/XR Navigation Rail](renders/xr-xr-navigation-rail.png)
 
+[Dark, redrawn](renders/xr-xr-navigation-rail.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -116,6 +118,8 @@ When a navigation bar icon is tapped or focused, the user is taken to the naviga
 
 ![XR/XR Navigation bar](renders/xr-xr-navigation-bar.png)
 
+[Dark, redrawn](renders/xr-xr-navigation-bar.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -181,6 +185,8 @@ Nav Item - Can be edited by selecting individual item and selecting style, state
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58016-36670) · [Guidelines](https://m3.material.io/components/navigation-rail/overview)
 
 ![Navigation Rail: Expanded](renders/navigation-rail-expanded.png)
+
+[Dark, redrawn](renders/navigation-rail-expanded.dark.png)
 
 ### Properties
 
@@ -313,6 +319,8 @@ Segments - Can be edited by selecting individual segments and selecting states, 
 
 ![Navigation Rail](renders/navigation-rail.png)
 
+[Dark, redrawn](renders/navigation-rail.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -391,6 +399,8 @@ Segments - can be edited by selecting individual segments and selecting states, 
 
 ![Navigation Bar: Horizontal items](renders/navigation-bar-horizontal-items.png)
 
+[Dark, redrawn](renders/navigation-bar-horizontal-items.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -457,6 +467,8 @@ Segments - can be edited by selecting individual segments and selecting states, 
 
 ![Navigation Bar: Vertical items](renders/navigation-bar-vertical-items.png)
 
+[Dark, redrawn](renders/navigation-bar-vertical-items.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -514,6 +526,8 @@ Nav Item - Can be edited by selecting individual item and  selecting style, stat
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51593-5827) · [Guidelines](https://m3.material.io/components/navigation-drawer/overview)
 
 ![Navigation Drawer](renders/navigation-drawer.png)
+
+[Dark, redrawn](renders/navigation-drawer.dark.png)
 
 ### Properties
 
@@ -602,13 +616,15 @@ Navigation rail segment
 
 ![Building Blocks/XR/Navigation rail/Nav item](renders/building-blocks-xr-navigation-rail-nav-item.png)
 
+[Dark, redrawn](renders/building-blocks-xr-navigation-rail-nav-item.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
 | Show focus indicator | boolean | false |  |
 | Label text | text | Label |  |
-| Icon | instance_swap | 54616:25411 |  |
+| Icon | instance_swap | stars |  |
 | Selected | variant | False | False, True |
 | State | variant | Enabled | Enabled, Hovered, Focused, Pressed |
 | Badge | variant | None | None, Small, Large |
@@ -682,11 +698,13 @@ Building Blocks/XR/Navigation rail/Nav item 56×56 [row, padding 0 0 0 0, gap 10
 
 ![Building Blocks/XR/Navigation bar/Nav item](renders/building-blocks-xr-navigation-bar-nav-item.png)
 
+[Dark, redrawn](renders/building-blocks-xr-navigation-bar-nav-item.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Icon | instance_swap | 54616:25411 |  |
+| Icon | instance_swap | stars |  |
 | Label text | text | Label |  |
 | Show focus indicator | boolean | false |  |
 | Selected | variant | False | False, True |
@@ -761,14 +779,16 @@ Nav item building blocks
 
 ![Building Blocks/Navigation rail/Vertical nav item](renders/building-blocks-navigation-rail-vertical-nav-item.png)
 
+[Dark, redrawn](renders/building-blocks-navigation-rail-vertical-nav-item.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Icon (selected) | instance_swap | 54616:25409 |  |
+| Icon (selected) | instance_swap | stars_filled |  |
 | Show focus indicator | boolean | false |  |
 | Label text | text | Label |  |
-| Icon | instance_swap | 54616:25411 |  |
+| Icon | instance_swap | stars |  |
 | State | variant | Enabled | Enabled, Hovered, Focused, Pressed |
 | Badge | variant | None | None, Small, Large |
 | Selected | variant | False | False, True |
@@ -846,15 +866,17 @@ Nav item building block
 
 ![Building Blocks/Navigation rail/Horizontal nav item](renders/building-blocks-navigation-rail-horizontal-nav-item.png)
 
+[Dark, redrawn](renders/building-blocks-navigation-rail-horizontal-nav-item.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
 | Show icon | boolean | true |  |
-| Icon (selected) | instance_swap | 54616:25409 |  |
+| Icon (selected) | instance_swap | stars_filled |  |
 | Show focus indicator | boolean | false |  |
 | Label text | text | Label |  |
-| Icon | instance_swap | 54616:25411 |  |
+| Icon | instance_swap | stars |  |
 | State | variant | Enabled | Enabled, Hovered, Focused, Pressed |
 | Badge | variant | None | None, Small, Large |
 | Selected | variant | False | True, False |
@@ -928,15 +950,17 @@ Segment building blocks
 
 ![Building Blocks/Navigation bars/Vertical nav item](renders/building-blocks-navigation-bars-vertical-nav-item.png)
 
+[Dark, redrawn](renders/building-blocks-navigation-bars-vertical-nav-item.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
 | Show Label Text | boolean | true |  |
-| Icon (selected) | instance_swap | 54616:25409 |  |
+| Icon (selected) | instance_swap | stars_filled |  |
 | Show focus indicator | boolean | false |  |
 | Label text | text | Label |  |
-| Icon | instance_swap | 54616:25411 |  |
+| Icon | instance_swap | stars |  |
 | State | variant | Enabled | Enabled, Hovered, Focused, Pressed |
 | Badge | variant | None | None, Small, Large |
 | Selected | variant | False | False, True |
@@ -1012,14 +1036,16 @@ Building Blocks/Navigation bars/Vertical nav item 104×64 [column, padding 6 0 6
 
 ![Building Blocks/Navigation bars/Horizontal nav item](renders/building-blocks-navigation-bars-horizontal-nav-item.png)
 
+[Dark, redrawn](renders/building-blocks-navigation-bars-horizontal-nav-item.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Icon | instance_swap | 54616:25411 |  |
+| Icon | instance_swap | stars |  |
 | Label text | text | Label |  |
 | Show Label Text | boolean | true |  |
-| Icon (selected) | instance_swap | 54616:25409 |  |
+| Icon (selected) | instance_swap | stars_filled |  |
 | Show focus indicator | boolean | false |  |
 | State | variant | Enabled | Enabled, Hovered, Focused, Pressed |
 | Badge | variant | None | None, Small, Large |
@@ -1095,6 +1121,8 @@ Building Blocks/Navigation bars/Horizontal nav item 92×64 [column, padding 0 0 
 
 ![.Building Blocks / Headline](renders/building-blocks-headline.png)
 
+[Dark, redrawn](renders/building-blocks-headline.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -1129,6 +1157,8 @@ Default variant, sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51593-5251)
 
 ![Building Blocks / Section header](renders/building-blocks-section-header.png)
+
+[Dark, redrawn](renders/building-blocks-section-header.dark.png)
 
 ### Properties
 
@@ -1170,6 +1200,8 @@ Navigation drawer building blocks
 
 ![Building Blocks / Nav item](renders/building-blocks-nav-item.png)
 
+[Dark, redrawn](renders/building-blocks-nav-item.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -1177,7 +1209,7 @@ Navigation drawer building blocks
 | Show badge label | boolean | true |  |
 | Label text | text | Label |  |
 | Badge label text | text | 100+ |  |
-| Icon | instance_swap | 54616:25411 |  |
+| Icon | instance_swap | stars |  |
 | Selected | variant | False | True, False |
 | State | variant | Enabled | Enabled, Hovered, Focused, Pressed |
 | Show icon | variant | True | False, True |

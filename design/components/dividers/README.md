@@ -24,6 +24,8 @@ Use middle-inset dividers to separate related content within a section.
 
 ![Vertical/Middle-inset](renders/vertical-middle-inset.png)
 
+[Dark, redrawn](renders/vertical-middle-inset.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -57,6 +59,8 @@ Use inset dividers to separate related content within a section.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51816-5864) · [Guidelines](https://m3.material.io/components/divider/overview)
 
 ![Vertical/Inset](renders/vertical-inset.png)
+
+[Dark, redrawn](renders/vertical-inset.dark.png)
 
 ### Anatomy
 
@@ -92,6 +96,8 @@ Use full width dividers to separate larger sections of unrelated content. They c
 
 ![Vertical/Full-width](renders/vertical-full-width.png)
 
+[Dark, redrawn](renders/vertical-full-width.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -122,6 +128,8 @@ Dividers are one way to visually group components and create hierarchy. They can
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51816-5872) · [Guidelines](https://m3.material.io/components/divider/overview)
 
 ![Horizontal/Divider with subhead](renders/horizontal-divider-with-subhead.png)
+
+[Dark, redrawn](renders/horizontal-divider-with-subhead.dark.png)
 
 ### Anatomy
 
@@ -161,6 +169,8 @@ Use middle-inset dividers to separate related content within a section.
 
 ![Horizontal/Middle-inset](renders/horizontal-middle-inset.png)
 
+[Dark, redrawn](renders/horizontal-middle-inset.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -195,6 +205,8 @@ Use inset dividers to separate related content within a section.
 
 ![Horizontal/Inset](renders/horizontal-inset.png)
 
+[Dark, redrawn](renders/horizontal-inset.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -228,6 +240,8 @@ Use full width dividers to separate larger sections of unrelated content. They c
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51816-5860) · [Guidelines](https://m3.material.io/components/divider/overview)
 
 ![Horizontal/Full-width](renders/horizontal-full-width.png)
+
+[Dark, redrawn](renders/horizontal-full-width.dark.png)
 
 ### Anatomy
 

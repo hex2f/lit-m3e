@@ -14,7 +14,7 @@
  "props": {
   "Leading icon": {
    "type": "INSTANCE_SWAP",
-   "default": "54616:25441"
+   "default": "local_taxi"
   },
   "Label text": {
    "type": "TEXT",
@@ -968,6 +968,19 @@
    "sizing": "fixed fixed",
    "clip": true,
    "icon": "local_taxi",
+   "icon.color": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": "md.sys.color.on-surface",
+     "Dragged": "md.sys.color.primary",
+     "Pressed": "md.sys.color.primary",
+     "Focused": "md.sys.color.primary",
+     "Hovered": "md.sys.color.primary",
+     "Enabled": "md.sys.color.primary"
+    }
+   },
    "bindings": {
     "visible": "Show leading icon",
     "mainComponent": "Leading icon"

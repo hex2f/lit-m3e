@@ -133,7 +133,7 @@
     }
    },
    "component.props": {
-    "Icon": "54659:23620",
+    "Icon": "inbox",
     "Badge label text": "24",
     "Label text": "Inbox",
     "Show badge label": true,
@@ -163,7 +163,7 @@
    "height": 24,
    "sizing": "fixed fixed",
    "clip": true,
-   "icon": "inbox",
+   "icon": "inbox-2",
    "icon.color": "md.sys.color.on-secondary-container",
    "bindings": {
     "mainComponent": "Icon"
@@ -226,7 +226,7 @@
    },
    "component.props": {
     "Label text": "Outbox",
-    "Icon": "54638:25486",
+    "Icon": "send",
     "Badge label text": "100+",
     "Show badge label": false,
     "Selected": "False",
@@ -276,6 +276,24 @@
     "characters": "Label text"
    }
   },
+  "Content/Nav item 2/state-layer/Badge label text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 218,
+   "y": 18,
+   "width": 32,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show badge label",
+    "characters": "Badge label text"
+   }
+  },
   "Content/Nav item 3": {
    "type": "INSTANCE",
    "x": 0,
@@ -301,7 +319,7 @@
    },
    "component.props": {
     "Label text": "Favorites",
-    "Icon": "54638:25415",
+    "Icon": "favorite",
     "Badge label text": "100+",
     "Show badge label": false,
     "Selected": "False",
@@ -351,6 +369,24 @@
     "characters": "Label text"
    }
   },
+  "Content/Nav item 3/state-layer/Badge label text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 218,
+   "y": 18,
+   "width": 32,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show badge label",
+    "characters": "Badge label text"
+   }
+  },
   "Content/Nav item 4": {
    "type": "INSTANCE",
    "x": 0,
@@ -376,7 +412,7 @@
    },
    "component.props": {
     "Label text": "Trash",
-    "Icon": "54616:25471",
+    "Icon": "delete",
     "Badge label text": "100+",
     "Show badge label": false,
     "Selected": "False",
@@ -426,6 +462,24 @@
     "characters": "Label text"
    }
   },
+  "Content/Nav item 4/state-layer/Badge label text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 218,
+   "y": 18,
+   "width": 32,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show badge label",
+    "characters": "Badge label text"
+   }
+  },
   "Content/Divider 1": {
    "type": "INSTANCE",
    "x": 0,
@@ -455,7 +509,10 @@
    "rotation": 0,
    "stroke": "md.sys.color.outline-variant",
    "stroke.width": 1,
-   "stroke.align": "center"
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L304 0 L304 -0.5 L304 -1 L0 -1 L0 -0.5 Z"
+   ]
   },
   "Content/Section header 2": {
    "type": "INSTANCE",
@@ -532,7 +589,7 @@
    },
    "component.props": {
     "Label text": "Label",
-    "Icon": "54616:25481",
+    "Icon": "folder",
     "Badge label text": "100+",
     "Show badge label": false,
     "Selected": "False",
@@ -582,6 +639,24 @@
     "characters": "Label text"
    }
   },
+  "Content/Nav item 5/state-layer/Badge label text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 218,
+   "y": 18,
+   "width": 32,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show badge label",
+    "characters": "Badge label text"
+   }
+  },
   "Content/Nav item 6": {
    "type": "INSTANCE",
    "x": 0,
@@ -607,7 +682,7 @@
    },
    "component.props": {
     "Label text": "Label",
-    "Icon": "54616:25481",
+    "Icon": "folder",
     "Badge label text": "100+",
     "Show badge label": false,
     "Selected": "False",
@@ -657,6 +732,24 @@
     "characters": "Label text"
    }
   },
+  "Content/Nav item 6/state-layer/Badge label text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 218,
+   "y": 18,
+   "width": 32,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show badge label",
+    "characters": "Badge label text"
+   }
+  },
   "Content/Nav item 7": {
    "type": "INSTANCE",
    "x": 0,
@@ -682,7 +775,7 @@
    },
    "component.props": {
     "Label text": "Label",
-    "Icon": "54616:25481",
+    "Icon": "folder",
     "Badge label text": "100+",
     "Show badge label": false,
     "Selected": "False",
@@ -732,6 +825,24 @@
     "characters": "Label text"
    }
   },
+  "Content/Nav item 7/state-layer/Badge label text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 218,
+   "y": 18,
+   "width": 32,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show badge label",
+    "characters": "Badge label text"
+   }
+  },
   "Content/Divider 2": {
    "type": "INSTANCE",
    "x": 0,
@@ -761,7 +872,10 @@
    "rotation": 0,
    "stroke": "md.sys.color.outline-variant",
    "stroke.width": 1,
-   "stroke.align": "center"
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L304 0 L304 -0.5 L304 -1 L0 -1 L0 -0.5 Z"
+   ]
   },
   "Content/Section header 3": {
    "type": "INSTANCE",
@@ -838,7 +952,7 @@
    },
    "component.props": {
     "Label text": "Label",
-    "Icon": "54616:25481",
+    "Icon": "folder",
     "Badge label text": "100+",
     "Show badge label": false,
     "Selected": "False",
@@ -888,6 +1002,24 @@
     "characters": "Label text"
    }
   },
+  "Content/Nav item 8/state-layer/Badge label text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 218,
+   "y": 18,
+   "width": 32,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show badge label",
+    "characters": "Badge label text"
+   }
+  },
   "Content/Nav item 9": {
    "type": "INSTANCE",
    "x": 0,
@@ -913,7 +1045,7 @@
    },
    "component.props": {
     "Label text": "Label",
-    "Icon": "54616:25481",
+    "Icon": "folder",
     "Badge label text": "100+",
     "Show badge label": false,
     "Selected": "False",
@@ -963,6 +1095,24 @@
     "characters": "Label text"
    }
   },
+  "Content/Nav item 9/state-layer/Badge label text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 218,
+   "y": 18,
+   "width": 32,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show badge label",
+    "characters": "Badge label text"
+   }
+  },
   "Content/Nav item 10": {
    "type": "INSTANCE",
    "x": 0,
@@ -988,7 +1138,7 @@
    },
    "component.props": {
     "Label text": "Label",
-    "Icon": "54616:25481",
+    "Icon": "folder",
     "Badge label text": "100+",
     "Show badge label": false,
     "Selected": "False",
@@ -1036,6 +1186,24 @@
    "text.autosize": "height",
    "bindings": {
     "characters": "Label text"
+   }
+  },
+  "Content/Nav item 10/state-layer/Badge label text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 218,
+   "y": 18,
+   "width": 32,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show badge label",
+    "characters": "Badge label text"
    }
   }
  }

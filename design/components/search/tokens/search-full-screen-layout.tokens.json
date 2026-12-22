@@ -1,0 +1,229 @@
+{
+ "component": "Search full-screen layout",
+ "figmaId": "59178:4963",
+ "axes": [
+  "Configuration"
+ ],
+ "parts": {
+  "root": {
+   "width": 412,
+   "height": 250,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "minWidth": 360,
+   "maxWidth": 720,
+   "shape": 16
+  },
+  "Header": {
+   "width": 412,
+   "height": 56,
+   "layout.padding": "0 12 0 12",
+   "layout.gap": 0
+  },
+  "Header/Search bar": {
+   "width": 388,
+   "height": 56,
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "5 4 5 4",
+     "Supporting text": "4 4 4 4"
+    }
+   },
+   "layout.gap": 4,
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Header/Search bar/Leading-icon-button": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Header/Search bar/content": {
+   "width": 276,
+   "height": 24,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Supporting text": 10
+    }
+   }
+  },
+  "Header/Search bar/content/supporting-text": {
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": "md.sys.color.on-surface-variant"
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": "md.sys.typescale.body-large"
+    }
+   }
+  },
+  "Header/Search bar/content/input-text": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 74,
+     "Supporting text": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 24,
+     "Supporting text": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "10 0 10 0",
+     "Supporting text": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 1,
+     "Supporting text": null
+    }
+   }
+  },
+  "Header/Search bar/content/input-text/input-text": {
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "md.sys.color.on-surface",
+     "Supporting text": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "md.sys.typescale.body-large",
+     "Supporting text": null
+    }
+   }
+  },
+  "Header/Search bar/content/input-text/caret": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Supporting text": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 16,
+     "Supporting text": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "md.sys.color.primary",
+     "Supporting text": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 1,
+     "Supporting text": null
+    }
+   }
+  },
+  "Header/Search bar/Trailing-icon-button": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "list": {
+   "width": 412,
+   "height": 192,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": 12
+  },
+  "list/List item 1": {
+   "width": 412,
+   "height": 64,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 48,
+   "shape": "md.sys.shape.corner.extra-small (4)"
+  },
+  "list/List item 2": {
+   "width": 412,
+   "height": 64,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 48,
+   "shape": "md.sys.shape.corner.extra-small (4)"
+  },
+  "list/List item 3": {
+   "width": 412,
+   "height": 64,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 48,
+   "shape": "md.sys.shape.corner.extra-small (4)"
+  },
+  "list/List item 4": {
+   "width": 412,
+   "height": 64,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 48,
+   "shape": "md.sys.shape.corner.extra-small (4)"
+  },
+  "list/List item 5": {
+   "width": 412,
+   "height": 64,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 48,
+   "shape": "md.sys.shape.corner.extra-small (4)"
+  }
+ }
+}

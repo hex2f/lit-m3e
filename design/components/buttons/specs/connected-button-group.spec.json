@@ -1,0 +1,4767 @@
+{
+ "name": "Connected button group",
+ "figma": {
+  "id": "57998:47111",
+  "key": "1ae17b9bf3c0aaae5a80e4a0d4469aef14dd5738",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=57998-47111"
+ },
+ "section": "Button groups",
+ "description": "Connected button groups help people select options, switch views, or sort elements in a page. They behave similarly to standard groups, except they don’t affect adjacent buttons.\n\n\nApplies shape morph when pressed or selected\nConnected button groups replace the segmented button\nWorks with all button sizes: XS, S, M, L, and XL\nSupport for single-select, multi-select, and selection-required",
+ "docs": [
+  "https://m3.material.io/components/button-groups/overview"
+ ],
+ "props": {
+  "Show 4th segment": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show 5th segment": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show 3rd segment": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Round",
+   "options": [
+    "Round",
+    "Square"
+   ]
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "XSmall",
+   "options": [
+    "XSmall",
+    "Small",
+    "Medium",
+    "Large",
+    "XLarge"
+   ]
+  }
+ },
+ "axes": [
+  "Type",
+  "Size"
+ ],
+ "defaultVariant": {
+  "Type": "Round",
+  "Size": "XSmall"
+ },
+ "variants": [
+  {
+   "id": "57998:47134",
+   "values": {
+    "Type": "Round",
+    "Size": "XLarge"
+   },
+   "size": [
+    790,
+    136
+   ]
+  },
+  {
+   "id": "57998:47138",
+   "values": {
+    "Type": "Square",
+    "Size": "XLarge"
+   },
+   "size": [
+    790,
+    136
+   ]
+  },
+  {
+   "id": "57998:47170",
+   "values": {
+    "Type": "Round",
+    "Size": "Large"
+   },
+   "size": [
+    598,
+    96
+   ]
+  },
+  {
+   "id": "57998:47174",
+   "values": {
+    "Type": "Square",
+    "Size": "Large"
+   },
+   "size": [
+    598,
+    96
+   ]
+  },
+  {
+   "id": "57998:47206",
+   "values": {
+    "Type": "Round",
+    "Size": "Medium"
+   },
+   "size": [
+    370,
+    56
+   ]
+  },
+  {
+   "id": "57998:47210",
+   "values": {
+    "Type": "Square",
+    "Size": "Medium"
+   },
+   "size": [
+    370,
+    56
+   ]
+  },
+  {
+   "id": "57998:47242",
+   "values": {
+    "Type": "Round",
+    "Size": "Small"
+   },
+   "size": [
+    295,
+    48
+   ]
+  },
+  {
+   "id": "57998:47246",
+   "values": {
+    "Type": "Square",
+    "Size": "Small"
+   },
+   "size": [
+    295,
+    48
+   ]
+  },
+  {
+   "id": "57998:47278",
+   "values": {
+    "Type": "Round",
+    "Size": "XSmall"
+   },
+   "size": [
+    259,
+    48
+   ]
+  },
+  {
+   "id": "57998:47282",
+   "values": {
+    "Type": "Square",
+    "Size": "XSmall"
+   },
+   "size": [
+    259,
+    48
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 790,
+     "Large": 598,
+     "Medium": 370,
+     "Small": 295,
+     "XSmall": 259
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 136,
+     "Large": 96,
+     "Medium": 56,
+     "Small": 48,
+     "XSmall": 48
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "layout.justify": "min",
+   "layout.align": {
+    "by": [
+     "Type",
+     "Size"
+    ],
+    "values": {
+     "Round | XLarge": "center",
+     "Square | XLarge": "min",
+     "Round | Large": "center",
+     "Square | Large": "min",
+     "Round | Medium": "center",
+     "Square | Medium": "min",
+     "Round | Small": "center",
+     "Square | Small": "center",
+     "Round | XSmall": "center",
+     "Square | XSmall": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "fixed hug",
+     "Large": "fixed hug",
+     "Medium": "fixed hug",
+     "Small": "fixed fixed",
+     "XSmall": "fixed fixed"
+    }
+   },
+   "shape": {
+    "by": [
+     "Type",
+     "Size"
+    ],
+    "values": {
+     "Round | XLarge": 68,
+     "Square | XLarge": null,
+     "Round | Large": 48,
+     "Square | Large": null,
+     "Round | Medium": 28,
+     "Square | Medium": null,
+     "Round | Small": 20,
+     "Square | Small": null,
+     "Round | XSmall": 16,
+     "Square | XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type",
+     "Size"
+    ],
+    "values": {
+     "Round | XLarge": null,
+     "Square | XLarge": null,
+     "Round | Large": null,
+     "Square | Large": null,
+     "Round | Medium": null,
+     "Square | Medium": null,
+     "Round | Small": null,
+     "Square | Small": null,
+     "Round | XSmall": true,
+     "Square | XSmall": null
+    }
+   }
+  },
+  "Segment 1": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 0,
+     "Large": 0,
+     "Medium": 0,
+     "Small": 4,
+     "XSmall": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 262,
+     "Large": 198,
+     "Medium": 122,
+     "Small": 97,
+     "XSmall": 85
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 136,
+     "Large": 96,
+     "Medium": 56,
+     "Small": 40,
+     "XSmall": 32
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minWidth": 48,
+   "clip": true,
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "full (100)",
+     "Large": "full (100)",
+     "Medium": "full (100)",
+     "Small": 24,
+     "XSmall": 24
+    }
+   },
+   "component": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "ref": "Building Blocks/Button group/Connected segments/Xlarge",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled"
+      }
+     },
+     "Large": {
+      "ref": "Building Blocks/Button group/Connected segments/Large",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled"
+      }
+     },
+     "Medium": {
+      "ref": "Building Blocks/Button group/Connected segments/Medium",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled"
+      }
+     },
+     "Small": {
+      "ref": "Building Blocks/Button group/Connected segments/Small",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled"
+      }
+     },
+     "XSmall": {
+      "ref": "Building Blocks/Button group/Connected segments/XSmall",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type",
+     "Size"
+    ],
+    "values": {
+     "Round | XLarge": {
+      "Show focus indicator": false,
+      "Show label text": true,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Square | XLarge": {
+      "Show focus indicator": false,
+      "Show label text": true,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Round | Large": {
+      "Show label text": true,
+      "Icon": "stars",
+      "Icon (selected)": "stars_filled",
+      "Show icon": true,
+      "Show focus indicator": false,
+      "Label text": "Label",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Square | Large": {
+      "Show label text": true,
+      "Icon": "stars",
+      "Icon (selected)": "stars_filled",
+      "Show icon": true,
+      "Show focus indicator": false,
+      "Label text": "Label",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Round | Medium": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Show label text": true,
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Square | Medium": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Show label text": true,
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Round | Small": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Show label text": true,
+      "Icon": "stars",
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Square | Small": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": true,
+      "Show label text": true,
+      "Icon": "stars",
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Round | XSmall": {
+      "Icon (selected)": "stars_filled",
+      "Show label text": true,
+      "Show icon": true,
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Label text": "Label",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Square | XSmall": {
+      "Icon (selected)": "stars_filled",
+      "Show label text": true,
+      "Show icon": true,
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Label text": "Label",
+      "Selected": "True",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true,
+   "fill": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": null,
+     "Medium": null,
+     "Small": "md.sys.color.secondary",
+     "XSmall": "md.sys.color.secondary"
+    }
+   }
+  },
+  "Segment 1/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 262,
+     "Large": 198,
+     "Medium": 122,
+     "Small": 97,
+     "XSmall": 85
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 136,
+     "Large": 96,
+     "Medium": 56,
+     "Small": 40,
+     "XSmall": 32
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "48 64 48 64",
+     "Large": "32 48 32 48",
+     "Medium": "16 24 16 24",
+     "Small": "10 16 10 16",
+     "XSmall": "6 12 6 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 16,
+     "Large": 12,
+     "Medium": 8,
+     "Small": 8,
+     "XSmall": 4
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fill hug",
+   "clip": true,
+   "fill": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "md.sys.color.secondary",
+     "Large": "md.sys.color.secondary",
+     "Medium": "md.sys.color.secondary",
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": null,
+     "Medium": null,
+     "Small": 24,
+     "XSmall": null
+    }
+   },
+   "minWidth": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": 48
+    }
+   }
+  },
+  "Segment 1/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "INSTANCE",
+     "Medium": "INSTANCE",
+     "Small": "INSTANCE",
+     "XSmall": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 82.5,
+     "Medium": 49.5,
+     "Small": 38.5,
+     "XSmall": 32.5
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "fixed fixed",
+     "Medium": "fixed fixed",
+     "Small": "fixed fixed",
+     "XSmall": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": true,
+     "XSmall": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "center center",
+     "Medium": "center center",
+     "Small": "center center",
+     "XSmall": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "0",
+     "Medium": "0",
+     "Small": "0",
+     "XSmall": "0"
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "stars",
+     "Medium": "stars",
+     "Small": "stars",
+     "XSmall": "stars"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Medium": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Small": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "XSmall": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Segment 1/State-layer/Icon#2": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "INSTANCE",
+     "Medium": "INSTANCE",
+     "Small": "INSTANCE",
+     "XSmall": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 47.5,
+     "Medium": 25,
+     "Small": 17,
+     "XSmall": 13
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "fixed fixed",
+     "Medium": "fixed fixed",
+     "Small": "fixed fixed",
+     "XSmall": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "stars_filled",
+     "Medium": "stars_filled",
+     "Small": "stars_filled",
+     "XSmall": "stars_filled"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "md.sys.color.on-secondary",
+     "Medium": "md.sys.color.on-secondary",
+     "Small": "md.sys.color.on-secondary",
+     "XSmall": "md.sys.color.on-secondary"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Medium": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Small": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "XSmall": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   }
+  },
+  "Segment 1/State-layer/stars": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "INSTANCE",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 111.5,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "fixed fixed",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "center center",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "0",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "stars",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   }
+  },
+  "Segment 1/State-layer/stars_filled": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "INSTANCE",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 64,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "fixed fixed",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "stars_filled",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "md.sys.color.on-secondary",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   }
+  },
+  "Segment 1/State-layer/Label": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 120,
+     "Large": 91.5,
+     "Medium": 57,
+     "Small": 45,
+     "XSmall": 37
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 78,
+     "Large": 59,
+     "Medium": 40,
+     "Small": 35,
+     "XSmall": 35
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary",
+   "text": "Label",
+   "typography": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "md.sys.typescale.headline-large",
+     "Large": "md.sys.typescale.headline-small",
+     "Medium": "md.sys.typescale.title-medium",
+     "Small": "md.sys.typescale.label-large",
+     "XSmall": "md.sys.typescale.label-large"
+    }
+   },
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show label text",
+    "characters": "Label text"
+   }
+  },
+  "Segment 2": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 264,
+     "Large": 200,
+     "Medium": 124,
+     "Small": 99,
+     "XSmall": 87
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 0,
+     "Large": 0,
+     "Medium": 0,
+     "Small": 4,
+     "XSmall": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 262,
+     "Large": 198,
+     "Medium": 122,
+     "Small": 97,
+     "XSmall": 85
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 136,
+     "Large": 96,
+     "Medium": 56,
+     "Small": 40,
+     "XSmall": 32
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minWidth": 48,
+   "clip": true,
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 20,
+     "Large": 16,
+     "Medium": 8,
+     "Small": 8,
+     "XSmall": 4
+    }
+   },
+   "fill": "md.sys.color.secondary-container",
+   "component": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "ref": "Building Blocks/Button group/Connected segments/Xlarge",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Large": {
+      "ref": "Building Blocks/Button group/Connected segments/Large",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Medium": {
+      "ref": "Building Blocks/Button group/Connected segments/Medium",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Small": {
+      "ref": "Building Blocks/Button group/Connected segments/Small",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "XSmall": {
+      "ref": "Building Blocks/Button group/Connected segments/XSmall",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "Icon (selected)": "stars_filled",
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Large": {
+      "Show focus indicator": false,
+      "Show icon": true,
+      "Icon": "stars",
+      "Show label text": true,
+      "Icon (selected)": "stars_filled",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Medium": {
+      "Icon (selected)": "stars_filled",
+      "Show icon": true,
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Small": {
+      "Icon (selected)": "stars_filled",
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Show icon": true,
+      "Icon": "stars",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "XSmall": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Show label text": true,
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 3rd segment"
+   }
+  },
+  "Segment 2/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 262,
+     "Large": 198,
+     "Medium": 122,
+     "Small": 97,
+     "XSmall": 85
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 136,
+     "Large": 96,
+     "Medium": 56,
+     "Small": 40,
+     "XSmall": 32
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "48 64 48 64",
+     "Large": "32 48 32 48",
+     "Medium": "16 24 16 24",
+     "Small": "10 16 10 16",
+     "XSmall": "6 12 6 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 16,
+     "Large": 12,
+     "Medium": 8,
+     "Small": 8,
+     "XSmall": 4
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fill hug",
+   "clip": true,
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": null,
+     "Medium": null,
+     "Small": 4,
+     "XSmall": null
+    }
+   }
+  },
+  "Segment 2/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "INSTANCE",
+     "Medium": "INSTANCE",
+     "Small": "INSTANCE",
+     "XSmall": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 82.5,
+     "Medium": 49.5,
+     "Small": 38.5,
+     "XSmall": 32.5
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "fixed fixed",
+     "Medium": "fixed fixed",
+     "Small": "fixed fixed",
+     "XSmall": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": true,
+     "XSmall": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "center center",
+     "Medium": "center center",
+     "Small": "center center",
+     "XSmall": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "0",
+     "Medium": "0",
+     "Small": "0",
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "stars_filled",
+     "Medium": "stars_filled",
+     "Small": "stars_filled",
+     "XSmall": "stars_filled"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Medium": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Small": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "XSmall": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   }
+  },
+  "Segment 2/State-layer/Icon#2": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "INSTANCE",
+     "Medium": "INSTANCE",
+     "Small": "INSTANCE",
+     "XSmall": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 47.5,
+     "Medium": 25,
+     "Small": 17,
+     "XSmall": 13
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "fixed fixed",
+     "Medium": "fixed fixed",
+     "Small": "fixed fixed",
+     "XSmall": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "stars",
+     "Medium": "stars",
+     "Small": "stars",
+     "XSmall": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "md.sys.color.on-secondary-container",
+     "Medium": "md.sys.color.on-secondary-container",
+     "Small": "md.sys.color.on-secondary-container",
+     "XSmall": "md.sys.color.on-secondary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Medium": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Small": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "XSmall": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Segment 2/State-layer/stars_filled": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "INSTANCE",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 111.5,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "fixed fixed",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "center center",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "0",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "stars_filled",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   }
+  },
+  "Segment 2/State-layer/stars": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "INSTANCE",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 64,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "fixed fixed",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "stars",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "md.sys.color.on-secondary-container",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   }
+  },
+  "Segment 2/State-layer/Label": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 120,
+     "Large": 91.5,
+     "Medium": 57,
+     "Small": 45,
+     "XSmall": 37
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 78,
+     "Large": 59,
+     "Medium": 40,
+     "Small": 35,
+     "XSmall": 35
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Label",
+   "typography": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "md.sys.typescale.headline-large",
+     "Large": "md.sys.typescale.headline-small",
+     "Medium": "md.sys.typescale.title-medium",
+     "Small": "md.sys.typescale.label-large",
+     "XSmall": "md.sys.typescale.label-large"
+    }
+   },
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show label text",
+    "characters": "Label text"
+   }
+  },
+  "Segment 3": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 396,
+     "Large": 300,
+     "Medium": 186,
+     "Small": 148.5,
+     "XSmall": 130.5
+    }
+   },
+   "y": 0,
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 196,
+     "Large": 148,
+     "Medium": 91,
+     "Small": 72.25,
+     "XSmall": 63.25
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 136,
+     "Large": 96,
+     "Medium": 56,
+     "Small": 40,
+     "XSmall": 32
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "minWidth": 48,
+   "clip": true,
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 20,
+     "Large": 16,
+     "Medium": 8,
+     "Small": 8,
+     "XSmall": 4
+    }
+   },
+   "fill": "md.sys.color.secondary-container",
+   "component": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "ref": "Building Blocks/Button group/Connected segments/Xlarge",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Large": {
+      "ref": "Building Blocks/Button group/Connected segments/Large",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Medium": {
+      "ref": "Building Blocks/Button group/Connected segments/Medium",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Small": {
+      "ref": "Building Blocks/Button group/Connected segments/Small",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "XSmall": {
+      "ref": "Building Blocks/Button group/Connected segments/XSmall",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "Icon (selected)": "stars_filled",
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Large": {
+      "Show focus indicator": false,
+      "Show icon": true,
+      "Icon": "stars",
+      "Show label text": true,
+      "Icon (selected)": "stars_filled",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Medium": {
+      "Icon (selected)": "stars_filled",
+      "Show icon": true,
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Small": {
+      "Icon (selected)": "stars_filled",
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Show icon": true,
+      "Icon": "stars",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "XSmall": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Show label text": true,
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 4th segment"
+   }
+  },
+  "Segment 3/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 196,
+     "Large": 148,
+     "Medium": 91,
+     "Small": 72.25,
+     "XSmall": 63.25
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 136,
+     "Large": 96,
+     "Medium": 56,
+     "Small": 40,
+     "XSmall": 32
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "48 64 48 64",
+     "Large": "32 48 32 48",
+     "Medium": "16 24 16 24",
+     "Small": "10 16 10 16",
+     "XSmall": "6 12 6 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 16,
+     "Large": 12,
+     "Medium": 8,
+     "Small": 8,
+     "XSmall": 4
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fill hug",
+   "clip": true,
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": null,
+     "Medium": null,
+     "Small": 4,
+     "XSmall": null
+    }
+   }
+  },
+  "Segment 3/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "INSTANCE",
+     "Medium": "INSTANCE",
+     "Small": "INSTANCE",
+     "XSmall": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 57.5,
+     "Medium": 34.5,
+     "Small": 25.5,
+     "XSmall": 21.5
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "fixed fixed",
+     "Medium": "fixed fixed",
+     "Small": "fixed fixed",
+     "XSmall": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": true,
+     "XSmall": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "center center",
+     "Medium": "center center",
+     "Small": "center center",
+     "XSmall": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "0",
+     "Medium": "0",
+     "Small": "0",
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "stars_filled",
+     "Medium": "stars_filled",
+     "Small": "stars_filled",
+     "XSmall": "stars_filled"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Medium": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Small": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "XSmall": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   }
+  },
+  "Segment 3/State-layer/Icon#2": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "INSTANCE",
+     "Medium": "INSTANCE",
+     "Small": "INSTANCE",
+     "XSmall": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 22.5,
+     "Medium": 9.5,
+     "Small": 4.63,
+     "XSmall": 2.13
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "fixed fixed",
+     "Medium": "fixed fixed",
+     "Small": "fixed fixed",
+     "XSmall": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "stars",
+     "Medium": "stars",
+     "Small": "stars",
+     "XSmall": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "md.sys.color.on-secondary-container",
+     "Medium": "md.sys.color.on-secondary-container",
+     "Small": "md.sys.color.on-secondary-container",
+     "XSmall": "md.sys.color.on-secondary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Medium": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Small": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "XSmall": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Segment 3/State-layer/stars_filled": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "INSTANCE",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 78.5,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "fixed fixed",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "center center",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "0",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "stars_filled",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   }
+  },
+  "Segment 3/State-layer/stars": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "INSTANCE",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 31,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "fixed fixed",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "stars",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "md.sys.color.on-secondary-container",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   }
+  },
+  "Segment 3/State-layer/Label": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 87,
+     "Large": 66.5,
+     "Medium": 41.5,
+     "Small": 32.63,
+     "XSmall": 26.13
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 78,
+     "Large": 59,
+     "Medium": 40,
+     "Small": 35,
+     "XSmall": 35
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Label",
+   "typography": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "md.sys.typescale.headline-large",
+     "Large": "md.sys.typescale.headline-small",
+     "Medium": "md.sys.typescale.title-medium",
+     "Small": "md.sys.typescale.label-large",
+     "XSmall": "md.sys.typescale.label-large"
+    }
+   },
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show label text",
+    "characters": "Label text"
+   }
+  },
+  "Segment 4": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 475.2,
+     "Large": 360,
+     "Medium": 223.2,
+     "Small": 178.2,
+     "XSmall": 156.6
+    }
+   },
+   "y": 0,
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 156.4,
+     "Large": 118,
+     "Medium": 72.4,
+     "Small": 57.4,
+     "XSmall": 50.2
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 136,
+     "Large": 96,
+     "Medium": 56,
+     "Small": 40,
+     "XSmall": 32
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "minWidth": 48,
+   "clip": true,
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 20,
+     "Large": 16,
+     "Medium": 8,
+     "Small": 8,
+     "XSmall": 4
+    }
+   },
+   "fill": "md.sys.color.secondary-container",
+   "component": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "ref": "Building Blocks/Button group/Connected segments/Xlarge",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Large": {
+      "ref": "Building Blocks/Button group/Connected segments/Large",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Medium": {
+      "ref": "Building Blocks/Button group/Connected segments/Medium",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Small": {
+      "ref": "Building Blocks/Button group/Connected segments/Small",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "XSmall": {
+      "ref": "Building Blocks/Button group/Connected segments/XSmall",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "Icon (selected)": "stars_filled",
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Large": {
+      "Show focus indicator": false,
+      "Show icon": true,
+      "Icon": "stars",
+      "Show label text": true,
+      "Icon (selected)": "stars_filled",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Medium": {
+      "Icon (selected)": "stars_filled",
+      "Show icon": true,
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Small": {
+      "Icon (selected)": "stars_filled",
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Show icon": true,
+      "Icon": "stars",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "XSmall": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Show label text": true,
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 5th segment"
+   }
+  },
+  "Segment 4/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 156.4,
+     "Large": 118,
+     "Medium": 72.4,
+     "Small": 57.4,
+     "XSmall": 50.2
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 136,
+     "Large": 96,
+     "Medium": 56,
+     "Small": 40,
+     "XSmall": 32
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "48 64 48 64",
+     "Large": "32 48 32 48",
+     "Medium": "16 24 16 24",
+     "Small": "10 16 10 16",
+     "XSmall": "6 12 6 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 16,
+     "Large": 12,
+     "Medium": 8,
+     "Small": 8,
+     "XSmall": 4
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fill hug",
+   "clip": true,
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": null,
+     "Medium": null,
+     "Small": 4,
+     "XSmall": null
+    }
+   }
+  },
+  "Segment 4/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "INSTANCE",
+     "Medium": "INSTANCE",
+     "Small": "INSTANCE",
+     "XSmall": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 42.5,
+     "Medium": 24.5,
+     "Small": 18.5,
+     "XSmall": 14.5
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "fixed fixed",
+     "Medium": "fixed fixed",
+     "Small": "fixed fixed",
+     "XSmall": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": true,
+     "XSmall": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "center center",
+     "Medium": "center center",
+     "Small": "center center",
+     "XSmall": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "0",
+     "Medium": "0",
+     "Small": "0",
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "stars_filled",
+     "Medium": "stars_filled",
+     "Small": "stars_filled",
+     "XSmall": "stars_filled"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Medium": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Small": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "XSmall": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   }
+  },
+  "Segment 4/State-layer/Icon#2": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "INSTANCE",
+     "Medium": "INSTANCE",
+     "Small": "INSTANCE",
+     "XSmall": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 7.5,
+     "Medium": 0.2,
+     "Small": -2.8,
+     "XSmall": -4.4
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "fixed fixed",
+     "Medium": "fixed fixed",
+     "Small": "fixed fixed",
+     "XSmall": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "stars",
+     "Medium": "stars",
+     "Small": "stars",
+     "XSmall": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "md.sys.color.on-secondary-container",
+     "Medium": "md.sys.color.on-secondary-container",
+     "Small": "md.sys.color.on-secondary-container",
+     "XSmall": "md.sys.color.on-secondary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Medium": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Small": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "XSmall": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Segment 4/State-layer/stars_filled": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "INSTANCE",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 58.5,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "fixed fixed",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "center center",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "0",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "stars_filled",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   }
+  },
+  "Segment 4/State-layer/stars": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "INSTANCE",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 11.2,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "fixed fixed",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "stars",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "md.sys.color.on-secondary-container",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   }
+  },
+  "Segment 4/State-layer/Label": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 67.2,
+     "Large": 51.5,
+     "Medium": 32.2,
+     "Small": 25.2,
+     "XSmall": 19.6
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 78,
+     "Large": 59,
+     "Medium": 40,
+     "Small": 35,
+     "XSmall": 35
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Label",
+   "typography": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "md.sys.typescale.headline-large",
+     "Large": "md.sys.typescale.headline-small",
+     "Medium": "md.sys.typescale.title-medium",
+     "Small": "md.sys.typescale.label-large",
+     "XSmall": "md.sys.typescale.label-large"
+    }
+   },
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show label text",
+    "characters": "Label text"
+   }
+  },
+  "End segment": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 528,
+     "Large": 400,
+     "Medium": 248,
+     "Small": 198,
+     "XSmall": 174
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 0,
+     "Large": 0,
+     "Medium": 0,
+     "Small": 4,
+     "XSmall": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 262,
+     "Large": 198,
+     "Medium": 122,
+     "Small": 97,
+     "XSmall": 85
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 136,
+     "Large": 96,
+     "Medium": 56,
+     "Small": 40,
+     "XSmall": 32
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minWidth": 48,
+   "clip": true,
+   "shape": {
+    "by": [
+     "Type",
+     "Size"
+    ],
+    "values": {
+     "Round | XLarge": "20 68 68 20",
+     "Square | XLarge": 20,
+     "Round | Large": "16 68 68 16",
+     "Square | Large": 16,
+     "Round | Medium": "8 28 28 8",
+     "Square | Medium": 8,
+     "Round | Small": "8 20 20 8",
+     "Square | Small": 8,
+     "Round | XSmall": "4 16 16 4",
+     "Square | XSmall": 4
+    }
+   },
+   "fill": "md.sys.color.secondary-container",
+   "component": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "ref": "Building Blocks/Button group/Connected segments/Xlarge",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Large": {
+      "ref": "Building Blocks/Button group/Connected segments/Large",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Medium": {
+      "ref": "Building Blocks/Button group/Connected segments/Medium",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Small": {
+      "ref": "Building Blocks/Button group/Connected segments/Small",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "XSmall": {
+      "ref": "Building Blocks/Button group/Connected segments/XSmall",
+      "page": "Buttons",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "Icon (selected)": "stars_filled",
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Large": {
+      "Show focus indicator": false,
+      "Show icon": true,
+      "Icon": "stars",
+      "Show label text": true,
+      "Icon (selected)": "stars_filled",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Medium": {
+      "Icon (selected)": "stars_filled",
+      "Show icon": true,
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Small": {
+      "Icon (selected)": "stars_filled",
+      "Show label text": true,
+      "Show focus indicator": false,
+      "Show icon": true,
+      "Icon": "stars",
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "XSmall": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Show label text": true,
+      "Show icon": true,
+      "Label text": "Label",
+      "Selected": "False",
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true
+  },
+  "End segment/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 262,
+     "Large": 198,
+     "Medium": 122,
+     "Small": 97,
+     "XSmall": 85
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 136,
+     "Large": 96,
+     "Medium": 56,
+     "Small": 40,
+     "XSmall": 32
+    }
+   },
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "48 64 48 64",
+     "Large": "32 48 32 48",
+     "Medium": "16 24 16 24",
+     "Small": "10 16 10 16",
+     "XSmall": "6 12 6 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 16,
+     "Large": 12,
+     "Medium": 8,
+     "Small": 8,
+     "XSmall": 4
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fill hug",
+   "clip": true,
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": null,
+     "Medium": null,
+     "Small": 4,
+     "XSmall": null
+    }
+   }
+  },
+  "End segment/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "INSTANCE",
+     "Medium": "INSTANCE",
+     "Small": "INSTANCE",
+     "XSmall": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 82.5,
+     "Medium": 49.5,
+     "Small": 38.5,
+     "XSmall": 32.5
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "fixed fixed",
+     "Medium": "fixed fixed",
+     "Small": "fixed fixed",
+     "XSmall": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": true,
+     "XSmall": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "center center",
+     "Medium": "center center",
+     "Small": "center center",
+     "XSmall": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "0",
+     "Medium": "0",
+     "Small": "0",
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "stars_filled",
+     "Medium": "stars_filled",
+     "Small": "stars_filled",
+     "XSmall": "stars_filled"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Medium": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Small": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "XSmall": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   }
+  },
+  "End segment/State-layer/Icon#2": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "INSTANCE",
+     "Medium": "INSTANCE",
+     "Small": "INSTANCE",
+     "XSmall": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 47.5,
+     "Medium": 25,
+     "Small": 17,
+     "XSmall": 13
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "fixed fixed",
+     "Medium": "fixed fixed",
+     "Small": "fixed fixed",
+     "XSmall": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": true,
+     "Medium": true,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "stars",
+     "Medium": "stars",
+     "Small": "stars",
+     "XSmall": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": "md.sys.color.on-secondary-container",
+     "Medium": "md.sys.color.on-secondary-container",
+     "Small": "md.sys.color.on-secondary-container",
+     "XSmall": "md.sys.color.on-secondary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": null,
+     "Large": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Medium": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Small": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "XSmall": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "End segment/State-layer/stars_filled": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "INSTANCE",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 111.5,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "fixed fixed",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "center center",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "0",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "stars_filled",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "visible": "Show icon",
+      "mainComponent": "Icon (selected)"
+     },
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   }
+  },
+  "End segment/State-layer/stars": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "INSTANCE",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 64,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "fixed fixed",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": true,
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "stars",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "md.sys.color.on-secondary-container",
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Large": null,
+     "Medium": null,
+     "Small": null,
+     "XSmall": null
+    }
+   }
+  },
+  "End segment/State-layer/Label": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 120,
+     "Large": 91.5,
+     "Medium": 57,
+     "Small": 45,
+     "XSmall": 37
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 48,
+     "Large": 32,
+     "Medium": 16,
+     "Small": 10,
+     "XSmall": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 78,
+     "Large": 59,
+     "Medium": 40,
+     "Small": 35,
+     "XSmall": 35
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": 40,
+     "Large": 32,
+     "Medium": 24,
+     "Small": 20,
+     "XSmall": 20
+    }
+   },
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Label",
+   "typography": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XLarge": "md.sys.typescale.headline-large",
+     "Large": "md.sys.typescale.headline-small",
+     "Medium": "md.sys.typescale.title-medium",
+     "Small": "md.sys.typescale.label-large",
+     "XSmall": "md.sys.typescale.label-large"
+    }
+   },
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show label text",
+    "characters": "Label text"
+   }
+  }
+ }
+}

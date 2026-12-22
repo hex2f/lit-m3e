@@ -20,6 +20,8 @@ Cards are used to display content and actions on a single topic. They should be 
 
 ![Stacked card](renders/stacked-card.png)
 
+[Dark, redrawn](renders/stacked-card.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -57,8 +59,8 @@ Stacked card 360×480 [row, padding 0 0 0 0, gap 0]
         Subhead 328×20 "Subtitle"
       Supporting text 328×40 "Lorem ipsum dolor sit amet, consectetur "
       Actions 328×40 [row, padding 0 0 0 0, gap 8]
-        Secondary action 100×48 → Button (secondary action) [row, padding 0 0 0 0, gap 0]
-        Primary action 82×48 → Button (primary action) [row, padding 0 0 0 0, gap 0]
+        Secondary action 100×48 → Button - outline [row, padding 0 0 0 0, gap 0]
+        Primary action 82×48 → Button [row, padding 0 0 0 0, gap 0]
   Background 360×480 → .Building Blocks/Card states/Outlined
 ```
 
@@ -148,6 +150,8 @@ Cards are used to display content and actions on a single topic. They should be 
 
 ![Horizontal card](renders/horizontal-card.png)
 
+[Dark, redrawn](renders/horizontal-card.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -228,6 +232,8 @@ Horizontal card 360×80 [row, padding 0 0 0 0, gap 0]
 
 ![.Building Blocks/Card states/Outlined](renders/building-blocks-card-states-outlined.png)
 
+[Dark, redrawn](renders/building-blocks-card-states-outlined.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -283,6 +289,8 @@ Default variant (State=Enabled), sizes are width × height.
 
 ![.Building Blocks/Card states/Elevated](renders/building-blocks-card-states-elevated.png)
 
+[Dark, redrawn](renders/building-blocks-card-states-elevated.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -335,6 +343,8 @@ Default variant (State=Enabled), sizes are width × height.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52350-27728)
 
 ![.Building Blocks/Card states/Filled](renders/building-blocks-card-states-filled.png)
+
+[Dark, redrawn](renders/building-blocks-card-states-filled.dark.png)
 
 ### Properties
 

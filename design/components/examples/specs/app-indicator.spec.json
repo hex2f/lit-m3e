@@ -1,0 +1,113 @@
+{
+ "name": "App indicator",
+ "figma": {
+  "id": "59525:15793",
+  "key": "d7b6b97957a66ac827087a094fdb1c8634b5955e",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59525-15793"
+ },
+ "props": {
+  "State": {
+   "type": "VARIANT",
+   "default": "None",
+   "options": [
+    "Open",
+    "None",
+    "Minimized"
+   ]
+  }
+ },
+ "axes": [
+  "State"
+ ],
+ "defaultVariant": {
+  "State": "None"
+ },
+ "variants": [
+  {
+   "id": "59525:15792",
+   "values": {
+    "State": "None"
+   },
+   "size": [
+    12,
+    2
+   ]
+  },
+  {
+   "id": "59525:15790",
+   "values": {
+    "State": "Minimized"
+   },
+   "size": [
+    12,
+    2
+   ]
+  },
+  {
+   "id": "59525:15791",
+   "values": {
+    "State": "Open"
+   },
+   "size": [
+    12,
+    2
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 12,
+   "height": 2,
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "None": "0",
+     "Minimized": null,
+     "Open": null
+    }
+   }
+  },
+  "open indicator": {
+   "type": "RECTANGLE",
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "None": 0,
+     "Minimized": 3,
+     "Open": 0
+    }
+   },
+   "y": 0,
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "None": 12,
+     "Minimized": 6,
+     "Open": 12
+    }
+   },
+   "height": 2,
+   "constraints": "scale scale",
+   "shape": 2,
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "None": "md.sys.color.tertiary",
+     "Minimized": "md.sys.color.outline",
+     "Open": "md.sys.color.tertiary"
+    }
+   }
+  }
+ }
+}

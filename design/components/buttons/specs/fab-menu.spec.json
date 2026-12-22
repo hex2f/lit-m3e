@@ -1,0 +1,1178 @@
+{
+ "name": "FAB menu",
+ "figma": {
+  "id": "57998:42986",
+  "key": "f0eb8ffc2720340dfda18b9360fa27ce1d3a06c1",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=57998-42986"
+ },
+ "section": "FAB menu",
+ "description": "The FAB menu opens from a FAB to display multiple related actions\n\n\nOpens from a FAB to show 2–6 related actions floating on screen\nOne FAB menu size for all sizes of FABs\nNot used with extended FABs",
+ "docs": [
+  "https://m3.material.io/components/fab-menu/overview"
+ ],
+ "props": {
+  "Show 4th segment": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show 5th segment": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show 6th segment": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show 3rd segment": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Color": {
+   "type": "VARIANT",
+   "default": "Primary container",
+   "options": [
+    "Primary container",
+    "Secondary container",
+    "Tertiary container"
+   ]
+  },
+  "Segments": {
+   "type": "VARIANT",
+   "default": "3",
+   "options": [
+    "3"
+   ]
+  }
+ },
+ "axes": [
+  "Color",
+  "Segments"
+ ],
+ "defaultVariant": {
+  "Color": "Primary container",
+  "Segments": "3"
+ },
+ "variants": [
+  {
+   "id": "57998:42992",
+   "values": {
+    "Color": "Tertiary container",
+    "Segments": "3"
+   },
+   "size": [
+    135,
+    240
+   ]
+  },
+  {
+   "id": "57998:43027",
+   "values": {
+    "Color": "Secondary container",
+    "Segments": "3"
+   },
+   "size": [
+    135,
+    240
+   ]
+  },
+  {
+   "id": "57998:43062",
+   "values": {
+    "Color": "Primary container",
+    "Segments": "3"
+   },
+   "size": [
+    135,
+    240
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 135,
+   "height": 240,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "max",
+   "layout.align": "max",
+   "sizing": "hug hug"
+  },
+  "Menu": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 135,
+   "height": 176,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "max",
+   "layout.align": "max",
+   "sizing": "hug hug"
+  },
+  "Menu/Segment 1": {
+   "type": "INSTANCE",
+   "x": 22,
+   "y": 0,
+   "width": 113,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "max",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.tertiary-container",
+     "Secondary container": "md.sys.color.secondary-container",
+     "Primary container": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "ref": ".Building Blocks/FAB Menu/Tertiary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Secondary container": {
+      "ref": ".Building Blocks/FAB Menu/Secondary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Primary container": {
+      "ref": ".Building Blocks/FAB Menu/Primary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "Icon": "stars_filled",
+      "Show focus indicator": false,
+      "Label text": "First",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Secondary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "First",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Primary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "First",
+      "Show icon": true,
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true
+  },
+  "Menu/Segment 1/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 113,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 24",
+   "layout.gap": 8,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug fixed",
+   "clip": true,
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": null,
+     "Secondary container": null,
+     "Primary container": "md.sys.color.primary-container"
+    }
+   }
+  },
+  "Menu/Segment 1/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 24,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Menu/Segment 1/State-layer/Label text": {
+   "type": "TEXT",
+   "x": 56,
+   "y": 16,
+   "width": 33,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "text": "First",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu/Segment 2": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 60,
+   "width": 135,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "max",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.tertiary-container",
+     "Secondary container": "md.sys.color.secondary-container",
+     "Primary container": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "ref": ".Building Blocks/FAB Menu/Tertiary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Secondary container": {
+      "ref": ".Building Blocks/FAB Menu/Secondary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Primary container": {
+      "ref": ".Building Blocks/FAB Menu/Primary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "Icon": "stars_filled",
+      "Show focus indicator": false,
+      "Label text": "Second",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Secondary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "Second",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Primary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "Second",
+      "Show icon": true,
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true
+  },
+  "Menu/Segment 2/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 135,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 24",
+   "layout.gap": 8,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug fixed",
+   "clip": true,
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": null,
+     "Secondary container": null,
+     "Primary container": "md.sys.color.primary-container"
+    }
+   }
+  },
+  "Menu/Segment 2/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 24,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Menu/Segment 2/State-layer/Label text": {
+   "type": "TEXT",
+   "x": 56,
+   "y": 16,
+   "width": 55,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "text": "Second",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu/Segment 3": {
+   "type": "INSTANCE",
+   "x": 17,
+   "y": 120,
+   "width": 118,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "max",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.tertiary-container",
+     "Secondary container": "md.sys.color.secondary-container",
+     "Primary container": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "ref": ".Building Blocks/FAB Menu/Tertiary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Secondary container": {
+      "ref": ".Building Blocks/FAB Menu/Secondary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Primary container": {
+      "ref": ".Building Blocks/FAB Menu/Primary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "Icon": "stars_filled",
+      "Show focus indicator": false,
+      "Label text": "Third",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Secondary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "Third",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Primary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "Third",
+      "Show icon": true,
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 3rd segment"
+   }
+  },
+  "Menu/Segment 3/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 118,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 24",
+   "layout.gap": 8,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug fixed",
+   "clip": true,
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": null,
+     "Secondary container": null,
+     "Primary container": "md.sys.color.primary-container"
+    }
+   }
+  },
+  "Menu/Segment 3/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 24,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Menu/Segment 3/State-layer/Label text": {
+   "type": "TEXT",
+   "x": 56,
+   "y": 16,
+   "width": 38,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "text": "Third",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu/Segment 4": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 7,
+   "y": 180,
+   "width": 122,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "max",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.tertiary-container",
+     "Secondary container": "md.sys.color.secondary-container",
+     "Primary container": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "ref": ".Building Blocks/FAB Menu/Tertiary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Secondary container": {
+      "ref": ".Building Blocks/FAB Menu/Secondary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Primary container": {
+      "ref": ".Building Blocks/FAB Menu/Primary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "Icon": "stars_filled",
+      "Show focus indicator": false,
+      "Label text": "Fourth",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Secondary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "Fourth",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Primary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "Fourth",
+      "Show icon": true,
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 4th segment"
+   }
+  },
+  "Menu/Segment 4/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 128,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 24",
+   "layout.gap": 8,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug fixed",
+   "clip": true,
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": null,
+     "Secondary container": null,
+     "Primary container": "md.sys.color.primary-container"
+    }
+   }
+  },
+  "Menu/Segment 4/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 24,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Menu/Segment 4/State-layer/Label text": {
+   "type": "TEXT",
+   "x": 56,
+   "y": 16,
+   "width": 48,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "text": "Fourth",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu/Segment 5": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 21,
+   "y": 180,
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": 122,
+     "Secondary container": 107,
+     "Primary container": 122
+    }
+   },
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "max",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.tertiary-container",
+     "Secondary container": "md.sys.color.secondary-container",
+     "Primary container": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "ref": ".Building Blocks/FAB Menu/Tertiary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Secondary container": {
+      "ref": ".Building Blocks/FAB Menu/Secondary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Primary container": {
+      "ref": ".Building Blocks/FAB Menu/Primary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "Icon": "stars_filled",
+      "Show focus indicator": false,
+      "Label text": "Fifth",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Secondary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "Fifth",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Primary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "Fifth",
+      "Show icon": true,
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 5th segment"
+   }
+  },
+  "Menu/Segment 5/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 114,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 24",
+   "layout.gap": 8,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug fixed",
+   "clip": true,
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": null,
+     "Secondary container": null,
+     "Primary container": "md.sys.color.primary-container"
+    }
+   }
+  },
+  "Menu/Segment 5/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 24,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Menu/Segment 5/State-layer/Label text": {
+   "type": "TEXT",
+   "x": 56,
+   "y": 16,
+   "width": 34,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "text": "Fifth",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu/Segment 6": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 18,
+   "y": 180,
+   "width": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": 111,
+     "Secondary container": 122,
+     "Primary container": 111
+    }
+   },
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "max",
+   "sizing": "hug fixed",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.tertiary-container",
+     "Secondary container": "md.sys.color.secondary-container",
+     "Primary container": null
+    }
+   },
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "ref": ".Building Blocks/FAB Menu/Tertiary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Secondary container": {
+      "ref": ".Building Blocks/FAB Menu/Secondary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Primary container": {
+      "ref": ".Building Blocks/FAB Menu/Primary/Segment",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "Icon": "stars_filled",
+      "Show focus indicator": false,
+      "Label text": "Sixth",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Secondary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "Sixth",
+      "Show icon": true,
+      "State": "Enabled"
+     },
+     "Primary container": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Label text": "Sixth",
+      "Show icon": true,
+      "State": "Enabled"
+     }
+    }
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 6th segment"
+   }
+  },
+  "Menu/Segment 6/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 117,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 24 16 24",
+   "layout.gap": 8,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug fixed",
+   "clip": true,
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": null,
+     "Secondary container": null,
+     "Primary container": "md.sys.color.primary-container"
+    }
+   }
+  },
+  "Menu/Segment 6/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 24,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Menu/Segment 6/State-layer/Label text": {
+   "type": "TEXT",
+   "x": 56,
+   "y": 16,
+   "width": 37,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "text": "Sixth",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "FAB": {
+   "type": "INSTANCE",
+   "x": 79,
+   "y": 184,
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.tertiary",
+     "Secondary container": "md.sys.color.secondary",
+     "Primary container": "md.sys.color.primary"
+    }
+   },
+   "elevation": "md.sys.elevation.level3",
+   "component": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": {
+      "ref": ".Building Blocks/FAB Menu/Tertiary/FAB",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Secondary container": {
+      "ref": ".Building Blocks/FAB Menu/Secondary/FAB",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Primary container": {
+      "ref": ".Building Blocks/FAB Menu/Primary/FAB",
+      "page": "Buttons",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "State": "Enabled"
+   }
+  },
+  "FAB/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "FAB/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 18,
+   "y": 18,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "close",
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary container": "md.sys.color.on-tertiary",
+     "Secondary container": "md.sys.color.on-secondary",
+     "Primary container": "md.sys.color.on-primary"
+    }
+   }
+  }
+ }
+}

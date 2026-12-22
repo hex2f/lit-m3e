@@ -1,0 +1,4564 @@
+{
+ "name": "Examples/Home-Web",
+ "figma": {
+  "id": "56615:82332",
+  "key": "51cfd22f4d67ba41a85ba7befb0d47e7a872430f",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=56615-82332"
+ },
+ "description": "Layout template with app bar and navigation regions.",
+ "docs": [
+  "http://goo.gle/material-large-screens"
+ ],
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "56615:82332",
+   "size": [
+    905,
+    680
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 905,
+   "height": 680,
+   "clip": true,
+   "shape": 18,
+   "fill": "md.sys.color.surface",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 8,
+   "stroke.align": "outside"
+  },
+  "Content": {
+   "type": "FRAME",
+   "x": 96,
+   "y": 92,
+   "width": 793,
+   "height": 1104,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "stretch min",
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Content/App bar": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 793,
+   "height": 152,
+   "layout.direction": "column",
+   "layout.padding": "0 0 12 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill fixed",
+   "component": {
+    "ref": "App bar",
+    "page": "App bars",
+    "variant": {
+     "Configuration": "Large",
+     "Elevation": "Flat"
+    }
+   },
+   "component.props": {
+    "Image": ".Building Blocks/App bar/Content/Thumbnail",
+    "Show 3rd trailing action": false,
+    "Show 2nd trailing action": true,
+    "Show 1st trailing action": true,
+    "Configuration": "Large",
+    "Elevation": "Flat"
+   }
+  },
+  "Content/App bar/Leading & Trailing icons": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 793,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "8 8 0 8",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "min",
+   "sizing": "fill fixed"
+  },
+  "Content/App bar/Leading & Trailing icons/Leading icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "account_circle",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true
+  },
+  "Content/App bar/Leading & Trailing icons/Leading icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/App bar/Leading & Trailing icons/Leading icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/App bar/Leading & Trailing icons/Leading icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "account_circle",
+   "icon.color": "md.sys.color.on-surface",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements": {
+   "type": "FRAME",
+   "x": 689,
+   "y": 8,
+   "width": 96,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 3": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 3rd trailing action"
+   }
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 3/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 3/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 3/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 2": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "notifications",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 2nd trailing action"
+   }
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 2/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 2/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 2/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "notifications",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 1": {
+   "type": "INSTANCE",
+   "x": 48,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "settings",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 1st trailing action"
+   }
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 1/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 1/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/App bar/Leading & Trailing icons/Trailing elements/Trailing action 1/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "settings",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/App bar/Text content": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 64,
+   "width": 793,
+   "height": 44,
+   "layout.direction": "column",
+   "layout.padding": "0 24 0 24",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "component": {
+    "ref": ".Building Blocks/App bar/Content/Text Large",
+    "page": "App bars",
+    "variant": {
+     "Size": "Large",
+     "Alignment": "Left"
+    }
+   },
+   "component.props": {
+    "Supporting Text": "Supporting text",
+    "Show-supporting-text": false,
+    "Headline": "Label",
+    "Size": "Large",
+    "Alignment": "Left"
+   },
+   "exposed": true
+  },
+  "Content/App bar/Text content/Headline": {
+   "type": "TEXT",
+   "x": 24,
+   "y": 0,
+   "width": 745,
+   "height": 44,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.display-small-emphasized",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Content/App bar/Text content/Supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 52,
+   "width": 528,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.title-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show-supporting-text",
+    "characters": "Supporting Text"
+   }
+  },
+  "Content/Home": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 152,
+   "width": 793,
+   "height": 940,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "clip": true,
+   "shape": 28
+  },
+  "Content/Home/Section 01": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 793,
+   "height": 188,
+   "layout.direction": "column",
+   "layout.padding": "0 0 16 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "clip": true
+  },
+  "Content/Home/Section 01/Title header": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 793,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 24 0 24",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Home/Section 01/Title header/Title": {
+   "type": "TEXT",
+   "x": 24,
+   "y": 10,
+   "width": 116,
+   "height": 28,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Section title",
+   "typography": "md.sys.typescale.title-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Content/Home/Section 01/Title header/Icon button - standard": {
+   "type": "INSTANCE",
+   "x": 140,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "arrow_forward",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 01/Title header/Icon button - standard/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/Home/Section 01/Title header/Icon button - standard/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Home/Section 01/Title header/Icon button - standard/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_forward",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Home/Section 01/Carousel": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 48,
+   "width": 793,
+   "height": 124,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 24",
+   "layout.gap": 24,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "clip": true
+  },
+  "Content/Home/Section 01/Carousel/Item 01": {
+   "type": "FRAME",
+   "x": 24,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 01/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 01/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 01/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 02": {
+   "type": "FRAME",
+   "x": 144,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 02/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 02/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 02/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 03": {
+   "type": "FRAME",
+   "x": 264,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 03/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 03/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 03/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 04": {
+   "type": "FRAME",
+   "x": 384,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 04/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 04/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 04/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 05": {
+   "type": "FRAME",
+   "x": 504,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 05/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 05/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 05/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 06": {
+   "type": "FRAME",
+   "x": 624,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 06/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 06/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 06/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 07": {
+   "type": "FRAME",
+   "x": 744,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 07/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 07/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 07/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 08": {
+   "type": "FRAME",
+   "x": 864,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 08/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 08/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 08/Label": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 9": {
+   "type": "FRAME",
+   "x": 984,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 9/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 9/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 9/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 10": {
+   "type": "FRAME",
+   "x": 1104,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 10/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 10/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 10/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 11": {
+   "type": "FRAME",
+   "x": 1224,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 11/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 11/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 11/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 12": {
+   "type": "FRAME",
+   "x": 1344,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 12/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 12/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 12/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 01/Carousel/Item 13": {
+   "type": "FRAME",
+   "x": 1464,
+   "y": 0,
+   "width": 96,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 01/Carousel/Item 13/Avatar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(22cecfb7483738694e6a5dea4737c1e892d29f3c/55067:98) (1000)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 01/Carousel/Item 13/Avatar/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 01/Carousel/Item 13/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 104,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 02": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 188,
+   "width": 793,
+   "height": 317,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 02/Title header": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 793,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 24 0 24",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Home/Section 02/Title header/Title": {
+   "type": "TEXT",
+   "x": 24,
+   "y": 10,
+   "width": 116,
+   "height": 28,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Section title",
+   "typography": "md.sys.typescale.title-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Content/Home/Section 02/Title header/Icon button - standard": {
+   "type": "INSTANCE",
+   "x": 140,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "arrow_forward",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 02/Title header/Icon button - standard/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/Home/Section 02/Title header/Icon button - standard/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Home/Section 02/Title header/Icon button - standard/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_forward",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Home/Section 02/Carousel": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 48,
+   "width": 793,
+   "height": 221,
+   "layout.direction": "row",
+   "layout.padding": "8 24 8 24",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill fixed",
+   "clip": true,
+   "component": {
+    "ref": "Carousel",
+    "page": "Carousel",
+    "variant": {
+     "Context": "Tablet",
+     "Layout": "Hero"
+    }
+   },
+   "component.props": {
+    "Show 4th item": true,
+    "Item 3": "Building blocks/Multi-ratio items/1:1",
+    "Item 5": "Building blocks/Multi-ratio items/9:16",
+    "Item 2": "Building blocks/Multi-ratio items/4:3",
+    "Item 1": "Building blocks/Multi-ratio items/16:9",
+    "Item 4": "Building blocks/Multi-ratio items/3:4",
+    "Show 5th item": true,
+    "Context": "Tablet",
+    "Layout": "Hero"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-1": {
+   "type": "INSTANCE",
+   "x": 24,
+   "y": 8,
+   "width": 272.5,
+   "height": 205,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)",
+   "component": {
+    "ref": "Building blocks/General item",
+    "page": "Carousel"
+   },
+   "component.props": {
+    "Show carousel text": false,
+    "Show supporting text": false,
+    "Label text": "Label",
+    "Supporting text": "Supporting Text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-1/Carousel text": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 316,
+   "height": 204,
+   "sizing": "fixed fixed",
+   "bindings": {
+    "visible": "Show carousel text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-1/Carousel text/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 316,
+   "height": 204,
+   "layout.direction": "column",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 4,
+   "layout.justify": "max",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "fill": "gradient_linear(#ffffff00 0%, #00000080 100%)"
+  },
+  "Content/Home/Section 02/Carousel/Item-1/Carousel text/Content/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 164,
+   "width": 40,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "#ffffff",
+   "text": "Label",
+   "typography": "md.sys.typescale.title-medium",
+   "text.valign": "bottom",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-1/Carousel text/Content/Supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 16,
+   "y": 172,
+   "width": 86,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "#ffffff",
+   "text": "Supporting Text",
+   "typography": "md.sys.typescale.label-small",
+   "text.valign": "bottom",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-2": {
+   "type": "INSTANCE",
+   "x": 304.5,
+   "y": 8,
+   "width": 272.5,
+   "height": 205,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)",
+   "component": {
+    "ref": "Building blocks/General item",
+    "page": "Carousel"
+   },
+   "component.props": {
+    "Show carousel text": false,
+    "Show supporting text": false,
+    "Label text": "Label",
+    "Supporting text": "Supporting Text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-2/Carousel text": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 316,
+   "height": 204,
+   "sizing": "fixed fixed",
+   "bindings": {
+    "visible": "Show carousel text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-2/Carousel text/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 316,
+   "height": 204,
+   "layout.direction": "column",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 4,
+   "layout.justify": "max",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "fill": "gradient_linear(#ffffff00 0%, #00000080 100%)"
+  },
+  "Content/Home/Section 02/Carousel/Item-2/Carousel text/Content/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 164,
+   "width": 40,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "#ffffff",
+   "text": "Label",
+   "typography": "md.sys.typescale.title-medium",
+   "text.valign": "bottom",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-2/Carousel text/Content/Supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 16,
+   "y": 172,
+   "width": 86,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "#ffffff",
+   "text": "Supporting Text",
+   "typography": "md.sys.typescale.label-small",
+   "text.valign": "bottom",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-3": {
+   "type": "INSTANCE",
+   "x": 585,
+   "y": 8,
+   "width": 120,
+   "height": 205,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fill",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)",
+   "component": {
+    "ref": "Building blocks/General item",
+    "page": "Carousel"
+   },
+   "component.props": {
+    "Show carousel text": false,
+    "Show supporting text": false,
+    "Label text": "Label",
+    "Supporting text": "Supporting Text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-3/Carousel text": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 316,
+   "height": 204,
+   "sizing": "fixed fixed",
+   "bindings": {
+    "visible": "Show carousel text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-3/Carousel text/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 316,
+   "height": 204,
+   "layout.direction": "column",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 4,
+   "layout.justify": "max",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "fill": "gradient_linear(#ffffff00 0%, #00000080 100%)"
+  },
+  "Content/Home/Section 02/Carousel/Item-3/Carousel text/Content/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 164,
+   "width": 40,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "#ffffff",
+   "text": "Label",
+   "typography": "md.sys.typescale.title-medium",
+   "text.valign": "bottom",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-3/Carousel text/Content/Supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 16,
+   "y": 172,
+   "width": 86,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "#ffffff",
+   "text": "Supporting Text",
+   "typography": "md.sys.typescale.label-small",
+   "text.valign": "bottom",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-4": {
+   "type": "INSTANCE",
+   "x": 713,
+   "y": 8,
+   "width": 56,
+   "height": 205,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fill",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)",
+   "component": {
+    "ref": "Building blocks/General item",
+    "page": "Carousel"
+   },
+   "component.props": {
+    "Show carousel text": false,
+    "Show supporting text": false,
+    "Label text": "Label",
+    "Supporting text": "Supporting Text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-4/Carousel text": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 316,
+   "height": 204,
+   "sizing": "fixed fixed",
+   "bindings": {
+    "visible": "Show carousel text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-4/Carousel text/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 316,
+   "height": 204,
+   "layout.direction": "column",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 4,
+   "layout.justify": "max",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "fill": "gradient_linear(#ffffff00 0%, #00000080 100%)"
+  },
+  "Content/Home/Section 02/Carousel/Item-4/Carousel text/Content/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 164,
+   "width": 40,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "#ffffff",
+   "text": "Label",
+   "typography": "md.sys.typescale.title-medium",
+   "text.valign": "bottom",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Content/Home/Section 02/Carousel/Item-4/Carousel text/Content/Supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 16,
+   "y": 172,
+   "width": 86,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "#ffffff",
+   "text": "Supporting Text",
+   "typography": "md.sys.typescale.label-small",
+   "text.valign": "bottom",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Content/Home/Section 02/Frame 2608490": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 269,
+   "width": 793,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 24 0 24",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill fixed"
+  },
+  "Content/Home/Section 02/Frame 2608490/Details": {
+   "type": "FRAME",
+   "x": 24,
+   "y": 0,
+   "width": 272.5,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 02/Frame 2608490/Details/Text content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 224.5,
+   "height": 44,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 02/Frame 2608490/Details/Text content/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 224.5,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Artist",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 02/Frame 2608490/Details/Text content/Supporting-text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 24,
+   "width": 224.5,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Title",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 02/Frame 2608490/Details/Icon button - tonal": {
+   "type": "INSTANCE",
+   "x": 224.5,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - tonal",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 02/Frame 2608490/Details/Icon button - tonal/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Content/Home/Section 02/Frame 2608490/Details/Icon button - tonal/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Home/Section 02/Frame 2608490/Details/Icon button - tonal/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Home/Section 02/Frame 2608490/Details#2": {
+   "type": "FRAME",
+   "x": 304.5,
+   "y": 0,
+   "width": 272.5,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 02/Frame 2608490/Details#2/Text content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 224.5,
+   "height": 44,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 02/Frame 2608490/Details#2/Text content/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 224.5,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Artist",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 02/Frame 2608490/Details#2/Text content/Supporting-text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 24,
+   "width": 224.5,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Title",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 02/Frame 2608490/Details#2/Icon button - tonal": {
+   "type": "INSTANCE",
+   "x": 224.5,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - tonal",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 02/Frame 2608490/Details#2/Icon button - tonal/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Content/Home/Section 02/Frame 2608490/Details#2/Icon button - tonal/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Home/Section 02/Frame 2608490/Details#2/Icon button - tonal/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Home/Section 02/Frame 2608490/Details#3": {
+   "type": "FRAME",
+   "x": 585,
+   "y": 0,
+   "width": 120,
+   "height": 44,
+   "sizing": "fixed fixed"
+  },
+  "Content/Home/Section 02/Frame 2608490/Details#4": {
+   "type": "FRAME",
+   "x": 713,
+   "y": 0,
+   "width": 56,
+   "height": 48,
+   "sizing": "fixed fixed"
+  },
+  "Content/Home/Section 03": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 505,
+   "width": 793,
+   "height": 184,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 03/Header": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 793,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 24 0 24",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Home/Section 03/Header/Title": {
+   "type": "TEXT",
+   "x": 24,
+   "y": 10,
+   "width": 116,
+   "height": 28,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Section title",
+   "typography": "md.sys.typescale.title-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Content/Home/Section 03/Header/Icon button - standard": {
+   "type": "INSTANCE",
+   "x": 140,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 03/Header/Icon button - standard/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/Home/Section 03/Header/Icon button - standard/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Home/Section 03/Header/Icon button - standard/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Home/Section 03/Cards": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 48,
+   "width": 793,
+   "height": 136,
+   "layout.direction": "row",
+   "layout.padding": "8 24 8 24",
+   "layout.gap": 24,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "clip": true
+  },
+  "Content/Home/Section 03/Cards/Card 01": {
+   "type": "FRAME",
+   "x": 24,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 01/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 01/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 01/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 02": {
+   "type": "FRAME",
+   "x": 144,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 02/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 02/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 02/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 03": {
+   "type": "FRAME",
+   "x": 264,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 03/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 03/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 03/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 04": {
+   "type": "FRAME",
+   "x": 384,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 04/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 04/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 04/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 05": {
+   "type": "FRAME",
+   "x": 504,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 05/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 05/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 05/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 06": {
+   "type": "FRAME",
+   "x": 624,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 06/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 06/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 06/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 07": {
+   "type": "FRAME",
+   "x": 744,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 07/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 07/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 07/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 08": {
+   "type": "FRAME",
+   "x": 864,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 08/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 08/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 08/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 09": {
+   "type": "FRAME",
+   "x": 984,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 09/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 09/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 09/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 10": {
+   "type": "FRAME",
+   "x": 1104,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 10/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 10/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 10/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 11": {
+   "type": "FRAME",
+   "x": 1224,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 11/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 11/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 11/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 12": {
+   "type": "FRAME",
+   "x": 1344,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 12/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 12/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 12/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 03/Cards/Card 13": {
+   "type": "FRAME",
+   "x": 1464,
+   "y": 8,
+   "width": 96,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Content/Home/Section 03/Cards/Card 13/Item": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(a9a10aea3147aafd53eac1afe93005032b727d12/55067:102) (16)",
+   "fill": "image(FILL)"
+  },
+  "Content/Home/Section 03/Cards/Card 13/Item/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 96,
+   "constraints": "stretch scale",
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 03/Cards/Card 13/Label": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 100,
+   "width": 96,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Content/Home/Section 04": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 689,
+   "width": 793,
+   "height": 251,
+   "layout.direction": "column",
+   "layout.padding": "0 0 16 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "clip": true
+  },
+  "Content/Home/Section 04/Header": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 833,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 24 0 24",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Content/Home/Section 04/Header/Title": {
+   "type": "TEXT",
+   "x": 24,
+   "y": 10,
+   "width": 116,
+   "height": 28,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Section title",
+   "typography": "md.sys.typescale.title-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Content/Home/Section 04/Header/Icon button - standard": {
+   "type": "INSTANCE",
+   "x": 140,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 04/Header/Icon button - standard/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Content/Home/Section 04/Header/Icon button - standard/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Content/Home/Section 04/Header/Icon button - standard/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Content/Home/Section 04/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 48,
+   "width": 793,
+   "height": 187,
+   "sizing": "fill fixed"
+  },
+  "Content/Home/Section 04/Content/Card carousel": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 1404,
+   "height": 195,
+   "layout.direction": "row",
+   "layout.padding": "0 0 16 24",
+   "layout.gap": 24,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "constraints": "min min",
+   "clip": true
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 01": {
+   "type": "FRAME",
+   "x": 24,
+   "y": 0,
+   "width": 132,
+   "height": 179,
+   "layout.direction": "column",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 01/Background": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)",
+   "fill": "md.sys.color.surface-container-high",
+   "component": {
+    "ref": ".Building Blocks/Card states/Filled",
+    "page": "Cards",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 01/Background/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "layout.direction": "column",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 01/Image": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 8,
+   "width": 116,
+   "height": 119,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(c15e1badb18458209d16da6c413c58ee3e19dd83/55067:101) (8)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 01/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 135,
+   "width": 116,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 8 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 01/Text content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 108,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Artist",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 01/Text content/Description": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 108,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Song",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 02": {
+   "type": "FRAME",
+   "x": 180,
+   "y": 0,
+   "width": 132,
+   "height": 179,
+   "layout.direction": "column",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 02/Background": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)",
+   "fill": "md.sys.color.surface-container-high",
+   "component": {
+    "ref": ".Building Blocks/Card states/Filled",
+    "page": "Cards",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 02/Background/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "layout.direction": "column",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 02/Image": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 8,
+   "width": 116,
+   "height": 119,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(c15e1badb18458209d16da6c413c58ee3e19dd83/55067:101) (8)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 02/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 135,
+   "width": 116,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 8 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 02/Text content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 108,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Artist",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 02/Text content/Description": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 108,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Song",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 03": {
+   "type": "FRAME",
+   "x": 336,
+   "y": 0,
+   "width": 132,
+   "height": 179,
+   "layout.direction": "column",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 03/Background": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)",
+   "fill": "md.sys.color.surface-container-high",
+   "component": {
+    "ref": ".Building Blocks/Card states/Filled",
+    "page": "Cards",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 03/Background/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "layout.direction": "column",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 03/Image": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 8,
+   "width": 116,
+   "height": 119,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(c15e1badb18458209d16da6c413c58ee3e19dd83/55067:101) (8)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 03/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 135,
+   "width": 116,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 8 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 03/Text content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 108,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Artist",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 03/Text content/Description": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 108,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Song",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 04": {
+   "type": "FRAME",
+   "x": 492,
+   "y": 0,
+   "width": 132,
+   "height": 179,
+   "layout.direction": "column",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 04/Background": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)",
+   "fill": "md.sys.color.surface-container-high",
+   "component": {
+    "ref": ".Building Blocks/Card states/Filled",
+    "page": "Cards",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 04/Background/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "layout.direction": "column",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 04/Image": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 8,
+   "width": 116,
+   "height": 119,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(c15e1badb18458209d16da6c413c58ee3e19dd83/55067:101) (8)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 04/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 135,
+   "width": 116,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 8 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 04/Text content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 108,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Artist",
+   "typography": "mixed 14/20 tracking 0.1",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 04/Text content/Description": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 108,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Song",
+   "typography": "mixed 12/16 tracking 0.4",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 05": {
+   "type": "FRAME",
+   "x": 648,
+   "y": 0,
+   "width": 132,
+   "height": 179,
+   "layout.direction": "column",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 05/Background": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)",
+   "fill": "md.sys.color.surface-container-high",
+   "component": {
+    "ref": ".Building Blocks/Card states/Filled",
+    "page": "Cards",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 05/Background/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "layout.direction": "column",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 05/Image": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 8,
+   "width": 116,
+   "height": 119,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(c15e1badb18458209d16da6c413c58ee3e19dd83/55067:101) (8)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 05/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 135,
+   "width": 116,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 8 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 05/Text content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 108,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Artist",
+   "typography": "mixed 14/20 tracking 0.1",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 05/Text content/Description": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 108,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Song",
+   "typography": "mixed 12/16 tracking 0.4",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 06": {
+   "type": "FRAME",
+   "x": 804,
+   "y": 0,
+   "width": 132,
+   "height": 179,
+   "layout.direction": "column",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 06/Background": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)",
+   "fill": "md.sys.color.surface-container-high",
+   "component": {
+    "ref": ".Building Blocks/Card states/Filled",
+    "page": "Cards",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 06/Background/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "layout.direction": "column",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 06/Image": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 8,
+   "width": 116,
+   "height": 119,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(c15e1badb18458209d16da6c413c58ee3e19dd83/55067:101) (8)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 06/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 135,
+   "width": 116,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 8 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 06/Text content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 108,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Artist",
+   "typography": "mixed 14/20 tracking 0.1",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 06/Text content/Description": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 108,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Song",
+   "typography": "mixed 12/16 tracking 0.4",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 7": {
+   "type": "FRAME",
+   "x": 960,
+   "y": 0,
+   "width": 132,
+   "height": 179,
+   "layout.direction": "column",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 7/Background": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)",
+   "fill": "md.sys.color.surface-container-high",
+   "component": {
+    "ref": ".Building Blocks/Card states/Filled",
+    "page": "Cards",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 7/Background/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "layout.direction": "column",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 7/Image": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 8,
+   "width": 116,
+   "height": 119,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(c15e1badb18458209d16da6c413c58ee3e19dd83/55067:101) (8)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 7/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 135,
+   "width": 116,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 8 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 7/Text content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 108,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Artist",
+   "typography": "mixed 14/20 tracking 0.1",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 7/Text content/Description": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 108,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Song",
+   "typography": "mixed 12/16 tracking 0.4",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 8": {
+   "type": "FRAME",
+   "x": 1116,
+   "y": 0,
+   "width": 132,
+   "height": 179,
+   "layout.direction": "column",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 8/Background": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)",
+   "fill": "md.sys.color.surface-container-high",
+   "component": {
+    "ref": ".Building Blocks/Card states/Filled",
+    "page": "Cards",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 8/Background/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "layout.direction": "column",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 8/Image": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 8,
+   "width": 116,
+   "height": 119,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(c15e1badb18458209d16da6c413c58ee3e19dd83/55067:101) (8)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 8/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 135,
+   "width": 116,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 8 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 8/Text content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 108,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Artist",
+   "typography": "mixed 14/20 tracking 0.1",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 8/Text content/Description": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 108,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Song",
+   "typography": "mixed 12/16 tracking 0.4",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 9": {
+   "type": "FRAME",
+   "x": 1272,
+   "y": 0,
+   "width": 132,
+   "height": 179,
+   "layout.direction": "column",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 9/Background": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "clip": true,
+   "shape": "var(456d41a4999f543955ca6b9f406c1295615b4e04/55067:100) (12)",
+   "fill": "md.sys.color.surface-container-high",
+   "component": {
+    "ref": ".Building Blocks/Card states/Filled",
+    "page": "Cards",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "State": "Enabled"
+   }
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 9/Background/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 132,
+   "height": 180,
+   "layout.direction": "column",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 9/Image": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 8,
+   "width": 116,
+   "height": 119,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "var(c15e1badb18458209d16da6c413c58ee3e19dd83/55067:101) (8)",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 9/Text content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 135,
+   "width": 116,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "0 8 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 9/Text content/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 108,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Artist",
+   "typography": "mixed 14/20 tracking 0.1",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Content/Home/Section 04/Content/Card carousel/Card 9/Text content/Description": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 20,
+   "width": 108,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Song",
+   "typography": "mixed 12/16 tracking 0.4",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Navigation Rail": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 67,
+   "width": 96,
+   "height": 800,
+   "layout.direction": "column",
+   "layout.padding": "44 0 56 0",
+   "layout.gap": 40,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "min min",
+   "clip": true,
+   "shape.smoothing": 0.5,
+   "component": {
+    "ref": "Navigation Rail",
+    "page": "Navigation",
+    "variant": {
+     "Alignment": "Top",
+     "Nav items": "3"
+    }
+   },
+   "component.props": {
+    "Show Menu": true,
+    "Show FAB": true,
+    "Alignment": "Top",
+    "Nav items": "3"
+   }
+  },
+  "Navigation Rail/Menu & Fab": {
+   "type": "FRAME",
+   "x": 20,
+   "y": 44,
+   "width": 56,
+   "height": 116,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Navigation Rail/Menu & Fab/Icon button": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Square",
+     "Size": "Medium",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "menu",
+    "Type": "Square",
+    "Size": "Medium",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "bindings": {
+    "visible": "Show Menu"
+   }
+  },
+  "Navigation Rail/Menu & Fab/Icon button/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": 16
+  },
+  "Navigation Rail/Menu & Fab/Icon button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Navigation Rail/Menu & Fab/Icon button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "menu",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Navigation Rail/Menu & Fab/FAB": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 60,
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.large (16)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": "FAB",
+    "page": "Buttons",
+    "variant": {
+     "Size": "Default",
+     "Color": "Primary container",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "edit",
+    "Size": "Default",
+    "Color": "Primary container",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show FAB"
+   }
+  },
+  "Navigation Rail/Menu & Fab/FAB/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug fixed",
+   "shape": "md.sys.shape.corner.large (16)"
+  },
+  "Navigation Rail/Menu & Fab/FAB/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "icon": "edit-2",
+   "icon.color": "md.sys.color.on-primary-container",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Navigation Rail/Segments": {
+   "type": "SLOT",
+   "x": 0,
+   "y": 200,
+   "width": 96,
+   "height": 200,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Segments"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 01": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 64,
+   "layout.direction": "column",
+   "layout.padding": "6 0 6 0",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "component": {
+    "ref": "Building Blocks/Navigation rail/Vertical nav item",
+    "page": "Navigation",
+    "variant": {
+     "State": "Enabled",
+     "Badge": "None",
+     "Selected": "True",
+     "Show label": "True"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars",
+    "Icon (selected)": "stars_filled",
+    "Label text": "Label",
+    "State": "Enabled",
+    "Badge": "None",
+    "Selected": "True",
+    "Show label": "True"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 01/Icon container": {
+   "type": "FRAME",
+   "x": 20,
+   "y": 6,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16,
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Navigation Rail/Segments/Nav item 01/Icon container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Navigation Rail/Segments/Nav item 01/Icon container/State layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "opacity": "0",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 01/Icon container/State layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon (selected)"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 01/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 42,
+   "width": 96,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.secondary",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 02": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 68,
+   "width": 96,
+   "height": 64,
+   "layout.direction": "column",
+   "layout.padding": "6 0 6 0",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "component": {
+    "ref": "Building Blocks/Navigation rail/Vertical nav item",
+    "page": "Navigation",
+    "variant": {
+     "State": "Enabled",
+     "Badge": "None",
+     "Selected": "False",
+     "Show label": "True"
+    }
+   },
+   "component.props": {
+    "Icon": "stars",
+    "Show focus indicator": false,
+    "Icon (selected)": "stars_filled",
+    "Label text": "Label",
+    "State": "Enabled",
+    "Badge": "None",
+    "Selected": "False",
+    "Show label": "True"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 02/Icon container": {
+   "type": "FRAME",
+   "x": 20,
+   "y": 6,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "Navigation Rail/Segments/Nav item 02/Icon container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Navigation Rail/Segments/Nav item 02/Icon container/State layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "opacity": "0",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon (selected)"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 02/Icon container/State layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 02/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 42,
+   "width": 96,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 03": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 136,
+   "width": 96,
+   "height": 64,
+   "layout.direction": "column",
+   "layout.padding": "6 0 6 0",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "component": {
+    "ref": "Building Blocks/Navigation rail/Vertical nav item",
+    "page": "Navigation",
+    "variant": {
+     "State": "Enabled",
+     "Badge": "None",
+     "Selected": "False",
+     "Show label": "True"
+    }
+   },
+   "component.props": {
+    "Icon": "stars",
+    "Show focus indicator": false,
+    "Icon (selected)": "stars_filled",
+    "Label text": "Label",
+    "State": "Enabled",
+    "Badge": "None",
+    "Selected": "False",
+    "Show label": "True"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 03/Icon container": {
+   "type": "FRAME",
+   "x": 20,
+   "y": 6,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "Navigation Rail/Segments/Nav item 03/Icon container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Navigation Rail/Segments/Nav item 03/Icon container/State layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "opacity": "0",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon (selected)"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 03/Icon container/State layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Navigation Rail/Segments/Nav item 03/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 42,
+   "width": 96,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Chrome browser bar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 905,
+   "height": 68,
+   "layout.direction": "row",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "constraints": "stretch min",
+   "fill": "md.sys.color.surface",
+   "elevation": "0px 0.59px 0px 0px #00000026, inset 0px -0.59px 0px 0px #0000000d"
+  },
+  "Chrome browser bar/Icons": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 22,
+   "width": 96,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Chrome browser bar/Icons/back": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/Icons/back/icon": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 4,
+   "width": 16,
+   "height": 16,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.outline",
+   "path.fill": [
+    "M16 7 L3.83 7 L9.42 1.41 L8 0 L0 8 L8 16 L9.41 14.59 L3.83 9 L16 9 L16 7 Z"
+   ]
+  },
+  "Chrome browser bar/Icons/forward": {
+   "type": "FRAME",
+   "x": 36,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/Icons/forward/icon": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 4,
+   "width": 16,
+   "height": 16,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.outline",
+   "path.fill": [
+    "M8 0 L6.59 1.41 L12.17 7 L0 7 L0 9 L12.17 9 L6.59 14.59 L8 16 L16 8 L8 0 Z"
+   ]
+  },
+  "Chrome browser bar/Icons/refresh": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/Icons/refresh/icon": {
+   "type": "VECTOR",
+   "x": 4.01,
+   "y": 4,
+   "width": 15.99,
+   "height": 16,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.outline",
+   "path.fill": [
+    "M13.64 2.35 C12.19 0.9 10.2 0 7.99 0 C3.57 0 0 3.58 0 8 C0 12.42 3.57 16 7.99 16 C11.72 16 14.83 13.45 15.72 10 L13.64 10 C12.82 12.33 10.6 14 7.99 14 C4.68 14 1.99 11.31 1.99 8 C1.99 4.69 4.68 2 7.99 2 C9.65 2 11.13 2.69 12.21 3.78 L8.99 7 L15.99 7 L15.99 0 L13.64 2.35 Z"
+   ]
+  },
+  "Chrome browser bar/Address Bar": {
+   "type": "FRAME",
+   "x": 128,
+   "y": 16,
+   "width": 677,
+   "height": 36,
+   "layout.direction": "row",
+   "layout.padding": "6 16 6 16",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "clip": true,
+   "shape": 46.08,
+   "fill": "md.sys.color.surface-container"
+  },
+  "Chrome browser bar/Address Bar/URL": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 6,
+   "width": 625,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug"
+  },
+  "Chrome browser bar/Address Bar/URL/lock": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4.32,
+   "width": 15.36,
+   "height": 15.36,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/Address Bar/URL/lock/icon": {
+   "type": "VECTOR",
+   "x": 2.56,
+   "y": 0.64,
+   "width": 10.24,
+   "height": 13.44,
+   "constraints": "scale scale",
+   "opacity": "0.65",
+   "fill": "md.sys.color.on-surface-variant",
+   "path.fill": [
+    "M8.96 4.48 L8.32 4.48 L8.32 3.2 C8.32 1.4336 6.8864 0 5.12 0 C3.3536 0 1.92 1.4336 1.92 3.2 L1.92 4.48 L1.28 4.48 C0.576 4.48 0 5.056 0 5.76 L0 12.16 C0 12.864 0.576 13.44 1.28 13.44 L8.96 13.44 C9.664 13.44 10.24 12.864 10.24 12.16 L10.24 5.76 C10.24 5.056 9.664 4.48 8.96 4.48 Z M5.12 10.24 C4.416 10.24 3.84 9.664 3.84 8.96 C3.84 8.256 4.416 7.68 5.12 7.68 C5.824 7.68 6.4 8.256 6.4 8.96 C6.4 9.664 5.824 10.24 5.12 10.24 Z M7.104 4.48 L3.136 4.48 L3.136 3.2 C3.136 2.1056 4.0256 1.216 5.12 1.216 C6.2144 1.216 7.104 2.1056 7.104 3.2 L7.104 4.48 Z"
+   ]
+  },
+  "Chrome browser bar/Address Bar/URL/Text": {
+   "type": "TEXT",
+   "x": 23.36,
+   "y": 0,
+   "width": 601.64,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "www.url.com",
+   "typography": "md.sys.typescale.body-large",
+   "text.autosize": "height"
+  },
+  "Chrome browser bar/Address Bar/star": {
+   "type": "FRAME",
+   "x": 641,
+   "y": 8,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/Address Bar/star/icon": {
+   "type": "VECTOR",
+   "x": 1.67,
+   "y": 1.67,
+   "width": 16.67,
+   "height": 15.83,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.outline",
+   "path.fill": [
+    "M16.6667 6.03333 L10.675 5.51667 L8.33333 0 L5.99167 5.525 L0 6.03333 L4.55 9.975 L3.18333 15.8333 L8.33333 12.725 L13.4833 15.8333 L12.125 9.975 L16.6667 6.03333 Z M8.33333 11.1667 L5.2 13.0583 L6.03333 9.49167 L3.26667 7.09167 L6.91667 6.775 L8.33333 3.41667 L9.75833 6.78333 L13.4083 7.1 L10.6417 9.5 L11.475 13.0667 L8.33333 11.1667 Z"
+   ]
+  },
+  "Chrome browser bar/Avatar": {
+   "type": "FRAME",
+   "x": 821,
+   "y": 20,
+   "width": 28,
+   "height": 28,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (109.09)",
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Avatar/M": {
+   "type": "TEXT",
+   "x": 7.18,
+   "y": 2.82,
+   "width": 14,
+   "height": 24,
+   "constraints": "center center",
+   "fill": "#ffffff",
+   "text": "M",
+   "typography": "mixed 16/24 tracking 0.5",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Chrome browser bar/more": {
+   "type": "FRAME",
+   "x": 865,
+   "y": 22,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Chrome browser bar/more/icon": {
+   "type": "VECTOR",
+   "x": 10,
+   "y": 4,
+   "width": 4,
+   "height": 16,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.outline",
+   "path.fill": [
+    "M2 4 C3.1 4 4 3.1 4 2 C4 0.9 3.1 0 2 0 C0.9 0 0 0.9 0 2 C0 3.1 0.9 4 2 4 Z M2 6 C0.9 6 0 6.9 0 8 C0 9.1 0.9 10 2 10 C3.1 10 4 9.1 4 8 C4 6.9 3.1 6 2 6 Z M2 12 C0.9 12 0 12.9 0 14 C0 15.1 0.9 16 2 16 C3.1 16 4 15.1 4 14 C4 12.9 3.1 12 2 12 Z"
+   ]
+  }
+ }
+}

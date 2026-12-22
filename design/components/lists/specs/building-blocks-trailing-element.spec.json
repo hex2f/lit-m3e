@@ -1,0 +1,6440 @@
+{
+ "name": "Building blocks/Trailing element",
+ "figma": {
+  "id": "59106:13356",
+  "key": "783f20b698798e23064b827d1cb15b6207087a2a",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59106-13356"
+ },
+ "props": {
+  "Show trailing text": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Trailing text": {
+   "type": "TEXT",
+   "default": "⌘C"
+  },
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "arrow_right"
+  },
+  "Content": {
+   "type": "SLOT"
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Icon",
+   "options": [
+    "Accordion button",
+    "Checkbox",
+    "Icon",
+    "Icon button",
+    "Radio",
+    "Switch",
+    "Slot",
+    "Trailing text only"
+   ]
+  }
+ },
+ "axes": [
+  "Type"
+ ],
+ "defaultVariant": {
+  "Type": "Icon"
+ },
+ "variants": [
+  {
+   "id": "59106:13357",
+   "values": {
+    "Type": "Icon"
+   },
+   "size": [
+    49,
+    28
+   ]
+  },
+  {
+   "id": "59106:13360",
+   "values": {
+    "Type": "Trailing text only"
+   },
+   "size": [
+    21,
+    28
+   ]
+  },
+  {
+   "id": "59106:13362",
+   "values": {
+    "Type": "Checkbox"
+   },
+   "size": [
+    77,
+    48
+   ]
+  },
+  {
+   "id": "59106:13365",
+   "values": {
+    "Type": "Radio"
+   },
+   "size": [
+    77,
+    48
+   ]
+  },
+  {
+   "id": "59106:13368",
+   "values": {
+    "Type": "Switch"
+   },
+   "size": [
+    81,
+    32
+   ]
+  },
+  {
+   "id": "59106:13371",
+   "values": {
+    "Type": "Icon button"
+   },
+   "size": [
+    77,
+    40
+   ]
+  },
+  {
+   "id": "59106:13374",
+   "values": {
+    "Type": "Accordion button"
+   },
+   "size": [
+    32,
+    40
+   ]
+  },
+  {
+   "id": "59106:13376",
+   "values": {
+    "Type": "Slot"
+   },
+   "size": [
+    53,
+    40
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 49,
+     "Trailing text only": 21,
+     "Checkbox": 77,
+     "Radio": 77,
+     "Switch": 81,
+     "Icon button": 77,
+     "Accordion button": 32,
+     "Slot": 53
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 28,
+     "Trailing text only": 28,
+     "Checkbox": 48,
+     "Radio": 48,
+     "Switch": 32,
+     "Icon button": 40,
+     "Accordion button": 40,
+     "Slot": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "row",
+     "Trailing text only": "column",
+     "Checkbox": "row",
+     "Radio": "row",
+     "Switch": "row",
+     "Icon button": "row",
+     "Accordion button": "row",
+     "Slot": "column"
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 8,
+     "Trailing text only": 4,
+     "Checkbox": 8,
+     "Radio": 8,
+     "Switch": 8,
+     "Icon button": 8,
+     "Accordion button": 8,
+     "Slot": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "max",
+     "Trailing text only": "center",
+     "Checkbox": "max",
+     "Radio": "max",
+     "Switch": "max",
+     "Icon button": "max",
+     "Accordion button": "center",
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "center",
+     "Trailing text only": "min",
+     "Checkbox": "center",
+     "Radio": "center",
+     "Switch": "center",
+     "Icon button": "center",
+     "Accordion button": "center",
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "hug hug",
+     "Trailing text only": "hug hug",
+     "Checkbox": "hug hug",
+     "Radio": "hug hug",
+     "Switch": "hug hug",
+     "Icon button": "hug hug",
+     "Accordion button": "fixed fixed",
+     "Slot": "hug hug"
+    }
+   },
+   "minHeight": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 28,
+     "Trailing text only": 28,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "minWidth": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 32,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": true,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 12
+    }
+   }
+  },
+  "Content": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "SLOT"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 53
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 8
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "max"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "hug hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": true
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": {
+      "slotContentId": "Content"
+     }
+    }
+   }
+  },
+  "Content/Slot-component": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 53
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "layout.reverseZ": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": true
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "fixed hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 12
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "md.sys.color.primary-container"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 2
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "inside"
+    }
+   },
+   "stroke.dash": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "8 4"
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": {
+      "ref": "Shared Building Blocks/Slot-component",
+      "page": "Utilities"
+     }
+    }
+   }
+  },
+  "Content/Slot-component/Text": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 12.5
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 12
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 29
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 16
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "hug hug"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center center"
+    }
+   }
+  },
+  "Content/Slot-component/Text/Icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "FRAME"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": true
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 100
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 40
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": true
+    }
+   }
+  },
+  "Content/Slot-component/Text/Icon/icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 3.33
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 6.67
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 33.33
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 26.67
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": [
+      "M8.125 26.6667 L0 18.5417 L8.125 10.375 L10.0833 12.3333 L5.29167 17.125 L18.0417 17.125 L18.0417 19.9167 L5.29167 19.9167 L10.0833 24.7083 L8.125 26.6667 Z M25.2083 16.2917 L23.25 14.3333 L28.0417 9.54167 L15.2917 9.54167 L15.2917 6.75 L28.0417 6.75 L23.25 1.95833 L25.2083 0 L33.3333 8.125 L25.2083 16.2917 Z"
+     ]
+    }
+   }
+  },
+  "Content/Slot-component/Text/Slot": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 29
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 16
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "slot"
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "Roboto Mono/Bold 12/16 tracking 0%"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "width_and_height"
+    }
+   }
+  },
+  "Content/Slot-component/Text/Replace this subcomponent in the variant properties with one you’ve built locally.": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "TEXT"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": true
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 64
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 240
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 48
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "maxWidth": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 240
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "Replace this subcomponent in the variant properties with one you’ve built locally."
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "Roboto Mono/Regular 11/16 tracking 0%"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "width_and_height"
+    }
+   }
+  },
+  "Content/Slot-component/Safety-zone": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "FRAME"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": true
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 16
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 16
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 328
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 347
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 8
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "md.sys.color.primary-container"
+    }
+   }
+  },
+  "Content/Slot-component/Safety pattern": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "FRAME"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": true
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 53
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "12 12 12 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "stretch stretch"
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": 4
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": "image(TILE) / 60%"
+    }
+   }
+  },
+  "Accordion buttton": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "INSTANCE",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 0,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 0,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 32,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 40,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "row",
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "0 0 0 0",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 8,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "center",
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "center",
+     "Slot": null
+    }
+   },
+   "layout.reverseZ": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": true,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "fixed fixed",
+     "Slot": null
+    }
+   },
+   "minWidth": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 32,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": true,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 60,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "md.sys.color.surface",
+     "Slot": null
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": {
+      "ref": "Building blocks/List item/Accordion buttton",
+      "page": "Lists",
+      "variant": {
+       "Type": "Expand",
+       "State": "Enabled"
+      }
+     },
+     "Slot": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": {
+      "Type": "Expand",
+      "State": "Enabled"
+     },
+     "Slot": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": true,
+     "Slot": null
+    }
+   }
+  },
+  "Accordion buttton/Content": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "FRAME",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 0,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 4,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 32,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 32,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "column",
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "0 0 0 0",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 0,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "center",
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "center",
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "fixed hug",
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": true,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "full (100)",
+     "Slot": null
+    }
+   }
+  },
+  "Accordion buttton/Content/State-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "FRAME",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 0,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 0,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 32,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 32,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "row",
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "0 0 0 0",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 0,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "center",
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "center",
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "fill fixed",
+     "Slot": null
+    }
+   }
+  },
+  "Accordion buttton/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "INSTANCE",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 6,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 6,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 20,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": 20,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "fixed fixed",
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": true,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "keyboard_arrow_down",
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": "md.sys.color.on-surface-variant",
+     "Slot": null
+    }
+   }
+  },
+  "Trailing text": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "TEXT",
+     "Trailing text only": "TEXT",
+     "Checkbox": "TEXT",
+     "Radio": "TEXT",
+     "Switch": "TEXT",
+     "Icon button": "TEXT",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 0,
+     "Trailing text only": 0,
+     "Checkbox": 0,
+     "Radio": 0,
+     "Switch": 0,
+     "Icon button": 0,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 4,
+     "Trailing text only": 4,
+     "Checkbox": 14,
+     "Radio": 14,
+     "Switch": 6,
+     "Icon button": 10,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 21,
+     "Trailing text only": 21,
+     "Checkbox": 21,
+     "Radio": 21,
+     "Switch": 21,
+     "Icon button": 21,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 20,
+     "Trailing text only": 20,
+     "Checkbox": 20,
+     "Radio": 20,
+     "Switch": 20,
+     "Icon button": 20,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "hug hug",
+     "Trailing text only": "hug hug",
+     "Checkbox": "hug hug",
+     "Radio": "hug hug",
+     "Switch": "hug hug",
+     "Icon button": "hug hug",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "md.sys.color.on-surface-variant",
+     "Trailing text only": "md.sys.color.on-surface-variant",
+     "Checkbox": "md.sys.color.on-surface-variant",
+     "Radio": "md.sys.color.on-surface-variant",
+     "Switch": "md.sys.color.on-surface-variant",
+     "Icon button": "md.sys.color.on-surface-variant",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "⌘C",
+     "Trailing text only": "⌘C",
+     "Checkbox": "⌘C",
+     "Radio": "⌘C",
+     "Switch": "⌘C",
+     "Icon button": "⌘C",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "md.sys.typescale.label-large",
+     "Trailing text only": "md.sys.typescale.label-large",
+     "Checkbox": "md.sys.typescale.label-large",
+     "Radio": "md.sys.typescale.label-large",
+     "Switch": "md.sys.typescale.label-large",
+     "Icon button": "md.sys.typescale.label-large",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "right",
+     "Trailing text only": "right",
+     "Checkbox": "right",
+     "Radio": "right",
+     "Switch": "right",
+     "Icon button": "right",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "center",
+     "Trailing text only": "center",
+     "Checkbox": "center",
+     "Radio": "center",
+     "Switch": "center",
+     "Icon button": "center",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "width_and_height",
+     "Trailing text only": "width_and_height",
+     "Checkbox": "width_and_height",
+     "Radio": "width_and_height",
+     "Switch": "width_and_height",
+     "Icon button": "width_and_height",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": {
+      "visible": "Show trailing text",
+      "characters": "Trailing text"
+     },
+     "Trailing text only": {
+      "characters": "Trailing text"
+     },
+     "Checkbox": {
+      "visible": "Show trailing text",
+      "characters": "Trailing text"
+     },
+     "Radio": {
+      "visible": "Show trailing text",
+      "characters": "Trailing text"
+     },
+     "Switch": {
+      "visible": "Show trailing text",
+      "characters": "Trailing text"
+     },
+     "Icon button": {
+      "visible": "Show trailing text",
+      "characters": "Trailing text"
+     },
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Icon button - tonal": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "INSTANCE",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 29,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 0,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 48,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 40,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "row",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "0 0 0 0",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 0,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "center",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "center",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "fixed hug",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": {
+      "ref": "Icon button - tonal",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Narrow",
+       "State": "Enabled"
+      }
+     },
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Narrow",
+      "State": "Enabled"
+     },
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": true,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Icon button - tonal/Content": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "FRAME",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 8,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 0,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 32,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 40,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "column",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "0 0 0 0",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 0,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "center",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "center",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "fixed hug",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": true,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "full (100)",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "md.sys.color.secondary-container",
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Icon button - tonal/Content/State-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "FRAME",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 0,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 0,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 32,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 40,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "row",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "10 10 10 10",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 0,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "center",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "center",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "fill fixed",
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Icon button - tonal/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "INSTANCE",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 4,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 8,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 24,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": 24,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "fixed fixed",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": true,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "stars_filled",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": "md.sys.color.on-secondary-container",
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": {
+      "mainComponent": "Icon"
+     },
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Switch": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "INSTANCE",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 29,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 0,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 52,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 32,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "row",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "2 4 2 4",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 0,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "max",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "fixed fixed",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "full (100)",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "md.sys.color.primary",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": {
+      "ref": "Switch",
+      "page": "Switch",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled",
+       "Icon": "False"
+      }
+     },
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": {
+      "Show focus indicator": false,
+      "Selected": "True",
+      "State": "Enabled",
+      "Icon": "False"
+     },
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": true,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Switch/Handle": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "FRAME",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 4,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 2,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 44,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 28,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "fill fill",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Switch/Handle/Target": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "FRAME",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 8,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": -10,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 48,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 48,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "row",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "4 4 4 4",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 0,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "hug hug",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "max center",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Switch/Handle/Target/State-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "FRAME",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 4,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 4,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 40,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 40,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "column",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "8 8 8 8",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 8,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "hug hug",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "full (100)",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Switch/Handle/Target/State-layer/Handle shape": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "FRAME",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 8,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 8,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 24,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 24,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "row",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "11 11 11 11",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 0,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "hug hug",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": true,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 24,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "md.sys.color.on-primary",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Switch/Handle/Target/State-layer/Handle shape/Container": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "RECTANGLE",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 11,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 11,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 2,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 2,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "fixed fixed",
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 23,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Radio buttons": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "INSTANCE",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 29,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 48,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 48,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "row",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "0 0 0 0",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "fixed fixed",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": {
+      "ref": "Radio buttons",
+      "page": "Radio button",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled"
+      }
+     },
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": {
+      "Show focus indicator": false,
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": true,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Radio buttons/container": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "FRAME",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 4,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 4,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 40,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 40,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "row",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "0 0 0 0",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "hug hug",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": true,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "full (100)",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Radio buttons/container/state-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "FRAME",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 40,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 40,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "row",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "8 8 8 8",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "hug hug",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Radio buttons/container/state-layer/icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "INSTANCE",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 8,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 8,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 24,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": 24,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "fixed fixed",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "radio_button_checked",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": "md.sys.color.primary",
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Checkboxes": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "INSTANCE",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 29,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 0,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 48,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 48,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "column",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "4 4 4 4",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 0,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "center",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "center",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "hug hug",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": {
+      "ref": "Checkboxes",
+      "page": "Checkboxes",
+      "variant": {
+       "Type": "Selected",
+       "State": "Enabled"
+      }
+     },
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": {
+      "Show focus indicator": false,
+      "Type": "Selected",
+      "State": "Enabled"
+     },
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": true,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Checkboxes/state-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "FRAME",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 4,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 4,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 40,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 40,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "row",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "11 11 11 11",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 0,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "center",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "center",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "hug hug",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "full (100)",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Checkboxes/state-layer/container": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "RECTANGLE",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 11,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 11,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 18,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 18,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "fixed fixed",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 2,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "md.sys.color.primary",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Checkboxes/state-layer/check_small": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "INSTANCE",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 8,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 8,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 24,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": 24,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "fixed fixed",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": true,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "center center",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": true,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "check_small",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Trailing text only": null,
+     "Checkbox": "md.sys.color.on-primary",
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  },
+  "Icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "INSTANCE",
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 29,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 4,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 20,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 20,
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "fixed fixed",
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "arrow_right",
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "md.sys.color.on-surface-variant",
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": {
+      "mainComponent": "Icon"
+     },
+     "Trailing text only": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Icon button": null,
+     "Accordion button": null,
+     "Slot": null
+    }
+   }
+  }
+ }
+}

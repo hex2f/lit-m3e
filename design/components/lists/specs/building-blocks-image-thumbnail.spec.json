@@ -1,0 +1,45 @@
+{
+ "name": ".Building Blocks/image-Thumbnail",
+ "figma": {
+  "id": "51964:70966",
+  "key": "ea3c9ed61ef3572b37af6dbc8686bf5b386a96a6",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51964-70966"
+ },
+ "section": "Baseline",
+ "description": "Image thumbnail \n-- \nReplace fill with Image Fill of your choice",
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "51964:70966",
+   "size": [
+    56,
+    56
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Thumbnail": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 56,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  }
+ }
+}

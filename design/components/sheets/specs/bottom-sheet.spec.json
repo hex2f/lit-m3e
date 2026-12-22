@@ -1,0 +1,273 @@
+{
+ "name": "Bottom sheet",
+ "figma": {
+  "id": "51827:5859",
+  "key": "afa8daafccbef44c844ee17c88bcdfbe30d2a0e2",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51827-5859"
+ },
+ "description": "Bottom sheets are surfaces containing supplementary content, anchored to the bottom of the screen.\n\n\n🛠 Additional options\nDrag handle - can be toggled to hide or show",
+ "docs": [
+  "https://m3.material.io/components/bottom-sheets/overview"
+ ],
+ "props": {
+  "Show drag handle": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Content": {
+   "type": "SLOT"
+  },
+  "Modal": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "False",
+    "True"
+   ]
+  }
+ },
+ "axes": [
+  "Modal"
+ ],
+ "defaultVariant": {
+  "Modal": "False"
+ },
+ "variants": [
+  {
+   "id": "51827:5863",
+   "values": {
+    "Modal": "True"
+   },
+   "size": [
+    412,
+    480
+   ]
+  },
+  {
+   "id": "51827:5860",
+   "values": {
+    "Modal": "False"
+   },
+   "size": [
+    412,
+    480
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 412,
+   "height": 480,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fixed hug"
+  },
+  "Bottom Sheet": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 412,
+   "height": 480,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "clip": true,
+   "shape": "28 28 0 0",
+   "fill": "md.sys.color.surface-container-low",
+   "elevation": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": null,
+     "False": "md.sys.elevation.level3"
+    }
+   }
+  },
+  "Bottom Sheet/Header": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 412,
+   "height": 36,
+   "layout.direction": "column",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug"
+  },
+  "Bottom Sheet/Header/Drag handle": {
+   "type": "RECTANGLE",
+   "x": 190,
+   "y": 16,
+   "width": 32,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "shape": "full (100)",
+   "fill": "md.sys.color.outline",
+   "bindings": {
+    "visible": "Show drag handle"
+   }
+  },
+  "Bottom Sheet/Content": {
+   "type": "SLOT",
+   "x": 0,
+   "y": 36,
+   "width": 412,
+   "height": 444,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Bottom Sheet/Content/Content": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 412,
+   "height": 444,
+   "sizing": "fill fixed",
+   "clip": true,
+   "component": {
+    "ref": "Building Blocks/Bottom sheets/Content",
+    "page": "Sheets",
+    "variant": {
+     "Layout": "Empty"
+    }
+   },
+   "component.props": {
+    "Slot swap": "Shared Building Blocks/Slot-component",
+    "Layout": "Empty"
+   }
+  },
+  "Scrim": {
+   "type": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": "INSTANCE",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": -40,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": -314,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": 492,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": 794,
+     "False": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": "fixed fixed",
+     "False": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": true,
+     "False": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": "stretch stretch",
+     "False": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": "0.32",
+     "False": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": true,
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": "md.sys.color.scrim",
+     "False": null
+    }
+   },
+   "component": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": {
+      "ref": "Scrim",
+      "page": "Utilities"
+     },
+     "False": null
+    }
+   }
+  }
+ }
+}

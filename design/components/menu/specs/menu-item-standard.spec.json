@@ -512,11 +512,11 @@
     ],
     "values": {
      "False": {
-      "Icon": "54616:25411",
+      "Icon": "stars",
       "Type": "Icon"
      },
      "True": {
-      "Icon": "54616:25409",
+      "Icon": "stars_filled",
       "Type": "Icon"
      }
     }
@@ -667,6 +667,45 @@
     }
    }
   },
+  "Content/State Layer/Content/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 20,
+   "width": 62.5,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": "md.sys.color.tertiary"
+    }
+   },
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": null,
+     "Disabled": "0.38",
+     "Active": null
+    }
+   }
+  },
   "Content/State Layer/Trailing element": {
    "type": "INSTANCE",
    "x": 188,
@@ -687,7 +726,7 @@
     }
    },
    "component.props": {
-    "Icon": "54616:25423",
+    "Icon": "arrow_right",
     "Trailing text": "⌘C",
     "Show trailing text": false,
     "Type": "Icon"
@@ -708,6 +747,33 @@
      "Disabled": "0.38",
      "Active": null
     }
+   }
+  },
+  "Content/State Layer/Trailing element/Trailing text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 21,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": "md.sys.color.on-tertiary-container"
+    }
+   },
+   "text": "⌘C",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "right",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing text",
+    "characters": "Trailing text"
    }
   },
   "Content/State Layer/Trailing element/Icon": {
@@ -855,17 +921,27 @@
      "Active | False": null
     }
    },
-   "pathMissing": {
+   "path.fill": {
     "by": [
-     "State"
+     "State",
+     "Selected"
     ],
     "values": {
-     "Enabled": null,
-     "Hovered": null,
-     "Focused": null,
-     "Pressed": true,
-     "Disabled": null,
-     "Active": null
+     "Enabled | False": null,
+     "Enabled | True": null,
+     "Hovered | False": null,
+     "Hovered | True": null,
+     "Focused | False": null,
+     "Focused | True": null,
+     "Pressed | False": [
+      "M183.5 3.5 L183.5 25 C183.5 27.2091 181.709 29 179.5 29 L0 29 C0 9.11775 59.9333 0 134.481 0 C156.841 0 164.93 0.933484 183.5 3.5 Z"
+     ],
+     "Pressed | True": [
+      "M183.5 3.5 L183.5 17 C183.5 23.6274 178.127 29 171.5 29 L0 29 C0 9.11775 59.9333 0 134.481 0 C156.841 0 164.93 0.933484 183.5 3.5 Z"
+     ],
+     "Disabled | False": null,
+     "Disabled | True": null,
+     "Active | False": null
     }
    }
   },
@@ -891,6 +967,21 @@
    "bindings": {
     "visible": "Show divider"
    }
+  },
+  "Divider/Divider": {
+   "type": "LINE",
+   "x": 16,
+   "y": 1,
+   "width": 204,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L204 0 L204 -0.5 L204 -1 L0 -1 L0 -0.5 Z"
+   ]
   }
  }
 }

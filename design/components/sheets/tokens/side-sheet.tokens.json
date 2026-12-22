@@ -1,0 +1,189 @@
+{
+ "component": "Side Sheet",
+ "figmaId": "53198:27851",
+ "axes": [
+  "Type",
+  "Show back"
+ ],
+ "parts": {
+  "root": {
+   "width": 320,
+   "height": 700,
+   "layout.padding": "0 0 20 0",
+   "layout.gap": 0,
+   "maxWidth": 400,
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Modal": 16,
+     "Standard": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Modal": "md.sys.color.surface-container-low",
+     "Standard": "md.sys.color.surface"
+    }
+   }
+  },
+  "Header": {
+   "width": 320,
+   "height": 76,
+   "layout.padding": {
+    "by": [
+     "Show back"
+    ],
+    "values": {
+     "False": "12 12 16 24",
+     "True": "12 12 16 4"
+    }
+   },
+   "layout.gap": 0
+  },
+  "Header/Back affordance": {
+   "width": {
+    "by": [
+     "Show back"
+    ],
+    "values": {
+     "False": null,
+     "True": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Show back"
+    ],
+    "values": {
+     "False": null,
+     "True": 48
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Show back"
+    ],
+    "values": {
+     "False": null,
+     "True": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Show back"
+    ],
+    "values": {
+     "False": null,
+     "True": 0
+    }
+   }
+  },
+  "Header/Content": {
+   "width": {
+    "by": [
+     "Show back"
+    ],
+    "values": {
+     "False": 236,
+     "True": 208
+    }
+   },
+   "height": 40,
+   "layout.padding": "12 0 0 0",
+   "layout.gap": 0
+  },
+  "Header/Content/Headline text": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.title-large"
+  },
+  "Header/Close affordance": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content": {
+   "width": 320,
+   "height": 543,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/Content": {
+   "width": 320,
+   "height": 543
+  },
+  "Actions": {
+   "width": 320,
+   "height": 61,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Actions/Horizontal divider": {
+   "width": 320,
+   "height": 1,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Actions/Buttons": {
+   "width": 320,
+   "height": 60,
+   "layout.padding": "12 24 0 24",
+   "layout.gap": 8
+  },
+  "Actions/Buttons/Primary button": {
+   "width": 63,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Actions/Buttons/Secondary button": {
+   "width": 76,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Vertical divider": {
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Modal": null,
+     "Standard": 1
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Modal": null,
+     "Standard": 701
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Modal": null,
+     "Standard": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Modal": null,
+     "Standard": 0
+    }
+   }
+  }
+ }
+}

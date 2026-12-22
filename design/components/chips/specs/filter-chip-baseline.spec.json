@@ -14,11 +14,11 @@
  "props": {
   "Trailing icon": {
    "type": "INSTANCE_SWAP",
-   "default": "54616:25429"
+   "default": "arrow_drop_down"
   },
   "Leading icon": {
    "type": "INSTANCE_SWAP",
-   "default": "54616:25441"
+   "default": "local_taxi"
   },
   "Label text": {
    "type": "TEXT",
@@ -1097,6 +1097,26 @@
      "False": "local_taxi"
     }
    },
+   "icon.color": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Disabled | True": null,
+     "Dragged | True": null,
+     "Pressed | True": null,
+     "Focused | True": null,
+     "Hovered | True": null,
+     "Enabled | True": null,
+     "Disabled | False": "md.sys.color.on-surface",
+     "Dragged | False": "md.sys.color.primary",
+     "Pressed | False": "md.sys.color.primary",
+     "Focused | False": "md.sys.color.primary",
+     "Hovered | False": "md.sys.color.primary",
+     "Enabled | False": "md.sys.color.primary"
+    }
+   },
    "bindings": {
     "by": [
      "Selected"
@@ -1284,6 +1304,26 @@
    "sizing": "fixed fixed",
    "clip": true,
    "icon": "arrow_drop_down",
+   "icon.color": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Disabled | True": "md.sys.color.on-surface",
+     "Dragged | True": "md.sys.color.on-secondary-container",
+     "Pressed | True": "md.sys.color.on-secondary-container",
+     "Focused | True": "md.sys.color.on-secondary-container",
+     "Hovered | True": "md.sys.color.on-secondary-container",
+     "Enabled | True": "md.sys.color.on-secondary-container",
+     "Disabled | False": "md.sys.color.on-surface",
+     "Dragged | False": "md.sys.color.on-surface-variant",
+     "Pressed | False": "md.sys.color.on-surface-variant",
+     "Focused | False": "md.sys.color.on-surface-variant",
+     "Hovered | False": "md.sys.color.on-surface-variant",
+     "Enabled | False": "md.sys.color.on-surface-variant"
+    }
+   },
    "bindings": {
     "visible": "Show trailing icon",
     "mainComponent": "Trailing icon"

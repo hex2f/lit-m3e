@@ -28,12 +28,14 @@ Tapping on a filter chip activates it and appends a leading checkmark icon to th
 
 ![Filter chip](renders/filter-chip.png)
 
+[Dark, redrawn](renders/filter-chip.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Leading icon | instance_swap | 54616:25441 |  |
-| Trailing icon | instance_swap | 54616:25429 |  |
+| Leading icon | instance_swap | local_taxi |  |
+| Trailing icon | instance_swap | arrow_drop_down |  |
 | Label text | text | Label |  |
 | Show trailing icon | boolean | false |  |
 | Show leading icon | boolean | false |  |
@@ -83,6 +85,7 @@ Filter chip 67×32 [row, padding 0 0 0 0, gap 0]
 | State-layer/Selected icon | icon.color | State × Selected | `none`: Disabled \| False; Dragged \| False; Pressed \| False; Focused \| False; Hovered \| False; Enabled \| False<br>`md.sys.color.on-secondary-container`: Enabled \| True; Hovered \| True; Focused \| True; Pressed \| True; Dragged \| True<br>`md.sys.color.on-surface`: Disabled \| True |
 | State-layer/Leading icon | width | Selected | `18`: False<br>`none`: True |
 | State-layer/Leading icon | height | Selected | `18`: False<br>`none`: True |
+| State-layer/Leading icon | icon.color | State × Selected | `md.sys.color.on-surface`: Disabled \| False<br>`md.sys.color.on-surface-variant`: Dragged \| False; Pressed \| False; Focused \| False; Hovered \| False; Enabled \| False<br>`none`: Enabled \| True; Hovered \| True; Focused \| True; Pressed \| True; Dragged \| True; Disabled \| True |
 | State-layer/Ripple | width | State | `none`: Disabled; Dragged; Focused; Hovered; Enabled<br>`52`: Pressed |
 | State-layer/Ripple | height | State | `none`: Disabled; Dragged; Focused; Hovered; Enabled<br>`32`: Pressed |
 | State-layer/Ripple | fill | State × Selected | `none`: 10 combinations<br>`md.sys.color.on-surface-variant@10%`: Pressed \| False<br>`md.sys.color.on-secondary-container@10%`: Pressed \| True |
@@ -92,6 +95,7 @@ Filter chip 67×32 [row, padding 0 0 0 0, gap 0]
 | State-layer/Text content/Label text | typography |  | `md.sys.typescale.label-large` |
 | State-layer/Trailing icon | width |  | `18` |
 | State-layer/Trailing icon | height |  | `18` |
+| State-layer/Trailing icon | icon.color | State × Selected | `md.sys.color.on-surface`: Disabled \| False; Disabled \| True<br>`md.sys.color.on-surface-variant`: Dragged \| False; Pressed \| False; Focused \| False; Hovered \| False; Enabled \| False<br>`md.sys.color.on-secondary-container`: Enabled \| True; Hovered \| True; Focused \| True; Pressed \| True; Dragged \| True |
 | Focus indicator | width | State × Selected | `none`: 10 combinations<br>`71`: Focused \| False<br>`85`: Focused \| True |
 | Focus indicator | height | State | `none`: Disabled; Dragged; Pressed; Hovered; Enabled<br>`36`: Focused |
 | Focus indicator | shape | State × Selected | `none`: 10 combinations<br>`10`: Focused \| False<br>`18`: Focused \| True |
@@ -116,11 +120,13 @@ Input chips represent discrete pieces of information entered by a user, such as 
 
 ![Input chip](renders/input-chip.png)
 
+[Dark, redrawn](renders/input-chip.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Leading icon | instance_swap | 54616:25441 |  |
+| Leading icon | instance_swap | local_taxi |  |
 | Avatar | instance_swap | .Building Blocks/App bar/Content/Avatar |  |
 | Label text | text | Label |  |
 | Show closing icon | boolean | false |  |
@@ -179,12 +185,14 @@ Input chip 59×32 [row, padding 0 0 0 0, gap 0]
 | State-layer/Ripple | fill | State × Selected | `none`: 10 combinations<br>`md.sys.color.on-surface-variant@10%`: Pressed \| False<br>`md.sys.color.on-secondary-container@10%`: Pressed \| true |
 | State-layer/Leading icon | width | Configuration | `18`: Default<br>`none`: Avatar |
 | State-layer/Leading icon | height | Configuration | `18`: Default<br>`none`: Avatar |
+| State-layer/Leading icon | icon.color | Configuration × State × Selected | `md.sys.color.on-surface`: Default \| Disabled \| False; Default \| Disabled \| true<br>`md.sys.color.on-surface-variant`: Default \| Dragged \| False; Default \| Pressed \| False; Default \| Focused \| False; Default \| Hovered \| False; Default \| Enabled \| False<br>`none`: 12 combinations<br>`md.sys.color.on-secondary-container`: Default \| Enabled \| true; Default \| Hovered \| true; Default \| Focused \| true; Default \| Pressed \| true; Default \| Dragged \| true |
 | State-layer/Text content | layout.padding |  | `0 4 0 4` |
 | State-layer/Text content/Label text | opacity | State | `0.38`: Disabled<br>`none`: Dragged; Pressed; Focused; Hovered; Enabled |
 | State-layer/Text content/Label text | fill | State × Selected | `md.sys.color.on-surface`: Disabled \| False; Disabled \| true<br>`md.sys.color.on-surface-variant`: Dragged \| False; Pressed \| False; Focused \| False; Hovered \| False; Enabled \| False<br>`md.sys.color.on-secondary-container`: Enabled \| true; Hovered \| true; Focused \| true; Pressed \| true; Dragged \| true |
 | State-layer/Text content/Label text | typography |  | `md.sys.typescale.label-large` |
 | State-layer/Trailing icon | width |  | `18` |
 | State-layer/Trailing icon | height |  | `18` |
+| State-layer/Trailing icon | icon.color | State × Selected | `md.sys.color.on-surface`: Disabled \| False; Disabled \| true<br>`md.sys.color.on-surface-variant`: Dragged \| False; Pressed \| False; Focused \| False; Hovered \| False; Enabled \| False<br>`md.sys.color.on-secondary-container`: Enabled \| true; Hovered \| true; Focused \| true; Pressed \| true; Dragged \| true |
 | State-layer/Trailing icon | opacity | Configuration × State × Selected | `none`: 23 combinations<br>`0.2`: Avatar \| Disabled \| true |
 | Focus indicator | width | Configuration × State | `none`: 10 combinations<br>`63`: Default \| Focused<br>`87`: Avatar \| Focused |
 | Focus indicator | height | State | `none`: Disabled; Dragged; Pressed; Hovered; Enabled<br>`36`: Focused |
@@ -215,6 +223,8 @@ If the field is only one row high, chip sets can scroll horizontally instead.
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59573-1471) · [Guidelines](https://carbon.googleplex.com/google-material-3/pages/chips/overview?utm_source=android-dk&utm_medium=figma)
 
 ![Chip groups](renders/chip-groups.png)
+
+[Dark, redrawn](renders/chip-groups.dark.png)
 
 ### Properties
 
@@ -296,11 +306,13 @@ Suggestion chips help narrow a user’s intent by presenting dynamically generat
 
 ![Suggestion chip (baseline)](renders/suggestion-chip-baseline.png)
 
+[Dark, redrawn](renders/suggestion-chip-baseline.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Leading icon | instance_swap | 54616:25441 |  |
+| Leading icon | instance_swap | local_taxi |  |
 | Label text | text | Label |  |
 | Show focus indicator | boolean | false |  |
 | Show background | boolean | false |  |
@@ -344,6 +356,7 @@ Suggestion chip (baseline) 67×32 [row, padding 0 0 0 0, gap 0]
 | state-layer | fill | State × Selected | `none`: Disabled \| True; Enabled \| True; Disabled \| False; Enabled \| False<br>`md.sys.color.secondary@16%`: Dragged \| True<br>`md.sys.color.secondary@10%`: Pressed \| True; Focused \| True<br>`md.sys.color.secondary@8%`: Hovered \| True<br>`md.sys.color.on-surface-variant@16%`: Dragged \| False<br>`md.sys.color.on-surface-variant@10%`: Pressed \| False; Focused \| False<br>`md.sys.color.on-surface-variant@8%`: Hovered \| False |
 | state-layer/Leading icon | width |  | `18` |
 | state-layer/Leading icon | height |  | `18` |
+| state-layer/Leading icon | icon.color | State | `md.sys.color.on-surface`: Disabled<br>`md.sys.color.primary`: Dragged; Pressed; Focused; Hovered; Enabled |
 | state-layer/Text content | layout.padding |  | `0 8 0 8` |
 | state-layer/Text content/label-text | opacity | State | `0.38`: Disabled<br>`none`: Dragged; Pressed; Focused; Hovered; Enabled |
 | state-layer/Text content/label-text | fill | State × Selected | `md.sys.color.on-surface`: Disabled \| True; Disabled \| False<br>`md.sys.color.on-secondary-container`: Dragged \| True; Pressed \| True; Focused \| True; Hovered \| True; Enabled \| True<br>`md.sys.color.on-surface-variant`: Dragged \| False; Pressed \| False; Focused \| False; Hovered \| False; Enabled \| False |
@@ -374,12 +387,14 @@ Tapping on a filter chip activates it and appends a leading checkmark icon to th
 
 ![Filter chip (baseline)](renders/filter-chip-baseline.png)
 
+[Dark, redrawn](renders/filter-chip-baseline.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Trailing icon | instance_swap | 54616:25429 |  |
-| Leading icon | instance_swap | 54616:25441 |  |
+| Trailing icon | instance_swap | arrow_drop_down |  |
+| Leading icon | instance_swap | local_taxi |  |
 | Label text | text | Label |  |
 | Show focus indicator | boolean | false |  |
 | Show background | boolean | false |  |
@@ -426,6 +441,7 @@ Filter chip (baseline) 67×32 [row, padding 0 0 0 0, gap 0]
 | state-layer/Leading icon | width | Selected | `none`: True<br>`18`: False |
 | state-layer/Leading icon | height | Selected | `none`: True<br>`18`: False |
 | state-layer/Leading icon | opacity | State × Selected | `none`: 11 combinations<br>`0.38`: Disabled \| False |
+| state-layer/Leading icon | icon.color | State × Selected | `none`: Disabled \| True; Dragged \| True; Pressed \| True; Focused \| True; Hovered \| True; Enabled \| True<br>`md.sys.color.on-surface`: Disabled \| False<br>`md.sys.color.primary`: Dragged \| False; Pressed \| False; Focused \| False; Hovered \| False; Enabled \| False |
 | state-layer/Selected icon | width | Selected | `18`: True<br>`none`: False |
 | state-layer/Selected icon | height | Selected | `18`: True<br>`none`: False |
 | state-layer/Selected icon | icon.color | State × Selected | `md.sys.color.on-surface`: Disabled \| True<br>`md.sys.color.on-secondary-container`: Dragged \| True; Pressed \| True; Focused \| True; Hovered \| True; Enabled \| True<br>`none`: Disabled \| False; Dragged \| False; Pressed \| False; Focused \| False; Hovered \| False; Enabled \| False |
@@ -435,6 +451,7 @@ Filter chip (baseline) 67×32 [row, padding 0 0 0 0, gap 0]
 | state-layer/Text content/label-text | typography |  | `md.sys.typescale.label-large` |
 | state-layer/Trailing icon | width |  | `18` |
 | state-layer/Trailing icon | height |  | `18` |
+| state-layer/Trailing icon | icon.color | State × Selected | `md.sys.color.on-surface`: Disabled \| True; Disabled \| False<br>`md.sys.color.on-secondary-container`: Dragged \| True; Pressed \| True; Focused \| True; Hovered \| True; Enabled \| True<br>`md.sys.color.on-surface-variant`: Dragged \| False; Pressed \| False; Focused \| False; Hovered \| False; Enabled \| False |
 | Focus indicator | width | State × Selected | `none`: 10 combinations<br>`89`: Focused \| True<br>`71`: Focused \| False |
 | Focus indicator | height | State | `none`: Disabled; Dragged; Pressed; Hovered; Enabled<br>`36`: Focused |
 | Focus indicator | shape | State | `none`: Disabled; Dragged; Pressed; Hovered; Enabled<br>`10`: Focused |
@@ -461,11 +478,13 @@ Assist chips represent smart or automated actions that can span multiple apps. T
 
 ![Assistive chip (baseline)](renders/assistive-chip-baseline.png)
 
+[Dark, redrawn](renders/assistive-chip-baseline.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Leading icon | instance_swap | 54616:25441 |  |
+| Leading icon | instance_swap | local_taxi |  |
 | Branded icon | instance_swap | .Building Blocks/Colourful logo (baseline) |  |
 | Favicon | instance_swap | .Building Blocks/Favicon (baseline) |  |
 | Label text | text | Label |  |
@@ -517,6 +536,7 @@ Assistive chip (baseline) 67×32 [row, padding 0 0 0 0, gap 0]
 | state-layer/.Building Blocks-Favicon (baseline) | opacity | Configuration × State | `none`: 17 combinations<br>`0.38`: Favicon \| Disabled |
 | state-layer/Leading icon | width | Configuration | `18`: Default<br>`none`: Favicon; Brand |
 | state-layer/Leading icon | height | Configuration | `18`: Default<br>`none`: Favicon; Brand |
+| state-layer/Leading icon | icon.color | Configuration × State | `md.sys.color.primary`: Default \| Enabled; Default \| Hovered; Default \| Focused; Default \| Pressed; Default \| Dragged<br>`md.sys.color.on-surface`: Default \| Disabled<br>`none`: 12 combinations |
 | state-layer/Leading icon | opacity | Configuration × State | `none`: 17 combinations<br>`0.38`: Default \| Disabled |
 | state-layer/Text content | layout.padding |  | `0 8 0 8` |
 | state-layer/Text content/label-text | fill |  | `md.sys.color.on-surface` |
@@ -546,12 +566,14 @@ Input chips represent discrete pieces of information entered by a user, such as 
 
 ![Input chip (baseline)](renders/input-chip-baseline.png)
 
+[Dark, redrawn](renders/input-chip-baseline.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
-| Leading icon | instance_swap | 54616:25441 |  |
-| Avatar | instance_swap | 50731:13713 |  |
+| Leading icon | instance_swap | local_taxi |  |
+| Avatar | instance_swap | Generic avatar |  |
 | Label text | text | Label |  |
 | Show focus indicator | boolean | false |  |
 | Show background | boolean | false |  |
@@ -603,11 +625,13 @@ Input chip (baseline) 59×32 [row, padding 0 0 0 0, gap 0]
 | state-layer/Generic avatar | fill | Configuration × State × Selected | `none`: 12 combinations<br>`md.sys.color.on-surface-variant`: Label & avatar \| Enabled \| False; Label & avatar \| Hovered \| False; Label & avatar \| Focused \| False; Label & avatar \| Dragged \| False; Label & avatar \| Pressed \| False<br>`md.sys.color.on-secondary-container`: Label & avatar \| Enabled \| True; Label & avatar \| Hovered \| True; Label & avatar \| Focused \| True; Label & avatar \| Dragged \| True; Label & avatar \| Pressed \| True<br>`md.sys.color.on-surface`: Label & avatar \| Disabled \| False; Label & avatar \| Disabled \| True |
 | state-layer/Leading icon | width | Configuration | `18`: Label only<br>`none`: Label & avatar |
 | state-layer/Leading icon | height | Configuration | `18`: Label only<br>`none`: Label & avatar |
+| state-layer/Leading icon | icon.color | Configuration × State | `md.sys.color.primary`: Label only \| Focused; Label only \| Hovered; Label only \| Enabled; Label only \| Dragged; Label only \| Pressed<br>`none`: Label & avatar \| Enabled; Label & avatar \| Hovered; Label & avatar \| Focused; Label & avatar \| Dragged; Label & avatar \| Pressed; Label & avatar \| Disabled<br>`md.sys.color.on-surface`: Label only \| Disabled |
 | state-layer/Text content | layout.padding |  | `0 4 0 4` |
 | state-layer/Text content/label-text | fill | State × Selected | `md.sys.color.on-secondary-container`: Focused \| True; Hovered \| True; Enabled \| True; Dragged \| True; Pressed \| True<br>`md.sys.color.on-surface-variant`: Enabled \| False; Hovered \| False; Focused \| False; Dragged \| False; Pressed \| False<br>`md.sys.color.on-surface`: Disabled \| False; Disabled \| True |
 | state-layer/Text content/label-text | typography |  | `md.sys.typescale.label-large` |
 | state-layer/Trailing icon | width |  | `18` |
 | state-layer/Trailing icon | height |  | `18` |
+| state-layer/Trailing icon | icon.color | State × Selected | `md.sys.color.on-secondary-container`: Focused \| True; Hovered \| True; Enabled \| True; Dragged \| True; Pressed \| True<br>`md.sys.color.on-surface-variant`: Enabled \| False; Hovered \| False; Focused \| False; Dragged \| False; Pressed \| False<br>`md.sys.color.on-surface`: Disabled \| False; Disabled \| True |
 | Focus indicator | width | Configuration × State | `63`: Label only \| Focused<br>`none`: 10 combinations<br>`87`: Label & avatar \| Focused |
 | Focus indicator | height | State | `36`: Focused<br>`none`: Hovered; Enabled; Dragged; Pressed; Disabled |
 | Focus indicator | shape | Configuration × State | `10`: Label only \| Focused<br>`none`: 10 combinations<br>`full (100)`: Label & avatar \| Focused |
@@ -627,6 +651,8 @@ Input chip (baseline) 59×32 [row, padding 0 0 0 0, gap 0]
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=57376-5501)
 
 ![Chip groups (baseline)](renders/chip-groups-baseline.png)
+
+[Dark, redrawn](renders/chip-groups-baseline.dark.png)
 
 ### Properties
 
@@ -706,6 +732,8 @@ Chip groups (baseline) 360×48 [row, padding 8 0 8 0, gap 8]
 
 ![.Building Blocks/Colourful logo (baseline)](renders/building-blocks-colourful-logo-baseline.png)
 
+[Dark, redrawn](renders/building-blocks-colourful-logo-baseline.dark.png)
+
 ### Anatomy
 
 Default variant, sizes are width × height.
@@ -770,12 +798,14 @@ Default variant, sizes are width × height.
 
 ![.Building Blocks/Favicon (baseline)](renders/building-blocks-favicon-baseline.png)
 
+[Dark, redrawn](renders/building-blocks-favicon-baseline.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
 | Label text | text | Label |  |
-| Leading icon | instance_swap | 54616:25441 |  |
+| Leading icon | instance_swap | local_taxi |  |
 
 ### Anatomy
 

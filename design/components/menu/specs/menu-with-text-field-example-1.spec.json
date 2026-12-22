@@ -50,8 +50,14 @@
    "shape": "4 4 0 0",
    "component": {
     "ref": "Text field",
-    "id": "52798:24671",
-    "unresolved": true
+    "page": "Text fields",
+    "variant": {
+     "Style": "Outlined",
+     "State": "Focused",
+     "Configuration": "Input text",
+     "Leading icon": "False",
+     "Trailing icon": "True"
+    }
    },
    "component.props": {
     "Supporting text": "Supporting text",
@@ -150,7 +156,9 @@
    "stroke.width": 1,
    "stroke.align": "center",
    "stroke.cap": "square",
-   "pathMissing": true
+   "path.stroke": [
+    "M0.5 0 L0.5 -0.5 L-0.5 -0.5 L-0.5 0 L0 0 L0.5 0 Z M-0.5 16 L-0.5 16.5 L0.5 16.5 L0.5 16 L0 16 L-0.5 16 Z M0 0 L-0.5 0 L-0.5 16 L0 16 L0.5 16 L0.5 0 L0 0 Z"
+   ]
   },
   "Text field/Text field/State-layer/Content/Label text container": {
    "type": "FRAME",
@@ -197,12 +205,17 @@
    "sizing": "fixed fixed",
    "component": {
     "ref": "Icon button - standard",
-    "id": "57994:10132",
-    "unresolved": true
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
    },
    "component.props": {
     "Show focus indicator": false,
-    "Icon": "54616:25503",
+    "Icon": "cancel",
     "Type": "Round",
     "Size": "Small",
     "Width": "Default",
@@ -249,6 +262,40 @@
    "icon.color": "md.sys.color.on-surface-variant",
    "bindings": {
     "mainComponent": "Icon"
+   }
+  },
+  "Text field/Supporting text": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "4 16 0 16",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch max",
+   "bindings": {
+    "visible": "Show supporting text"
+   }
+  },
+  "Text field/Supporting text/supporting-text": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 4,
+   "width": 168,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
    }
   },
   "Menu (baseline)": {
@@ -336,6 +383,44 @@
    "layout.align": "center",
    "sizing": "fill fixed"
   },
+  "Menu (baseline)/Menu list/Menu list item 1/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 1/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
   "Menu (baseline)/Menu list/Menu list item 1/state-layer/Content": {
    "type": "SLOT",
    "x": 12,
@@ -367,6 +452,100 @@
    "bindings": {
     "characters": "Label text"
    }
+  },
+  "Menu (baseline)/Menu list/Menu list item 1/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 1/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 1/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 1/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 1/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
   },
   "Menu (baseline)/Menu list/Menu list item 2": {
    "type": "INSTANCE",
@@ -411,6 +590,44 @@
    "layout.align": "center",
    "sizing": "fill fixed"
   },
+  "Menu (baseline)/Menu list/Menu list item 2/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 2/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
   "Menu (baseline)/Menu list/Menu list item 2/state-layer/Content": {
    "type": "SLOT",
    "x": 12,
@@ -442,6 +659,100 @@
    "bindings": {
     "characters": "Label text"
    }
+  },
+  "Menu (baseline)/Menu list/Menu list item 2/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 2/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 2/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 2/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 2/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
   },
   "Menu (baseline)/Menu list/Menu list item 3": {
    "type": "INSTANCE",
@@ -486,6 +797,44 @@
    "layout.align": "center",
    "sizing": "fill fixed"
   },
+  "Menu (baseline)/Menu list/Menu list item 3/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 3/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
   "Menu (baseline)/Menu list/Menu list item 3/state-layer/Content": {
    "type": "SLOT",
    "x": 12,
@@ -517,6 +866,100 @@
    "bindings": {
     "characters": "Label text"
    }
+  },
+  "Menu (baseline)/Menu list/Menu list item 3/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 3/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 3/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 3/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 3/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
   },
   "Menu (baseline)/Menu list/Menu list item 4": {
    "type": "INSTANCE",
@@ -561,6 +1004,44 @@
    "layout.align": "center",
    "sizing": "fill fixed"
   },
+  "Menu (baseline)/Menu list/Menu list item 4/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 4/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
   "Menu (baseline)/Menu list/Menu list item 4/state-layer/Content": {
    "type": "SLOT",
    "x": 12,
@@ -592,6 +1073,1785 @@
    "bindings": {
     "characters": "Label text"
    }
+  },
+  "Menu (baseline)/Menu list/Menu list item 4/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 4/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 4/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 4/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 4/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Menu (baseline)/Menu list/Menu list item 5": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 224,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/Menu list item",
+    "page": "Menu",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show supporting text": false,
+    "Supporting text": "Supporting text",
+    "Show trailing element": false,
+    "Show leading element": false,
+    "Show divider": false,
+    "Label text": "Menu item",
+    "State": "Enabled"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 5/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu (baseline)/Menu list/Menu list item 5/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 5/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 5/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": 16,
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 5/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 5/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 5/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 5/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 5/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 5/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Menu (baseline)/Menu list/Menu list item 6": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 280,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/Menu list item",
+    "page": "Menu",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show supporting text": false,
+    "Supporting text": "Supporting text",
+    "Show trailing element": false,
+    "Show leading element": false,
+    "Show divider": false,
+    "Label text": "Menu item",
+    "State": "Enabled"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 6/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu (baseline)/Menu list/Menu list item 6/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 6/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 6/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": 16,
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 6/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 6/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 6/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 6/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 6/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 6/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Menu (baseline)/Menu list/Menu list item 7": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 336,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/Menu list item",
+    "page": "Menu",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show supporting text": false,
+    "Supporting text": "Supporting text",
+    "Show trailing element": false,
+    "Show leading element": false,
+    "Show divider": false,
+    "Label text": "Menu item",
+    "State": "Enabled"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 7/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu (baseline)/Menu list/Menu list item 7/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 7/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 7/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": 16,
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 7/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 7/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 7/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 7/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 7/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 7/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Menu (baseline)/Menu list/Menu list item 8": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 392,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/Menu list item",
+    "page": "Menu",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show supporting text": false,
+    "Supporting text": "Supporting text",
+    "Show trailing element": false,
+    "Show leading element": false,
+    "Show divider": false,
+    "Label text": "Menu item",
+    "State": "Enabled"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 8/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu (baseline)/Menu list/Menu list item 8/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 8/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 8/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": 16,
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 8/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 8/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 8/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 8/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 8/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 8/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Menu (baseline)/Menu list/Menu list item 9": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 448,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/Menu list item",
+    "page": "Menu",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show supporting text": false,
+    "Supporting text": "Supporting text",
+    "Show trailing element": false,
+    "Show leading element": false,
+    "Show divider": false,
+    "Label text": "Menu item",
+    "State": "Enabled"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 9/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu (baseline)/Menu list/Menu list item 9/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 9/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 9/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": 16,
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 9/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 9/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 9/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 9/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 9/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 9/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Menu (baseline)/Menu list/Menu list item 10": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 504,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/Menu list item",
+    "page": "Menu",
+    "variant": {
+     "State": "Selected"
+    }
+   },
+   "component.props": {
+    "Label text": "Menu item",
+    "Show focus indicator": false,
+    "Show trailing element": false,
+    "Show supporting text": false,
+    "Supporting text": "Supporting text",
+    "Show leading element": false,
+    "Show divider": false,
+    "State": "Selected"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 10/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Menu (baseline)/Menu list/Menu list item 10/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 10/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 10/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": 16,
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 10/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height"
+  },
+  "Menu (baseline)/Menu list/Menu list item 10/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-secondary-container",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 10/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element-selected",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 10/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 10/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 10/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Menu (baseline)/Menu list/Menu list item 11": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 560,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/Menu list item",
+    "page": "Menu",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show supporting text": false,
+    "Supporting text": "Supporting text",
+    "Show trailing element": false,
+    "Show leading element": false,
+    "Show divider": false,
+    "Label text": "Menu item",
+    "State": "Enabled"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 11/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu (baseline)/Menu list/Menu list item 11/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 11/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 11/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": 16,
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 11/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 11/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 11/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 11/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 11/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 11/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Menu (baseline)/Menu list/Menu list item 12": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 616,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/Menu list item",
+    "page": "Menu",
+    "variant": {
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show supporting text": false,
+    "Supporting text": "Supporting text",
+    "Show trailing element": false,
+    "Show leading element": false,
+    "Show divider": false,
+    "Label text": "Menu item",
+    "State": "Enabled"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 12/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 200,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "8 12 8 12",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Menu (baseline)/Menu list/Menu list item 12/state-layer/Leading element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 12,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Leading element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Leading icon": "content_cut",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show leading element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 12/state-layer/Leading element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "content_cut",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Leading icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 12/state-layer/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": 16,
+   "width": 176,
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 12/state-layer/Content/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 176,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Menu item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 12/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 24,
+   "width": 104,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show supporting text",
+    "characters": "Supporting text"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 12/state-layer/Trailing element": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 164,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/Trailing element",
+    "page": "Menu",
+    "variant": {
+     "Type": "Icon"
+    }
+   },
+   "component.props": {
+    "Trailing text": "⌘C",
+    "Trailing icon": "arrow_right",
+    "Type": "Icon"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show trailing element"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 12/state-layer/Trailing element/icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "scale scale",
+   "clip": true,
+   "icon": "arrow_right",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Trailing icon"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 12/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 200,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "8 0 8 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Menu (baseline)/Menu list/Menu list item 12/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 9,
+   "width": 200,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L200 0 L200 -0.5 L200 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Menu (baseline)/Scrollbar": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 188,
+   "y": 8,
+   "width": 12,
+   "height": 672,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "bindings": {
+    "visible": "Show scrollbar"
+   }
+  },
+  "Menu (baseline)/Scrollbar/Scrollbar": {
+   "type": "RECTANGLE",
+   "x": 4,
+   "y": 0,
+   "width": 4,
+   "height": 550,
+   "constraints": "max stretch",
+   "shape": "full (100)",
+   "fill": "md.sys.color.outline"
   }
  }
 }

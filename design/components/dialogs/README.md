@@ -21,6 +21,8 @@ Being purposefully interruptive they should be used sparingly. To provide option
 
 ![Basic dialog](renders/basic-dialog.png)
 
+[Dark, redrawn](renders/basic-dialog.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -99,6 +101,8 @@ List item - can be edited by selecting an individual list item and  selecting st
 
 ![List dialog](renders/list-dialog.png)
 
+[Dark, redrawn](renders/list-dialog.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
@@ -165,6 +169,8 @@ List item - can be edited by selecting an individual list item and  selecting st
 [Figma](https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52112-29186) · [Guidelines](http://m3.material.io/components/dialogs/overview)
 
 ![Scrollable list dialog](renders/scrollable-list-dialog.png)
+
+[Dark, redrawn](renders/scrollable-list-dialog.dark.png)
 
 ### Properties
 
@@ -235,13 +241,15 @@ Being purposefully interruptive they should be used sparingly. To provide option
 
 ![XR/XR Dialog](renders/xr-xr-dialog.png)
 
+[Dark, redrawn](renders/xr-xr-dialog.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |
 |---|---|---|---|
 | Headline text | text | Basic dialog title |  |
 | Supporting text | text | A dialog is a type of modal window that appears in front of app content to provide critical information, or prompt for a decision to be made.  |  |
-| Icon | instance_swap | 58634:72783 |  |
+| Icon | instance_swap | mobile_check |  |
 | Show secondary action | boolean | true |  |
 | Show divider | boolean | false |  |
 | Content | slot |  |  |

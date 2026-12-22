@@ -16,6 +16,8 @@ Checkboxes are a selection control which allow users to select one or more optio
 
 ![Checkboxes](renders/checkboxes.png)
 
+[Dark, redrawn](renders/checkboxes.dark.png)
+
 ### Properties
 
 | Property | Type | Default | Options |

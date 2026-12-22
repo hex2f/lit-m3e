@@ -1,0 +1,554 @@
+{
+ "component": "Examples/Reviews-Web",
+ "figmaId": "56615:45943",
+ "axes": [],
+ "parts": {
+  "root": {
+   "width": 905,
+   "height": 680,
+   "shape": 18,
+   "fill": "md.sys.color.surface",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 8
+  },
+  "Navigation Rail": {
+   "width": 96,
+   "height": 800,
+   "layout.padding": "44 0 56 0",
+   "layout.gap": 40
+  },
+  "Chrome browser bar": {
+   "width": 905,
+   "height": 68,
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 16,
+   "fill": "md.sys.color.surface",
+   "elevation": "0px 0.59px 0px 0px #00000026, inset 0px -0.59px 0px 0px #0000000d"
+  },
+  "Chrome browser bar/Icons": {
+   "width": 96,
+   "height": 24,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12
+  },
+  "Chrome browser bar/Icons/back": {
+   "width": 24,
+   "height": 24
+  },
+  "Chrome browser bar/Icons/back/icon": {
+   "width": 16,
+   "height": 16,
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Icons/forward": {
+   "width": 24,
+   "height": 24
+  },
+  "Chrome browser bar/Icons/forward/icon": {
+   "width": 16,
+   "height": 16,
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Icons/refresh": {
+   "width": 24,
+   "height": 24
+  },
+  "Chrome browser bar/Icons/refresh/icon": {
+   "width": 15.99,
+   "height": 16,
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Address Bar": {
+   "width": 677,
+   "height": 36,
+   "layout.padding": "6 16 6 16",
+   "layout.gap": "auto",
+   "shape": 46.08,
+   "fill": "md.sys.color.surface-container"
+  },
+  "Chrome browser bar/Address Bar/URL": {
+   "width": 625,
+   "height": 24,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8
+  },
+  "Chrome browser bar/Address Bar/URL/lock": {
+   "width": 15.36,
+   "height": 15.36
+  },
+  "Chrome browser bar/Address Bar/URL/lock/icon": {
+   "width": 10.24,
+   "height": 13.44,
+   "opacity": "0.65",
+   "fill": "md.sys.color.on-surface-variant"
+  },
+  "Chrome browser bar/Address Bar/URL/Text": {
+   "fill": "md.sys.color.on-surface",
+   "typography": "md.sys.typescale.body-large"
+  },
+  "Chrome browser bar/Address Bar/star": {
+   "width": 20,
+   "height": 20
+  },
+  "Chrome browser bar/Address Bar/star/icon": {
+   "width": 16.67,
+   "height": 15.83,
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Avatar": {
+   "width": 28,
+   "height": 28,
+   "shape": "full (109.09)",
+   "fill": "md.sys.color.outline"
+  },
+  "Chrome browser bar/Avatar/M": {
+   "fill": "#ffffff",
+   "typography": "mixed 16/24 tracking 0.5"
+  },
+  "Chrome browser bar/more": {
+   "width": 24,
+   "height": 24
+  },
+  "Chrome browser bar/more/icon": {
+   "width": 4,
+   "height": 16,
+   "fill": "md.sys.color.outline"
+  },
+  "Content": {
+   "width": 792,
+   "height": 637,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "shape": "md.sys.shape.corner.extra-large (28 28 0 0)",
+   "fill": "md.sys.color.surface-container-lowest"
+  },
+  "Content/App bar": {
+   "width": 792,
+   "height": 64,
+   "layout.padding": "8 12 8 12",
+   "layout.gap": "auto"
+  },
+  "Content/Hero Image": {
+   "width": 792,
+   "height": 300,
+   "layout.padding": "0 24 0 24",
+   "layout.gap": 12
+  },
+  "Content/Hero Image/Content": {
+   "width": 744,
+   "height": 224,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "shape": 28
+  },
+  "Content/Hero Image/Content/Header": {
+   "width": 744,
+   "height": 148,
+   "layout.padding": "24 24 24 24",
+   "layout.gap": 8,
+   "fill": "gradient_linear(#ffffff00 0%, #4e4e4e40 36%, #00000080 100%)"
+  },
+  "Content/Hero Image/Content/Header/Title & subtitle": {
+   "width": 696,
+   "height": 60,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/Hero Image/Content/Header/Title & subtitle/Title": {
+   "fill": "#ffffff",
+   "typography": "Roboto/SemiBold 45/52 tracking 0"
+  },
+  "Content/Hero Image/Content/Header/Title & subtitle/Caption": {
+   "opacity": "0.8",
+   "fill": "md.sys.color.inverse-on-surface",
+   "typography": "md.sys.typescale.body-small"
+  },
+  "Content/Hero Image/Content/Header/Assistive chips": {
+   "width": 382,
+   "height": 32,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8
+  },
+  "Content/Hero Image/Content/Header/Assistive chips/Assistive chip 01": {
+   "width": 187,
+   "height": 32,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-low",
+   "elevation": "md.sys.elevation.level1"
+  },
+  "Content/Hero Image/Content/Header/Assistive chips/Assistive chip 02": {
+   "width": 187,
+   "height": 32,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": 8,
+   "fill": "md.sys.color.surface-container-low",
+   "elevation": "md.sys.elevation.level1"
+  },
+  "Content/Hero Image/Content/Image (Album art)": {
+   "width": 743,
+   "height": 224,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/Hero Image/Segmented button block": {
+   "width": 744,
+   "height": 64,
+   "layout.padding": "12 16 12 16",
+   "layout.gap": 0
+  },
+  "Content/Hero Image/Segmented button block/Connected button group-Round-Small-2": {
+   "width": 253,
+   "height": 40,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "shape": 20
+  },
+  "Content/List": {
+   "width": 792,
+   "height": 323,
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 4
+  },
+  "Content/List/List item": {
+   "width": 776,
+   "height": 105,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 88
+  },
+  "Content/List/List item/state-layer": {
+   "width": 776,
+   "height": 104,
+   "layout.padding": "12 16 12 16",
+   "layout.gap": 16
+  },
+  "Content/List/List item/state-layer/Leading element": {
+   "width": 80,
+   "height": 80,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/List/List item/state-layer/Leading element/Image": {
+   "width": 80,
+   "height": 80,
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/List/List item/state-layer/Content": {
+   "width": 608,
+   "height": 76,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8
+  },
+  "Content/List/List item/state-layer/Content/Headline and reviews": {
+   "width": 608,
+   "height": 28,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8
+  },
+  "Content/List/List item/state-layer/Content/Headline and reviews/Headline": {
+   "fill": "md.sys.color.on-surface",
+   "typography": "md.sys.typescale.title-large"
+  },
+  "Content/List/List item/state-layer/Content/Headline and reviews/Reviews stars": {
+   "width": 100,
+   "height": 20,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/List/List item/state-layer/Content/Headline and reviews/Reviews stars/Review star 01": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item/state-layer/Content/Headline and reviews/Reviews stars/Review star 02": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item/state-layer/Content/Headline and reviews/Reviews stars/Review star 03": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item/state-layer/Content/Headline and reviews/Reviews stars/Review star 04": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item/state-layer/Content/Headline and reviews/Reviews stars/Review star 05": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item/state-layer/Content/Supporting text": {
+   "width": 608,
+   "height": 40,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/List/List item/state-layer/Content/Supporting text/Details": {
+   "width": 608,
+   "height": 20,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4
+  },
+  "Content/List/List item/state-layer/Content/Supporting text/Details/Category": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.body-medium"
+  },
+  "Content/List/List item/state-layer/Content/Supporting text/Supporting text": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.body-medium"
+  },
+  "Content/List/List item/state-layer/Trailing element": {
+   "width": 24,
+   "height": 64,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10
+  },
+  "Content/List/List item/state-layer/Trailing element/Trailing supporting text": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.label-small"
+  },
+  "Content/List/List item/state-layer/Trailing element/Icon": {
+   "width": 24,
+   "height": 24,
+   "icon.color": "md.sys.color.on-surface-variant"
+  },
+  "Content/List/List item/Divider": {
+   "width": 776,
+   "height": 1,
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 0
+  },
+  "Content/List/List item#2": {
+   "width": 776,
+   "height": 105,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 88
+  },
+  "Content/List/List item#2/state-layer": {
+   "width": 776,
+   "height": 104,
+   "layout.padding": "12 16 12 16",
+   "layout.gap": 16
+  },
+  "Content/List/List item#2/state-layer/Leading element": {
+   "width": 80,
+   "height": 80,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/List/List item#2/state-layer/Leading element/Image": {
+   "width": 80,
+   "height": 80,
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/List/List item#2/state-layer/Content": {
+   "width": 608,
+   "height": 76,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8
+  },
+  "Content/List/List item#2/state-layer/Content/Headline and reviews": {
+   "width": 608,
+   "height": 28,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8
+  },
+  "Content/List/List item#2/state-layer/Content/Headline and reviews/Headline": {
+   "fill": "md.sys.color.on-surface",
+   "typography": "md.sys.typescale.title-large"
+  },
+  "Content/List/List item#2/state-layer/Content/Headline and reviews/Reviews stars": {
+   "width": 100,
+   "height": 20,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/List/List item#2/state-layer/Content/Headline and reviews/Reviews stars/Review star 01": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item#2/state-layer/Content/Headline and reviews/Reviews stars/Review star 02": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item#2/state-layer/Content/Headline and reviews/Reviews stars/Review star 03": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item#2/state-layer/Content/Headline and reviews/Reviews stars/Review star 04": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item#2/state-layer/Content/Headline and reviews/Reviews stars/Review star 05": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item#2/state-layer/Content/Supporting text": {
+   "width": 608,
+   "height": 40,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/List/List item#2/state-layer/Content/Supporting text/Details": {
+   "width": 608,
+   "height": 20,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4
+  },
+  "Content/List/List item#2/state-layer/Content/Supporting text/Details/Category": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.body-medium"
+  },
+  "Content/List/List item#2/state-layer/Content/Supporting text/Supporting text": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.body-medium"
+  },
+  "Content/List/List item#2/state-layer/Trailing element": {
+   "width": 24,
+   "height": 64,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10
+  },
+  "Content/List/List item#2/state-layer/Trailing element/Trailing supporting text": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.label-small"
+  },
+  "Content/List/List item#2/state-layer/Trailing element/Icon": {
+   "width": 24,
+   "height": 24,
+   "icon.color": "md.sys.color.on-surface-variant"
+  },
+  "Content/List/List item#2/Divider": {
+   "width": 776,
+   "height": 1,
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 0
+  },
+  "Content/List/List item#3": {
+   "width": 776,
+   "height": 105,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 88
+  },
+  "Content/List/List item#3/state-layer": {
+   "width": 776,
+   "height": 104,
+   "layout.padding": "12 16 12 16",
+   "layout.gap": 16
+  },
+  "Content/List/List item#3/state-layer/Leading element": {
+   "width": 80,
+   "height": 80,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/List/List item#3/state-layer/Leading element/Image": {
+   "width": 80,
+   "height": 80,
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Content/List/List item#3/state-layer/Content": {
+   "width": 608,
+   "height": 76,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8
+  },
+  "Content/List/List item#3/state-layer/Content/Headline and reviews": {
+   "width": 608,
+   "height": 28,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8
+  },
+  "Content/List/List item#3/state-layer/Content/Headline and reviews/Headline": {
+   "fill": "md.sys.color.on-surface",
+   "typography": "md.sys.typescale.title-large"
+  },
+  "Content/List/List item#3/state-layer/Content/Headline and reviews/Reviews stars": {
+   "width": 100,
+   "height": 20,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/List/List item#3/state-layer/Content/Headline and reviews/Reviews stars/Review star 01": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item#3/state-layer/Content/Headline and reviews/Reviews stars/Review star 02": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item#3/state-layer/Content/Headline and reviews/Reviews stars/Review star 03": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item#3/state-layer/Content/Headline and reviews/Reviews stars/Review star 04": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item#3/state-layer/Content/Headline and reviews/Reviews stars/Review star 05": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.secondary"
+  },
+  "Content/List/List item#3/state-layer/Content/Supporting text": {
+   "width": 608,
+   "height": 40,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Content/List/List item#3/state-layer/Content/Supporting text/Details": {
+   "width": 608,
+   "height": 20,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4
+  },
+  "Content/List/List item#3/state-layer/Content/Supporting text/Details/Category": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.body-medium"
+  },
+  "Content/List/List item#3/state-layer/Content/Supporting text/Supporting text": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.body-medium"
+  },
+  "Content/List/List item#3/state-layer/Trailing element": {
+   "width": 24,
+   "height": 64,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10
+  },
+  "Content/List/List item#3/state-layer/Trailing element/Trailing supporting text": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.label-small"
+  },
+  "Content/List/List item#3/state-layer/Trailing element/Icon": {
+   "width": 24,
+   "height": 24,
+   "icon.color": "md.sys.color.on-surface-variant"
+  },
+  "Content/List/List item#3/Divider": {
+   "width": 776,
+   "height": 1,
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 0
+  }
+ }
+}
