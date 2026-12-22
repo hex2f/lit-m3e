@@ -62,7 +62,7 @@ const reducedMotionQuery =
 
 export const prefersReducedMotion = () => reducedMotionQuery?.matches ?? false;
 
-const EFFECTS = /opacity|color|^(fill|stroke)$/;
+const EFFECTS = /opacity|shadow|color|^(fill|stroke)$/;
 /** Whether something only changes its looks. An own spring does not say it, but the properties do. */
 const isEffects = (spring: SpringToken | Spring, properties: readonly string[]) =>
   typeof spring === 'string'
@@ -144,8 +144,33 @@ function normalize(property: string, value: string | number): string {
   return v;
 }
 
+const COLOR = /color|^(fill|stroke)$/;
+const formOf = ({ text }: Parsed) => text.join();
+
+/**
+ * Both ends of a motion in the same form, so that each number has a partner. Colours can come in
+ * different notations, or without numbers. Those are mixed. No shadow is one without a size.
+ */
+function endsOf(property: string, from: string | number, to: string | number): [Parsed, Parsed] {
+  if (property === 'box-shadow') {
+    const flat = (shadow: string | number) => `${shadow}`.replace(/-?[\d.]+px/g, '0px');
+    if (from === 'none') from = flat(to);
+    else if (to === 'none') to = flat(from);
+  }
+  const ends = [from, to].map((value) => parse(normalize(property, value))) as [Parsed, Parsed];
+  const [a, b] = ends;
+  const isAlike = formOf(a) === formOf(b) && a.numbers.length > 0 && !`${from}`.includes('#');
+  if (isAlike || !COLOR.test(property)) return ends;
+  const mix = (share: number) => ({
+    numbers: [share],
+    text: [`color-mix(in srgb, ${from} `, `%, ${to})`],
+  });
+  return [mix(100), mix(0)];
+}
+
 interface Track {
   animation: Animation;
+  form: string;
   parts: { target: number; at: Solution }[];
   delay: number;
 }
@@ -158,8 +183,8 @@ const kebab = (p: string) =>
 const camel = (p: string) =>
   p.startsWith('--') ? p : p.replace(/-([a-z])/g, (_, c: string) => c.toUpperCase());
 
-/** Position and velocity of a running motion. */
-function sample(track: Track): { values: number[]; velocities: number[] } {
+/** Position and velocity of a running motion, and where it ends. */
+function sample(track: Track): { values: number[]; velocities: number[]; targets: number[] } {
   const ms = Math.max(0, Number(track.animation.currentTime ?? 0) - track.delay);
   const values: number[] = [];
   const velocities: number[] = [];
@@ -168,7 +193,7 @@ function sample(track: Track): { values: number[]; velocities: number[] } {
     values.push(target + distance);
     velocities.push(velocity);
   }
-  return { values, velocities };
+  return { values, velocities, targets: track.parts.map(({ target }) => target) };
 }
 
 const done: MotionHandle = { finished: Promise.resolve(true), cancel() {} };
@@ -253,17 +278,21 @@ export function animate(
   for (const name in targets) {
     const property = kebab(name);
     const [start, end] = targets[name]!;
-    const now = take(tracks, trackKey(property, pseudoElement));
+    const key = trackKey(property, pseudoElement);
+    const form = tracks.get(key)?.form;
+    const isColor = COLOR.test(property);
+    // A colour can go on in another notation, so it starts from how it looks.
+    const shown =
+      start ??
+      (isColor || form === undefined
+        ? getComputedStyle(element, pseudoElement ?? null).getPropertyValue(property)
+        : null);
+    const now = take(tracks, key);
     if (skip) continue;
-    const to = parse(normalize(property, end));
-    let from: number[];
-    if (start === null && now) from = now.values;
-    else {
-      const value =
-        start ?? getComputedStyle(element, pseudoElement ?? null).getPropertyValue(property);
-      from = parse(normalize(property, value)).numbers;
-    }
-    legs.push({ property, from, velocities: now?.velocities, to });
+    const [first, to] = endsOf(property, shown ?? end, end);
+    const from = shown === null ? now!.values : first.numbers;
+    const velocities = isColor && form !== formOf(to) ? undefined : now?.velocities;
+    legs.push({ property, from, velocities, to });
   }
   return run(element, tracks, legs, options);
 }
@@ -286,8 +315,8 @@ function run(
     let seconds = 0;
     let moving = false;
     let atRest = true;
-    const cap = radiusCap(element, property, from, to.numbers, pseudoElement);
-    if (cap < Infinity) atRest = false;
+    const caps = radiusCaps(element, property, from, to.numbers, pseudoElement);
+    if (caps) atRest = false;
     for (let i = 0; i < from.length; i++) {
       const target = to.numbers[i]!;
       const distance = from[i]! - target;
@@ -317,8 +346,9 @@ function run(
       keyframes = [];
       for (let i = 0; i <= count; i++) {
         const t = ((i / count) * duration) / 1000;
-        const numbers = parts.map(({ target, at }) => {
+        const numbers = parts.map(({ target, at }, part) => {
           const value = i === count ? target : target + at(t)[0];
+          const cap = caps?.[Math.floor(part / 4)] ?? Infinity;
           return clamp && target >= 0 ? Math.min(cap, Math.max(0, value)) : value;
         });
         keyframes.push({ [name]: format(numbers, to.text) });
@@ -333,7 +363,7 @@ function run(
       ...(pseudoElement && { pseudoElement }),
     });
     const key = trackKey(property, pseudoElement);
-    const track: Track = { animation, parts, delay };
+    const track: Track = { animation, form: formOf(to), parts, delay };
     tracks.set(key, track);
     animations.push(animation);
     outcomes.push(
@@ -389,18 +419,20 @@ function sizeOf(element: Element, pseudo?: string): [width: number, height: numb
 /**
  * A corner that swings past its largest radius, which is half of the shorter side, would make CSS
  * scale down all the others with it. Where they are not all the same this shows, so such a corner
- * stops there.
+ * stops there. Returns the largest radius, or the ones across and down if they differ.
  */
-function radiusCap(
+function radiusCaps(
   element: Element,
   property: string,
   from: number[],
   to: number[],
   pseudo?: string,
 ) {
-  const even = (radii: number[]) => radii.every((radius) => radius === radii[0]);
-  if (!RADIUS.test(property) || (even(from) && even(to))) return Infinity;
-  return Math.max(Math.min(...sizeOf(element, pseudo)) / 2, ...to);
+  const even = (radii: number[]) => radii.every((n, i) => n === radii[i - (i % 4)]);
+  if (!RADIUS.test(property) || (even(from) && even(to))) return undefined;
+  const size = sizeOf(element, pseudo);
+  if (to.length < 5) return [Math.max(Math.min(...size) / 2, ...to)];
+  return size.map((side, i) => Math.max(side / 2, ...to.slice(i * 4, i * 4 + 4)));
 }
 
 /**
@@ -514,9 +546,11 @@ export class StyleChange {
         if (before.includes('/')) after = `${after} / ${after}`;
         else before = `${before} / ${before}`;
       }
-      const to = parse(normalize(property, after));
-      const from = now?.values ?? parse(normalize(property, before)).numbers;
-      legs.push({ property, from, velocities: now?.velocities, to });
+      const [first, to] = endsOf(property, before, after);
+      // A colour can go on in another notation, so it starts from how it looks.
+      const going = COLOR.test(property) ? undefined : now;
+      const from = going?.values ?? first.numbers;
+      legs.push({ property, from, velocities: going?.velocities, to });
     });
     return run(this.#element, tracksOf(this.#element), legs, all);
   }

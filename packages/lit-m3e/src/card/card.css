@@ -15,14 +15,6 @@
   typescale: token(sys.typescale.body-medium);
 }
 
-/* While layout motion changes its size, it cuts what sticks out. This leaves room for the shadow. */
-@supports (overflow-clip-margin: 1px) {
-  :host {
-    overflow: clip;
-    overflow-clip-margin: 32px;
-  }
-}
-
 :host([variant='filled']) {
   --_container: token(filled-card.container.color);
   --_elevation: token(filled-card.container.elevation);

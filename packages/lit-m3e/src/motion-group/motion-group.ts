@@ -7,8 +7,9 @@ import styles from './motion-group.css';
 
 /**
  * Lets its children glide to their new places whenever the layout changes: when one is added,
- * removed, moved, hidden or resized, and when the class of the group changes. The change itself
- * needs no code for motion, whatever framework makes it.
+ * removed, moved, hidden or resized, and when a class or another attribute of the group or of
+ * something around it changes. The change itself needs no code for motion, whatever framework makes
+ * it.
  *
  * ```html
  * <m3e-motion-group style="display:grid;gap:8px" enter="scale">
@@ -17,15 +18,16 @@ import styles from './motion-group.css';
  * ```
  *
  * It is the element for `autoLayout()` from `lit-m3e/motion`, for places without a script. Give it a
- * layout with `gap`: margins that collapse cannot be animated. For a change that it cannot see, such
- * as a class further out, or for elements that become others, use `animateLayout()`.
+ * layout with `gap`: margins that collapse cannot be animated, and text and inline elements do not
+ * move. For elements that become others, use `animateLayout()`.
  *
  * Children that are removed stay visible until they have faded. Until then they are `inert`, have the
  * attribute `data-leaving` and are the last ones in the group.
  *
  * With reduced motion everything is in its new place at once, and only fades remain.
  *
- * @slot - What moves. Direct children only, but a group can be in another one.
+ * @slot - What moves. Direct children, also in elements with `display: contents`. A group can be in
+ * another one.
  *
  * @see https://m3.material.io/styles/motion/overview/how-it-works
  */
@@ -57,7 +59,7 @@ export class M3eMotionGroup extends M3eElement {
 
   override connectedCallback() {
     super.connectedCallback();
-    if (this.hasUpdated) void this.#start();
+    if (this.hasUpdated) this.#start();
   }
 
   override disconnectedCallback() {
@@ -65,13 +67,8 @@ export class M3eMotionGroup extends M3eElement {
     this.#end();
   }
 
-  async #start() {
-    // An element that has not rendered yet has no size. It would push the others away later.
-    await Promise.all(
-      [...this.children].map((child) => (child as Partial<M3eElement>).updateComplete),
-    );
-    if (!this.isConnected || this.disabled) return;
-    this.#stop ??= autoLayout(this, this.#options);
+  #start() {
+    if (this.isConnected && !this.disabled) this.#stop ??= autoLayout(this, this.#options);
   }
 
   #end() {
@@ -89,7 +86,7 @@ export class M3eMotionGroup extends M3eElement {
     super.updated(changed);
     if (!changed.has('disabled')) return;
     if (this.disabled) this.#end();
-    else void this.#start();
+    else this.#start();
   }
 
   protected override render() {

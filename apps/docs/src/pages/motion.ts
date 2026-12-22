@@ -93,9 +93,10 @@ const photoStyles = html`<style>
   }
 </style>`;
 
-const galleryStyles = html`<style>
-  .gallery button {
+const albumStyles = html`<style>
+  .album button {
     position: relative;
+    inline-size: 100%;
     padding: 0;
     border: 0;
     border-radius: 28px;
@@ -103,11 +104,11 @@ const galleryStyles = html`<style>
     aspect-ratio: 1;
     cursor: pointer;
   }
-  .gallery button:focus-visible {
+  .album button:focus-visible {
     outline: 3px solid var(--md-sys-color-secondary);
     outline-offset: 2px;
   }
-  .gallery img {
+  .album img {
     display: block;
     inline-size: 100%;
     block-size: 100%;
@@ -253,11 +254,11 @@ const large = (i: number) => html`
 
 /** One picture, or all of them. The pictures have the same `data-layout-id` in both. */
 const show = async (event: Event, i?: number) => {
-  const gallery = (event.currentTarget as Element).closest<HTMLElement>('.gallery')!;
-  await animateLayout(gallery, () => render(i === undefined ? thumbnails() : large(i), gallery), {
+  const album = (event.currentTarget as Element).closest<HTMLElement>('.album')!;
+  await animateLayout(album, () => render(i === undefined ? thumbnails() : large(i), album), {
     items: '[data-layout-id], .caption',
   });
-  gallery.querySelectorAll<HTMLElement>('button, m3e-button')[i === undefined ? shown : 0]!.focus();
+  album.querySelectorAll<HTMLElement>('button, m3e-button')[i === undefined ? shown : 0]!.focus();
   shown = i ?? shown;
 };
 
@@ -596,12 +597,12 @@ export default page({
       text: 'The small and the large picture are two elements. Because they have the same data-layout-id, one becomes the other, with its place, size and corners. Go back before it has arrived.',
       layout: 'column',
       content: () => html`
-        ${galleryStyles}
+        ${albumStyles}
         <div
-          class="gallery"
+          class="album"
           style="max-inline-size:480px;min-block-size:320px"
-          ${ref((gallery) => {
-            if (gallery) render(thumbnails(), gallery as HTMLElement);
+          ${ref((album) => {
+            if (album) render(thumbnails(), album as HTMLElement);
           })}
         ></div>
       `,

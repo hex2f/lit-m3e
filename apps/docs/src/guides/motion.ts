@@ -21,9 +21,9 @@ export default page({
       <h3 id="auto-layout"><a href="#auto-layout">autoLayout()</a></h3>
       <p>
         Watches the children of an element. From then on they glide whenever they are added,
-        removed, moved or resized, or when the class of the element changes. Give the element a
-        layout with
-        <code>gap</code>.
+        removed, moved or resized, or when a class or attribute changes the layout from further out.
+        Give the element a layout with <code>gap</code>: margins that collapse cannot be animated,
+        and text and inline elements do not move.
       </p>
       ${codeBlock(
         snippet(
@@ -42,7 +42,22 @@ export default page({
       )}
       <p>
         In React it is a <code>ref</code>, in Svelte an <code>{@attach}</code>, and in HTML the
-        element <code>m3e-motion-group</code>.
+        element <code>m3e-motion-group</code>. Options can be written in place, too: rendering again
+        does not start it over.
+      </p>
+      ${codeBlock(
+        snippet(
+          'tsx',
+          `
+          <ul ref={autoLayout}>…</ul>
+          <ul ref={(list) => autoLayout(list, { enter: 'scale' })}>…</ul>
+          `,
+        ),
+      )}
+      <p>
+        A removed child stays visible until it has left. Until then it is <code>inert</code>, has
+        the attribute <code>data-leaving</code> and is the last one in the element, so
+        <code>:last-child</code> can be a child that is leaving.
       </p>
     </section>
 
@@ -51,7 +66,7 @@ export default page({
       <p>
         One change, with everything that it moves. Elements with the same
         <code>data-layout-id</code> before and after are one thing for the eye, even if they are
-        different elements: place, size, corners and colour go over.
+        different elements: place, size, corners, colours, padding and font size go over.
       </p>
       ${codeBlock(
         snippet(
@@ -68,7 +83,8 @@ export default page({
       <p>
         The change can be asynchronous. In a framework, wait in it until the DOM is up to date:
         <code>await tick()</code> in Svelte, <code>flushSync()</code> in React,
-        <code>await nextTick()</code> in Vue.
+        <code>await nextTick()</code> in Vue. Load data before the call: until the change is done,
+        nothing in the container moves.
       </p>
     </section>
 
@@ -98,7 +114,9 @@ export default page({
       <h3 id="page-transition"><a href="#page-transition">pageTransition()</a></h3>
       <p>
         Between screens, on top of view transitions. This site uses it for every link. With a
-        router, load first and then change the page in it, so that the transition does not wait.
+        router, load first and then change the page in it, so that the transition does not wait. The
+        region stays where it is on the page, whether the screens are scrolled or not, bars and
+        buttons that float over it stay above it, and everything around it can be used meanwhile.
       </p>
       ${codeBlock(
         snippet(

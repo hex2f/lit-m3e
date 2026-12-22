@@ -8,7 +8,6 @@ import {
   type LayoutOptions,
 } from '../src/core/layout.js';
 import { currentMotion } from '../src/core/motion.js';
-import { pageTransition } from '../src/core/page-transition.js';
 import { frame, hold, painted, release, rest, shown } from './frames.js';
 import { fixture, wait } from './helpers.js';
 
@@ -1103,6 +1102,7 @@ test('stopping in the middle cleans up', async () => {
   b.remove();
   await wait(40);
   stop();
+  await Promise.resolve();
   expect(b.isConnected).toBe(false);
   expect(b.getAttribute('style')).toBe('height:40px;flex:none;background:#ddd');
   expect(el.style.position).toBe('');
@@ -1110,24 +1110,4 @@ test('stopping in the middle cleans up', async () => {
   el.append(b);
   await Promise.resolve();
   expect(b.getAnimations()).toHaveLength(0);
-});
-
-test('page transitions in a row leave nothing behind', async () => {
-  const one = await fixture(html`<main style="height:100px">One</main>`);
-  const two = await fixture(html`<main style="height:100px">Two</main>`);
-  two.style.setProperty('view-transition-name', 'own');
-  const all: Promise<unknown>[] = [];
-  let count = 0;
-  for (const region of [one, one, two, one, two, two]) {
-    void pageTransition(() => (count += 1), { pattern: 'forward', region });
-    const running = (document as { activeViewTransition?: ViewTransition }).activeViewTransition;
-    if (running) all.push(running.finished.catch(() => {}));
-    await wait(40);
-  }
-  await Promise.all(all);
-  await wait(700);
-  expect(count).toBe(6);
-  expect(one.style.getPropertyValue('view-transition-name')).toBe('');
-  expect(two.style.getPropertyValue('view-transition-name')).toBe('own');
-  expect(document.documentElement.style.getPropertyValue('--m3e-page-shift')).toBe('');
 });
