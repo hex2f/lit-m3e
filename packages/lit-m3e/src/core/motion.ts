@@ -170,6 +170,41 @@ interface Leg {
   to: Parsed;
 }
 
+/** A motion with a known start and velocity. For code that computes them, such as layout motion. */
+export interface MotionLeg {
+  property: string;
+  from: number[];
+  velocities?: number[];
+  to: string | number;
+}
+
+/** Start motions from explicit positions and velocities. @internal */
+export function startMotion(
+  element: Element,
+  legs: readonly MotionLeg[],
+  options: MotionOptions = {},
+): MotionHandle {
+  const tracks = tracksOf(element);
+  for (const { property } of legs) take(tracks, trackKey(property, options.pseudoElement));
+  if (skipsMotion(element, options)) return done;
+  return run(
+    element,
+    tracks,
+    legs.map((leg) => ({ ...leg, to: parse(normalize(leg.property, leg.to)) })),
+    options,
+  );
+}
+
+/** Stop the motion of a property and return its position and velocity. @internal */
+export function takeMotion(element: Element, property: string) {
+  const tracks = registry.get(element);
+  return tracks && take(tracks, property);
+}
+
+/** Whether a property of the element is in motion. */
+export const isMoving = (element: Element, property: string) =>
+  registry.get(element)?.has(kebab(property)) ?? false;
+
 const tracksOf = (element: Element) => {
   let tracks = registry.get(element);
   if (!tracks) registry.set(element, (tracks = new Map()));
