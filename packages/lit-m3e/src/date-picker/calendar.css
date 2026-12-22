@@ -1,0 +1,540 @@
+/*
+ * All rows are 48px high, as the grid of the design kit. Heights that belong to the header come
+ * from the tokens, the paddings from the kit.
+ */
+:host {
+  --_nav: 56px;
+  --_side: 12px;
+
+  display: flow-root;
+  inline-size: token(date-picker.modal.container.width);
+  max-inline-size: 100%;
+  color: token(sys.color.on-surface);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+:host([layout='docked']) {
+  --_nav: token(date-picker.docked.header.height);
+}
+
+:host([layout='scroll']) {
+  display: flex;
+  flex-direction: column;
+  /* Two months with their subheads. */
+  block-size: 624px;
+}
+
+.announcement {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The focus ring of the last row needs a little more room than the row has. */
+.stage {
+  container-type: inline-size;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding-block-end: 4px;
+  margin-block-end: -4px;
+  overflow: clip;
+}
+
+/* Month and year */
+.nav {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  block-size: var(--_nav);
+  padding-inline: 16px 12px;
+  box-shadow: inset 0 -1px transparent;
+  transition: box-shadow token(sys.motion.spring.fast.effects);
+}
+
+:host([layout='docked']) .nav {
+  padding-inline: 0;
+}
+
+:host([layout='docked']:is([view='months'], [view='years'])) .stage > .nav {
+  box-shadow: inset 0 -1px token(sys.color.outline-variant);
+}
+
+.group {
+  display: flex;
+  align-items: center;
+}
+
+.arrow {
+  display: grid;
+  place-items: center;
+  inline-size: 48px;
+  block-size: 48px;
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    visibility token(sys.motion.spring.fast.effects);
+}
+
+/* The lists have no use for the arrows. They keep their place. */
+:host(:is([view='months'], [view='years'])) .arrow {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Asked of the host: WebKit does not match :dir() on all elements inside of a shadow root. */
+:host(:dir(rtl)) .arrow .icon {
+  scale: -1 1;
+}
+
+/*
+ * In a small window, or with large text, the row has no room for all arrows. The list of years and
+ * the keyboard still do what the ones of the year do.
+ */
+@container (width < calc(268px + 4.5rem)) {
+  .year-group .arrow {
+    display: none;
+  }
+}
+
+/* Every pixel goes to the dates. */
+@container (width < 340px) {
+  .week {
+    --_side: 4px;
+  }
+}
+
+.menu {
+  --_state-layer: token(date-picker.docked.menu-button.hover.state-layer.color);
+  --m3e-icon-size: token(date-picker.docked.menu-button.icon.size);
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  block-size: token(date-picker.docked.menu-button.container.height);
+  padding-inline: 8px 4px;
+  border-radius: token(date-picker.docked.menu-button.container.shape);
+  color: token(date-picker.docked.menu-button.label-text.color);
+  typescale: token(date-picker.docked.menu-button.label-text);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+/* The visible button is 40px high, its target 48px. */
+.menu .name::before {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+
+.name {
+  display: grid;
+}
+
+.sizer {
+  block-size: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+
+.menu .icon {
+  transition:
+    rotate token(sys.motion.spring.fast.spatial),
+    opacity token(sys.motion.spring.fast.effects);
+}
+
+.menu[aria-expanded='true'] .icon {
+  rotate: 180deg;
+}
+
+.menu:disabled {
+  color: token-mix(
+    date-picker.docked.menu-button.disabled.label-text.color,
+    date-picker.docked.menu-button.disabled.label-text.opacity
+  );
+}
+
+:host(:is([view='months'], [view='years'])) .menu:disabled .icon {
+  opacity: 0;
+}
+
+/* Dates and lists lie on top of each other while they change places. */
+.layer[inert] {
+  position: absolute;
+  inset-block-start: var(--_nav);
+  inset-inline: 0;
+  opacity: 0;
+}
+
+/* The buttons stay at the bottom while the height changes, and the dates end above them. */
+.layer[data-view='days']:not([inert]) {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-block-size: 0;
+}
+
+.pages {
+  position: relative;
+  flex: 1;
+  min-block-size: 0;
+  touch-action: pan-y;
+  clip-path: inset(-100vh -100vw -4px);
+}
+
+slot[name='actions'] {
+  display: block;
+  flex: none;
+}
+
+.page.ghost {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+  opacity: 0;
+}
+
+.page.beside {
+  opacity: 1;
+}
+
+.page > .nav {
+  position: absolute;
+  inset-block-end: 100%;
+  inset-inline: 0;
+}
+
+.grid {
+  position: relative;
+}
+
+.week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  block-size: 48px;
+  padding-inline: var(--_side);
+}
+
+.weekday {
+  display: grid;
+  place-items: center;
+  color: token(date-picker.modal.weekdays.label-text.color);
+  typescale: token(date-picker.modal.weekdays.label-text);
+}
+
+/*
+ * A date. The larger cell is the target, the circle in it shows the state:
+ *
+ *   .cell::before  part of the range band
+ *   .cell::after   fill of a selected date
+ *   .date          outline, state layer, ripple and number
+ */
+.cell {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+}
+
+.cell::before,
+.cell::after {
+  content: '';
+  position: absolute;
+  opacity: 0;
+}
+
+.cell::before {
+  z-index: -2;
+  inset-block: calc(
+    (100% - token(date-picker.modal.range-selection.active-indicator.container.height)) / 2
+  );
+  inset-inline: 0;
+  background-color: token(date-picker.modal.range-selection.active-indicator.container.color);
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+.cell.band::before {
+  opacity: 1;
+}
+
+.cell.preview::before {
+  opacity: 0.5;
+}
+
+/* Its focus ring lies above the band of the next date. */
+.cell:focus-visible {
+  z-index: 1;
+}
+
+/* The band ends in a half circle behind the selected date. */
+.cell.from::before {
+  inset-inline-start: calc(50% - 20px);
+  border-start-start-radius: 20px;
+  border-end-start-radius: 20px;
+}
+
+.cell.to::before {
+  inset-inline-end: calc(50% - 20px);
+  border-start-end-radius: 20px;
+  border-end-end-radius: 20px;
+}
+
+/* From one week to the next it runs through to the edge of the container. */
+.cell:first-child:not(.from)::before {
+  inset-inline-start: calc(-1 * var(--_side));
+}
+
+.cell:last-child:not(.to)::before {
+  inset-inline-end: calc(-1 * var(--_side));
+}
+
+.cell::after {
+  z-index: -1;
+  inset: calc(50% - token(date-picker.modal.date.container.height) / 2);
+  inset-inline: calc(50% - token(date-picker.modal.date.container.width) / 2);
+  border-radius: token(date-picker.modal.date.container.shape);
+  background-color: token(date-picker.modal.date.selected.container.color);
+  scale: 0.6;
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    scale token(sys.motion.spring.fast.spatial);
+}
+
+.cell.selected::after {
+  opacity: 1;
+  scale: 1;
+}
+
+.date {
+  --_state-layer: token(date-picker.modal.date.unselected.hover.state-layer.color);
+
+  display: grid;
+  place-items: center;
+  inline-size: token(date-picker.modal.date.state-layer.width);
+  block-size: token(date-picker.modal.date.state-layer.height);
+  border-radius: token(date-picker.modal.date.state-layer.shape);
+  color: token(date-picker.modal.date.unselected.label-text.color);
+  typescale: token(date-picker.modal.date.label-text);
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+.today .date {
+  --_state-layer: token(date-picker.modal.date.today.hover.state-layer.color);
+
+  box-shadow: inset 0 0 0 token(date-picker.modal.date.today.container.outline.width)
+    token(date-picker.modal.date.today.container.outline.color);
+  color: token(date-picker.modal.date.today.label-text.color);
+}
+
+.outside .date {
+  color: token-mix(
+    date-picker.docked.date.unselected.outside-month.label-text.color,
+    date-picker.docked.date.unselected.outside-month.label-text.opacity
+  );
+}
+
+.outside.today .date {
+  box-shadow: none;
+}
+
+.band .date,
+.preview .date {
+  --_state-layer: token(date-picker.modal.range-selection.date.in-range.hover.state-layer.color);
+
+  color: token(date-picker.modal.range-selection.date.in-range.label-text.color);
+}
+
+.selected .date {
+  --_state-layer: token(date-picker.modal.date.selected.hover.state-layer.color);
+
+  color: token(date-picker.modal.date.selected.label-text.color);
+}
+
+.cell[aria-disabled]:not(.selected) .date {
+  box-shadow: none;
+  color: token-mix(sys.color.on-surface, sys.state.disabled.state-layer-opacity);
+}
+
+.cell[aria-disabled].today:not(.selected, .outside) .date {
+  box-shadow: inset 0 0 0 token(date-picker.modal.date.today.container.outline.width)
+    token-mix(sys.color.on-surface, sys.state.disabled.state-layer-opacity);
+}
+
+/* Lists */
+.list {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: token(sys.color.outline) transparent;
+  position: relative;
+}
+
+/* Seven rows. The space above and below is measured in the kit. */
+.rows {
+  block-size: calc(7 * token(date-picker.docked.menu.list-item.container.height));
+  margin-block: 8px 20px;
+}
+
+.row.part {
+  --_state-layer: token(date-picker.docked.menu.list-item.hover.state-layer.color);
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  inline-size: calc(100% - 16px);
+  block-size: token(date-picker.docked.menu.list-item.container.height);
+  padding-inline: 16px;
+  color: token(date-picker.docked.menu.list-item.label-text.color);
+  typescale: token(date-picker.docked.menu.list-item.label-text);
+}
+
+.row[aria-selected='true'] {
+  background-color: token(date-picker.docked.menu.list-item.selected.container.color);
+}
+
+/* The rows touch each other, so the ring lies inside. */
+.row.part:focus-visible {
+  outline-offset: token(sys.state.focus-indicator.inner-offset);
+}
+
+.check {
+  --m3e-icon-size: token(date-picker.docked.menu.list-item.selected.leading-icon.size);
+
+  inline-size: token(date-picker.docked.menu.list-item.selected.leading-icon.size);
+  block-size: token(date-picker.docked.menu.list-item.selected.leading-icon.size);
+  color: token(date-picker.docked.menu.list-item.selected.leading-icon.color);
+}
+
+/* As high as the dates that it replaces. */
+.years {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 52px;
+  column-gap: 8px;
+  place-items: center;
+  block-size: var(--_days);
+  padding: 8px 24px;
+  scroll-padding-block: 8px;
+  border-block-end: 1px solid token(sys.color.outline-variant);
+}
+
+.year.part {
+  --_state-layer: token(date-picker.modal.year-selection.year.unselected.hover.state-layer.color);
+
+  inline-size: token(date-picker.modal.year-selection.year.container.width);
+  block-size: token(date-picker.modal.year-selection.year.container.height);
+  border-radius: token(date-picker.modal.year-selection.year.state-layer.shape);
+  color: token(date-picker.modal.year-selection.year.unselected.label-text.color);
+  typescale: token(date-picker.modal.year-selection.year.label-text);
+  text-align: center;
+}
+
+.year[aria-selected='true'] {
+  --_state-layer: token(date-picker.modal.year-selection.year.selected.hover.state-layer.color);
+
+  background-color: token(date-picker.modal.year-selection.year.selected.container.color);
+  color: token(date-picker.modal.year-selection.year.selected.label-text.color);
+  /* From the kit. */
+  typescale: token(sys.typescale.title-medium);
+}
+
+.list .part:disabled {
+  color: token-mix(sys.color.on-surface, sys.state.disabled.state-layer-opacity);
+}
+
+/* Months below each other */
+.weekdays {
+  flex: none;
+}
+
+.scroller {
+  flex: 1;
+  min-block-size: 0;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+
+.months {
+  position: relative;
+}
+
+.month {
+  position: absolute;
+  inset-inline: 0;
+}
+
+.subhead {
+  display: flex;
+  align-items: center;
+  block-size: 48px;
+  margin: 0;
+  padding-inline: 36px 24px;
+  color: token(date-picker.modal.range-selection.month.subhead.color);
+  typescale: token(date-picker.modal.range-selection.month.subhead);
+}
+
+/* The weekdays are visible once, above all months. Each month still has them for screen readers. */
+.names {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+:host(:disabled) {
+  opacity: token(sys.state.disabled.state-layer-opacity);
+}
+
+:host(:disabled) .cell .date {
+  color: inherit;
+}
+
+/* The token gives these dates a contrast of about 2:1. */
+@media (prefers-contrast: more) {
+  .outside .date {
+    color: token(sys.color.on-surface-variant);
+  }
+}
+
+@media (forced-colors: active) {
+  .cell::before,
+  .cell::after,
+  .year[aria-selected='true'],
+  .row[aria-selected='true'] {
+    forced-color-adjust: none;
+    background-color: Highlight;
+  }
+
+  .cell.band::before,
+  .cell.preview::before {
+    opacity: 1;
+    background-color: transparent;
+    border-block: 2px solid Highlight;
+  }
+
+  .selected .date,
+  .year[aria-selected='true'],
+  .row[aria-selected='true'],
+  .row[aria-selected='true'] .check {
+    forced-color-adjust: none;
+    color: HighlightText;
+  }
+
+  .today .date {
+    border: 1px solid CanvasText;
+  }
+
+  .cell[aria-disabled] .date,
+  .part:disabled {
+    color: GrayText;
+  }
+}

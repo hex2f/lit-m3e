@@ -1,0 +1,538 @@
+:host {
+  --_field-height: token(time-pickers.scroll-field.container.height);
+  --_field-width: token(time-pickers.scroll-field.container.width);
+  --_separator: token(time-pickers.separator.width);
+  --_gap: token(time-pickers.gap.fields-periods);
+  --_period-gap: token(time-pickers.period-selector.gap);
+  /* Half of the height. The corners morph, so they need a real length. */
+  --_period-round: 28px;
+  --_period-width: token(time-pickers.modal.period-selector.width);
+  --_period-height: 56px;
+  --_period-selected: token(time-pickers.modal.period-selector.selected.shape);
+  --_face: token(time-pickers.dial.face.container.size);
+  --_handle: token(time-pickers.dial.selector.handle.container.size);
+  --_actions: 48px;
+
+  display: inline-block;
+  max-inline-size: 100%;
+  vertical-align: top;
+  color: token(sys.color.on-surface);
+}
+
+/* Only the dialog or popup is there to see, and that is on the top layer. */
+:host(:is([presentation='docked'], [presentation='modal'])) {
+  display: contents;
+}
+
+m3e-picker-popup {
+  --_container: token(time-pickers.modal.container.color);
+  --_shape: token(time-pickers.modal.container.shape);
+  --_elevation: none;
+  /* So that everything fits on a screen of 320px. */
+  --_margin: 8px;
+}
+
+.picker {
+  position: relative;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: max-content auto;
+  place-content: start;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Fields */
+/* The hour comes first in every language. */
+.fields {
+  grid-column: 1;
+  display: flex;
+  direction: ltr;
+  align-items: center;
+  min-inline-size: calc(2 * var(--_field-width) + var(--_separator));
+}
+
+.twentyfour .fields {
+  grid-column: 1 / -1;
+}
+
+.inline.twentyfour:not(.dial) .fields {
+  grid-column: 1;
+}
+
+m3e-scroll-field,
+.field {
+  flex: 1;
+  min-inline-size: var(--_field-width);
+  block-size: var(--_field-height);
+}
+
+.separator {
+  flex: none;
+  inline-size: var(--_separator);
+  padding-block-end: 10px;
+  color: token(time-pickers.separator.color);
+  typescale: token(time-pickers.separator.label-text.type);
+  font-size: min(token(sys.typescale.display-large.size), 76px);
+  text-align: center;
+}
+
+/* The fields of the dial are buttons, which look like the fields for typing. */
+.field {
+  --_outline: transparent;
+
+  display: grid;
+  place-items: center;
+  border-radius: token(scroll-field.container.shape);
+  background-color: token(scroll-field.container.color);
+  box-shadow: inset 0 0 0 token(scroll-field.active.container.outline.width) var(--_outline);
+  color: token(scroll-field.item.selected.color);
+  typescale: token(scroll-field.item.selected.label-text.type);
+  /* As in the scroll fields: large text grows only as far as two digits fit. */
+  font-size: min(token(sys.typescale.display-large.size), 76px);
+  letter-spacing: 0;
+  transition:
+    box-shadow token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects);
+}
+
+.field[aria-pressed='true'] {
+  --_outline: token(scroll-field.active.container.outline.color);
+  color: token(scroll-field.active.item.selected.color);
+}
+
+/* AM and PM */
+.side {
+  grid-column: 2;
+  display: flex;
+  flex-direction: column;
+  margin-inline-start: var(--_gap);
+}
+
+.periods {
+  display: flex;
+  flex-direction: column;
+  gap: var(--_period-gap);
+}
+
+.period {
+  position: relative;
+  display: block;
+  inline-size: var(--_period-width);
+  block-size: var(--_period-height);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+/* 40px buttons still have a target of 48px. */
+.period::after {
+  content: '';
+  position: absolute;
+  inset: min(0px, (100% - 48px) / 2);
+}
+
+.period .part {
+  --_state-layer: token(time-pickers.modal.period-selector.unselected.state-layer.color);
+
+  display: grid;
+  place-items: center;
+  inline-size: var(--_period-width);
+  block-size: var(--_period-height);
+  border-radius: var(--_period-round);
+  background-color: token(time-pickers.period-selector.unselected.container.color);
+  color: token(time-pickers.period-selector.unselected.label-text.color);
+  typescale: token(time-pickers.period-selector.unselected.label-text.type);
+  white-space: nowrap;
+  transition:
+    background-color token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects);
+}
+
+.period[aria-checked='true'] .part {
+  --_state-layer: token(time-pickers.modal.period-selector.selected.state-layer.color);
+  border-radius: var(--_period-selected);
+  background-color: token(time-pickers.period-selector.selected.container.color);
+  color: token(time-pickers.period-selector.selected.label-text.color);
+  typescale: token(time-pickers.period-selector.selected.label-text.type);
+}
+
+.period:disabled:not([aria-checked='true']) .part {
+  background-color: token-mix(
+    scroll-field.container.color,
+    scroll-field.container.disabled.opacity
+  );
+  color: token-mix(sys.color.on-surface, 0.38);
+}
+
+.period [data-pressed] {
+  border-radius: 8px;
+}
+
+.problem {
+  grid-column: 1 / -1;
+  margin-block-start: 8px;
+  padding-inline: 16px;
+  color: token(sys.color.error);
+  typescale: token(sys.typescale.body-small);
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.problem:empty {
+  display: none;
+}
+
+.actions {
+  position: absolute;
+  inset-block-end: token(time-pickers.padding.vertical);
+  inset-inline: token(time-pickers.padding.horizontal);
+  display: flex;
+  align-items: center;
+  gap: token(time-pickers.gap.actions);
+  block-size: var(--_actions);
+}
+
+.actions .toggle {
+  margin-inline: 4px auto;
+}
+
+/* Dialog and popup. The actions stay at the bottom while the height changes. */
+.contained {
+  inline-size: 304px;
+  padding: token(time-pickers.padding.vertical) token(time-pickers.padding.horizontal);
+  padding-block-end: calc(8px + var(--_actions) + token(time-pickers.padding.vertical));
+  overflow: clip;
+}
+
+.contained.twentyfour {
+  inline-size: 240px;
+}
+
+.contained .fields {
+  inline-size: calc(2 * var(--_field-width) + var(--_separator));
+}
+
+.contained.vertical.dial.twentyfour .fields {
+  inline-size: 280px;
+}
+
+/* On the page the fields share the room there is. */
+.inline {
+  grid-template-columns: minmax(0, 1fr) auto;
+  place-content: start stretch;
+}
+
+.inline:not(.dial) {
+  --_period-width: token(time-pickers.inline.period-selector.width);
+  --_period-height: 40px;
+  --_period-round: 20px;
+  --_period-selected: token(time-pickers.inline.period-selector.selected.shape);
+}
+
+.inline.twelve.scroll {
+  /* As high as the buttons beside it. */
+  --_field-height: 136px;
+}
+
+.inline.scroll m3e-scroll-field {
+  --m3e-scroll-field-gap: 3px;
+}
+
+.inline.twentyfour.scroll m3e-scroll-field {
+  --m3e-scroll-field-gap: -6px;
+}
+
+.inline m3e-scroll-field {
+  transition: block-size token(sys.motion.spring.fast.spatial);
+}
+
+.inline .fields {
+  align-self: start;
+}
+
+.inline .side {
+  gap: token(time-pickers.inline.gap.periods-input-toggle);
+}
+
+.inline.twentyfour .side {
+  justify-content: end;
+}
+
+/* Dial */
+.contained.dial {
+  inline-size: 304px;
+}
+
+.vertical.dial {
+  padding-block-end: calc(
+    var(--_actions) + token(time-pickers.dial.gap.vertical) + token(time-pickers.padding.vertical)
+  );
+}
+
+.inline.dial {
+  inline-size: 280px;
+  padding-block-end: calc(var(--_actions) + token(time-pickers.dial.gap.vertical));
+}
+
+.inline.dial .actions {
+  inset-block-end: 0;
+  inset-inline: 0;
+}
+
+.face {
+  /* Where the handle is. The script turns the hand, everything else follows. */
+  --_x: calc(sin(var(--m3e-dial-angle)) * var(--m3e-dial-radius));
+  --_y: calc(cos(var(--m3e-dial-angle)) * var(--m3e-dial-radius) * -1);
+
+  position: relative;
+  grid-column: 1 / -1;
+  inline-size: var(--_face);
+  block-size: var(--_face);
+  margin-block-start: token(time-pickers.dial.gap.vertical);
+  /* In the middle of 280px. */
+  margin-inline-start: 12px;
+  border-radius: 50%;
+  background-color: token(time-pickers.dial.face.container.color);
+  touch-action: none;
+  cursor: pointer;
+}
+
+/* The dial fades out in its place, while the container is already on the way to its new size. */
+.face.leaving {
+  position: absolute;
+  grid-area: auto;
+  justify-self: start;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.numbers {
+  position: absolute;
+  inset: 0;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+.numbers.away {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.number {
+  position: absolute;
+  top: calc(50% - 24px);
+  left: calc(50% - 24px);
+  display: grid;
+  place-items: center;
+  inline-size: 48px;
+  block-size: 48px;
+  border-radius: 50%;
+  translate: calc(sin(var(--_a)) * var(--_r)) calc(cos(var(--_a)) * var(--_r) * -1);
+  color: token(time-pickers.dial.hour.unselected.label-text.color);
+  typescale: token(time-pickers.dial.hour.label-text.type);
+}
+
+.number[aria-disabled='true'],
+.number.off {
+  color: token-mix(sys.color.on-surface, 0.38);
+}
+
+/* Larger, the two rings would run into each other. */
+.twentyfour .number {
+  font-size: min(token(sys.typescale.body-large.size), 20px);
+}
+
+/* A ripple would run under the handle, which arrives at the same time. */
+.number::after {
+  display: none;
+}
+
+.track,
+.handle,
+.center {
+  position: absolute;
+  background-color: token(time-pickers.dial.selector.track.color);
+  pointer-events: none;
+}
+
+.track {
+  bottom: 50%;
+  left: calc(50% - token(time-pickers.dial.selector.track.width) / 2);
+  inline-size: token(time-pickers.dial.selector.track.width);
+  block-size: var(--m3e-dial-radius);
+  transform-origin: bottom;
+  rotate: var(--m3e-dial-angle);
+}
+
+.center {
+  top: calc(50% - token(time-pickers.dial.selector.center.container.size) / 2);
+  left: calc(50% - token(time-pickers.dial.selector.center.container.size) / 2);
+  inline-size: token(time-pickers.dial.selector.center.container.size);
+  block-size: token(time-pickers.dial.selector.center.container.size);
+  border-radius: 50%;
+  background-color: token(time-pickers.dial.selector.center.container.color);
+}
+
+.handle {
+  top: calc(50% - var(--_handle) / 2);
+  left: calc(50% - var(--_handle) / 2);
+  inline-size: var(--_handle);
+  block-size: var(--_handle);
+  border-radius: 50%;
+  background-color: token(time-pickers.dial.selector.handle.container.color);
+  translate: var(--_x) var(--_y);
+}
+
+.handle::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background-color: token(time-pickers.dial.selector.selected.state-layer.color);
+  opacity: 0;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+@media (hover: hover) {
+  .face:has(.number[aria-pressed='true']:hover) .handle::before {
+    opacity: token(time-pickers.hovered.state-layer.opacity);
+  }
+}
+
+.face:has(.number[aria-pressed='true']:focus-visible) .handle::before {
+  opacity: token(time-pickers.focused.state-layer.opacity);
+}
+
+.face:active .handle::before {
+  opacity: token(time-pickers.pressed.state-layer.opacity);
+}
+
+/* The same numbers once more in the other colour, visible only where the handle is. */
+.lens {
+  position: absolute;
+  inset: 0;
+  clip-path: circle(calc(var(--_handle) / 2) at calc(50% + var(--_x)) calc(50% + var(--_y)));
+  pointer-events: none;
+}
+
+.lens .number {
+  color: token(time-pickers.dial.hour.selected.label-text.color);
+}
+
+.lens .number.off {
+  color: token-mix(sys.color.on-primary, 0.38);
+}
+
+/* Fields to the left, dial to the right. */
+.contained.horizontal {
+  grid-template-rows: 40px auto auto auto 1fr;
+  inline-size: calc(
+    2 * token(time-pickers.dial.horizontal.padding.horizontal) + 2 * var(--_field-width) +
+      var(--_separator) + token(time-pickers.dial.horizontal.gap.horizontal) + var(--_face)
+  );
+  padding: token(time-pickers.dial.horizontal.padding.vertical)
+    token(time-pickers.dial.horizontal.padding.horizontal);
+  padding-block-end: calc(2 * token(time-pickers.dial.horizontal.gap.vertical) + var(--_actions));
+}
+
+.contained.horizontal.twentyfour {
+  grid-template-rows: 68px auto auto auto 1fr;
+}
+
+.horizontal {
+  --_period-width: token(time-pickers.dial.horizontal.period-selector.width);
+  --_period-height: 40px;
+  --_period-round: 20px;
+  --_period-selected: token(time-pickers.dial.horizontal.period-selector.selected.shape);
+  --_period-gap: token(time-pickers.dial.horizontal.period-selector.gap);
+
+  .fields {
+    grid-area: 2 / 1;
+  }
+
+  .side {
+    grid-area: 3 / 1;
+    margin: token(time-pickers.dial.horizontal.gap.fields-periods) 0 0;
+  }
+
+  .periods {
+    flex-direction: row;
+  }
+
+  .problem {
+    grid-area: 4 / 1;
+  }
+
+  .face {
+    grid-area: 1 / 2 / -1 / 3;
+    margin: 0;
+    margin-inline-start: token(time-pickers.dial.horizontal.gap.horizontal);
+  }
+
+  .actions {
+    inset-block-end: token(time-pickers.dial.horizontal.padding.vertical);
+    inset-inline: 12px token(time-pickers.dial.horizontal.padding.horizontal);
+  }
+}
+
+/* Disabled */
+:host(:disabled) {
+  .field,
+  .period .part {
+    background-color: token-mix(
+      scroll-field.container.color,
+      scroll-field.container.disabled.opacity
+    );
+    color: token-mix(sys.color.on-surface, 0.38);
+  }
+
+  .period[aria-checked='true'] .part {
+    background-color: token-mix(sys.color.on-surface, 0.1);
+  }
+
+  .separator,
+  .face {
+    opacity: 0.38;
+  }
+
+  .face {
+    cursor: default;
+    pointer-events: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .field,
+  .period .part,
+  .face {
+    border: 1px solid ButtonBorder;
+  }
+
+  .field[aria-pressed='true'],
+  .period[aria-checked='true'] .part {
+    border-color: Highlight;
+    background-color: Highlight;
+    color: HighlightText;
+    forced-color-adjust: none;
+  }
+
+  .track,
+  .handle,
+  .center {
+    background-color: Highlight;
+    forced-color-adjust: none;
+  }
+
+  .lens .number {
+    color: HighlightText;
+    forced-color-adjust: none;
+  }
+
+  :host(:disabled) :is(.field, .period .part, .separator, .number) {
+    border-color: GrayText;
+    color: GrayText;
+    opacity: 1;
+  }
+}
