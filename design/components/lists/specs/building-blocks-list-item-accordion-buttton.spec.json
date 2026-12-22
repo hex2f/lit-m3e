@@ -1,0 +1,353 @@
+{
+ "name": "Building blocks/List item/Accordion buttton",
+ "figma": {
+  "id": "59106:13414",
+  "key": "c2041b16eac0172aa33021f89e74d777e994f96e",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59106-13414"
+ },
+ "props": {
+  "Type": {
+   "type": "VARIANT",
+   "default": "Expand",
+   "options": [
+    "Expand",
+    "Collapse"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed"
+   ]
+  }
+ },
+ "axes": [
+  "Type",
+  "State"
+ ],
+ "defaultVariant": {
+  "Type": "Expand",
+  "State": "Enabled"
+ },
+ "variants": [
+  {
+   "id": "59106:13415",
+   "values": {
+    "Type": "Expand",
+    "State": "Enabled"
+   },
+   "size": [
+    32,
+    40
+   ]
+  },
+  {
+   "id": "59106:13419",
+   "values": {
+    "Type": "Expand",
+    "State": "Hovered"
+   },
+   "size": [
+    32,
+    40
+   ]
+  },
+  {
+   "id": "59106:13423",
+   "values": {
+    "Type": "Expand",
+    "State": "Focused"
+   },
+   "size": [
+    32,
+    40
+   ]
+  },
+  {
+   "id": "59106:13427",
+   "values": {
+    "Type": "Expand",
+    "State": "Pressed"
+   },
+   "size": [
+    32,
+    40
+   ]
+  },
+  {
+   "id": "59106:13432",
+   "values": {
+    "Type": "Collapse",
+    "State": "Enabled"
+   },
+   "size": [
+    32,
+    40
+   ]
+  },
+  {
+   "id": "59106:13436",
+   "values": {
+    "Type": "Collapse",
+    "State": "Hovered"
+   },
+   "size": [
+    32,
+    40
+   ]
+  },
+  {
+   "id": "59106:13440",
+   "values": {
+    "Type": "Collapse",
+    "State": "Focused"
+   },
+   "size": [
+    32,
+    40
+   ]
+  },
+  {
+   "id": "59106:13444",
+   "values": {
+    "Type": "Collapse",
+    "State": "Pressed"
+   },
+   "size": [
+    32,
+    40
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 32,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fixed fixed",
+   "minWidth": 32,
+   "clip": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": true,
+     "Hovered": true,
+     "Focused": true,
+     "Pressed": null
+    }
+   },
+   "shape": 60,
+   "fill": {
+    "by": [
+     "Type",
+     "State"
+    ],
+    "values": {
+     "Expand | Enabled": "md.sys.color.surface",
+     "Expand | Hovered": null,
+     "Expand | Focused": null,
+     "Expand | Pressed": null,
+     "Collapse | Enabled": "md.sys.color.surface-container",
+     "Collapse | Hovered": null,
+     "Collapse | Focused": null,
+     "Collapse | Pressed": null
+    }
+   }
+  },
+  "Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "full (100)",
+     "Hovered": "full (100)",
+     "Focused": "full (100)",
+     "Pressed": 8
+    }
+   }
+  },
+  "Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": "md.sys.color.on-surface-variant@8%",
+     "Focused": "md.sys.color.on-surface-variant@10%",
+     "Pressed": "md.sys.color.on-surface-variant@8%"
+    }
+   }
+  },
+  "Content/State-layer/Ripple": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": -2
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 10
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 34
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 22
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": "max max"
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": "md.sys.color.on-surface-variant@10%"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": [
+      "M34 2.45448 L34 22 L0 22 C0 9.84973 10.4301 0 23.2963 0 C27.1552 0 30.795 0.886055 34 2.45448 Z"
+     ]
+    }
+   }
+  },
+  "Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 6,
+   "y": 6,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Expand": "keyboard_arrow_down",
+     "Collapse": "keyboard_arrow_up"
+    }
+   },
+   "icon.color": "md.sys.color.on-surface-variant"
+  }
+ }
+}

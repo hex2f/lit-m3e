@@ -1,0 +1,932 @@
+{
+ "name": "Building Blocks/Segmented button/Button segment (start)",
+ "figma": {
+  "id": "53923:36817",
+  "key": "2ada406de56563aec3e1b59f253563d7f70d00a1",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=53923-36817"
+ },
+ "section": "Baseline",
+ "description": "Segment button used at the start of segment button groups",
+ "props": {
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "stars"
+  },
+  "Label text": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Configuration": {
+   "type": "VARIANT",
+   "default": "Label only",
+   "options": [
+    "Label only",
+    "Label & icon",
+    "Icon only"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed",
+    "Disabled"
+   ]
+  },
+  "Selected": {
+   "type": "VARIANT",
+   "default": "True",
+   "options": [
+    "True",
+    "False"
+   ]
+  }
+ },
+ "axes": [
+  "Configuration",
+  "State",
+  "Selected"
+ ],
+ "defaultVariant": {
+  "Configuration": "Label only",
+  "State": "Enabled",
+  "Selected": "True"
+ },
+ "variants": [
+  {
+   "id": "53923:36818",
+   "values": {
+    "Configuration": "Icon only",
+    "State": "Disabled",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36822",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Disabled",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36826",
+   "values": {
+    "Configuration": "Label & icon",
+    "State": "Disabled",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36831",
+   "values": {
+    "Configuration": "Icon only",
+    "State": "Pressed",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36835",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Pressed",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36839",
+   "values": {
+    "Configuration": "Label & icon",
+    "State": "Pressed",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36844",
+   "values": {
+    "Configuration": "Icon only",
+    "State": "Pressed",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36849",
+   "values": {
+    "Configuration": "Label & icon",
+    "State": "Pressed",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36854",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Pressed",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36859",
+   "values": {
+    "Configuration": "Icon only",
+    "State": "Focused",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36863",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Focused",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36867",
+   "values": {
+    "Configuration": "Label & icon",
+    "State": "Focused",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36872",
+   "values": {
+    "Configuration": "Icon only",
+    "State": "Focused",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36877",
+   "values": {
+    "Configuration": "Label & icon",
+    "State": "Focused",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36882",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Focused",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36887",
+   "values": {
+    "Configuration": "Icon only",
+    "State": "Hovered",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36891",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Hovered",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36895",
+   "values": {
+    "Configuration": "Label & icon",
+    "State": "Hovered",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36900",
+   "values": {
+    "Configuration": "Icon only",
+    "State": "Hovered",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36905",
+   "values": {
+    "Configuration": "Label & icon",
+    "State": "Hovered",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36910",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Hovered",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36915",
+   "values": {
+    "Configuration": "Icon only",
+    "State": "Enabled",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36919",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Enabled",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36923",
+   "values": {
+    "Configuration": "Label & icon",
+    "State": "Enabled",
+    "Selected": "False"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36928",
+   "values": {
+    "Configuration": "Icon only",
+    "State": "Enabled",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36933",
+   "values": {
+    "Configuration": "Label & icon",
+    "State": "Enabled",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  },
+  {
+   "id": "53923:36938",
+   "values": {
+    "Configuration": "Label only",
+    "State": "Enabled",
+    "Selected": "True"
+   },
+   "size": [
+    108,
+    48
+   ]
+  }
+ ],
+ "motion": [
+  "on press | State: Hovered → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Enabled → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 108,
+   "height": 48,
+   "layout.direction": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": "row",
+     "Pressed": "column",
+     "Focused": "column",
+     "Hovered": "column",
+     "Enabled": "row"
+    }
+   },
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4,
+   "width": 108,
+   "height": 40,
+   "layout.direction": {
+    "by": [
+     "Configuration",
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | Disabled | False": "row",
+     "Label only | Disabled | False": "column",
+     "Label & icon | Disabled | False": "column",
+     "Icon only | Pressed | False": "column",
+     "Label only | Pressed | False": "column",
+     "Label & icon | Pressed | False": "column",
+     "Icon only | Pressed | True": "column",
+     "Label & icon | Pressed | True": "column",
+     "Label only | Pressed | True": "column",
+     "Icon only | Focused | False": "column",
+     "Label only | Focused | False": "column",
+     "Label & icon | Focused | False": "column",
+     "Icon only | Focused | True": "column",
+     "Label & icon | Focused | True": "column",
+     "Label only | Focused | True": "column",
+     "Icon only | Hovered | False": "column",
+     "Label only | Hovered | False": "column",
+     "Label & icon | Hovered | False": "column",
+     "Icon only | Hovered | True": "column",
+     "Label & icon | Hovered | True": "column",
+     "Label only | Hovered | True": "column",
+     "Icon only | Enabled | False": "row",
+     "Label only | Enabled | False": "column",
+     "Label & icon | Enabled | False": "column",
+     "Icon only | Enabled | True": "column",
+     "Label & icon | Enabled | True": "column",
+     "Label only | Enabled | True": "column"
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "clip": true,
+   "shape": "100 0 0 100",
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": "md.sys.color.on-surface@10%",
+     "Pressed": "md.sys.color.outline",
+     "Focused": "md.sys.color.outline",
+     "Hovered": "md.sys.color.outline",
+     "Enabled": "md.sys.color.outline"
+    }
+   },
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.secondary-container"
+    }
+   }
+  },
+  "container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 108,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 12 10 12",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "clip": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": true,
+     "Focused": true,
+     "Hovered": true,
+     "Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Disabled | False": null,
+     "Pressed | False": "md.sys.color.on-surface@10%",
+     "Pressed | True": "md.sys.color.on-secondary-container@10%",
+     "Focused | False": "md.sys.color.on-surface@10%",
+     "Focused | True": "md.sys.color.on-secondary-container@10%",
+     "Hovered | False": "md.sys.color.on-surface@8%",
+     "Hovered | True": "md.sys.color.on-secondary-container@8%",
+     "Enabled | False": null,
+     "Enabled | True": null
+    }
+   }
+  },
+  "container/state-layer/Selected icon": {
+   "type": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": null,
+     "Label only | False": null,
+     "Label & icon | False": null,
+     "Icon only | True": 32,
+     "Label & icon | True": 23.5,
+     "Label only | True": 23.5
+    }
+   },
+   "y": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": 11
+    }
+   },
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": 18
+    }
+   },
+   "sizing": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": "check"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.on-secondary-container"
+    }
+   }
+  },
+  "container/state-layer/label-text": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": "TEXT",
+     "Label & icon": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": null,
+     "Label only | False": 36.5,
+     "Label & icon | False": 49.5,
+     "Icon only | True": null,
+     "Label & icon | True": 49.5,
+     "Label only | True": 49.5
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": 10,
+     "Label & icon": 10
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": 35,
+     "Label & icon": 35
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": 20,
+     "Label & icon": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": "hug hug",
+     "Label & icon": "hug hug"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Icon only | Disabled": null,
+     "Label only | Disabled": "0.38",
+     "Label & icon | Disabled": "0.38",
+     "Icon only | Pressed": null,
+     "Label only | Pressed": null,
+     "Label & icon | Pressed": null,
+     "Icon only | Focused": null,
+     "Label only | Focused": null,
+     "Label & icon | Focused": null,
+     "Icon only | Hovered": null,
+     "Label only | Hovered": null,
+     "Label & icon | Hovered": null,
+     "Icon only | Enabled": null,
+     "Label only | Enabled": null,
+     "Label & icon | Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": null,
+     "Label only | False": "md.sys.color.on-surface",
+     "Label & icon | False": "md.sys.color.on-surface",
+     "Icon only | True": null,
+     "Label & icon | True": "md.sys.color.on-secondary-container",
+     "Label only | True": "md.sys.color.on-secondary-container"
+    }
+   },
+   "text": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": "Label",
+     "Label & icon": "Label"
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": "md.sys.typescale.label-large",
+     "Label & icon": "md.sys.typescale.label-large"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": "center",
+     "Label & icon": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": "center",
+     "Label & icon": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": "width_and_height",
+     "Label & icon": "width_and_height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": {
+      "characters": "Label text"
+     },
+     "Label & icon": {
+      "characters": "Label text"
+     }
+    }
+   }
+  },
+  "container/state-layer/Icon": {
+   "type": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": "INSTANCE",
+     "Label only | False": null,
+     "Label & icon | False": "INSTANCE",
+     "Icon only | True": "INSTANCE",
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": 45,
+     "Label only | False": null,
+     "Label & icon | False": 23.5,
+     "Icon only | True": 58,
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": 11,
+     "Label only | False": null,
+     "Label & icon | False": 11,
+     "Icon only | True": 11,
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": 18,
+     "Label only | False": null,
+     "Label & icon | False": 18,
+     "Icon only | True": 18,
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": 18,
+     "Label only | False": null,
+     "Label & icon | False": 18,
+     "Icon only | True": 18,
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": "fixed fixed",
+     "Label only | False": null,
+     "Label & icon | False": "fixed fixed",
+     "Icon only | True": "fixed fixed",
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": true,
+     "Label only | False": null,
+     "Label & icon | False": true,
+     "Icon only | True": true,
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": "stars",
+     "Label only | False": null,
+     "Label & icon | False": "stars",
+     "Icon only | True": "stars",
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": "md.sys.color.on-surface",
+     "Label only | False": null,
+     "Label & icon | False": "md.sys.color.on-surface",
+     "Icon only | True": "md.sys.color.on-secondary-container",
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": {
+      "mainComponent": "Icon"
+     },
+     "Label only | False": null,
+     "Label & icon | False": {
+      "mainComponent": "Icon"
+     },
+     "Icon only | True": {
+      "mainComponent": "Icon"
+     },
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   }
+  }
+ }
+}

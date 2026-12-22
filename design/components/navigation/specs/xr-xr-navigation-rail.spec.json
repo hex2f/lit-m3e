@@ -1,0 +1,1280 @@
+{
+ "name": "XR/XR Navigation Rail",
+ "figma": {
+  "id": "57547:2577",
+  "key": "3e5eb27bdf022d0163d596b4cd41977c4d921ed4",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=57547-2577"
+ },
+ "description": "This version of the component has been adapted for XR.\n\n\nThe rail is a side navigation component that displays three to seven app destinations and, optionally, a floating action button (FAB). Each destination is represented by an icon and label text.",
+ "docs": [
+  "https://m3.material.io/components/navigation-rail/xr"
+ ],
+ "props": {
+  "Show menu": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Elevation": {
+   "type": "VARIANT",
+   "default": "Surface container",
+   "options": [
+    "Surface container"
+   ]
+  },
+  "Configuration": {
+   "type": "VARIANT",
+   "default": "Embedded FAB",
+   "options": [
+    "Embedded FAB",
+    "No FAB"
+   ]
+  }
+ },
+ "axes": [
+  "Elevation",
+  "Configuration"
+ ],
+ "defaultVariant": {
+  "Elevation": "Surface container",
+  "Configuration": "Embedded FAB"
+ },
+ "variants": [
+  {
+   "id": "57547:2591",
+   "values": {
+    "Elevation": "Surface container",
+    "Configuration": "Embedded FAB"
+   },
+   "size": [
+    96,
+    424
+   ]
+  },
+  {
+   "id": "57547:2604",
+   "values": {
+    "Elevation": "Surface container",
+    "Configuration": "No FAB"
+   },
+   "size": [
+    96,
+    344
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 96,
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 424,
+     "No FAB": 344
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape.smoothing": 0.5
+  },
+  "Container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 424,
+     "No FAB": 344
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "20 0 20 0",
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 40,
+     "No FAB": 20
+    }
+   },
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "shape": 96,
+   "shape.smoothing": 0.5,
+   "fill": "md.sys.color.surface-container"
+  },
+  "Container/Menu & FAB": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 20,
+   "width": 96,
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 108,
+     "No FAB": 48
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": null,
+     "No FAB": {
+      "visible": "Show menu"
+     }
+    }
+   }
+  },
+  "Container/Menu & FAB/Menu": {
+   "type": "INSTANCE",
+   "x": 24,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "rotation": 0,
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Narrow",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "menu",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Narrow",
+    "State": "Enabled"
+   },
+   "bindings": {
+    "visible": "Show menu"
+   }
+  },
+  "Container/Menu & FAB/Menu/Content": {
+   "type": "FRAME",
+   "x": 8,
+   "y": 4,
+   "width": 32,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Container/Menu & FAB/Menu/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Container/Menu & FAB/Menu/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 4,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "menu",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Container/Menu & FAB/FAB": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "INSTANCE",
+     "No FAB": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 20,
+     "No FAB": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 52,
+     "No FAB": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 56,
+     "No FAB": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 56,
+     "No FAB": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "row",
+     "No FAB": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "0 0 0 0",
+     "No FAB": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 0,
+     "No FAB": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "center",
+     "No FAB": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "center",
+     "No FAB": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "fixed fixed",
+     "No FAB": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": true,
+     "No FAB": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "md.sys.shape.corner.large (16)",
+     "No FAB": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "md.sys.color.tertiary-container",
+     "No FAB": null
+    }
+   },
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": {
+      "ref": "FAB",
+      "page": "Buttons",
+      "variant": {
+       "Size": "Default",
+       "Color": "Tertiary container",
+       "State": "Enabled"
+      }
+     },
+     "No FAB": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": {
+      "Show focus indicator": false,
+      "Icon": "edit",
+      "Size": "Default",
+      "Color": "Tertiary container",
+      "State": "Enabled"
+     },
+     "No FAB": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": true,
+     "No FAB": null
+    }
+   }
+  },
+  "Container/Menu & FAB/FAB/State-layer": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "FRAME",
+     "No FAB": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 0,
+     "No FAB": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 0,
+     "No FAB": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 56,
+     "No FAB": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 56,
+     "No FAB": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "row",
+     "No FAB": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "16 16 16 16",
+     "No FAB": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 0,
+     "No FAB": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "center",
+     "No FAB": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "center",
+     "No FAB": null
+    }
+   },
+   "layout.reverseZ": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": true,
+     "No FAB": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "hug fixed",
+     "No FAB": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "md.sys.shape.corner.large (16)",
+     "No FAB": null
+    }
+   }
+  },
+  "Container/Menu & FAB/FAB/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "INSTANCE",
+     "No FAB": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 16,
+     "No FAB": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 16,
+     "No FAB": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 24,
+     "No FAB": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 24,
+     "No FAB": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "fixed fixed",
+     "No FAB": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "edit-2",
+     "No FAB": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": "md.sys.color.on-tertiary-container",
+     "No FAB": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": {
+      "mainComponent": "Icon"
+     },
+     "No FAB": null
+    }
+   }
+  },
+  "Container/Destinations": {
+   "type": "FRAME",
+   "x": 0,
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Embedded FAB": 168,
+     "No FAB": 88
+    }
+   },
+   "width": 96,
+   "height": 236,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed hug"
+  },
+  "Container/Destinations/Nav item 01": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 96,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 2 4 2",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/XR/Navigation rail/Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "True",
+     "State": "Enabled",
+     "Badge": "None",
+     "Elevation": "Default",
+     "Show label text": "True"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "mail",
+    "Label text": "Mail",
+    "Selected": "True",
+    "State": "Enabled",
+    "Badge": "None",
+    "Elevation": "Default",
+    "Show label text": "True"
+   },
+   "exposed": true
+  },
+  "Container/Destinations/Nav item 01/container": {
+   "type": "FRAME",
+   "x": 20,
+   "y": 0,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Container/Destinations/Nav item 01/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 16 4 16",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Container/Destinations/Nav item 01/container/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "mail-2",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Container/Destinations/Nav item 01/Label": {
+   "type": "TEXT",
+   "x": 2,
+   "y": 36,
+   "width": 92,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Mail",
+   "typography": "md.sys.typescale.label-medium-emphasized",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Container/Destinations/Nav item 02": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 60,
+   "width": 96,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 2 4 2",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/XR/Navigation rail/Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Badge": "None",
+     "Elevation": "Default",
+     "Show label text": "True"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "chat_bubble",
+    "Label text": "Chat",
+    "Selected": "False",
+    "State": "Enabled",
+    "Badge": "None",
+    "Elevation": "Default",
+    "Show label text": "True"
+   },
+   "exposed": true
+  },
+  "Container/Destinations/Nav item 02/container": {
+   "type": "FRAME",
+   "x": 36,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Container/Destinations/Nav item 02/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Container/Destinations/Nav item 02/container/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "chat_bubble-2",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Container/Destinations/Nav item 02/Label": {
+   "type": "TEXT",
+   "x": 2,
+   "y": 36,
+   "width": 92,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Chat",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Container/Destinations/Nav item 03": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 120,
+   "width": 96,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 2 4 2",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/XR/Navigation rail/Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Badge": "None",
+     "Elevation": "Default",
+     "Show label text": "True"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "groups",
+    "Label text": "Spaces",
+    "Selected": "False",
+    "State": "Enabled",
+    "Badge": "None",
+    "Elevation": "Default",
+    "Show label text": "True"
+   },
+   "exposed": true
+  },
+  "Container/Destinations/Nav item 03/container": {
+   "type": "FRAME",
+   "x": 36,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Container/Destinations/Nav item 03/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Container/Destinations/Nav item 03/container/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "groups",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Container/Destinations/Nav item 03/Label": {
+   "type": "TEXT",
+   "x": 2,
+   "y": 36,
+   "width": 92,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Spaces",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Container/Destinations/Nav item 04": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 180,
+   "width": 96,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 2 4 2",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Building Blocks/XR/Navigation rail/Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Badge": "None",
+     "Elevation": "Default",
+     "Show label text": "True"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "videocam",
+    "Label text": "Meet",
+    "Selected": "False",
+    "State": "Enabled",
+    "Badge": "None",
+    "Elevation": "Default",
+    "Show label text": "True"
+   },
+   "exposed": true
+  },
+  "Container/Destinations/Nav item 04/container": {
+   "type": "FRAME",
+   "x": 36,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Container/Destinations/Nav item 04/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Container/Destinations/Nav item 04/container/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "videocam",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Container/Destinations/Nav item 04/Label": {
+   "type": "TEXT",
+   "x": 2,
+   "y": 36,
+   "width": 92,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Meet",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Container/Destinations/Nav item 05": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 240,
+   "width": 96,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 2 4 2",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/XR/Navigation rail/Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Badge": "None",
+     "Elevation": "Default",
+     "Show label text": "True"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars",
+    "Label text": "Label",
+    "Selected": "False",
+    "State": "Enabled",
+    "Badge": "None",
+    "Elevation": "Default",
+    "Show label text": "True"
+   },
+   "exposed": true
+  },
+  "Container/Destinations/Nav item 05/container": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Container/Destinations/Nav item 05/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Container/Destinations/Nav item 05/container/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Container/Destinations/Nav item 05/Label": {
+   "type": "TEXT",
+   "x": 2,
+   "y": 36,
+   "width": 92,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Container/Destinations/Nav item 06": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 300,
+   "width": 96,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 2 4 2",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/XR/Navigation rail/Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Badge": "None",
+     "Elevation": "Default",
+     "Show label text": "True"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars",
+    "Label text": "Label",
+    "Selected": "False",
+    "State": "Enabled",
+    "Badge": "None",
+    "Elevation": "Default",
+    "Show label text": "True"
+   },
+   "exposed": true
+  },
+  "Container/Destinations/Nav item 06/container": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Container/Destinations/Nav item 06/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Container/Destinations/Nav item 06/container/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Container/Destinations/Nav item 06/Label": {
+   "type": "TEXT",
+   "x": 2,
+   "y": 36,
+   "width": 92,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Container/Destinations/Nav item 07": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 360,
+   "width": 96,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 2 4 2",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "component": {
+    "ref": "Building Blocks/XR/Navigation rail/Nav item",
+    "page": "Navigation",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled",
+     "Badge": "None",
+     "Elevation": "Default",
+     "Show label text": "True"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars",
+    "Label text": "Label",
+    "Selected": "False",
+    "State": "Enabled",
+    "Badge": "None",
+    "Elevation": "Default",
+    "Show label text": "True"
+   },
+   "exposed": true
+  },
+  "Container/Destinations/Nav item 07/container": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Container/Destinations/Nav item 07/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Container/Destinations/Nav item 07/container/state-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Container/Destinations/Nav item 07/Label": {
+   "type": "TEXT",
+   "x": 2,
+   "y": 36,
+   "width": 92,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  }
+ }
+}

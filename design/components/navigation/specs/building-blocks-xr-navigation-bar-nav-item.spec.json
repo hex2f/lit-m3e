@@ -1,0 +1,1209 @@
+{
+ "name": "Building Blocks/XR/Navigation bar/Nav item",
+ "figma": {
+  "id": "57547:4010",
+  "key": "1dedf7324fe072b10b943cb794d918776f7a6362",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=57547-4010"
+ },
+ "props": {
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "stars"
+  },
+  "Label text": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Show focus indicator": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Selected": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "False",
+    "True"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed"
+   ]
+  },
+  "Badge": {
+   "type": "VARIANT",
+   "default": "None",
+   "options": [
+    "None",
+    "Small",
+    "Large"
+   ]
+  },
+  "Show label text": {
+   "type": "VARIANT",
+   "default": "True",
+   "options": [
+    "True"
+   ]
+  }
+ },
+ "axes": [
+  "Selected",
+  "State",
+  "Badge",
+  "Show label text"
+ ],
+ "defaultVariant": {
+  "Selected": "False",
+  "State": "Enabled",
+  "Badge": "None",
+  "Show label text": "True"
+ },
+ "variants": [
+  {
+   "id": "57547:4070",
+   "values": {
+    "Selected": "False",
+    "State": "Enabled",
+    "Badge": "None",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4075",
+   "values": {
+    "Selected": "False",
+    "State": "Hovered",
+    "Badge": "None",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4080",
+   "values": {
+    "Selected": "False",
+    "State": "Focused",
+    "Badge": "None",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4085",
+   "values": {
+    "Selected": "False",
+    "State": "Pressed",
+    "Badge": "None",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4091",
+   "values": {
+    "Selected": "False",
+    "State": "Enabled",
+    "Badge": "Large",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4097",
+   "values": {
+    "Selected": "False",
+    "State": "Hovered",
+    "Badge": "Large",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4103",
+   "values": {
+    "Selected": "False",
+    "State": "Focused",
+    "Badge": "Large",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4109",
+   "values": {
+    "Selected": "False",
+    "State": "Pressed",
+    "Badge": "Large",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4116",
+   "values": {
+    "Selected": "False",
+    "State": "Enabled",
+    "Badge": "Small",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4122",
+   "values": {
+    "Selected": "False",
+    "State": "Hovered",
+    "Badge": "Small",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4128",
+   "values": {
+    "Selected": "False",
+    "State": "Focused",
+    "Badge": "Small",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4134",
+   "values": {
+    "Selected": "False",
+    "State": "Pressed",
+    "Badge": "Small",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4141",
+   "values": {
+    "Selected": "True",
+    "State": "Enabled",
+    "Badge": "None",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4146",
+   "values": {
+    "Selected": "True",
+    "State": "Hovered",
+    "Badge": "None",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4151",
+   "values": {
+    "Selected": "True",
+    "State": "Focused",
+    "Badge": "None",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4156",
+   "values": {
+    "Selected": "True",
+    "State": "Pressed",
+    "Badge": "None",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4179",
+   "values": {
+    "Selected": "True",
+    "State": "Enabled",
+    "Badge": "Large",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4185",
+   "values": {
+    "Selected": "True",
+    "State": "Hovered",
+    "Badge": "Large",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4191",
+   "values": {
+    "Selected": "True",
+    "State": "Focused",
+    "Badge": "Large",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4197",
+   "values": {
+    "Selected": "True",
+    "State": "Pressed",
+    "Badge": "Large",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4225",
+   "values": {
+    "Selected": "True",
+    "State": "Enabled",
+    "Badge": "Small",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4231",
+   "values": {
+    "Selected": "True",
+    "State": "Hovered",
+    "Badge": "Small",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4237",
+   "values": {
+    "Selected": "True",
+    "State": "Focused",
+    "Badge": "Small",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  },
+  {
+   "id": "57547:4243",
+   "values": {
+    "Selected": "True",
+    "State": "Pressed",
+    "Badge": "Small",
+    "Show label text": "True"
+   },
+   "size": [
+    64,
+    80
+   ]
+  }
+ ],
+ "motion": [
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Hovered → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 64,
+   "height": 80,
+   "layout.direction": "column",
+   "layout.padding": "12 0 16 0",
+   "layout.gap": 4,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Icon container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 12,
+   "width": 64,
+   "height": 32,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.secondary-container"
+    }
+   }
+  },
+  "Icon container/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 64,
+   "height": 32,
+   "constraints": "center center",
+   "clip": true,
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": 16,
+     "Focused": 16,
+     "Pressed": 16
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Enabled": null,
+     "False | Hovered": "md.sys.color.on-surface-variant@8%",
+     "False | Focused": "md.sys.color.on-surface-variant@10%",
+     "False | Pressed": "md.sys.color.on-surface-variant@8%",
+     "True | Enabled": null,
+     "True | Hovered": "md.sys.color.on-secondary-container@8%",
+     "True | Focused": "md.sys.color.on-secondary-container@10%",
+     "True | Pressed": "md.sys.color.on-secondary-container@8%"
+    }
+   }
+  },
+  "Icon container/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 20,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": "md.sys.color.on-secondary-container"
+    }
+   },
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Icon container/Badges": {
+   "type": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "INSTANCE",
+     "Small": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Selected",
+     "Badge"
+    ],
+    "values": {
+     "False | None": null,
+     "False | Large": 28,
+     "False | Small": 38,
+     "True | None": null,
+     "True | Large": 32,
+     "True | Small": 38
+    }
+   },
+   "y": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": 2,
+     "Small": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": 16,
+     "Small": 6
+    }
+   },
+   "height": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": 16,
+     "Small": 6
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "row",
+     "Small": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "0 4 0 4",
+     "Small": "2 2 2 2"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": 0,
+     "Small": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "center",
+     "Small": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "center",
+     "Small": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "hug hug",
+     "Small": "hug hug"
+    }
+   },
+   "constraints": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "min center",
+     "Small": "center center"
+    }
+   },
+   "minWidth": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": 16,
+     "Small": null
+    }
+   },
+   "maxWidth": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": 34,
+     "Small": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": true,
+     "Small": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "full (100)",
+     "Small": "full (100)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "md.sys.color.error",
+     "Small": "md.sys.color.error"
+    }
+   },
+   "component": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": {
+      "ref": "Badges",
+      "page": "Badges",
+      "variant": {
+       "Size": "Large"
+      }
+     },
+     "Small": {
+      "ref": "Badges",
+      "page": "Badges",
+      "variant": {
+       "Size": "Small"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": {
+      "Badge label": "3",
+      "Size": "Large"
+     },
+     "Small": {
+      "Badge label": "3",
+      "Size": "Small"
+     }
+    }
+   },
+   "exposed": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": true,
+     "Small": true
+    }
+   }
+  },
+  "Icon container/Badges/Spacer": {
+   "type": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": null,
+     "Small": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": null,
+     "Small": 2
+    }
+   },
+   "y": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": null,
+     "Small": 2
+    }
+   },
+   "width": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": null,
+     "Small": 2
+    }
+   },
+   "height": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": null,
+     "Small": 2
+    }
+   },
+   "sizing": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": null,
+     "Small": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": null,
+     "Small": true
+    }
+   }
+  },
+  "Icon container/Badges/Badge label": {
+   "type": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "TEXT",
+     "Small": null
+    }
+   },
+   "x": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": 4,
+     "Small": null
+    }
+   },
+   "y": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": 0,
+     "Small": null
+    }
+   },
+   "width": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": 8,
+     "Small": null
+    }
+   },
+   "height": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": 16,
+     "Small": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "fill hug",
+     "Small": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "md.sys.color.on-error",
+     "Small": null
+    }
+   },
+   "text": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "3",
+     "Small": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "md.sys.typescale.label-small",
+     "Small": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "center",
+     "Small": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "center",
+     "Small": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": "height",
+     "Small": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Large": {
+      "characters": "Badge label"
+     },
+     "Small": null
+    }
+   }
+  },
+  "Icon container/State-layer/Ripple": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 24
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 8
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 40
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 24
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": "max max"
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Enabled": null,
+     "False | Hovered": null,
+     "False | Focused": null,
+     "False | Pressed": "md.sys.color.on-surface-variant@10%",
+     "True | Enabled": null,
+     "True | Hovered": null,
+     "True | Focused": null,
+     "True | Pressed": "md.sys.color.on-secondary-container@10%"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": [
+      "M40 3.096 L40 21 C40 22.6569 38.6652 24 37.0185 24 L0 24 C1.81943 10.4477 13.3616 0 27.3288 0 C31.8971 0 36.2059 1.11764 40 3.096 Z"
+     ]
+    }
+   }
+  },
+  "Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 48,
+   "width": 32,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": "md.sys.color.on-surface"
+    }
+   },
+   "text": "Label",
+   "typography": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.typescale.label-medium",
+     "True": "md.sys.typescale.label-medium-emphasized"
+    }
+   },
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Focus indicator": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "INSTANCE",
+     "Pressed": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": true,
+     "Pressed": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 3,
+     "Pressed": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 3,
+     "Pressed": null
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 58,
+     "Pressed": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 74,
+     "Pressed": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "fixed fixed",
+     "Pressed": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": true,
+     "Pressed": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "stretch stretch",
+     "Pressed": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 12,
+     "Pressed": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "md.sys.color.secondary",
+     "Pressed": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 3,
+     "Pressed": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "outside",
+     "Pressed": null
+    }
+   },
+   "component": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "Pressed": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": {
+      "visible": "Show focus indicator"
+     },
+     "Pressed": null
+    }
+   }
+  }
+ }
+}

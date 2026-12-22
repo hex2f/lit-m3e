@@ -1,0 +1,1077 @@
+{
+ "name": "Basic dialog",
+ "figma": {
+  "id": "50723:10929",
+  "key": "30e797c6f10808b450352edb4240fed763890f31",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=50723-10929"
+ },
+ "description": "A Dialog is a modal window that appears in front of app content to provide critical information or ask for a decision. They disable all app functionality when they appear, and remain on screen until a required action has been taken.\n\nBeing purposefully interruptive they should be used sparingly. To provide options without interrupting a user’s experience use a Menu.",
+ "docs": [
+  "http://m3.material.io/components/dialogs/overview"
+ ],
+ "props": {
+  "Show divider": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Title": {
+   "type": "TEXT",
+   "default": "Basic dialog title"
+  },
+  "Supporting text": {
+   "type": "TEXT",
+   "default": "A dialog is a type of modal window that appears in front of app content to provide critical information, or prompt for a decision to be made."
+  },
+  "Content": {
+   "type": "SLOT"
+  },
+  "Icon": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "True",
+    "False"
+   ]
+  }
+ },
+ "axes": [
+  "Icon"
+ ],
+ "defaultVariant": {
+  "Icon": "False"
+ },
+ "variants": [
+  {
+   "id": "50723:10948",
+   "values": {
+    "Icon": "False"
+   },
+   "size": [
+    312,
+    240
+   ]
+  },
+  {
+   "id": "50723:10930",
+   "values": {
+    "Icon": "True"
+   },
+   "size": [
+    312,
+    280
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 312,
+   "height": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 240,
+     "True": 280
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "max",
+   "sizing": "fixed hug",
+   "minWidth": 280,
+   "maxWidth": 560,
+   "clip": true,
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Content": {
+   "type": "SLOT",
+   "x": 0,
+   "y": 0,
+   "width": 312,
+   "height": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 152,
+     "True": 192
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "0 0 0 0",
+     "True": "24 24 0 24"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 0,
+     "True": 16
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "min",
+     "True": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "min",
+     "True": "center"
+    }
+   },
+   "sizing": "fill hug",
+   "bindings": {
+    "slotContentId": "Content"
+   },
+   "clip": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": true
+    }
+   }
+  },
+  "Content/Icon": {
+   "type": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 144
+    }
+   },
+   "y": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 24
+    }
+   },
+   "width": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "mobile_check"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.secondary"
+    }
+   }
+  },
+  "Content/Headline": {
+   "type": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 24
+    }
+   },
+   "y": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 64
+    }
+   },
+   "width": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 264
+    }
+   },
+   "height": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 32
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "fill hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.on-surface"
+    }
+   },
+   "text": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "Basic dialog title"
+    }
+   },
+   "typography": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.typescale.headline-small"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": {
+      "characters": "Title"
+     }
+    }
+   }
+  },
+  "Content/Supporting text": {
+   "type": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 24
+    }
+   },
+   "y": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 112
+    }
+   },
+   "width": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 264
+    }
+   },
+   "height": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": 80
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "fill hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "A dialog is a type of modal window that appears in front of app content to provide critical information, or prompt for a decision to be made."
+    }
+   },
+   "typography": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.typescale.body-medium"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": "height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": null,
+     "True": {
+      "characters": "Supporting text"
+     }
+    }
+   }
+  },
+  "Content/Title & Description": {
+   "type": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "FRAME",
+     "True": null
+    }
+   },
+   "x": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 0,
+     "True": null
+    }
+   },
+   "y": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 0,
+     "True": null
+    }
+   },
+   "width": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 312,
+     "True": null
+    }
+   },
+   "height": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 152,
+     "True": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "column",
+     "True": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "24 24 0 24",
+     "True": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 16,
+     "True": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "min",
+     "True": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "min",
+     "True": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "fill hug",
+     "True": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": true,
+     "True": null
+    }
+   }
+  },
+  "Content/Title & Description/Headline": {
+   "type": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "TEXT",
+     "True": null
+    }
+   },
+   "x": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 24,
+     "True": null
+    }
+   },
+   "y": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 24,
+     "True": null
+    }
+   },
+   "width": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 264,
+     "True": null
+    }
+   },
+   "height": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 32,
+     "True": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "fill hug",
+     "True": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface",
+     "True": null
+    }
+   },
+   "text": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "Basic dialog title",
+     "True": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "md.sys.typescale.headline-small",
+     "True": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "center",
+     "True": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "height",
+     "True": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": {
+      "characters": "Title"
+     },
+     "True": null
+    }
+   }
+  },
+  "Content/Title & Description/Supporting text": {
+   "type": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "TEXT",
+     "True": null
+    }
+   },
+   "x": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 24,
+     "True": null
+    }
+   },
+   "y": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 72,
+     "True": null
+    }
+   },
+   "width": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 264,
+     "True": null
+    }
+   },
+   "height": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 80,
+     "True": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "fill hug",
+     "True": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": null
+    }
+   },
+   "text": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "A dialog is a type of modal window that appears in front of app content to provide critical information, or prompt for a decision to be made.",
+     "True": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "md.sys.typescale.body-medium",
+     "True": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "center",
+     "True": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": "height",
+     "True": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": {
+      "characters": "Supporting text"
+     },
+     "True": null
+    }
+   }
+  },
+  "Divider": {
+   "type": "FRAME",
+   "hidden": true,
+   "x": 0,
+   "y": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 152,
+     "True": 192
+    }
+   },
+   "width": 312,
+   "height": 17,
+   "layout.direction": "column",
+   "layout.padding": "16 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Divider/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 16,
+   "width": 312,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider"
+   }
+  },
+  "Divider/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 312,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L312 0 L312 -0.5 L312 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "Actions": {
+   "type": "FRAME",
+   "x": 0,
+   "y": {
+    "by": [
+     "Icon"
+    ],
+    "values": {
+     "False": 152,
+     "True": 192
+    }
+   },
+   "width": 312,
+   "height": 88,
+   "layout.direction": "row",
+   "layout.padding": "20 24 20 8",
+   "layout.gap": 8,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "clip": true
+  },
+  "Actions/Secondary button": {
+   "type": "INSTANCE",
+   "x": 110,
+   "y": 20,
+   "width": 85,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "component": {
+    "ref": "Button - text",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show icon": false,
+    "Icon": "stars_filled",
+    "Label text": "Action 2",
+    "Type": "Round",
+    "Size": "Small",
+    "State": "Enabled"
+   },
+   "exposed": true
+  },
+  "Actions/Secondary button/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4,
+   "width": 85,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Actions/Secondary button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 85,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Actions/Secondary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Actions/Secondary button/Content/State-layer/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 53,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "Action 2",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Actions/Primary button": {
+   "type": "INSTANCE",
+   "x": 203,
+   "y": 20,
+   "width": 85,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "component": {
+    "ref": "Button - text",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show icon": false,
+    "Icon": "stars_filled",
+    "Label text": "Action 1",
+    "Type": "Round",
+    "Size": "Small",
+    "State": "Enabled"
+   },
+   "exposed": true
+  },
+  "Actions/Primary button/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4,
+   "width": 85,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Actions/Primary button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 85,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Actions/Primary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Actions/Primary button/Content/State-layer/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 53,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "Action 1",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  }
+ }
+}

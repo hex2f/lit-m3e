@@ -1,0 +1,7231 @@
+{
+ "name": "Building blocks/Leading element",
+ "figma": {
+  "id": "59106:13333",
+  "key": "b4badfee005b46958e25128774d897d3d6aacbe1",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59106-13333"
+ },
+ "props": {
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "stars"
+  },
+  "Selected": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Content": {
+   "type": "SLOT"
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Icon",
+   "options": [
+    "Icon",
+    "Indent",
+    "Image",
+    "Avatar",
+    "Video",
+    "Icon button",
+    "Checkbox",
+    "Radio",
+    "Switch",
+    "Slot"
+   ]
+  }
+ },
+ "axes": [
+  "Type"
+ ],
+ "defaultVariant": {
+  "Type": "Icon"
+ },
+ "variants": [
+  {
+   "id": "59106:13334",
+   "values": {
+    "Type": "Icon"
+   },
+   "size": [
+    20,
+    28
+   ]
+  },
+  {
+   "id": "59106:13336",
+   "values": {
+    "Type": "Indent"
+   },
+   "size": [
+    20,
+    32
+   ]
+  },
+  {
+   "id": "59106:13337",
+   "values": {
+    "Type": "Image"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "59106:13342",
+   "values": {
+    "Type": "Video"
+   },
+   "size": [
+    114,
+    64
+   ]
+  },
+  {
+   "id": "59106:13344",
+   "values": {
+    "Type": "Avatar"
+   },
+   "size": [
+    40,
+    40
+   ]
+  },
+  {
+   "id": "59106:13346",
+   "values": {
+    "Type": "Icon button"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "59106:13348",
+   "values": {
+    "Type": "Checkbox"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "59106:13350",
+   "values": {
+    "Type": "Radio"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "59106:13352",
+   "values": {
+    "Type": "Switch"
+   },
+   "size": [
+    52,
+    32
+   ]
+  },
+  {
+   "id": "59106:13354",
+   "values": {
+    "Type": "Slot"
+   },
+   "size": [
+    53,
+    40
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 20,
+     "Indent": 20,
+     "Image": 56,
+     "Video": 114,
+     "Avatar": 40,
+     "Icon button": 48,
+     "Checkbox": 48,
+     "Radio": 48,
+     "Switch": 52,
+     "Slot": 53
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 28,
+     "Indent": 32,
+     "Image": 56,
+     "Video": 64,
+     "Avatar": 40,
+     "Icon button": 48,
+     "Checkbox": 48,
+     "Radio": 48,
+     "Switch": 32,
+     "Slot": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "row",
+     "Indent": "column",
+     "Image": "row",
+     "Video": "column",
+     "Avatar": "column",
+     "Icon button": "column",
+     "Checkbox": "column",
+     "Radio": "column",
+     "Switch": "column",
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "0 0 0 0",
+     "Indent": "0 8 0 8",
+     "Image": "0 0 0 0",
+     "Video": "0 0 0 0",
+     "Avatar": "0 0 0 0",
+     "Icon button": "0 0 0 0",
+     "Checkbox": "0 0 0 0",
+     "Radio": "0 0 0 0",
+     "Switch": "0 0 0 0",
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 8,
+     "Indent": 8,
+     "Image": 10,
+     "Video": 8,
+     "Avatar": 8,
+     "Icon button": 8,
+     "Checkbox": 8,
+     "Radio": 8,
+     "Switch": 8,
+     "Slot": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "min",
+     "Indent": "min",
+     "Image": "center",
+     "Video": "center",
+     "Avatar": "center",
+     "Icon button": "center",
+     "Checkbox": "center",
+     "Radio": "center",
+     "Switch": "center",
+     "Slot": "center"
+    }
+   },
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "hug hug",
+     "Indent": "hug fixed",
+     "Image": "hug hug",
+     "Video": "hug hug",
+     "Avatar": "hug hug",
+     "Icon button": "hug hug",
+     "Checkbox": "hug hug",
+     "Radio": "hug hug",
+     "Switch": "hug hug",
+     "Slot": "hug hug"
+    }
+   },
+   "minHeight": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 28,
+     "Indent": 32,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": true,
+     "Image": true,
+     "Video": true,
+     "Avatar": true,
+     "Icon button": true,
+     "Checkbox": true,
+     "Radio": true,
+     "Switch": true,
+     "Slot": null
+    }
+   }
+  },
+  "Content": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "SLOT"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 53
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 8
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "hug hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": true
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": {
+      "slotContentId": "Content"
+     }
+    }
+   }
+  },
+  "Content/Slot-component": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 53
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "layout.reverseZ": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": true
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "fixed hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 12
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "md.sys.color.primary-container"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 2
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "inside"
+    }
+   },
+   "stroke.dash": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "8 4"
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": {
+      "ref": "Shared Building Blocks/Slot-component",
+      "page": "Utilities"
+     }
+    }
+   }
+  },
+  "Content/Slot-component/Text": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 12.5
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 12
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 29
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 16
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "hug hug"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center center"
+    }
+   }
+  },
+  "Content/Slot-component/Text/Icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "FRAME"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": true
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 100
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 40
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": true
+    }
+   }
+  },
+  "Content/Slot-component/Text/Icon/icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 3.33
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 6.67
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 33.33
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 26.67
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": [
+      "M8.125 26.6667 L0 18.5417 L8.125 10.375 L10.0833 12.3333 L5.29167 17.125 L18.0417 17.125 L18.0417 19.9167 L5.29167 19.9167 L10.0833 24.7083 L8.125 26.6667 Z M25.2083 16.2917 L23.25 14.3333 L28.0417 9.54167 L15.2917 9.54167 L15.2917 6.75 L28.0417 6.75 L23.25 1.95833 L25.2083 0 L33.3333 8.125 L25.2083 16.2917 Z"
+     ]
+    }
+   }
+  },
+  "Content/Slot-component/Text/Slot": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 29
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 16
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "slot"
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "Roboto Mono/Bold 12/16 tracking 0%"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "width_and_height"
+    }
+   }
+  },
+  "Content/Slot-component/Text/Replace this subcomponent in the variant properties with one you’ve built locally.": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "TEXT"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": true
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 64
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 240
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 48
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "maxWidth": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 240
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "Replace this subcomponent in the variant properties with one you’ve built locally."
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "Roboto Mono/Regular 11/16 tracking 0%"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "width_and_height"
+    }
+   }
+  },
+  "Content/Slot-component/Safety-zone": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "FRAME"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": true
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 16
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 16
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 328
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 347
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 8
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "md.sys.color.primary-container"
+    }
+   }
+  },
+  "Content/Slot-component/Safety pattern": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "FRAME"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": true
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 53
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "12 12 12 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "stretch stretch"
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": 4
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": "image(TILE) / 60%"
+    }
+   }
+  },
+  "Switch": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "INSTANCE",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 0,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 0,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 52,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 32,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "row",
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "2 4 2 4",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 0,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "max",
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "fixed fixed",
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "full (100)",
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "md.sys.color.primary",
+     "Slot": null
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": {
+      "ref": "Switch",
+      "page": "Switch",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled",
+       "Icon": "False"
+      }
+     },
+     "Slot": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": {
+      "Show focus indicator": false,
+      "Selected": "True",
+      "State": "Enabled",
+      "Icon": "False"
+     },
+     "Slot": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": true,
+     "Slot": null
+    }
+   }
+  },
+  "Switch/Handle": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "FRAME",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 4,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 2,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 44,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 28,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "fill fill",
+     "Slot": null
+    }
+   }
+  },
+  "Switch/Handle/Target": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "FRAME",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 8,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": -10,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 48,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 48,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "row",
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "4 4 4 4",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 0,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "hug hug",
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "max center",
+     "Slot": null
+    }
+   }
+  },
+  "Switch/Handle/Target/State-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "FRAME",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 4,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 4,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 40,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 40,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "column",
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "8 8 8 8",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 8,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "hug hug",
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "full (100)",
+     "Slot": null
+    }
+   }
+  },
+  "Switch/Handle/Target/State-layer/Handle shape": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "FRAME",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 8,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 8,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 24,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 24,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "row",
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "11 11 11 11",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 0,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "center",
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "hug hug",
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": true,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 24,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "md.sys.color.on-primary",
+     "Slot": null
+    }
+   }
+  },
+  "Switch/Handle/Target/State-layer/Handle shape/Container": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "RECTANGLE",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 11,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 11,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 2,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 2,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": "fixed fixed",
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": 23,
+     "Slot": null
+    }
+   }
+  },
+  "Radio buttons": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "INSTANCE",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 48,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 48,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "row",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "0 0 0 0",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "fixed fixed",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": {
+      "ref": "Radio buttons",
+      "page": "Radio button",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled"
+      }
+     },
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": {
+      "Show focus indicator": false,
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": true,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Radio buttons/container": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "FRAME",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 4,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 4,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 40,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 40,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "row",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "0 0 0 0",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "hug hug",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": true,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "full (100)",
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Radio buttons/container/state-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "FRAME",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 40,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 40,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "row",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "8 8 8 8",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 0,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "center",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "hug hug",
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Radio buttons/container/state-layer/icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "INSTANCE",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 8,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 8,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 24,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": 24,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "fixed fixed",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "radio_button_checked",
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": "md.sys.color.primary",
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Checkboxes": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "INSTANCE",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 0,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 0,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 48,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 48,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "column",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "4 4 4 4",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 0,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "center",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "center",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "hug hug",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": {
+      "ref": "Checkboxes",
+      "page": "Checkboxes",
+      "variant": {
+       "Type": "Selected",
+       "State": "Enabled"
+      }
+     },
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": {
+      "Show focus indicator": false,
+      "Type": "Selected",
+      "State": "Enabled"
+     },
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": true,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Checkboxes/state-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "FRAME",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 4,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 4,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 40,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 40,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "row",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "11 11 11 11",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 0,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "center",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "center",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "hug hug",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "full (100)",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Checkboxes/state-layer/container": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "RECTANGLE",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 11,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 11,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 18,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 18,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "fixed fixed",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 2,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "md.sys.color.primary",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Checkboxes/state-layer/check_small": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "INSTANCE",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 8,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 8,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 24,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": 24,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "fixed fixed",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": true,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "center center",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": true,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "check_small",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": "md.sys.color.on-primary",
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Icon button": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "INSTANCE",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 0,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 0,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 48,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 48,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "row",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "0 0 0 0",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 0,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "center",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "center",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "fixed fixed",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": {
+      "ref": "Icon button",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     },
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": true,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Icon button/Content": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "FRAME",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 4,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 4,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 40,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 40,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "column",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "0 0 0 0",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 0,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "center",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "center",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "fixed hug",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": true,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "full (100)",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "md.sys.color.primary",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Icon button/Content/State-layer": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "FRAME",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 0,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 0,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 40,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 40,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "row",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "0 0 0 0",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 0,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "center",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "center",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "fill fixed",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Icon button/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "INSTANCE",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 8,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 8,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 24,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": 24,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "fixed fixed",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": true,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "stars_filled",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": "md.sys.color.on-primary",
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": {
+      "mainComponent": "Icon"
+     },
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Avatar": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": "INSTANCE",
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": 0,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": 0,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": 40,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": 40,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": "fixed fixed",
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": true,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": "full (100)",
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "component": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": {
+      "ref": ".Building Blocks/App bar/Content/Avatar",
+      "page": "App bars",
+      "variant": {
+       "size": "Image"
+      }
+     },
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": {
+      "size": "Image"
+     },
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": true,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Avatar/Image": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": "RECTANGLE",
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": 0,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": 0,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": 40,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": 40,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": "scale scale",
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": "full (400)",
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": "md.sys.color.surface-container-high + image(FIT)",
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Video thumbnail": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": "RECTANGLE",
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": 0,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": 0,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": 114,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": 64,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": "fixed fixed",
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": 4,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": "md.sys.color.surface-container-high + image(FIT)",
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": "md.sys.color.outline-variant",
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": 1,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": null,
+     "Video": "inside",
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Thumbnail": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "FRAME",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 0,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 0,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 56,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 56,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "fixed fixed",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Thumbnail/Thumbnail": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "RECTANGLE",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 0,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 0,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 56,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 56,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "scale scale",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 4,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "md.sys.color.surface-container-high + image(FIT)",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "md.sys.color.outline-variant",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 1,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "inside",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Thumbnail/Thumbnail selected check": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "FRAME",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 18,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 18,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 20,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 20,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "center center",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 30,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "md.sys.color.primary",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": {
+      "visible": "Selected"
+     },
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Thumbnail/Thumbnail selected check/Icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "INSTANCE",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 0,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 0,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 20,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": 20,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "min min",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": true,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "check",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Indent": null,
+     "Image": "md.sys.color.on-primary",
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  },
+  "Icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "INSTANCE",
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 0,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 4,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 20,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 20,
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "fixed fixed",
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "stars",
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "md.sys.color.on-surface-variant",
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": {
+      "mainComponent": "Icon"
+     },
+     "Indent": null,
+     "Image": null,
+     "Video": null,
+     "Avatar": null,
+     "Icon button": null,
+     "Checkbox": null,
+     "Radio": null,
+     "Switch": null,
+     "Slot": null
+    }
+   }
+  }
+ }
+}

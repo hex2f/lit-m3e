@@ -1,0 +1,580 @@
+{
+ "component": "Scroll field",
+ "figmaId": "59454:21759",
+ "axes": [
+  "Capacity",
+  "Text input",
+  "Behavior"
+ ],
+ "parts": {
+  "root": {
+   "width": {
+    "by": [
+     "Capacity"
+    ],
+    "values": {
+     "2-digit": 100,
+     "3-digit": 144,
+     "4-digit": 186
+    }
+   },
+   "height": 120,
+   "layout.padding": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": "0 8 0 8",
+     "3-digit | No": "0 16 0 16",
+     "4-digit | No": "0 24 0 24",
+     "2-digit | Yes": "0 8 0 8",
+     "3-digit | Yes": "0 16 0 16",
+     "4-digit | Yes": "0 16 0 16"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "No": 10,
+     "Yes": 0
+    }
+   },
+   "minWidth": {
+    "by": [
+     "Capacity"
+    ],
+    "values": {
+     "2-digit": 100,
+     "3-digit": 144,
+     "4-digit": 186
+    }
+   },
+   "minHeight": 120,
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-lowest",
+   "stroke": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "No": null,
+     "Yes": "md.sys.color.primary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "No": null,
+     "Yes": 2
+    }
+   }
+  },
+  "Content column": {
+   "width": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": 65,
+     "3-digit | No": 97,
+     "4-digit | No": 129,
+     "2-digit | Yes": 67,
+     "3-digit | Yes": 99,
+     "4-digit | Yes": 131
+    }
+   },
+   "height": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "No": 248,
+     "Yes": 64
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "No": -6,
+     "Yes": 0
+    }
+   }
+  },
+  "Content column/1005": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": null,
+     "4-digit | No": "md.sys.color.outline",
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": null,
+     "4-digit | No": "md.sys.typescale.display-medium",
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  },
+  "Content column/1006": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": null,
+     "4-digit | No": "md.sys.color.outline",
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": null,
+     "4-digit | No": "md.sys.typescale.display-medium",
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  },
+  "Content column/1007": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": null,
+     "4-digit | No": "md.sys.color.on-surface",
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": "md.sys.color.primary"
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity"
+    ],
+    "values": {
+     "2-digit": null,
+     "3-digit": null,
+     "4-digit": "md.sys.typescale.display-large-emphasized"
+    }
+   }
+  },
+  "Content column/1008": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": null,
+     "4-digit | No": "md.sys.color.outline",
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": null,
+     "4-digit | No": "md.sys.typescale.display-medium",
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  },
+  "Content column/1009": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": null,
+     "4-digit | No": "md.sys.color.outline",
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": null,
+     "4-digit | No": "md.sys.typescale.display-medium",
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  },
+  "Content column/105": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": "md.sys.color.outline",
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": "md.sys.typescale.display-medium",
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  },
+  "Content column/106": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": "md.sys.color.outline",
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": "md.sys.typescale.display-medium",
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  },
+  "Content column/107": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": "md.sys.color.on-surface",
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": "md.sys.color.primary",
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity"
+    ],
+    "values": {
+     "2-digit": null,
+     "3-digit": "md.sys.typescale.display-large-emphasized",
+     "4-digit": null
+    }
+   }
+  },
+  "Content column/108": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": "md.sys.color.outline",
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": "md.sys.typescale.display-medium",
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  },
+  "Content column/109": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": "md.sys.color.outline",
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": null,
+     "3-digit | No": "md.sys.typescale.display-medium",
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  },
+  "Content column/05": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": "md.sys.color.outline",
+     "3-digit | No": null,
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": "md.sys.typescale.display-medium",
+     "3-digit | No": null,
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  },
+  "Content column/06": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": "md.sys.color.outline",
+     "3-digit | No": null,
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": "md.sys.typescale.display-medium",
+     "3-digit | No": null,
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  },
+  "Content column/07": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": "md.sys.color.on-surface",
+     "3-digit | No": null,
+     "4-digit | No": null,
+     "2-digit | Yes": "md.sys.color.primary",
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity"
+    ],
+    "values": {
+     "2-digit": "md.sys.typescale.display-large-emphasized",
+     "3-digit": null,
+     "4-digit": null
+    }
+   }
+  },
+  "Content column/Cursor": {
+   "width": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "No": null,
+     "Yes": 2
+    }
+   },
+   "height": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "No": null,
+     "Yes": 48
+    }
+   },
+   "fill": {
+    "by": [
+     "Text input"
+    ],
+    "values": {
+     "No": null,
+     "Yes": "md.sys.color.primary"
+    }
+   }
+  },
+  "Content column/08": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": "md.sys.color.outline",
+     "3-digit | No": null,
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": "md.sys.typescale.display-medium",
+     "3-digit | No": null,
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  },
+  "Content column/09": {
+   "fill": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": "md.sys.color.outline",
+     "3-digit | No": null,
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Capacity",
+     "Text input"
+    ],
+    "values": {
+     "2-digit | No": "md.sys.typescale.display-medium",
+     "3-digit | No": null,
+     "4-digit | No": null,
+     "2-digit | Yes": null,
+     "3-digit | Yes": null,
+     "4-digit | Yes": null
+    }
+   }
+  }
+ }
+}

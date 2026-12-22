@@ -1,0 +1,564 @@
+{
+ "component": "Extended FAB",
+ "figmaId": "57998:43095",
+ "axes": [
+  "Size",
+  "Color",
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 167,
+     "Medium": 146,
+     "Small": 104
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 96,
+     "Medium": 80,
+     "Small": 56
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "md.sys.shape.corner.extra-large (28)",
+     "Medium": "md.sys.shape.corner.large-increased (20)",
+     "Small": "md.sys.shape.corner.large (16)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary": "md.sys.color.tertiary",
+     "Secondary": "md.sys.color.secondary",
+     "Primary": "md.sys.color.primary",
+     "Tertiary container": "md.sys.color.tertiary-container",
+     "Secondary container": "md.sys.color.secondary-container",
+     "Primary container": "md.sys.color.primary-container"
+    }
+   },
+   "elevation": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "md.sys.elevation.level3",
+     "Focused": "md.sys.elevation.level3",
+     "Hovered": "md.sys.elevation.level4",
+     "Enabled": "md.sys.elevation.level3"
+    }
+   }
+  },
+  "State-layer": {
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 167,
+     "Medium": 146,
+     "Small": 104
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 96,
+     "Medium": 80,
+     "Small": 56
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "30 28 30 28",
+     "Medium": "26 26 26 26",
+     "Small": "16 16 16 16"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 16,
+     "Medium": 12,
+     "Small": 8
+    }
+   },
+   "shape": {
+    "by": [
+     "Size",
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Large | Tertiary | Pressed": "md.sys.shape.corner.extra-large (28)",
+     "Large | Tertiary | Focused": "md.sys.shape.corner.extra-large (28)",
+     "Large | Tertiary | Hovered": "md.sys.shape.corner.extra-large (28)",
+     "Large | Tertiary | Enabled": null,
+     "Large | Secondary | Pressed": "md.sys.shape.corner.extra-large (28)",
+     "Large | Secondary | Focused": "md.sys.shape.corner.extra-large (28)",
+     "Large | Secondary | Hovered": "md.sys.shape.corner.extra-large (28)",
+     "Large | Secondary | Enabled": "md.sys.shape.corner.extra-large (28)",
+     "Large | Primary | Pressed": "md.sys.shape.corner.extra-large (28)",
+     "Large | Primary | Focused": "md.sys.shape.corner.extra-large (28)",
+     "Large | Primary | Hovered": "md.sys.shape.corner.extra-large (28)",
+     "Large | Primary | Enabled": "md.sys.shape.corner.extra-large (28)",
+     "Large | Tertiary container | Pressed": "md.sys.shape.corner.extra-large (28)",
+     "Large | Tertiary container | Focused": "md.sys.shape.corner.extra-large (28)",
+     "Large | Tertiary container | Hovered": "md.sys.shape.corner.extra-large (28)",
+     "Large | Tertiary container | Enabled": "md.sys.shape.corner.extra-large (28)",
+     "Large | Secondary container | Pressed": "md.sys.shape.corner.extra-large (28)",
+     "Large | Secondary container | Focused": "md.sys.shape.corner.extra-large (28)",
+     "Large | Secondary container | Hovered": "md.sys.shape.corner.extra-large (28)",
+     "Large | Secondary container | Enabled": "md.sys.shape.corner.extra-large (28)",
+     "Large | Primary container | Pressed": "md.sys.shape.corner.extra-large (28)",
+     "Large | Primary container | Focused": "md.sys.shape.corner.extra-large (28)",
+     "Large | Primary container | Hovered": "md.sys.shape.corner.extra-large (28)",
+     "Large | Primary container | Enabled": "md.sys.shape.corner.extra-large (28)",
+     "Medium | Tertiary | Pressed": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Tertiary | Focused": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Tertiary | Hovered": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Tertiary | Enabled": null,
+     "Medium | Secondary | Pressed": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Secondary | Focused": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Secondary | Hovered": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Secondary | Enabled": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Primary | Pressed": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Primary | Focused": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Primary | Hovered": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Primary | Enabled": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Tertiary container | Pressed": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Tertiary container | Focused": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Tertiary container | Hovered": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Tertiary container | Enabled": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Secondary container | Pressed": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Secondary container | Focused": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Secondary container | Hovered": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Secondary container | Enabled": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Primary container | Pressed": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Primary container | Focused": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Primary container | Hovered": "md.sys.shape.corner.large-increased (20)",
+     "Medium | Primary container | Enabled": "md.sys.shape.corner.large-increased (20)",
+     "Small | Tertiary | Pressed": "md.sys.shape.corner.large (16)",
+     "Small | Tertiary | Focused": "md.sys.shape.corner.large (16)",
+     "Small | Tertiary | Hovered": "md.sys.shape.corner.large (16)",
+     "Small | Tertiary | Enabled": "md.sys.shape.corner.large (16)",
+     "Small | Secondary | Pressed": "md.sys.shape.corner.large (16)",
+     "Small | Secondary | Focused": "md.sys.shape.corner.large (16)",
+     "Small | Secondary | Hovered": "md.sys.shape.corner.large (16)",
+     "Small | Secondary | Enabled": "md.sys.shape.corner.large (16)",
+     "Small | Primary | Pressed": "md.sys.shape.corner.large (16)",
+     "Small | Primary | Focused": "md.sys.shape.corner.large (16)",
+     "Small | Primary | Hovered": "md.sys.shape.corner.large (16)",
+     "Small | Primary | Enabled": "md.sys.shape.corner.large (16)",
+     "Small | Tertiary container | Pressed": "md.sys.shape.corner.large (16)",
+     "Small | Tertiary container | Focused": "md.sys.shape.corner.large (16)",
+     "Small | Tertiary container | Hovered": "md.sys.shape.corner.large (16)",
+     "Small | Tertiary container | Enabled": "md.sys.shape.corner.large (16)",
+     "Small | Secondary container | Pressed": "md.sys.shape.corner.large (16)",
+     "Small | Secondary container | Focused": "md.sys.shape.corner.large (16)",
+     "Small | Secondary container | Hovered": "md.sys.shape.corner.large (16)",
+     "Small | Secondary container | Enabled": "md.sys.shape.corner.large (16)",
+     "Small | Primary container | Pressed": "md.sys.shape.corner.large (16)",
+     "Small | Primary container | Focused": "md.sys.shape.corner.large (16)",
+     "Small | Primary container | Hovered": "md.sys.shape.corner.large (16)",
+     "Small | Primary container | Enabled": "md.sys.shape.corner.large (16)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Tertiary | Pressed": "md.sys.color.on-tertiary@8%",
+     "Tertiary | Focused": "md.sys.color.on-tertiary@10%",
+     "Tertiary | Hovered": "md.sys.color.on-tertiary@8%",
+     "Tertiary | Enabled": null,
+     "Secondary | Pressed": "md.sys.color.on-secondary@8%",
+     "Secondary | Focused": "md.sys.color.on-secondary@10%",
+     "Secondary | Hovered": "md.sys.color.on-secondary@8%",
+     "Secondary | Enabled": null,
+     "Primary | Pressed": "md.sys.color.on-primary@8%",
+     "Primary | Focused": "md.sys.color.on-primary@10%",
+     "Primary | Hovered": "md.sys.color.on-primary@8%",
+     "Primary | Enabled": null,
+     "Tertiary container | Pressed": "md.sys.color.on-tertiary-container@8%",
+     "Tertiary container | Focused": "md.sys.color.on-tertiary-container@10%",
+     "Tertiary container | Hovered": "md.sys.color.on-tertiary-container@8%",
+     "Tertiary container | Enabled": null,
+     "Secondary container | Pressed": "md.sys.color.on-secondary-container@8%",
+     "Secondary container | Focused": "md.sys.color.on-secondary-container@10%",
+     "Secondary container | Hovered": "md.sys.color.on-secondary-container@8%",
+     "Secondary container | Enabled": null,
+     "Primary container | Pressed": "md.sys.color.on-primary-container@8%",
+     "Primary container | Focused": "md.sys.color.on-primary-container@10%",
+     "Primary container | Hovered": "md.sys.color.on-primary-container@8%",
+     "Primary container | Enabled": null
+    }
+   }
+  },
+  "State-layer/Icon": {
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 36,
+     "Medium": 28,
+     "Small": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 36,
+     "Medium": 28,
+     "Small": 24
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary": "md.sys.color.on-tertiary",
+     "Secondary": "md.sys.color.on-secondary",
+     "Primary": "md.sys.color.on-primary",
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   }
+  },
+  "State-layer/Label text": {
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary": "md.sys.color.on-tertiary",
+     "Secondary": "md.sys.color.on-secondary",
+     "Primary": "md.sys.color.on-primary",
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "typography": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "md.sys.typescale.headline-small",
+     "Medium": "md.sys.typescale.title-large",
+     "Small": "md.sys.typescale.title-medium"
+    }
+   }
+  },
+  "Focus indicator": {
+   "width": {
+    "by": [
+     "Size",
+     "State"
+    ],
+    "values": {
+     "Large | Pressed": null,
+     "Large | Focused": 171,
+     "Large | Hovered": null,
+     "Large | Enabled": null,
+     "Medium | Pressed": null,
+     "Medium | Focused": 150,
+     "Medium | Hovered": null,
+     "Medium | Enabled": null,
+     "Small | Pressed": null,
+     "Small | Focused": 108,
+     "Small | Hovered": null,
+     "Small | Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size",
+     "State"
+    ],
+    "values": {
+     "Large | Pressed": null,
+     "Large | Focused": 100,
+     "Large | Hovered": null,
+     "Large | Enabled": null,
+     "Medium | Pressed": null,
+     "Medium | Focused": 84,
+     "Medium | Hovered": null,
+     "Medium | Enabled": null,
+     "Small | Pressed": null,
+     "Small | Focused": 60,
+     "Small | Hovered": null,
+     "Small | Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Size",
+     "State"
+    ],
+    "values": {
+     "Large | Pressed": null,
+     "Large | Focused": 30,
+     "Large | Hovered": null,
+     "Large | Enabled": null,
+     "Medium | Pressed": null,
+     "Medium | Focused": 22,
+     "Medium | Hovered": null,
+     "Medium | Enabled": null,
+     "Small | Pressed": null,
+     "Small | Focused": 18,
+     "Small | Hovered": null,
+     "Small | Enabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": "md.sys.color.secondary",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": 3,
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  },
+  "State-layer/Ripple": {
+   "width": {
+    "by": [
+     "Size",
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Large | Tertiary | Pressed": 91,
+     "Large | Tertiary | Focused": null,
+     "Large | Tertiary | Hovered": null,
+     "Large | Tertiary | Enabled": null,
+     "Large | Secondary | Pressed": 91,
+     "Large | Secondary | Focused": null,
+     "Large | Secondary | Hovered": null,
+     "Large | Secondary | Enabled": null,
+     "Large | Primary | Pressed": 91,
+     "Large | Primary | Focused": null,
+     "Large | Primary | Hovered": null,
+     "Large | Primary | Enabled": null,
+     "Large | Tertiary container | Pressed": 91,
+     "Large | Tertiary container | Focused": null,
+     "Large | Tertiary container | Hovered": null,
+     "Large | Tertiary container | Enabled": null,
+     "Large | Secondary container | Pressed": 91,
+     "Large | Secondary container | Focused": null,
+     "Large | Secondary container | Hovered": null,
+     "Large | Secondary container | Enabled": null,
+     "Large | Primary container | Pressed": 91,
+     "Large | Primary container | Focused": null,
+     "Large | Primary container | Hovered": null,
+     "Large | Primary container | Enabled": null,
+     "Medium | Tertiary | Pressed": 91,
+     "Medium | Tertiary | Focused": null,
+     "Medium | Tertiary | Hovered": null,
+     "Medium | Tertiary | Enabled": null,
+     "Medium | Secondary | Pressed": 91,
+     "Medium | Secondary | Focused": null,
+     "Medium | Secondary | Hovered": null,
+     "Medium | Secondary | Enabled": null,
+     "Medium | Primary | Pressed": 91,
+     "Medium | Primary | Focused": null,
+     "Medium | Primary | Hovered": null,
+     "Medium | Primary | Enabled": null,
+     "Medium | Tertiary container | Pressed": 91,
+     "Medium | Tertiary container | Focused": null,
+     "Medium | Tertiary container | Hovered": null,
+     "Medium | Tertiary container | Enabled": null,
+     "Medium | Secondary container | Pressed": 91,
+     "Medium | Secondary container | Focused": null,
+     "Medium | Secondary container | Hovered": null,
+     "Medium | Secondary container | Enabled": null,
+     "Medium | Primary container | Pressed": 91,
+     "Medium | Primary container | Focused": null,
+     "Medium | Primary container | Hovered": null,
+     "Medium | Primary container | Enabled": null,
+     "Small | Tertiary | Pressed": 80,
+     "Small | Tertiary | Focused": null,
+     "Small | Tertiary | Hovered": null,
+     "Small | Tertiary | Enabled": null,
+     "Small | Secondary | Pressed": 80,
+     "Small | Secondary | Focused": null,
+     "Small | Secondary | Hovered": null,
+     "Small | Secondary | Enabled": null,
+     "Small | Primary | Pressed": 80,
+     "Small | Primary | Focused": null,
+     "Small | Primary | Hovered": null,
+     "Small | Primary | Enabled": null,
+     "Small | Tertiary container | Pressed": 80,
+     "Small | Tertiary container | Focused": null,
+     "Small | Tertiary container | Hovered": null,
+     "Small | Tertiary container | Enabled": null,
+     "Small | Secondary container | Pressed": 91,
+     "Small | Secondary container | Focused": null,
+     "Small | Secondary container | Hovered": null,
+     "Small | Secondary container | Enabled": null,
+     "Small | Primary container | Pressed": 91,
+     "Small | Primary container | Focused": null,
+     "Small | Primary container | Hovered": null,
+     "Small | Primary container | Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size",
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Large | Tertiary | Pressed": 65,
+     "Large | Tertiary | Focused": null,
+     "Large | Tertiary | Hovered": null,
+     "Large | Tertiary | Enabled": null,
+     "Large | Secondary | Pressed": 65,
+     "Large | Secondary | Focused": null,
+     "Large | Secondary | Hovered": null,
+     "Large | Secondary | Enabled": null,
+     "Large | Primary | Pressed": 65,
+     "Large | Primary | Focused": null,
+     "Large | Primary | Hovered": null,
+     "Large | Primary | Enabled": null,
+     "Large | Tertiary container | Pressed": 65,
+     "Large | Tertiary container | Focused": null,
+     "Large | Tertiary container | Hovered": null,
+     "Large | Tertiary container | Enabled": null,
+     "Large | Secondary container | Pressed": 65,
+     "Large | Secondary container | Focused": null,
+     "Large | Secondary container | Hovered": null,
+     "Large | Secondary container | Enabled": null,
+     "Large | Primary container | Pressed": 65,
+     "Large | Primary container | Focused": null,
+     "Large | Primary container | Hovered": null,
+     "Large | Primary container | Enabled": null,
+     "Medium | Tertiary | Pressed": 65,
+     "Medium | Tertiary | Focused": null,
+     "Medium | Tertiary | Hovered": null,
+     "Medium | Tertiary | Enabled": null,
+     "Medium | Secondary | Pressed": 65,
+     "Medium | Secondary | Focused": null,
+     "Medium | Secondary | Hovered": null,
+     "Medium | Secondary | Enabled": null,
+     "Medium | Primary | Pressed": 65,
+     "Medium | Primary | Focused": null,
+     "Medium | Primary | Hovered": null,
+     "Medium | Primary | Enabled": null,
+     "Medium | Tertiary container | Pressed": 65,
+     "Medium | Tertiary container | Focused": null,
+     "Medium | Tertiary container | Hovered": null,
+     "Medium | Tertiary container | Enabled": null,
+     "Medium | Secondary container | Pressed": 65,
+     "Medium | Secondary container | Focused": null,
+     "Medium | Secondary container | Hovered": null,
+     "Medium | Secondary container | Enabled": null,
+     "Medium | Primary container | Pressed": 65,
+     "Medium | Primary container | Focused": null,
+     "Medium | Primary container | Hovered": null,
+     "Medium | Primary container | Enabled": null,
+     "Small | Tertiary | Pressed": 56,
+     "Small | Tertiary | Focused": null,
+     "Small | Tertiary | Hovered": null,
+     "Small | Tertiary | Enabled": null,
+     "Small | Secondary | Pressed": 56,
+     "Small | Secondary | Focused": null,
+     "Small | Secondary | Hovered": null,
+     "Small | Secondary | Enabled": null,
+     "Small | Primary | Pressed": 56,
+     "Small | Primary | Focused": null,
+     "Small | Primary | Hovered": null,
+     "Small | Primary | Enabled": null,
+     "Small | Tertiary container | Pressed": 56,
+     "Small | Tertiary container | Focused": null,
+     "Small | Tertiary container | Hovered": null,
+     "Small | Tertiary container | Enabled": null,
+     "Small | Secondary container | Pressed": 65,
+     "Small | Secondary container | Focused": null,
+     "Small | Secondary container | Hovered": null,
+     "Small | Secondary container | Enabled": null,
+     "Small | Primary container | Pressed": 65,
+     "Small | Primary container | Focused": null,
+     "Small | Primary container | Hovered": null,
+     "Small | Primary container | Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Tertiary | Pressed": "md.sys.color.on-tertiary@10%",
+     "Tertiary | Focused": null,
+     "Tertiary | Hovered": null,
+     "Tertiary | Enabled": null,
+     "Secondary | Pressed": "md.sys.color.on-secondary@10%",
+     "Secondary | Focused": null,
+     "Secondary | Hovered": null,
+     "Secondary | Enabled": null,
+     "Primary | Pressed": "md.sys.color.on-primary@10%",
+     "Primary | Focused": null,
+     "Primary | Hovered": null,
+     "Primary | Enabled": null,
+     "Tertiary container | Pressed": "md.sys.color.on-tertiary-container@10%",
+     "Tertiary container | Focused": null,
+     "Tertiary container | Hovered": null,
+     "Tertiary container | Enabled": null,
+     "Secondary container | Pressed": "md.sys.color.on-secondary-container@10%",
+     "Secondary container | Focused": null,
+     "Secondary container | Hovered": null,
+     "Secondary container | Enabled": null,
+     "Primary container | Pressed": "md.sys.color.on-primary-container@10%",
+     "Primary container | Focused": null,
+     "Primary container | Hovered": null,
+     "Primary container | Enabled": null
+    }
+   }
+  }
+ }
+}

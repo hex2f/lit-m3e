@@ -1,0 +1,1284 @@
+{
+ "name": "Generic layout base",
+ "figma": {
+  "id": "59514:26771",
+  "key": "82fa0efb37784f53ed03cad2d9b7f544f24859af",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59514-26771"
+ },
+ "description": "Layout is the visual and strategic arrangement of elements on a screen\nUse layout to organize all elements in a screen, signal hierarchy, and draw attention to key actions\nAdapt layouts to compact, medium, expanded, large, and extra-large breakpoints(previously window size classes)\nBuild from an established canonical layout example\nDesign for bidirectionality to support both left-to-right (LTR) and right-to-left (RTL) languages\nApply consistent arrangement, sizing, and spacing to create a functional layout structure\nMaterial layout guidance is implemented on Android and applies to web",
+ "docs": [
+  "https://m3.material.io/foundations/adaptive-design/canonical-layouts"
+ ],
+ "props": {
+  "Content": {
+   "type": "SLOT"
+  },
+  "Show app header": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Device": {
+   "type": "VARIANT",
+   "default": "Generic: compact",
+   "options": [
+    "Generic: compact",
+    "Generic: medium",
+    "Generic: expanded",
+    "Generic: large",
+    "Generic: extra large"
+   ]
+  },
+  "Show nav": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "True",
+    "False"
+   ]
+  },
+  "Expanded nav rail": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "True",
+    "False"
+   ]
+  },
+  "Show app bar": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "True",
+    "False"
+   ]
+  },
+  "Show rails": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "True",
+    "False"
+   ]
+  }
+ },
+ "axes": [
+  "Device",
+  "Show nav",
+  "Expanded nav rail",
+  "Show app bar",
+  "Show rails"
+ ],
+ "defaultVariant": {
+  "Device": "Generic: compact",
+  "Show nav": "False",
+  "Expanded nav rail": "False",
+  "Show app bar": "False",
+  "Show rails": "False"
+ },
+ "variants": [
+  {
+   "id": "59514:26782",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:26784",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:26786",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:26788",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:26790",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  },
+  {
+   "id": "59514:26812",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:26814",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:26816",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:26818",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:26820",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  },
+  {
+   "id": "59514:26842",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:26844",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:26846",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:26848",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:26850",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  },
+  {
+   "id": "59514:26872",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:26874",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:26876",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:26878",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:26880",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "False",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  },
+  {
+   "id": "59514:26912",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:26914",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:26916",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:26918",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:26920",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:26922",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:26924",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:26926",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:26928",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  },
+  {
+   "id": "59514:26930",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "False"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  },
+  {
+   "id": "59514:26972",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:26974",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:26976",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:26978",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:26980",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:26982",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:26984",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:26986",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:26988",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  },
+  {
+   "id": "59514:26990",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "False",
+    "Show rails": "True"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  },
+  {
+   "id": "59514:27032",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:27034",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:27036",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:27038",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:27040",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:27042",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:27044",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:27046",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:27048",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  },
+  {
+   "id": "59514:27050",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "False"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  },
+  {
+   "id": "59514:27092",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:27094",
+   "values": {
+    "Device": "Generic: compact",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    412,
+    919
+   ]
+  },
+  {
+   "id": "59514:27096",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:27098",
+   "values": {
+    "Device": "Generic: medium",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    768,
+    520
+   ]
+  },
+  {
+   "id": "59514:27100",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:27102",
+   "values": {
+    "Device": "Generic: expanded",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    1080,
+    768
+   ]
+  },
+  {
+   "id": "59514:27104",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:27106",
+   "values": {
+    "Device": "Generic: large",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    1280,
+    768
+   ]
+  },
+  {
+   "id": "59514:27108",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "True",
+    "Expanded nav rail": "True",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  },
+  {
+   "id": "59514:27110",
+   "values": {
+    "Device": "Generic: extra large",
+    "Show nav": "True",
+    "Expanded nav rail": "False",
+    "Show app bar": "True",
+    "Show rails": "True"
+   },
+   "size": [
+    1600,
+    1080
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Device"
+    ],
+    "values": {
+     "Generic: compact": 412,
+     "Generic: medium": 768,
+     "Generic: expanded": 1080,
+     "Generic: large": 1280,
+     "Generic: extra large": 1600
+    }
+   },
+   "height": {
+    "by": [
+     "Device"
+    ],
+    "values": {
+     "Generic: compact": 919,
+     "Generic: medium": 520,
+     "Generic: expanded": 768,
+     "Generic: large": 768,
+     "Generic: extra large": 1080
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "layout.reverseZ": true,
+   "layout.strokesInLayout": true,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": 16,
+   "fill": "md.sys.color.surface"
+  },
+  "App Header": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Device"
+    ],
+    "values": {
+     "Generic: compact": 412,
+     "Generic: medium": 768,
+     "Generic: expanded": 1080,
+     "Generic: large": 1280,
+     "Generic: extra large": 1600
+    }
+   },
+   "height": 44,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "fill": "md.sys.color.secondary-container",
+   "component": {
+    "ref": "App Header",
+    "page": "Examples"
+   },
+   "bindings": {
+    "visible": "Show app header"
+   }
+  },
+  "App Header/app-chip": {
+   "type": "FRAME",
+   "x": 18,
+   "y": 10,
+   "width": 86,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "constraints": "min center",
+   "clip": true,
+   "shape": 18
+  },
+  "App Header/app-chip/Icon": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": 24
+  },
+  "App Header/app-chip/Icon/Pixel Launcher": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "min min",
+   "shape": "full (100)",
+   "fill": "md.sys.color.surface-container",
+   "elevation": "0px 0px 4.5px 0px #00000008, 0px 0.75px 2.25px 0px #0000000a"
+  },
+  "App Header/app-chip/Icon/Pixel Launcher/icon": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 6,
+   "width": 15.3,
+   "height": 12.3,
+   "constraints": "center center",
+   "fill": "md.sys.color.on-surface-variant",
+   "path.fill": [
+    "M1.21875 12.3 C0.88125 12.3 0.59375 12.1812 0.35625 11.9438 C0.11875 11.7063 0 11.4125 0 11.0625 L0 2.45625 C0 1.76875 0.2375 1.1875 0.7125 0.7125 C1.2 0.2375 1.7875 0 2.475 0 C2.7625 0 3.03125 0.05 3.28125 0.15 C3.54375 0.2375 3.7875 0.36875 4.0125 0.54375 L7.65 3.61875 L11.3063 0.54375 C11.5313 0.36875 11.7688 0.2375 12.0188 0.15 C12.2688 0.05 12.5375 0 12.825 0 C13.525 0 14.1125 0.2375 14.5875 0.7125 C15.0625 1.1875 15.3 1.76875 15.3 2.45625 L15.3 11.0625 C15.3 11.4125 15.1813 11.7063 14.9438 11.9438 C14.7063 12.1812 14.4188 12.3 14.0813 12.3 L11.325 12.3 C11.0875 12.3 10.8875 12.2188 10.725 12.0563 C10.5625 11.8938 10.4813 11.6938 10.4813 11.4563 L10.4813 7.70625 L8.79375 9.1125 C8.63125 9.25 8.45 9.35625 8.25 9.43125 C8.0625 9.49375 7.8625 9.525 7.65 9.525 C7.4375 9.525 7.23125 9.49375 7.03125 9.43125 C6.84375 9.35625 6.66875 9.25 6.50625 9.1125 L4.81875 7.70625 L4.81875 11.4563 C4.81875 11.6938 4.7375 11.8938 4.575 12.0563 C4.4125 12.2188 4.20625 12.3 3.95625 12.3 L1.21875 12.3 Z M7.66875 5.85 L2.925 1.85625 C2.8625 1.80625 2.7875 1.76875 2.7 1.74375 C2.625 1.71875 2.54375 1.70625 2.45625 1.70625 C2.24375 1.70625 2.0625 1.78125 1.9125 1.93125 C1.775 2.08125 1.70625 2.25625 1.70625 2.45625 C1.70625 2.58125 1.73125 2.69375 1.78125 2.79375 C1.83125 2.89375 1.9 2.9875 1.9875 3.075 L7.65 7.8375 L13.3125 3.075 C13.4 2.9875 13.4688 2.89375 13.5188 2.79375 C13.5688 2.69375 13.5938 2.5875 13.5938 2.475 C13.5938 2.2625 13.5188 2.08125 13.3688 1.93125 C13.2313 1.78125 13.0563 1.70625 12.8438 1.70625 C12.7563 1.70625 12.6688 1.71875 12.5813 1.74375 C12.5063 1.76875 12.4375 1.8125 12.375 1.875 L7.66875 5.85 Z M1.70625 5.0625 L1.70625 10.5938 L3.1125 10.5938 L3.1125 6.24375 L1.70625 5.0625 Z M12.1875 6.24375 L12.1875 10.5938 L13.5938 10.5938 L13.5938 5.0625 L12.1875 6.24375 Z"
+   ]
+  },
+  "App Header/app-chip/Google Docs": {
+   "type": "TEXT",
+   "x": 32,
+   "y": 2,
+   "width": 30,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Files",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "width_and_height"
+  },
+  "App Header/app-chip/expand_more_24px": {
+   "type": "FRAME",
+   "x": 70,
+   "y": 4,
+   "width": 16,
+   "height": 16,
+   "sizing": "fixed fixed"
+  },
+  "App Header/app-chip/expand_more_24px/icon": {
+   "type": "VECTOR",
+   "x": 2.67,
+   "y": 5.06,
+   "width": 10.67,
+   "height": 6.27,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M0.94 0 L0 0.94 L5.33333 6.27333 L10.6667 0.94 L9.72667 0 L5.33333 4.38667"
+   ]
+  },
+  "App Header/Window controls": {
+   "type": "FRAME",
+   "x": {
+    "by": [
+     "Device"
+    ],
+    "values": {
+     "Generic: compact": 304,
+     "Generic: medium": 660,
+     "Generic: expanded": 972,
+     "Generic: large": 1172,
+     "Generic: extra large": 1492
+    }
+   },
+   "y": 6,
+   "width": 104,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "constraints": "max center"
+  },
+  "App Header/Window controls/Minimize": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "App Header/Window controls/Minimize/.base-sys icon button": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 6 6 6",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "App Header/Window controls/Minimize/.base-sys icon button/Icon": {
+   "type": "FRAME",
+   "x": 6,
+   "y": 6,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed"
+  },
+  "App Header/Window controls/Minimize/.base-sys icon button/Icon/Shape 1": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 14,
+   "width": 12,
+   "height": 2,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M0 2 L12 2 L12 0 L0 0 L0 2 Z"
+   ]
+  },
+  "App Header/Window controls/Maximize": {
+   "type": "FRAME",
+   "x": 36,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "App Header/Window controls/Maximize/.base-sys icon button": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 6 6 6",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "App Header/Window controls/Maximize/.base-sys icon button/Icon": {
+   "type": "FRAME",
+   "x": 6,
+   "y": 6,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed"
+  },
+  "App Header/Window controls/Maximize/.base-sys icon button/Icon/Shape": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 4,
+   "width": 12,
+   "height": 12,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M10 2 L2 2 L2 10 L10 10 L10 2 Z M2 0 C0.895431 0 0 0.895431 0 2 L0 10 C0 11.1046 0.895431 12 2 12 L10 12 C11.1046 12 12 11.1046 12 10 L12 2 C12 0.895431 11.1046 0 10 0 L2 0 Z"
+   ]
+  },
+  "App Header/Window controls/Close": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "App Header/Window controls/Close/.base-sys icon button": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 6 6 6",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "App Header/Window controls/Close/.base-sys icon button/Icon": {
+   "type": "FRAME",
+   "x": 6,
+   "y": 6,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed"
+  },
+  "App Header/Window controls/Close/.base-sys icon button/Icon/Shape 1": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 4,
+   "width": 12,
+   "height": 12,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M12 1.41 L10.59 0 L6 4.59 L1.41 0 L0 1.41 L4.59 6 L1.66533e-16 10.59 L1.41 12 L6 7.41 L10.59 12 L12 10.59 L7.41 6 L12 1.41 Z"
+   ]
+  },
+  "Content": {
+   "type": "SLOT",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Device"
+    ],
+    "values": {
+     "Generic: compact": 412,
+     "Generic: medium": 768,
+     "Generic: expanded": 1080,
+     "Generic: large": 1280,
+     "Generic: extra large": 1600
+    }
+   },
+   "height": {
+    "by": [
+     "Device"
+    ],
+    "values": {
+     "Generic: compact": 919,
+     "Generic: medium": 520,
+     "Generic: expanded": 768,
+     "Generic: large": 768,
+     "Generic: extra large": 1080
+    }
+   },
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "layout.reverseZ": true,
+   "layout.strokesInLayout": true,
+   "sizing": "fill fill",
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "component": "App indicator",
+ "figmaId": "59525:15793",
+ "axes": [
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": 12,
+   "height": 2,
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "None": "0",
+     "Minimized": null,
+     "Open": null
+    }
+   }
+  },
+  "open indicator": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "None": 12,
+     "Minimized": 6,
+     "Open": 12
+    }
+   },
+   "height": 2,
+   "shape": 2,
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "None": "md.sys.color.tertiary",
+     "Minimized": "md.sys.color.outline",
+     "Open": "md.sys.color.tertiary"
+    }
+   }
+  }
+ }
+}

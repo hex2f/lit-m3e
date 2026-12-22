@@ -1,0 +1,3619 @@
+{
+ "name": "Assistive chip (baseline)",
+ "figma": {
+  "id": "53923:28089",
+  "key": "23bae379243dcc62f5ecd575bac14261a7429fb0",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=53923-28089"
+ },
+ "section": "Baseilne",
+ "description": "Assist chips represent smart or automated actions that can span multiple apps. They should appear dynamically and contextually in a UI.",
+ "docs": [
+  "https://m3.material.io/components/chips/overview"
+ ],
+ "props": {
+  "Leading icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "local_taxi"
+  },
+  "Branded icon": {
+   "type": "INSTANCE_SWAP",
+   "default": ".Building Blocks/Colourful logo (baseline)"
+  },
+  "Favicon": {
+   "type": "INSTANCE_SWAP",
+   "default": ".Building Blocks/Favicon (baseline)"
+  },
+  "Label text": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Show focus indicator": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show background": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show leading icon": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Configuration": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Favicon",
+    "Brand"
+   ]
+  },
+  "Style": {
+   "type": "VARIANT",
+   "default": "Outlined",
+   "options": [
+    "Outlined",
+    "Elevated"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed",
+    "Dragged",
+    "Disabled"
+   ]
+  }
+ },
+ "axes": [
+  "Configuration",
+  "Style",
+  "State"
+ ],
+ "defaultVariant": {
+  "Configuration": "Default",
+  "Style": "Outlined",
+  "State": "Enabled"
+ },
+ "variants": [
+  {
+   "id": "53923:28264",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Elevated",
+    "State": "Enabled"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28234",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Elevated",
+    "State": "Hovered"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28204",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Elevated",
+    "State": "Focused"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28174",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Elevated",
+    "State": "Pressed"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28144",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Elevated",
+    "State": "Dragged"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28114",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Elevated",
+    "State": "Disabled"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28117",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Outlined",
+    "State": "Disabled"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28147",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Outlined",
+    "State": "Dragged"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28177",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Outlined",
+    "State": "Pressed"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28207",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Outlined",
+    "State": "Focused"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28237",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Outlined",
+    "State": "Hovered"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28267",
+   "values": {
+    "Configuration": "Default",
+    "Style": "Outlined",
+    "State": "Enabled"
+   },
+   "size": [
+    67,
+    32
+   ]
+  },
+  {
+   "id": "53923:28252",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Outlined",
+    "State": "Enabled"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28222",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Outlined",
+    "State": "Hovered"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28192",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Outlined",
+    "State": "Focused"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28162",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Outlined",
+    "State": "Pressed"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28132",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Outlined",
+    "State": "Dragged"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28102",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Outlined",
+    "State": "Disabled"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28248",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Elevated",
+    "State": "Enabled"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28218",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Elevated",
+    "State": "Hovered"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28188",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Elevated",
+    "State": "Focused"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28158",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Elevated",
+    "State": "Pressed"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28128",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Elevated",
+    "State": "Dragged"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28098",
+   "values": {
+    "Configuration": "Favicon",
+    "Style": "Elevated",
+    "State": "Disabled"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28094",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Outlined",
+    "State": "Disabled"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28124",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Outlined",
+    "State": "Dragged"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28154",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Outlined",
+    "State": "Pressed"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28184",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Outlined",
+    "State": "Focused"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28214",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Outlined",
+    "State": "Hovered"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28244",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Outlined",
+    "State": "Enabled"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28240",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Elevated",
+    "State": "Enabled"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28210",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Elevated",
+    "State": "Hovered"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28180",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Elevated",
+    "State": "Focused"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28150",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Elevated",
+    "State": "Pressed"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28120",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Elevated",
+    "State": "Dragged"
+   },
+   "size": [
+    85,
+    32
+   ]
+  },
+  {
+   "id": "53923:28090",
+   "values": {
+    "Configuration": "Brand",
+    "Style": "Elevated",
+    "State": "Disabled"
+   },
+   "size": [
+    85,
+    32
+   ]
+  }
+ ],
+ "motion": [
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Enabled → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Hovered → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": 67,
+     "Favicon": 85,
+     "Brand": 85
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "hug hug",
+     "Hovered": "hug fixed",
+     "Focused": "hug fixed",
+     "Pressed": "hug fixed",
+     "Dragged": "hug fixed",
+     "Disabled": "hug hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": true,
+     "Hovered": true,
+     "Focused": null,
+     "Pressed": true,
+     "Dragged": true,
+     "Disabled": true
+    }
+   },
+   "shape": 8,
+   "fill": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": "md.sys.color.surface-container-low",
+     "Elevated | Hovered": "md.sys.color.surface-container-low",
+     "Elevated | Focused": "md.sys.color.surface-container-low",
+     "Elevated | Pressed": "md.sys.color.surface-container-low",
+     "Elevated | Dragged": "md.sys.color.surface-container-low",
+     "Elevated | Disabled": "md.sys.color.on-surface-variant@10%",
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": null,
+     "Outlined | Pressed": null,
+     "Outlined | Focused": null,
+     "Outlined | Hovered": null,
+     "Outlined | Enabled": null
+    }
+   },
+   "elevation": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": "md.sys.elevation.level1",
+     "Elevated | Hovered": "md.sys.elevation.level2",
+     "Elevated | Focused": "md.sys.elevation.level1",
+     "Elevated | Pressed": "md.sys.elevation.level1",
+     "Elevated | Dragged": "md.sys.elevation.level4",
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": "md.sys.elevation.level4",
+     "Outlined | Pressed": null,
+     "Outlined | Focused": null,
+     "Outlined | Hovered": null,
+     "Outlined | Enabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": "md.sys.color.on-surface@10%",
+     "Outlined | Dragged": "md.sys.color.outline-variant",
+     "Outlined | Pressed": "md.sys.color.outline-variant",
+     "Outlined | Focused": "md.sys.color.outline-variant",
+     "Outlined | Hovered": "md.sys.color.outline-variant",
+     "Outlined | Enabled": "md.sys.color.outline-variant"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Elevated": null,
+     "Outlined": 1
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Elevated": null,
+     "Outlined": "inside"
+    }
+   }
+  },
+  "Background": {
+   "type": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": "FRAME",
+     "Outlined | Pressed": "FRAME",
+     "Outlined | Focused": "FRAME",
+     "Outlined | Hovered": "FRAME",
+     "Outlined | Enabled": "FRAME"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": true,
+     "Outlined | Pressed": true,
+     "Outlined | Focused": true,
+     "Outlined | Hovered": true,
+     "Outlined | Enabled": true
+    }
+   },
+   "x": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": 1,
+     "Outlined | Pressed": 1,
+     "Outlined | Focused": 1,
+     "Outlined | Hovered": 1,
+     "Outlined | Enabled": 1
+    }
+   },
+   "y": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": 1,
+     "Outlined | Pressed": 1,
+     "Outlined | Focused": 1,
+     "Outlined | Hovered": 1,
+     "Outlined | Enabled": 1
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Default | Elevated | Enabled": null,
+     "Default | Elevated | Hovered": null,
+     "Default | Elevated | Focused": null,
+     "Default | Elevated | Pressed": null,
+     "Default | Elevated | Dragged": null,
+     "Default | Elevated | Disabled": null,
+     "Default | Outlined | Disabled": null,
+     "Default | Outlined | Dragged": 65,
+     "Default | Outlined | Pressed": 65,
+     "Default | Outlined | Focused": 65,
+     "Default | Outlined | Hovered": 65,
+     "Default | Outlined | Enabled": 65,
+     "Favicon | Outlined | Enabled": 83,
+     "Favicon | Outlined | Hovered": 83,
+     "Favicon | Outlined | Focused": 83,
+     "Favicon | Outlined | Pressed": 83,
+     "Favicon | Outlined | Dragged": 83,
+     "Favicon | Outlined | Disabled": null,
+     "Favicon | Elevated | Enabled": null,
+     "Favicon | Elevated | Hovered": null,
+     "Favicon | Elevated | Focused": null,
+     "Favicon | Elevated | Pressed": null,
+     "Favicon | Elevated | Dragged": null,
+     "Favicon | Elevated | Disabled": null,
+     "Brand | Outlined | Disabled": null,
+     "Brand | Outlined | Dragged": 83,
+     "Brand | Outlined | Pressed": 83,
+     "Brand | Outlined | Focused": 83,
+     "Brand | Outlined | Hovered": 83,
+     "Brand | Outlined | Enabled": 83,
+     "Brand | Elevated | Enabled": null,
+     "Brand | Elevated | Hovered": null,
+     "Brand | Elevated | Focused": null,
+     "Brand | Elevated | Pressed": null,
+     "Brand | Elevated | Dragged": null,
+     "Brand | Elevated | Disabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": 30,
+     "Outlined | Pressed": 30,
+     "Outlined | Focused": 30,
+     "Outlined | Hovered": 30,
+     "Outlined | Enabled": 30
+    }
+   },
+   "sizing": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": "fixed fixed",
+     "Outlined | Pressed": "fixed fixed",
+     "Outlined | Focused": "fixed fixed",
+     "Outlined | Hovered": "fixed fixed",
+     "Outlined | Enabled": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": true,
+     "Outlined | Pressed": true,
+     "Outlined | Focused": true,
+     "Outlined | Hovered": true,
+     "Outlined | Enabled": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": "stretch stretch",
+     "Outlined | Pressed": "stretch stretch",
+     "Outlined | Focused": "stretch stretch",
+     "Outlined | Hovered": "stretch stretch",
+     "Outlined | Enabled": "stretch stretch"
+    }
+   },
+   "shape": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": 7,
+     "Outlined | Pressed": 7,
+     "Outlined | Focused": 7,
+     "Outlined | Hovered": 7,
+     "Outlined | Enabled": 7
+    }
+   },
+   "fill": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": "md.sys.color.surface-container-low",
+     "Outlined | Pressed": "md.sys.color.surface-container-low",
+     "Outlined | Focused": "md.sys.color.surface-container-low",
+     "Outlined | Hovered": "md.sys.color.surface-container-low",
+     "Outlined | Enabled": "md.sys.color.surface-container-low"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Elevated | Enabled": null,
+     "Elevated | Hovered": null,
+     "Elevated | Focused": null,
+     "Elevated | Pressed": null,
+     "Elevated | Dragged": null,
+     "Elevated | Disabled": null,
+     "Outlined | Disabled": null,
+     "Outlined | Dragged": {
+      "visible": "Show background"
+     },
+     "Outlined | Pressed": {
+      "visible": "Show background"
+     },
+     "Outlined | Focused": {
+      "visible": "Show background"
+     },
+     "Outlined | Hovered": {
+      "visible": "Show background"
+     },
+     "Outlined | Enabled": {
+      "visible": "Show background"
+     }
+    }
+   }
+  },
+  "state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": 67,
+     "Favicon": 85,
+     "Brand": 85
+    }
+   },
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 8 6 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": "md.sys.color.on-surface-variant@8%",
+     "Focused": "md.sys.color.on-surface-variant@10%",
+     "Pressed": "md.sys.color.on-surface-variant@10%",
+     "Dragged": "md.sys.color.on-surface@16%",
+     "Disabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 8,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 7
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "fixed fixed"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Default | Enabled": null,
+     "Default | Hovered": null,
+     "Default | Focused": null,
+     "Default | Pressed": null,
+     "Default | Dragged": null,
+     "Default | Disabled": null,
+     "Favicon | Enabled": null,
+     "Favicon | Hovered": null,
+     "Favicon | Focused": null,
+     "Favicon | Pressed": null,
+     "Favicon | Dragged": null,
+     "Favicon | Disabled": null,
+     "Brand | Disabled": "0.38",
+     "Brand | Dragged": null,
+     "Brand | Pressed": null,
+     "Brand | Focused": null,
+     "Brand | Hovered": null,
+     "Brand | Enabled": null
+    }
+   },
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": {
+      "ref": ".Building Blocks/Colourful logo (baseline)",
+      "page": "Chips"
+     }
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": {
+      "mainComponent": "Branded icon"
+     }
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608521": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "GROUP"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": true
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608521/Rectangle 2": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "RECTANGLE"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "mask": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "ALPHA"
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "full (100)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#09adea"
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608521/Group 2608520": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "GROUP"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608521/Group 2608520/rainbow": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "GROUP"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608521/Group 2608520/rainbow/Rectangle 5": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 10.5
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 6.5
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#f5a61d"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M0 1.5 L9.50002 0 L18 1 L18 4.5 L9.00002 6.5 L0 4.5 L0 1.5 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608521/Group 2608520/rainbow/Rectangle 2": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 1.94
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 4.72
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#8f3a98"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M3.79704e-07 1.05782 C3.79704e-07 1.05782 5.00002 2.05791 8.50002 0.557861 C12 -0.942184 18 1.05782 18 1.05782 L18 4.05782 C18 4.05782 12.5 5.55788 9 4.05782 C5.5 2.55776 4.5 5.05788 3.79704e-07 4.05782 C-4.7463e-07 3.05788 3.79704e-07 1.05782 3.79704e-07 1.05782 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608521/Group 2608520/rainbow/Rectangle 3": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 5.11
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 4.56
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#e6359f"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M1.56983e-07 0.888881 C7 -1.1111 18 0.888881 18 0.888881 L18 3.88888 C18 3.88888 12.5 5.38892 9 3.88888 C5.5 2.38885 1.56983e-07 3.88888 1.56983e-07 3.88888 C1.56983e-07 3.88888 -1.96229e-07 1.88883 1.56983e-07 0.888881 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608521/Group 2608520/rainbow/Rectangle 4": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 6.59
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 5.59
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#f15e2b"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M0 2.40885 C0.736915 0.689393 7.67312 -1.26109 9.33657 1.07385 C11 3.4088 18 2.40885 18 2.40885 C18 2.40885 18 4.40881 18 5.40885 C11.9845 4.07204 7.50001 3.90881 5.76495 4.96785 C4.02989 6.02689 2.33101 5.40885 0 5.40885 C0 5.40885 1.52588e-05 3.40881 0 2.40885 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608521/Group 2608520/rainbow/Rectangle 7": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 13.71
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 4.29
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#ffdc5f"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M3.04657e-07 1.28762 C1.11719 -2.25016 7.50002 2.78762 9.50002 1.28762 C11.5 -0.212385 18 1.28762 18 1.28762 L18 4.28762 L3.04657e-07 4.28762 C3.04657e-07 4.28762 1.52588e-05 2.2876 3.04657e-07 1.28762 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608521/Group 2608520/rainbow/Rectangle 6": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 3.84
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#09adea"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M0 0 L18 0 L18 3 C18 3 9.5 2.5 7 3.5 C4.5 4.5 0 3 0 3 L0 0 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608521/Subtract": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#c4c4c4"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M9 0 L0 0 L0 9 L0 18 L9 18 L18 18 L18 9 L18 0 L9 0 Z M9 0 C13.9706 0 18 4.02944 18 9 C18 13.9706 13.9706 18 9 18 C4.02944 18 0 13.9706 0 9 C0 4.02944 4.02944 0 9 0 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608522": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "GROUP"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608522/Rectangle 2": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "mask": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "ALPHA"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#09adea"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 5
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "inside"
+    }
+   },
+   "path.stroke": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M0 9 M18 9 M18 9 M0 9 M9 0 M18 9 M9 18 M0 9 M9 18 L9 13 C6.79086 13 5 11.2091 5 9 L0 9 L-5 9 C-5 16.732 1.26801 23 9 23 L9 18 Z M18 9 L13 9 C13 11.2091 11.2091 13 9 13 L9 18 L9 23 C16.732 23 23 16.732 23 9 L18 9 Z M9 0 L9 5 C11.2091 5 13 6.79086 13 9 L18 9 L23 9 C23 1.26801 16.732 -5 9 -5 L9 0 Z M9 0 L9 -5 C1.26801 -5 -5 1.26801 -5 9 L0 9 L5 9 C5 6.79086 6.79086 5 9 5 L9 0 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608522/Group 2608520": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "GROUP"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608522/Group 2608520/rainbow": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "GROUP"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608522/Group 2608520/rainbow/Rectangle 5": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 10.5
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 6.5
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#f5a61d"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M0 1.5 L9.50002 0 L18 1 L18 4.5 L9.00002 6.5 L0 4.5 L0 1.5 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608522/Group 2608520/rainbow/Rectangle 2": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 1.94
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 4.72
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#8f3a98"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M3.79704e-07 1.05784 C3.79704e-07 1.05784 5.00002 2.05792 8.50002 0.557878 C12 -0.942167 18 1.05784 18 1.05784 L18 4.05784 C18 4.05784 12.5 5.5579 9 4.05784 C5.5 2.55778 4.5 5.0579 3.79704e-07 4.05784 C-4.7463e-07 3.0579 3.79704e-07 1.05784 3.79704e-07 1.05784 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608522/Group 2608520/rainbow/Rectangle 3": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 5.11
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 4.56
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#e6359f"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M1.56983e-07 0.888881 C7 -1.1111 18 0.888881 18 0.888881 L18 3.88888 C18 3.88888 12.5 5.38892 9 3.88888 C5.5 2.38885 1.56983e-07 3.88888 1.56983e-07 3.88888 C1.56983e-07 3.88888 -1.96229e-07 1.88883 1.56983e-07 0.888881 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608522/Group 2608520/rainbow/Rectangle 4": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 6.59
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 5.59
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#f15e2b"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M0 2.40885 C0.736915 0.689393 7.67312 -1.26109 9.33657 1.07385 C11 3.4088 18 2.40885 18 2.40885 C18 2.40885 18 4.40881 18 5.40885 C11.9845 4.07204 7.50001 3.90881 5.76495 4.96785 C4.02989 6.02689 2.33101 5.40885 0 5.40885 C0 5.40885 1.52588e-05 3.40881 0 2.40885 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608522/Group 2608520/rainbow/Rectangle 7": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 13.71
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 4.29
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#ffdc5f"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M0 1.28762 C1.11719 -2.25016 7.50002 2.78762 9.50002 1.28762 C11.5 -0.212385 18 1.28762 18 1.28762 L18 4.28762 L0 4.28762 C0 4.28762 1.49541e-05 2.2876 0 1.28762 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608522/Group 2608520/rainbow/Rectangle 6": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 3.84
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#09adea"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M0 0 L18 0 L18 3 C18 3 9.5 2.5 7 3.5 C4.5 4.5 0 3 0 3 L0 0 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Colourful logo (baseline)/Group 2608522/Subtract": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": 18
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": "#c4c4c4"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": null,
+     "Brand": [
+      "M9 0 L0 0 L0 9 L0 18 L9 18 L18 18 L18 9 L18 0 L9 0 Z M9 0 C13.9706 0 18 4.02944 18 9 C18 13.9706 13.9706 18 9 18 C4.02944 18 0 13.9706 0 9 C0 4.02944 4.02944 0 9 0 Z"
+     ]
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Favicon (baseline)": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "INSTANCE",
+     "Brand": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 8,
+     "Brand": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 7,
+     "Brand": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 18,
+     "Brand": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 18,
+     "Brand": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "fixed fixed",
+     "Brand": null
+    }
+   },
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": {
+      "ref": ".Building Blocks/Favicon (baseline)",
+      "page": "Chips"
+     },
+     "Brand": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": {
+      "Leading icon": "local_taxi",
+      "Label text": "Label"
+     },
+     "Brand": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": {
+      "mainComponent": "Favicon"
+     },
+     "Brand": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Default | Enabled": null,
+     "Default | Hovered": null,
+     "Default | Focused": null,
+     "Default | Pressed": null,
+     "Default | Dragged": null,
+     "Default | Disabled": null,
+     "Favicon | Enabled": null,
+     "Favicon | Hovered": null,
+     "Favicon | Focused": null,
+     "Favicon | Pressed": null,
+     "Favicon | Dragged": null,
+     "Favicon | Disabled": "0.38",
+     "Brand | Disabled": null,
+     "Brand | Dragged": null,
+     "Brand | Pressed": null,
+     "Brand | Focused": null,
+     "Brand | Hovered": null,
+     "Brand | Enabled": null
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Favicon (baseline)/mask": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "ELLIPSE",
+     "Brand": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 0,
+     "Brand": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 0,
+     "Brand": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 18,
+     "Brand": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 18,
+     "Brand": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "scale scale",
+     "Brand": null
+    }
+   },
+   "mask": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "ALPHA",
+     "Brand": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "md.sys.color.shadow",
+     "Brand": null
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Favicon (baseline)/favicon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "GROUP",
+     "Brand": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": -1,
+     "Brand": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": -1,
+     "Brand": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 20,
+     "Brand": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 20,
+     "Brand": null
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Favicon (baseline)/favicon/Rectangle": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "RECTANGLE",
+     "Brand": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 0,
+     "Brand": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 0,
+     "Brand": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 20,
+     "Brand": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 20,
+     "Brand": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "scale scale",
+     "Brand": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "md.sys.color.on-surface",
+     "Brand": null
+    }
+   }
+  },
+  "state-layer/.Building Blocks-Favicon (baseline)/favicon/Netflix_Symbol_RGB": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "RECTANGLE",
+     "Brand": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 4,
+     "Brand": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 3,
+     "Brand": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 12,
+     "Brand": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": 14,
+     "Brand": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "scale scale",
+     "Brand": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": null,
+     "Favicon": "image(CROP)",
+     "Brand": null
+    }
+   }
+  },
+  "state-layer/Leading icon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": "INSTANCE",
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": true,
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": 8,
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": 7,
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": 18,
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": 18,
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": "fixed fixed",
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": true,
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": "local_taxi",
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Default | Enabled": "md.sys.color.primary",
+     "Default | Hovered": "md.sys.color.primary",
+     "Default | Focused": "md.sys.color.primary",
+     "Default | Pressed": "md.sys.color.primary",
+     "Default | Dragged": "md.sys.color.primary",
+     "Default | Disabled": "md.sys.color.on-surface",
+     "Favicon | Enabled": null,
+     "Favicon | Hovered": null,
+     "Favicon | Focused": null,
+     "Favicon | Pressed": null,
+     "Favicon | Dragged": null,
+     "Favicon | Disabled": null,
+     "Brand | Disabled": null,
+     "Brand | Dragged": null,
+     "Brand | Pressed": null,
+     "Brand | Focused": null,
+     "Brand | Hovered": null,
+     "Brand | Enabled": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": {
+      "visible": "Show leading icon",
+      "mainComponent": "Leading icon"
+     },
+     "Favicon": null,
+     "Brand": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Default | Enabled": null,
+     "Default | Hovered": null,
+     "Default | Focused": null,
+     "Default | Pressed": null,
+     "Default | Dragged": null,
+     "Default | Disabled": "0.38",
+     "Favicon | Enabled": null,
+     "Favicon | Hovered": null,
+     "Favicon | Focused": null,
+     "Favicon | Pressed": null,
+     "Favicon | Dragged": null,
+     "Favicon | Disabled": null,
+     "Brand | Disabled": null,
+     "Brand | Dragged": null,
+     "Brand | Pressed": null,
+     "Brand | Focused": null,
+     "Brand | Hovered": null,
+     "Brand | Enabled": null
+    }
+   }
+  },
+  "state-layer/Text content": {
+   "type": "FRAME",
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Default": 8,
+     "Favicon": 26,
+     "Brand": 26
+    }
+   },
+   "y": 6,
+   "width": 51,
+   "height": 20,
+   "layout.direction": "row",
+   "layout.padding": "0 8 0 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.strokesInLayout": true,
+   "sizing": "hug hug"
+  },
+  "state-layer/Text content/label-text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 0,
+   "width": 35,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": "0.38"
+    }
+   }
+  },
+  "Focus indicator": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "INSTANCE",
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": true,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": -2,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": -2,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Default | Enabled": null,
+     "Default | Hovered": null,
+     "Default | Focused": 71,
+     "Default | Pressed": null,
+     "Default | Dragged": null,
+     "Default | Disabled": null,
+     "Favicon | Enabled": null,
+     "Favicon | Hovered": null,
+     "Favicon | Focused": 89,
+     "Favicon | Pressed": null,
+     "Favicon | Dragged": null,
+     "Favicon | Disabled": null,
+     "Brand | Disabled": null,
+     "Brand | Dragged": null,
+     "Brand | Pressed": null,
+     "Brand | Focused": 89,
+     "Brand | Hovered": null,
+     "Brand | Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 36,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "fixed fixed",
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": true,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "stretch stretch",
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 10,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "md.sys.color.secondary",
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 3,
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "outside",
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "component": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": {
+      "visible": "Show focus indicator"
+     },
+     "Pressed": null,
+     "Dragged": null,
+     "Disabled": null
+    }
+   }
+  }
+ }
+}

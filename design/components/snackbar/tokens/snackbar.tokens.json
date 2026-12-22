@@ -1,0 +1,646 @@
+{
+ "component": "Snackbar",
+ "figmaId": "53977:33575",
+ "axes": [
+  "Configuration",
+  "# of lines",
+  "Show close affordance"
+ ],
+ "parts": {
+  "root": {
+   "width": 344,
+   "height": {
+    "by": [
+     "Configuration",
+     "# of lines"
+    ],
+    "values": {
+     "Text & longer action | Two lines": 112,
+     "Text & action | Two lines": 68,
+     "Text only | Two lines": 68,
+     "Text & action | One line": 48,
+     "Text only | One line": 48
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "# of lines",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | Two lines | True": "0 0 0 0",
+     "Text & longer action | Two lines | False": "0 0 0 0",
+     "Text & action | Two lines | True": "10 0 10 16",
+     "Text & action | Two lines | False": "14 8 14 16",
+     "Text only | Two lines | True": "10 0 10 16",
+     "Text only | Two lines | False": "14 16 14 16",
+     "Text & action | One line | True": "0 0 0 16",
+     "Text & action | One line | False": "4 8 4 16",
+     "Text only | One line | True": "0 0 0 16",
+     "Text only | One line | False": "14 16 14 16"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "# of lines",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | Two lines | True": 10,
+     "Text & longer action | Two lines | False": 14,
+     "Text & action | Two lines | True": 4,
+     "Text & action | Two lines | False": 4,
+     "Text only | Two lines | True": 0,
+     "Text only | Two lines | False": 10,
+     "Text & action | One line | True": 4,
+     "Text & action | One line | False": 4,
+     "Text only | One line | True": 0,
+     "Text only | One line | False": 4
+    }
+   },
+   "shape": 4,
+   "fill": "md.sys.color.inverse-surface",
+   "elevation": "md.sys.elevation.level3"
+  },
+  "Label": {
+   "fill": {
+    "by": [
+     "# of lines",
+     "Show close affordance"
+    ],
+    "values": {
+     "Two lines | True": null,
+     "Two lines | False": null,
+     "One line | True": "md.sys.color.inverse-on-surface",
+     "One line | False": null
+    }
+   },
+   "typography": {
+    "by": [
+     "# of lines",
+     "Show close affordance"
+    ],
+    "values": {
+     "Two lines | True": null,
+     "Two lines | False": null,
+     "One line | True": "md.sys.typescale.body-medium",
+     "One line | False": null
+    }
+   }
+  },
+  "Supporting text": {
+   "fill": {
+    "by": [
+     "Configuration",
+     "# of lines",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | Two lines | True": null,
+     "Text & longer action | Two lines | False": null,
+     "Text & action | Two lines | True": "md.sys.color.inverse-on-surface",
+     "Text & action | Two lines | False": "md.sys.color.inverse-on-surface",
+     "Text only | Two lines | True": "md.sys.color.inverse-on-surface",
+     "Text only | Two lines | False": "md.sys.color.inverse-on-surface",
+     "Text & action | One line | True": null,
+     "Text & action | One line | False": "md.sys.color.inverse-on-surface",
+     "Text only | One line | True": null,
+     "Text only | One line | False": "md.sys.color.inverse-on-surface"
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration",
+     "# of lines",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | Two lines | True": null,
+     "Text & longer action | Two lines | False": null,
+     "Text & action | Two lines | True": "md.sys.typescale.body-medium",
+     "Text & action | Two lines | False": "md.sys.typescale.body-medium",
+     "Text only | Two lines | True": "md.sys.typescale.body-medium",
+     "Text only | Two lines | False": "md.sys.typescale.body-medium",
+     "Text & action | One line | True": null,
+     "Text & action | One line | False": "md.sys.typescale.body-medium",
+     "Text only | One line | True": null,
+     "Text only | One line | False": "md.sys.typescale.body-medium"
+    }
+   }
+  },
+  "Close affordance": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": null,
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": 48,
+     "Text only | False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": null,
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": 48,
+     "Text only | False": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": null,
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": "0 0 0 0",
+     "Text only | False": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": null,
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": 10,
+     "Text only | False": null
+    }
+   }
+  },
+  "Inverse-button": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": null,
+     "Text & action | True": null,
+     "Text & action | False": 66,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": null,
+     "Text & action | True": null,
+     "Text & action | False": 40,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": null,
+     "Text & action | True": null,
+     "Text & action | False": "0 0 0 0",
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": null,
+     "Text & action | True": null,
+     "Text & action | False": 8,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": null,
+     "Text & action | True": null,
+     "Text & action | False": "full (100)",
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   }
+  },
+  "content": {
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Text & longer action": 344,
+     "Text & action": null,
+     "Text only": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Text & longer action": 54,
+     "Text & action": null,
+     "Text only": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Text & longer action": "14 16 0 16",
+     "Text & action": null,
+     "Text only": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Text & longer action": 10,
+     "Text & action": null,
+     "Text only": null
+    }
+   }
+  },
+  "content/Supporting text": {
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Text & longer action": "md.sys.color.inverse-on-surface",
+     "Text & action": null,
+     "Text only": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Text & longer action": "md.sys.typescale.body-medium",
+     "Text & action": null,
+     "Text only": null
+    }
+   }
+  },
+  "action": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": 344,
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": 44,
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": "0 8 4 8",
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": 10,
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   }
+  },
+  "action/Inverse-button": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": 113,
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": 40,
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": "0 0 0 0",
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": 8,
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": null,
+     "Text & longer action | False": "full (100)",
+     "Text & action | True": null,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   }
+  },
+  "action & close affordance": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": 344,
+     "Text & longer action | False": null,
+     "Text & action | True": 114,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": 48,
+     "Text & longer action | False": null,
+     "Text & action | True": 48,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": "0 0 0 8",
+     "Text & longer action | False": null,
+     "Text & action | True": "0 0 0 0",
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": 0,
+     "Text & longer action | False": null,
+     "Text & action | True": 0,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   }
+  },
+  "action & close affordance/Inverse-button": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": 113,
+     "Text & longer action | False": null,
+     "Text & action | True": 66,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": 40,
+     "Text & longer action | False": null,
+     "Text & action | True": 40,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": "0 0 0 0",
+     "Text & longer action | False": null,
+     "Text & action | True": "0 0 0 0",
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": 8,
+     "Text & longer action | False": null,
+     "Text & action | True": 8,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": "full (100)",
+     "Text & longer action | False": null,
+     "Text & action | True": "full (100)",
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   }
+  },
+  "action & close affordance/Close affordance": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": 48,
+     "Text & longer action | False": null,
+     "Text & action | True": 48,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": 48,
+     "Text & longer action | False": null,
+     "Text & action | True": 48,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": "0 0 0 0",
+     "Text & longer action | False": null,
+     "Text & action | True": "0 0 0 0",
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration",
+     "Show close affordance"
+    ],
+    "values": {
+     "Text & longer action | True": 10,
+     "Text & longer action | False": null,
+     "Text & action | True": 10,
+     "Text & action | False": null,
+     "Text only | True": null,
+     "Text only | False": null
+    }
+   }
+  }
+ }
+}

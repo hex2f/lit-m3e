@@ -1,0 +1,2355 @@
+{
+ "name": "Search docked layout (baseline)",
+ "figma": {
+  "id": "52977:33958",
+  "key": "27dfa16616d236a5baec056b4b16e842949ae27e",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52977-33958"
+ },
+ "section": "Baseline",
+ "description": "Search allows users to enter a keyword or phrase and get relevant information. It’s an alternative to other forms of navigation.\n––\nAdditional options \nList items - Change list items by selecting the individual list item and editing the variant properties.",
+ "docs": [
+  "https://m3.material.io/components/search/overview"
+ ],
+ "props": {
+  "Placeholder text": {
+   "type": "TEXT",
+   "default": "Hinted search text"
+  },
+  "Input text": {
+   "type": "TEXT",
+   "default": "Input text"
+  },
+  "Show list items": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Configuration": {
+   "type": "VARIANT",
+   "default": "Input text",
+   "options": [
+    "Supporting text",
+    "Input text"
+   ]
+  }
+ },
+ "axes": [
+  "Configuration"
+ ],
+ "defaultVariant": {
+  "Configuration": "Input text"
+ },
+ "variants": [
+  {
+   "id": "52977:33986",
+   "values": {
+    "Configuration": "Input text"
+   },
+   "size": [
+    360,
+    273
+   ]
+  },
+  {
+   "id": "52977:34001",
+   "values": {
+    "Configuration": "Supporting text"
+   },
+   "size": [
+    360,
+    273
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 360,
+   "height": 273,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "minWidth": 360,
+   "maxWidth": 720,
+   "minHeight": 129,
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "header": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "4 4 4 4",
+     "Supporting text": "4 56 4 4"
+    }
+   },
+   "layout.gap": 4,
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Supporting text": "min"
+    }
+   },
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "shape": "28 28 0 0",
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "header/Leading-icon-button": {
+   "type": "INSTANCE",
+   "x": 4,
+   "y": 4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "arrow_back",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   }
+  },
+  "header/Leading-icon-button/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "header/Leading-icon-button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "header/Leading-icon-button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_back",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "header/content": {
+   "type": "FRAME",
+   "x": 56,
+   "y": 4,
+   "width": 248,
+   "height": 48,
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "column",
+     "Supporting text": "row"
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Supporting text": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "min",
+     "Supporting text": "center"
+    }
+   },
+   "sizing": "fill fill"
+  },
+  "header/content/supporting-text": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": 248
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": 48
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": "fill fill"
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": "Hinted search text"
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": "md.sys.typescale.body-large"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": "center"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Supporting text": {
+      "characters": "Placeholder text"
+     }
+    }
+   }
+  },
+  "header/content/input-text": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "FRAME",
+     "Supporting text": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Supporting text": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 12,
+     "Supporting text": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 74,
+     "Supporting text": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 24,
+     "Supporting text": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "row",
+     "Supporting text": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "10 0 10 0",
+     "Supporting text": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 1,
+     "Supporting text": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "min",
+     "Supporting text": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Supporting text": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "hug fixed",
+     "Supporting text": null
+    }
+   }
+  },
+  "header/content/input-text/input-text": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "TEXT",
+     "Supporting text": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Supporting text": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Supporting text": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 73,
+     "Supporting text": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 24,
+     "Supporting text": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "hug hug",
+     "Supporting text": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "md.sys.color.on-surface",
+     "Supporting text": null
+    }
+   },
+   "text": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "Input text",
+     "Supporting text": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "md.sys.typescale.body-large",
+     "Supporting text": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Supporting text": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "width_and_height",
+     "Supporting text": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": {
+      "characters": "Input text"
+     },
+     "Supporting text": null
+    }
+   }
+  },
+  "header/content/input-text/caret": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "VECTOR",
+     "Supporting text": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 74,
+     "Supporting text": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 4,
+     "Supporting text": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Supporting text": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 16,
+     "Supporting text": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "fixed fixed",
+     "Supporting text": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "md.sys.color.primary",
+     "Supporting text": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 1,
+     "Supporting text": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Supporting text": null
+    }
+   },
+   "stroke.cap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "square",
+     "Supporting text": null
+    }
+   },
+   "path.stroke": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": [
+      "M0.5 0 L0.5 -0.5 L-0.5 -0.5 L-0.5 0 L0.5 0 Z M-0.5 16 L-0.5 16.5 L0.5 16.5 L0.5 16 L-0.5 16 Z M-0.5 0 L-0.5 16 L0.5 16 L0.5 0 L-0.5 0 Z"
+     ],
+     "Supporting text": null
+    }
+   }
+  },
+  "header/trailing-icon-button": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "INSTANCE",
+     "Supporting text": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 308,
+     "Supporting text": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 4,
+     "Supporting text": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 48,
+     "Supporting text": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 48,
+     "Supporting text": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "row",
+     "Supporting text": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "0 0 0 0",
+     "Supporting text": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Supporting text": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Supporting text": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Supporting text": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "fixed fixed",
+     "Supporting text": null
+    }
+   },
+   "component": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": {
+      "ref": "Icon button - standard",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     },
+     "Supporting text": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": {
+      "Show focus indicator": false,
+      "Icon": "close",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     },
+     "Supporting text": null
+    }
+   }
+  },
+  "header/trailing-icon-button/Content": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "FRAME",
+     "Supporting text": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 4,
+     "Supporting text": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 4,
+     "Supporting text": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 40,
+     "Supporting text": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 40,
+     "Supporting text": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "column",
+     "Supporting text": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "0 0 0 0",
+     "Supporting text": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Supporting text": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Supporting text": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Supporting text": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "fixed hug",
+     "Supporting text": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": true,
+     "Supporting text": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "full (100)",
+     "Supporting text": null
+    }
+   }
+  },
+  "header/trailing-icon-button/Content/State-layer": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "FRAME",
+     "Supporting text": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Supporting text": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Supporting text": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 40,
+     "Supporting text": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 40,
+     "Supporting text": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "row",
+     "Supporting text": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "0 0 0 0",
+     "Supporting text": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Supporting text": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Supporting text": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Supporting text": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "fill fixed",
+     "Supporting text": null
+    }
+   }
+  },
+  "header/trailing-icon-button/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "INSTANCE",
+     "Supporting text": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 8,
+     "Supporting text": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 8,
+     "Supporting text": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 24,
+     "Supporting text": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 24,
+     "Supporting text": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "fixed fixed",
+     "Supporting text": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": true,
+     "Supporting text": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "close",
+     "Supporting text": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "md.sys.color.on-surface-variant",
+     "Supporting text": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": {
+      "mainComponent": "Icon"
+     },
+     "Supporting text": null
+    }
+   }
+  },
+  "Divider": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fill hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   }
+  },
+  "Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "list": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 57,
+   "width": 360,
+   "height": 216,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "clip": true,
+   "bindings": {
+    "visible": "Show list items"
+   }
+  },
+  "list/List item 1": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minHeight": 72,
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "100+",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "List item",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": false,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "list/List item 1/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "list/List item 1/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "list/List item 1/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "list/List item 1/state-layer/Leading element/.Building Blocks-Monogram": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/Monogram",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "list/List item 1/state-layer/Leading element/.Building Blocks-Monogram/Initial": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "constraints": "center center",
+   "fill": "md.sys.color.on-primary-container",
+   "text": "A",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "center",
+   "text.valign": "center"
+  },
+  "list/List item 1/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 272,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "list/List item 1/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "list/List item 1/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 272,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "list/List item 1/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 272,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "list/List item 1/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 309,
+   "y": 28,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "list/List item 1/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "list/List item 1/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "list/List item 2": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 72,
+   "width": 360,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minHeight": 72,
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "100+",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "List item",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": false,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "list/List item 2/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "list/List item 2/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "list/List item 2/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "list/List item 2/state-layer/Leading element/.Building Blocks-Monogram": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/Monogram",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "list/List item 2/state-layer/Leading element/.Building Blocks-Monogram/Initial": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "constraints": "center center",
+   "fill": "md.sys.color.on-primary-container",
+   "text": "A",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "center",
+   "text.valign": "center"
+  },
+  "list/List item 2/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 272,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "list/List item 2/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "list/List item 2/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 272,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "list/List item 2/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 272,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "list/List item 2/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 309,
+   "y": 28,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "list/List item 2/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "list/List item 2/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "list/List item 3": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 144,
+   "width": 360,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed",
+   "minHeight": 72,
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "100+",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "List item",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": false,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "list/List item 3/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "list/List item 3/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "list/List item 3/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "list/List item 3/state-layer/Leading element/.Building Blocks-Monogram": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/Monogram",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "list/List item 3/state-layer/Leading element/.Building Blocks-Monogram/Initial": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "constraints": "center center",
+   "fill": "md.sys.color.on-primary-container",
+   "text": "A",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "center",
+   "text.valign": "center"
+  },
+  "list/List item 3/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 272,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "list/List item 3/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "list/List item 3/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 272,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "list/List item 3/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 272,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "list/List item 3/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 309,
+   "y": 28,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "list/List item 3/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "list/List item 3/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "list/List item 4": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 216,
+   "width": 360,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "minHeight": 72,
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "100+",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "List item",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": false,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "list/List item 4/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "list/List item 4/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "list/List item 4/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "list/List item 4/state-layer/Leading element/.Building Blocks-Monogram": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/Monogram",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "list/List item 4/state-layer/Leading element/.Building Blocks-Monogram/Initial": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "constraints": "center center",
+   "fill": "md.sys.color.on-primary-container",
+   "text": "A",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "center",
+   "text.valign": "center"
+  },
+  "list/List item 4/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 272,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "list/List item 4/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "list/List item 4/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 272,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "list/List item 4/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 272,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "list/List item 4/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 309,
+   "y": 28,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "list/List item 4/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "list/List item 4/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "list/List item 5": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 288,
+   "width": 360,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "minHeight": 72,
+   "component": {
+    "ref": "List item/List Item: 0 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "2 line",
+     "Leading": "Monogram",
+     "Trailing": "None",
+     "Show overline": "False",
+     "Show supporting text": "True"
+    }
+   },
+   "component.props": {
+    "Show switch": true,
+    "Show checkbox": true,
+    "Show image": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Show video thumbnail": true,
+    "Show radio button": true,
+    "Show leading icon": true,
+    "Trailing supporting text": "100+",
+    "Show divider": false,
+    "Swap divider type": "Horizontal/Full-width",
+    "Headline": "List item",
+    "Show leading avatar": true,
+    "Overline": "Overline",
+    "Show trailing supporting text": false,
+    "Condition": "2 line",
+    "Leading": "Monogram",
+    "Trailing": "None",
+    "Show overline": "False",
+    "Show supporting text": "True"
+   }
+  },
+  "list/List item 5/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 72,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "list/List item 5/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 72,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "list/List item 5/state-layer/Leading element": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "clip": true
+  },
+  "list/List item 5/state-layer/Leading element/.Building Blocks-Monogram": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary-container",
+   "component": {
+    "ref": ".Building Blocks/Monogram",
+    "page": "Lists"
+   },
+   "bindings": {
+    "visible": "Show leading avatar"
+   }
+  },
+  "list/List item 5/state-layer/Leading element/.Building Blocks-Monogram/Initial": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "constraints": "center center",
+   "fill": "md.sys.color.on-primary-container",
+   "text": "A",
+   "typography": "md.sys.typescale.title-medium",
+   "text.align": "center",
+   "text.valign": "center"
+  },
+  "list/List item 5/state-layer/Content": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 8,
+   "width": 272,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "list/List item 5/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": -2,
+   "width": 264,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "md.sys.typescale.label-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "list/List item 5/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 6,
+   "width": 272,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "list/List item 5/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 30,
+   "width": 272,
+   "height": 20,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "truncate",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "list/List item 5/state-layer/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 309,
+   "y": 28,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "md.sys.typescale.label-small",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "list/List item 5/Divider": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 71,
+   "width": 360,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "list/List item 5/Divider/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  }
+ }
+}

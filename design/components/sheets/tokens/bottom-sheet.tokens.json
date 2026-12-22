@@ -1,0 +1,92 @@
+{
+ "component": "Bottom sheet",
+ "figmaId": "51827:5859",
+ "axes": [
+  "Modal"
+ ],
+ "parts": {
+  "root": {
+   "width": 412,
+   "height": 480,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Bottom Sheet": {
+   "width": 412,
+   "height": 480,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": "28 28 0 0",
+   "fill": "md.sys.color.surface-container-low",
+   "elevation": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": null,
+     "False": "md.sys.elevation.level3"
+    }
+   }
+  },
+  "Bottom Sheet/Header": {
+   "width": 412,
+   "height": 36,
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 12
+  },
+  "Bottom Sheet/Header/Drag handle": {
+   "width": 32,
+   "height": 4,
+   "shape": "full (100)",
+   "fill": "md.sys.color.outline"
+  },
+  "Bottom Sheet/Content": {
+   "width": 412,
+   "height": 444,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Bottom Sheet/Content/Content": {
+   "width": 412,
+   "height": 444
+  },
+  "Scrim": {
+   "width": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": 492,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": 794,
+     "False": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": "0.32",
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Modal"
+    ],
+    "values": {
+     "True": "md.sys.color.scrim",
+     "False": null
+    }
+   }
+  }
+ }
+}

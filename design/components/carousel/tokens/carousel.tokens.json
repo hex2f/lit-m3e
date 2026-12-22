@@ -1,0 +1,896 @@
+{
+ "component": "Carousel",
+ "figmaId": "53912:27480",
+ "axes": [
+  "Context",
+  "Layout"
+ ],
+ "parts": {
+  "root": {
+   "width": {
+    "by": [
+     "Context"
+    ],
+    "values": {
+     "Tablet": 600,
+     "Mobile": 412
+    }
+   },
+   "height": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 220,
+     "Tablet | Uncontained": 220,
+     "Tablet | Center-aligned hero": 220,
+     "Tablet | Hero": 220,
+     "Mobile | Multi-browse": 221,
+     "Mobile | Uncontained": 221,
+     "Mobile | Center-aligned hero": 221,
+     "Mobile | Hero": 221,
+     "Mobile | Multi-aspect ratio": 220,
+     "Tablet | Multi-aspect ratio": 220
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Multi-browse": "8 16 8 16",
+     "Uncontained": "8 0 8 16",
+     "Center-aligned hero": "8 16 8 16",
+     "Hero": "8 16 8 16",
+     "Multi-aspect ratio": "8 16 8 16"
+    }
+   },
+   "layout.gap": 8
+  },
+  "Building blocks-General item": {
+   "width": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": 154,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "height": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": 205,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": "0 0 0 0",
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": 10,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   }
+  },
+  "Building blocks-General item#2": {
+   "width": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": 154,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "height": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": 205,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": "0 0 0 0",
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": 10,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   }
+  },
+  "Building blocks-General item#3": {
+   "width": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": 72,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "height": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": 205,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": "0 0 0 0",
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": 10,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": "md.sys.shape.corner.extra-large (28 0 0 28)",
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": null,
+     "Tablet | Uncontained": null,
+     "Tablet | Center-aligned hero": null,
+     "Tablet | Hero": null,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": null,
+     "Tablet | Multi-aspect ratio": null
+    }
+   }
+  },
+  "Item-1": {
+   "width": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 184,
+     "Tablet | Uncontained": 162.67,
+     "Tablet | Center-aligned hero": 184,
+     "Tablet | Hero": 184,
+     "Mobile | Multi-browse": 188,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": 56,
+     "Mobile | Hero": 316,
+     "Mobile | Multi-aspect ratio": 362.22,
+     "Tablet | Multi-aspect ratio": 362.22
+    }
+   },
+   "height": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 204,
+     "Tablet | Uncontained": 204,
+     "Tablet | Center-aligned hero": 204,
+     "Tablet | Hero": 204,
+     "Mobile | Multi-browse": 205,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": 205,
+     "Mobile | Hero": 205,
+     "Mobile | Multi-aspect ratio": 204,
+     "Tablet | Multi-aspect ratio": 204
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "0 0 0 0",
+     "Tablet | Uncontained": "0 0 0 0",
+     "Tablet | Center-aligned hero": "0 0 0 0",
+     "Tablet | Hero": "0 0 0 0",
+     "Mobile | Multi-browse": "0 0 0 0",
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": "0 0 0 0",
+     "Mobile | Hero": "0 0 0 0",
+     "Mobile | Multi-aspect ratio": "0 0 0 0",
+     "Tablet | Multi-aspect ratio": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 10,
+     "Tablet | Uncontained": 10,
+     "Tablet | Center-aligned hero": 10,
+     "Tablet | Hero": 10,
+     "Mobile | Multi-browse": 10,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": 10,
+     "Mobile | Hero": 10,
+     "Mobile | Multi-aspect ratio": 10,
+     "Tablet | Multi-aspect ratio": 10
+    }
+   },
+   "shape": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Uncontained": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Center-aligned hero": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Hero": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Multi-browse": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Hero": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Multi-aspect ratio": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Multi-aspect ratio": "md.sys.shape.corner.extra-large (28)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Uncontained": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Center-aligned hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Multi-browse": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Multi-aspect ratio": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Multi-aspect ratio": "md.sys.color.surface-container-high + image(FIT)"
+    }
+   }
+  },
+  "Item-2": {
+   "width": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 184,
+     "Tablet | Uncontained": 162.67,
+     "Tablet | Center-aligned hero": 184,
+     "Tablet | Hero": 184,
+     "Mobile | Multi-browse": 120,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": 252,
+     "Mobile | Hero": 56,
+     "Mobile | Multi-aspect ratio": 270.67,
+     "Tablet | Multi-aspect ratio": 270.67
+    }
+   },
+   "height": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 204,
+     "Tablet | Uncontained": 204,
+     "Tablet | Center-aligned hero": 204,
+     "Tablet | Hero": 204,
+     "Mobile | Multi-browse": 205,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": 205,
+     "Mobile | Hero": 205,
+     "Mobile | Multi-aspect ratio": 204,
+     "Tablet | Multi-aspect ratio": 204
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "0 0 0 0",
+     "Tablet | Uncontained": "0 0 0 0",
+     "Tablet | Center-aligned hero": "0 0 0 0",
+     "Tablet | Hero": "0 0 0 0",
+     "Mobile | Multi-browse": "0 0 0 0",
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": "0 0 0 0",
+     "Mobile | Hero": "0 0 0 0",
+     "Mobile | Multi-aspect ratio": "0 0 0 0",
+     "Tablet | Multi-aspect ratio": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 10,
+     "Tablet | Uncontained": 10,
+     "Tablet | Center-aligned hero": 10,
+     "Tablet | Hero": 10,
+     "Mobile | Multi-browse": 10,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": 10,
+     "Mobile | Hero": 10,
+     "Mobile | Multi-aspect ratio": 10,
+     "Tablet | Multi-aspect ratio": 10
+    }
+   },
+   "shape": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Uncontained": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Center-aligned hero": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Hero": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Multi-browse": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Hero": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Multi-aspect ratio": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Multi-aspect ratio": "md.sys.shape.corner.extra-large (28)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Uncontained": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Center-aligned hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Multi-browse": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Multi-aspect ratio": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Multi-aspect ratio": "md.sys.color.surface-container-high + image(FIT)"
+    }
+   }
+  },
+  "Item-3": {
+   "width": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 120,
+     "Tablet | Uncontained": 162.67,
+     "Tablet | Center-aligned hero": 120,
+     "Tablet | Hero": 120,
+     "Mobile | Multi-browse": 56,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": 56,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": 204,
+     "Tablet | Multi-aspect ratio": 204
+    }
+   },
+   "height": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 204,
+     "Tablet | Uncontained": 204,
+     "Tablet | Center-aligned hero": 204,
+     "Tablet | Hero": 204,
+     "Mobile | Multi-browse": 205,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": 205,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": 204,
+     "Tablet | Multi-aspect ratio": 204
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "0 0 0 0",
+     "Tablet | Uncontained": "0 0 0 0",
+     "Tablet | Center-aligned hero": "0 0 0 0",
+     "Tablet | Hero": "0 0 0 0",
+     "Mobile | Multi-browse": "0 0 0 0",
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": "0 0 0 0",
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": "0 0 0 0",
+     "Tablet | Multi-aspect ratio": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 10,
+     "Tablet | Uncontained": 10,
+     "Tablet | Center-aligned hero": 10,
+     "Tablet | Hero": 10,
+     "Mobile | Multi-browse": 10,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": 10,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": 10,
+     "Tablet | Multi-aspect ratio": 10
+    }
+   },
+   "shape": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Uncontained": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Center-aligned hero": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Hero": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Multi-browse": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Multi-aspect ratio": "md.sys.shape.corner.extra-large (28)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Uncontained": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Center-aligned hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Multi-browse": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Multi-aspect ratio": "md.sys.color.surface-container-high + image(FIT)"
+    }
+   }
+  },
+  "Item-4": {
+   "width": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 56,
+     "Tablet | Uncontained": 72,
+     "Tablet | Center-aligned hero": 56,
+     "Tablet | Hero": 56,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": 153.25,
+     "Tablet | Multi-aspect ratio": 153.25
+    }
+   },
+   "height": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 204,
+     "Tablet | Uncontained": 204,
+     "Tablet | Center-aligned hero": 204,
+     "Tablet | Hero": 204,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": 204,
+     "Tablet | Multi-aspect ratio": 204
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "0 0 0 0",
+     "Tablet | Uncontained": "0 0 0 0",
+     "Tablet | Center-aligned hero": "0 0 0 0",
+     "Tablet | Hero": "0 0 0 0",
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": "0 0 0 0",
+     "Tablet | Multi-aspect ratio": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": 10,
+     "Tablet | Uncontained": 10,
+     "Tablet | Center-aligned hero": 10,
+     "Tablet | Hero": 10,
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": 10,
+     "Tablet | Multi-aspect ratio": 10
+    }
+   },
+   "shape": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Uncontained": "md.sys.shape.corner.extra-large (28 0 0 28)",
+     "Tablet | Center-aligned hero": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Hero": "md.sys.shape.corner.extra-large (28)",
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": "md.sys.shape.corner.extra-large (28)",
+     "Tablet | Multi-aspect ratio": "md.sys.shape.corner.extra-large (28)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Context",
+     "Layout"
+    ],
+    "values": {
+     "Tablet | Multi-browse": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Uncontained": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Center-aligned hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Hero": "md.sys.color.surface-container-high + image(FIT)",
+     "Mobile | Multi-browse": null,
+     "Mobile | Uncontained": null,
+     "Mobile | Center-aligned hero": null,
+     "Mobile | Hero": null,
+     "Mobile | Multi-aspect ratio": "md.sys.color.surface-container-high + image(FIT)",
+     "Tablet | Multi-aspect ratio": "md.sys.color.surface-container-high + image(FIT)"
+    }
+   }
+  },
+  "Item-5": {
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Multi-browse": null,
+     "Uncontained": null,
+     "Center-aligned hero": null,
+     "Hero": null,
+     "Multi-aspect ratio": 116
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Multi-browse": null,
+     "Uncontained": null,
+     "Center-aligned hero": null,
+     "Hero": null,
+     "Multi-aspect ratio": 204
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Multi-browse": null,
+     "Uncontained": null,
+     "Center-aligned hero": null,
+     "Hero": null,
+     "Multi-aspect ratio": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Multi-browse": null,
+     "Uncontained": null,
+     "Center-aligned hero": null,
+     "Hero": null,
+     "Multi-aspect ratio": 10
+    }
+   },
+   "shape": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Multi-browse": null,
+     "Uncontained": null,
+     "Center-aligned hero": null,
+     "Hero": null,
+     "Multi-aspect ratio": "md.sys.shape.corner.extra-large (28)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Multi-browse": null,
+     "Uncontained": null,
+     "Center-aligned hero": null,
+     "Hero": null,
+     "Multi-aspect ratio": "md.sys.color.surface-container-high + image(FIT)"
+    }
+   }
+  }
+ }
+}

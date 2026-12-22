@@ -1,0 +1,193 @@
+{
+ "component": "Secondary tabs/Label only",
+ "figmaId": "54563:40319",
+ "axes": [
+  "Selected",
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": 56,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "fill": "md.sys.color.surface"
+  },
+  "State-layer": {
+   "width": 56,
+   "height": 48,
+   "layout.padding": "14 16 14 16",
+   "layout.gap": 0,
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "md.sys.color.on-surface@8%",
+     "Focused": "md.sys.color.on-surface@10%",
+     "Hovered": "md.sys.color.on-surface@8%",
+     "Enabled": null
+    }
+   }
+  },
+  "State-layer/Ripple": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": 55.54,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": 120,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "md.sys.color.on-surface@10%",
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  },
+  "State-layer/Indicator": {
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 56,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 2,
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.primary",
+     "False": null
+    }
+   }
+  },
+  "Focus indicator": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": 50,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | Pressed": null,
+     "True | Focused": 38,
+     "True | Hovered": null,
+     "True | Enabled": null,
+     "False | Pressed": null,
+     "False | Focused": 42,
+     "False | Hovered": null,
+     "False | Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": 12,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": "md.sys.color.secondary",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": 3,
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  },
+  "State-layer/Tab Contents": {
+   "width": 24,
+   "height": 20,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4
+  },
+  "State-layer/Tab Contents/Label": {
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | Pressed": "md.sys.color.on-surface",
+     "True | Focused": "md.sys.color.on-surface",
+     "True | Hovered": "md.sys.color.on-surface",
+     "True | Enabled": "md.sys.color.on-surface",
+     "False | Pressed": "md.sys.color.on-surface",
+     "False | Focused": "md.sys.color.on-surface",
+     "False | Hovered": "md.sys.color.on-surface",
+     "False | Enabled": "md.sys.color.on-surface-variant"
+    }
+   },
+   "typography": "md.sys.typescale.title-small"
+  },
+  "State-layer/Tab Contents/Badges": {
+   "width": 6,
+   "height": 6,
+   "layout.padding": "2 2 2 2",
+   "layout.gap": 0,
+   "shape": "full (100)",
+   "fill": "md.sys.color.error"
+  }
+ }
+}

@@ -1,0 +1,1099 @@
+{
+ "name": "Building Blocks/Bottom sheets/Content",
+ "figma": {
+  "id": "57314:35893",
+  "key": "ae51b782fa2b2b021b1e3cb6e63309c39a45b0d0",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=57314-35893"
+ },
+ "props": {
+  "Slot swap": {
+   "type": "INSTANCE_SWAP",
+   "default": "Shared Building Blocks/Slot-component"
+  },
+  "Layout": {
+   "type": "VARIANT",
+   "default": "Empty",
+   "options": [
+    "Empty",
+    "Slot"
+   ]
+  }
+ },
+ "axes": [
+  "Layout"
+ ],
+ "defaultVariant": {
+  "Layout": "Empty"
+ },
+ "variants": [
+  {
+   "id": "57314:35894",
+   "values": {
+    "Layout": "Empty"
+   },
+   "size": [
+    320,
+    444
+   ]
+  },
+  {
+   "id": "57314:35895",
+   "values": {
+    "Layout": "Slot"
+   },
+   "size": [
+    320,
+    444
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 320,
+   "height": 444,
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": "fixed fixed",
+     "Slot": "fixed hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": true,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "min"
+    }
+   }
+  },
+  "Slot-component": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 320
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 444
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "16 16 16 16"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "layout.reverseZ": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": true
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "fill fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": true
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "md.sys.color.primary-container"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 2
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "inside"
+    }
+   },
+   "stroke.dash": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "8 4"
+    }
+   },
+   "component": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": {
+      "ref": "Shared Building Blocks/Slot-component",
+      "page": "Utilities"
+     }
+    }
+   },
+   "bindings": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": {
+      "mainComponent": "Slot swap"
+     }
+    }
+   }
+  },
+  "Slot-component/Text": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 40
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 166
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 240
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 112
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "hug hug"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center center"
+    }
+   }
+  },
+  "Slot-component/Text/Icon": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 100
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 40
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": true
+    }
+   }
+  },
+  "Slot-component/Text/Icon/icon": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 3.33
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 6.67
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 33.33
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 26.67
+    }
+   },
+   "constraints": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": [
+      "M8.125 26.6667 L0 18.5417 L8.125 10.375 L10.0833 12.3333 L5.29167 17.125 L18.0417 17.125 L18.0417 19.9167 L5.29167 19.9167 L10.0833 24.7083 L8.125 26.6667 Z M25.2083 16.2917 L23.25 14.3333 L28.0417 9.54167 L15.2917 9.54167 L15.2917 6.75 L28.0417 6.75 L23.25 1.95833 L25.2083 0 L33.3333 8.125 L25.2083 16.2917 Z"
+     ]
+    }
+   }
+  },
+  "Slot-component/Text/Slot": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 105.5
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 44
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 29
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 16
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "text": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "slot"
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "Roboto Mono/Bold 12/16 tracking 0%"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "width_and_height"
+    }
+   }
+  },
+  "Slot-component/Text/Replace this subcomponent in the variant properties with one you’ve built locally.": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 64
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 240
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 48
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "hug hug"
+    }
+   },
+   "maxWidth": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 240
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "text": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "Replace this subcomponent in the variant properties with one you’ve built locally."
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "Roboto Mono/Regular 11/16 tracking 0%"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "width_and_height"
+    }
+   }
+  },
+  "Slot-component/Safety-zone": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 16
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 16
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 288
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 412
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "fill fill"
+    }
+   },
+   "shape": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 8
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "md.sys.color.primary-container"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "#ff00f5"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 1
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "inside"
+    }
+   },
+   "stroke.dash": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "12 8"
+    }
+   },
+   "stroke.cap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "round"
+    }
+   }
+  },
+  "Slot-component/Safety pattern": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 320
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 444
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "12 12 12 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "stretch stretch"
+    }
+   },
+   "shape": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": 4
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Empty": null,
+     "Slot": "image(TILE) / 60%"
+    }
+   }
+  }
+ }
+}

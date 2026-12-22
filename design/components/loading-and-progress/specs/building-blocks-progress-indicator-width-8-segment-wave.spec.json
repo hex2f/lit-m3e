@@ -1,0 +1,214 @@
+{
+ "name": ".Building Blocks/Progress indicator/Width 8/Segment - wave",
+ "figma": {
+  "id": "58005:7976",
+  "key": "851b1825a603a0e778871bb857b7e9420ea9ff2e",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58005-7976"
+ },
+ "props": {
+  "Wave height": {
+   "type": "VARIANT",
+   "default": "12",
+   "options": [
+    "12"
+   ]
+  },
+  "Thickness": {
+   "type": "VARIANT",
+   "default": "8",
+   "options": [
+    "8"
+   ]
+  },
+  "Wavelength": {
+   "type": "VARIANT",
+   "default": "40",
+   "options": [
+    "40",
+    "20"
+   ]
+  }
+ },
+ "axes": [
+  "Wave height",
+  "Thickness",
+  "Wavelength"
+ ],
+ "defaultVariant": {
+  "Wave height": "12",
+  "Thickness": "8",
+  "Wavelength": "40"
+ },
+ "variants": [
+  {
+   "id": "58005:7977",
+   "values": {
+    "Wave height": "12",
+    "Thickness": "8",
+    "Wavelength": "40"
+   },
+   "size": [
+    40,
+    12
+   ]
+  },
+  {
+   "id": "58005:7979",
+   "values": {
+    "Wave height": "12",
+    "Thickness": "8",
+    "Wavelength": "20"
+   },
+   "size": [
+    40,
+    12
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 40,
+   "height": 12,
+   "sizing": "fixed fixed"
+  },
+  "wave-increment": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 20,
+     "40": 40
+    }
+   },
+   "height": 12,
+   "constraints": "min min",
+   "shape": 24,
+   "stroke": "md.sys.color.primary",
+   "stroke.width": 8,
+   "stroke.align": "center",
+   "path.stroke": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": [
+      "M16.9271 8.56074 C18.3414 10.2578 20.8636 10.4871 22.5607 9.07288 C24.2578 7.65863 24.4871 5.13637 23.0729 3.43926 L16.9271 8.56074 Z M13.0729 8.56074 C14.0758 7.35725 15.9242 7.35726 16.9271 8.56074 L23.0729 3.43926 C18.8716 -1.60226 11.1284 -1.60225 6.92711 3.43926 L13.0729 8.56074 Z M6.92711 3.43926 C5.92421 4.64274 4.07579 4.64275 3.07289 3.43926 L-3.07289 8.56074 C1.12837 13.6023 8.87162 13.6023 13.0729 8.56074 L6.92711 3.43926 Z"
+     ],
+     "40": [
+      "M37.942 9.42997 C39.8363 10.5666 42.2934 9.9523 43.43 8.05798 C44.5666 6.16366 43.9523 3.70662 42.058 2.57003 L37.942 9.42997 Z M22.058 9.42997 C26.9464 6.49689 33.0535 6.49689 37.942 9.42997 L42.058 2.57003 C34.6361 -1.88313 25.3639 -1.88313 17.942 2.57003 L22.058 9.42997 Z M17.942 2.57003 C13.0535 5.50311 6.94645 5.50311 2.05798 2.57003 L-2.05798 9.42997 C5.36394 13.8831 14.6361 13.8831 22.058 9.42997 L17.942 2.57003 Z"
+     ]
+    }
+   }
+  },
+  "wave-increment#2": {
+   "type": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": "VECTOR",
+     "40": null
+    }
+   },
+   "x": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 20,
+     "40": null
+    }
+   },
+   "y": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 0,
+     "40": null
+    }
+   },
+   "width": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 20,
+     "40": null
+    }
+   },
+   "height": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 12,
+     "40": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": "min min",
+     "40": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 24,
+     "40": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": "md.sys.color.primary",
+     "40": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 8,
+     "40": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": "center",
+     "40": null
+    }
+   },
+   "path.stroke": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": [
+      "M16.9271 8.56074 C18.3414 10.2578 20.8636 10.4871 22.5607 9.07288 C24.2578 7.65863 24.4871 5.13637 23.0729 3.43926 L16.9271 8.56074 Z M13.0729 8.56074 C14.0758 7.35725 15.9242 7.35726 16.9271 8.56074 L23.0729 3.43926 C18.8716 -1.60226 11.1284 -1.60225 6.92711 3.43926 L13.0729 8.56074 Z M6.92711 3.43926 C5.92421 4.64274 4.07579 4.64275 3.07289 3.43926 L-3.07289 8.56074 C1.12837 13.6023 8.87162 13.6023 13.0729 8.56074 L6.92711 3.43926 Z"
+     ],
+     "40": null
+    }
+   }
+  }
+ }
+}

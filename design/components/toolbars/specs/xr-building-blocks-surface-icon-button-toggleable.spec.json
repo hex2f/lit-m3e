@@ -1,0 +1,701 @@
+{
+ "name": "XR/Building Blocks/Surface/Icon button toggleable",
+ "figma": {
+  "id": "58823:2036",
+  "key": "a3f93e9ec065cbcffcc149d38363b3e24a31a8d0",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58823-2036"
+ },
+ "props": {
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "stars"
+  },
+  "Show focus indicator": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Icon (selected)": {
+   "type": "INSTANCE_SWAP",
+   "default": "stars_filled"
+  },
+  "Selected": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "False",
+    "True"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed",
+    "Disabled"
+   ]
+  }
+ },
+ "axes": [
+  "Selected",
+  "State"
+ ],
+ "defaultVariant": {
+  "Selected": "False",
+  "State": "Enabled"
+ },
+ "variants": [
+  {
+   "id": "58823:2037",
+   "values": {
+    "Selected": "False",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "58823:2041",
+   "values": {
+    "Selected": "False",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "58823:2045",
+   "values": {
+    "Selected": "False",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "58823:2050",
+   "values": {
+    "Selected": "False",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "58823:2055",
+   "values": {
+    "Selected": "False",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "58823:2059",
+   "values": {
+    "Selected": "True",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "58823:2063",
+   "values": {
+    "Selected": "True",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "58823:2067",
+   "values": {
+    "Selected": "True",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "58823:2072",
+   "values": {
+    "Selected": "True",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "58823:2077",
+   "values": {
+    "Selected": "True",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  }
+ ],
+ "motion": [
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Hovered → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "mouse leave | State: Pressed → Enabled | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "full (100)",
+     "Hovered": "full (100)",
+     "Focused": "full (100)",
+     "Pressed": 8,
+     "Disabled": "full (100)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Enabled": null,
+     "False | Hovered": null,
+     "False | Focused": null,
+     "False | Pressed": null,
+     "False | Disabled": "md.sys.color.on-surface@10%",
+     "True | Enabled": "md.sys.color.secondary-container",
+     "True | Hovered": "md.sys.color.secondary-container",
+     "True | Focused": "md.sys.color.secondary-container",
+     "True | Pressed": "md.sys.color.secondary-container",
+     "True | Disabled": "md.sys.color.on-surface@10%"
+    }
+   }
+  },
+  "Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Enabled": null,
+     "False | Hovered": "md.sys.color.on-surface-variant@8%",
+     "False | Focused": "md.sys.color.on-surface-variant@10%",
+     "False | Pressed": "md.sys.color.on-surface-variant@8%",
+     "False | Disabled": null,
+     "True | Enabled": null,
+     "True | Hovered": "md.sys.color.on-secondary-container@8%",
+     "True | Focused": "md.sys.color.on-secondary-container@10%",
+     "True | Pressed": "md.sys.color.on-secondary-container@8%",
+     "True | Disabled": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": null,
+     "Disabled": "0.38"
+    }
+   }
+  },
+  "Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": 7.8,
+     "Hovered": 8.4,
+     "Focused": 8,
+     "Pressed": 7.6,
+     "Disabled": 8.2
+    }
+   },
+   "y": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": 7.75,
+     "True": 8.25
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "opacity": "0",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "stars_filled",
+     "True": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.color.on-secondary-container",
+     "True": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": {
+      "mainComponent": "Icon (selected)"
+     },
+     "True": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Content/State-layer/Ripple": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": "VECTOR",
+     "Disabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 5.6,
+     "Disabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Enabled": null,
+     "False | Hovered": null,
+     "False | Focused": null,
+     "False | Pressed": 17.75,
+     "False | Disabled": null,
+     "True | Enabled": null,
+     "True | Hovered": null,
+     "True | Focused": null,
+     "True | Pressed": 18.25,
+     "True | Disabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 34,
+     "Disabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 22,
+     "Disabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": "fixed fixed",
+     "Disabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": true,
+     "Disabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": "max max",
+     "Disabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Enabled": null,
+     "False | Hovered": null,
+     "False | Focused": null,
+     "False | Pressed": "md.sys.color.on-surface-variant@10%",
+     "False | Disabled": null,
+     "True | Enabled": null,
+     "True | Hovered": null,
+     "True | Focused": null,
+     "True | Pressed": "md.sys.color.on-secondary-container@10%",
+     "True | Disabled": null
+    }
+   },
+   "path.fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": [
+      "M34 2.45448 L34 22 L0 22 C0 9.84973 10.4301 0 23.2963 0 C27.1552 0 30.795 0.886055 34 2.45448 Z"
+     ],
+     "Disabled": null
+    }
+   }
+  },
+  "Content/State-layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "stars",
+     "True": "stars_filled"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Enabled": "md.sys.color.on-surface-variant",
+     "False | Hovered": "md.sys.color.on-surface-variant",
+     "False | Focused": "md.sys.color.on-surface-variant",
+     "False | Pressed": "md.sys.color.on-surface-variant",
+     "False | Disabled": "md.sys.color.on-surface",
+     "True | Enabled": "md.sys.color.on-secondary-container",
+     "True | Hovered": "md.sys.color.on-secondary-container",
+     "True | Focused": "md.sys.color.on-secondary-container",
+     "True | Pressed": "md.sys.color.on-secondary-container",
+     "True | Disabled": "md.sys.color.on-surface"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": {
+      "mainComponent": "Icon"
+     },
+     "True": {
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   }
+  },
+  "Focus indicator": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "INSTANCE",
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": true,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 2,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 2,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 44,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 44,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "fixed fixed",
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": true,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "stretch stretch",
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "full (100)",
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "md.sys.color.secondary",
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 3,
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "outside",
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "component": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "Pressed": null,
+     "Disabled": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": {
+      "visible": "Show focus indicator"
+     },
+     "Pressed": null,
+     "Disabled": null
+    }
+   }
+  }
+ }
+}

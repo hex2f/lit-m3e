@@ -1,0 +1,136 @@
+{
+ "name": "Plain Tooltip",
+ "figma": {
+  "id": "54061:33881",
+  "key": "67304ec6fd77d32ec996048534d179f0e3196d1f",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=54061-33881"
+ },
+ "description": "Plain tooltips briefly describe a UI element. They're best used for labelling UI elements with no text, like icon-only buttons and fields.",
+ "docs": [
+  "https://m3.material.io/components/tooltips/overview"
+ ],
+ "props": {
+  "Supporting text": {
+   "type": "TEXT",
+   "default": "Supporting text"
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Single line",
+   "options": [
+    "Single line",
+    "Multi line"
+   ]
+  }
+ },
+ "axes": [
+  "Type"
+ ],
+ "defaultVariant": {
+  "Type": "Single line"
+ },
+ "variants": [
+  {
+   "id": "54061:33882",
+   "values": {
+    "Type": "Single line"
+   },
+   "size": [
+    104,
+    24
+   ]
+  },
+  {
+   "id": "54061:33884",
+   "values": {
+    "Type": "Multi line"
+   },
+   "size": [
+    200,
+    24
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Single line": 104,
+     "Multi line": 200
+    }
+   },
+   "height": 24,
+   "layout.direction": "column",
+   "layout.padding": "4 8 4 8",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Single line": "hug hug",
+     "Multi line": "fixed hug"
+    }
+   },
+   "minHeight": 24,
+   "shape": 4,
+   "fill": "md.sys.color.inverse-surface"
+  },
+  "Supporting text": {
+   "type": "TEXT",
+   "x": 8,
+   "y": 4,
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Single line": 88,
+     "Multi line": 184
+    }
+   },
+   "height": 16,
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Single line": "hug hug",
+     "Multi line": "fill hug"
+    }
+   },
+   "fill": "md.sys.color.inverse-on-surface",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.body-small",
+   "text.valign": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Single line": "center",
+     "Multi line": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Single line": "width_and_height",
+     "Multi line": "height"
+    }
+   },
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  }
+ }
+}

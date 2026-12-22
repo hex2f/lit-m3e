@@ -1,0 +1,74 @@
+{
+ "name": ".Building Blocks/Inactive track",
+ "figma": {
+  "id": "58008:12367",
+  "key": "87e6e5c80942ba960b74897757c88fb81655c05b",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58008-12367"
+ },
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "58008:12367",
+   "size": [
+    354,
+    16
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 354,
+   "height": 16,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Track": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 354,
+   "height": 16,
+   "sizing": "fill fill",
+   "shape": "md.sys.shape.corner.large (2 16 16 2)",
+   "fill": "md.sys.color.secondary-container"
+  },
+  ".Building Blocks-Track stop": {
+   "type": "INSTANCE",
+   "x": 346,
+   "y": 6,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "max center",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  ".Building Blocks-Track stop/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-secondary-container"
+  }
+ }
+}

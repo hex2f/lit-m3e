@@ -1,0 +1,458 @@
+{
+ "name": "Radio buttons",
+ "figma": {
+  "id": "51739:4608",
+  "key": "1a39f47c5edf7775492a13f4f819631e0af0f986",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51739-4608"
+ },
+ "description": "Radio buttons are the recommended way to allow users to make a single selection from a list of options.",
+ "docs": [
+  "https://m3.material.io/components/radio-button/overview"
+ ],
+ "props": {
+  "Show focus indicator": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Selected": {
+   "type": "VARIANT",
+   "default": "True",
+   "options": [
+    "True",
+    "False"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed",
+    "Disabled"
+   ]
+  }
+ },
+ "axes": [
+  "Selected",
+  "State"
+ ],
+ "defaultVariant": {
+  "Selected": "True",
+  "State": "Enabled"
+ },
+ "variants": [
+  {
+   "id": "51739:4617",
+   "values": {
+    "Selected": "False",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51739:4645",
+   "values": {
+    "Selected": "False",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51739:4637",
+   "values": {
+    "Selected": "False",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51739:4629",
+   "values": {
+    "Selected": "False",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51739:4621",
+   "values": {
+    "Selected": "False",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51739:4613",
+   "values": {
+    "Selected": "True",
+    "State": "Disabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51739:4641",
+   "values": {
+    "Selected": "True",
+    "State": "Pressed"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51739:4633",
+   "values": {
+    "Selected": "True",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51739:4625",
+   "values": {
+    "Selected": "True",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "51739:4609",
+   "values": {
+    "Selected": "True",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  }
+ ],
+ "motion": [
+  "mouse up | Selected: False → True, State: Pressed → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "mouse leave | State: Hovered → Enabled | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Hovered → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "mouse up | Selected: True → False, State: Pressed → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "container": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "8 8 8 8",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Disabled": null,
+     "False | Pressed": "md.sys.color.primary@10%",
+     "False | Focused": "md.sys.color.on-surface@10%",
+     "False | Hovered": "md.sys.color.on-surface@8%",
+     "False | Enabled": null,
+     "True | Disabled": null,
+     "True | Pressed": "md.sys.color.on-surface@10%",
+     "True | Focused": "md.sys.color.primary@10%",
+     "True | Hovered": "md.sys.color.primary@8%",
+     "True | Enabled": null
+    }
+   }
+  },
+  "container/state-layer/icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": "0.38",
+     "Pressed": null,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "radio_button_unchecked",
+     "True": "radio_button_checked"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Disabled": "md.sys.color.on-surface",
+     "False | Pressed": "md.sys.color.on-surface",
+     "False | Focused": "md.sys.color.on-surface",
+     "False | Hovered": "md.sys.color.on-surface",
+     "False | Enabled": "md.sys.color.on-surface-variant",
+     "True | Disabled": "md.sys.color.on-surface",
+     "True | Pressed": "md.sys.color.primary",
+     "True | Focused": "md.sys.color.primary",
+     "True | Hovered": "md.sys.color.primary",
+     "True | Enabled": "md.sys.color.primary"
+    }
+   }
+  },
+  "Focus indicator": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "INSTANCE",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": true,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 2,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 2,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 44,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 44,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "fixed fixed",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": true,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "stretch stretch",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "full (100)",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "md.sys.color.secondary",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": 3,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": "outside",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "component": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": null,
+     "Pressed": null,
+     "Focused": {
+      "visible": "Show focus indicator"
+     },
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  }
+ }
+}

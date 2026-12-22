@@ -1,0 +1,272 @@
+{
+ "name": "App Header",
+ "figma": {
+  "id": "59534:2894",
+  "key": "f243aead608bba9805f44ac262ef36b1d8dd6ab8",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59534-2894"
+ },
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "59534:2894",
+   "size": [
+    1200,
+    44
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 1200,
+   "height": 44,
+   "clip": true,
+   "fill": "md.sys.color.secondary-container"
+  },
+  "app-chip": {
+   "type": "FRAME",
+   "x": 18,
+   "y": 10,
+   "width": 86,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "constraints": "min center",
+   "clip": true,
+   "shape": 18
+  },
+  "app-chip/Icon": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": 24
+  },
+  "app-chip/Icon/Pixel Launcher": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "constraints": "min min",
+   "shape": "full (100)",
+   "fill": "md.sys.color.surface-container",
+   "elevation": "0px 0px 4.5px 0px #00000008, 0px 0.75px 2.25px 0px #0000000a"
+  },
+  "app-chip/Icon/Pixel Launcher/icon": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 6,
+   "width": 15.3,
+   "height": 12.3,
+   "constraints": "center center",
+   "fill": "md.sys.color.on-surface-variant",
+   "path.fill": [
+    "M1.21875 12.3 C0.88125 12.3 0.59375 12.1812 0.35625 11.9438 C0.11875 11.7063 0 11.4125 0 11.0625 L0 2.45625 C0 1.76875 0.2375 1.1875 0.7125 0.7125 C1.2 0.2375 1.7875 0 2.475 0 C2.7625 0 3.03125 0.05 3.28125 0.15 C3.54375 0.2375 3.7875 0.36875 4.0125 0.54375 L7.65 3.61875 L11.3063 0.54375 C11.5313 0.36875 11.7688 0.2375 12.0188 0.15 C12.2688 0.05 12.5375 0 12.825 0 C13.525 0 14.1125 0.2375 14.5875 0.7125 C15.0625 1.1875 15.3 1.76875 15.3 2.45625 L15.3 11.0625 C15.3 11.4125 15.1813 11.7063 14.9438 11.9438 C14.7063 12.1812 14.4188 12.3 14.0813 12.3 L11.325 12.3 C11.0875 12.3 10.8875 12.2188 10.725 12.0563 C10.5625 11.8938 10.4813 11.6938 10.4813 11.4563 L10.4813 7.70625 L8.79375 9.1125 C8.63125 9.25 8.45 9.35625 8.25 9.43125 C8.0625 9.49375 7.8625 9.525 7.65 9.525 C7.4375 9.525 7.23125 9.49375 7.03125 9.43125 C6.84375 9.35625 6.66875 9.25 6.50625 9.1125 L4.81875 7.70625 L4.81875 11.4563 C4.81875 11.6938 4.7375 11.8938 4.575 12.0563 C4.4125 12.2188 4.20625 12.3 3.95625 12.3 L1.21875 12.3 Z M7.66875 5.85 L2.925 1.85625 C2.8625 1.80625 2.7875 1.76875 2.7 1.74375 C2.625 1.71875 2.54375 1.70625 2.45625 1.70625 C2.24375 1.70625 2.0625 1.78125 1.9125 1.93125 C1.775 2.08125 1.70625 2.25625 1.70625 2.45625 C1.70625 2.58125 1.73125 2.69375 1.78125 2.79375 C1.83125 2.89375 1.9 2.9875 1.9875 3.075 L7.65 7.8375 L13.3125 3.075 C13.4 2.9875 13.4688 2.89375 13.5188 2.79375 C13.5688 2.69375 13.5938 2.5875 13.5938 2.475 C13.5938 2.2625 13.5188 2.08125 13.3688 1.93125 C13.2313 1.78125 13.0563 1.70625 12.8438 1.70625 C12.7563 1.70625 12.6688 1.71875 12.5813 1.74375 C12.5063 1.76875 12.4375 1.8125 12.375 1.875 L7.66875 5.85 Z M1.70625 5.0625 L1.70625 10.5938 L3.1125 10.5938 L3.1125 6.24375 L1.70625 5.0625 Z M12.1875 6.24375 L12.1875 10.5938 L13.5938 10.5938 L13.5938 5.0625 L12.1875 6.24375 Z"
+   ]
+  },
+  "app-chip/Google Docs": {
+   "type": "TEXT",
+   "x": 32,
+   "y": 2,
+   "width": 30,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Files",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "width_and_height"
+  },
+  "app-chip/expand_more_24px": {
+   "type": "FRAME",
+   "x": 70,
+   "y": 4,
+   "width": 16,
+   "height": 16,
+   "sizing": "fixed fixed"
+  },
+  "app-chip/expand_more_24px/icon": {
+   "type": "VECTOR",
+   "x": 2.67,
+   "y": 5.06,
+   "width": 10.67,
+   "height": 6.27,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M0.94 0 L0 0.94 L5.33333 6.27333 L10.6667 0.94 L9.72667 0 L5.33333 4.38667"
+   ]
+  },
+  "Window controls": {
+   "type": "FRAME",
+   "x": 1092,
+   "y": 6,
+   "width": 104,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug",
+   "constraints": "max center"
+  },
+  "Window controls/Minimize": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Window controls/Minimize/.base-sys icon button": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 6 6 6",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "Window controls/Minimize/.base-sys icon button/Icon": {
+   "type": "FRAME",
+   "x": 6,
+   "y": 6,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed"
+  },
+  "Window controls/Minimize/.base-sys icon button/Icon/Shape 1": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 14,
+   "width": 12,
+   "height": 2,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M0 2 L12 2 L12 0 L0 0 L0 2 Z"
+   ]
+  },
+  "Window controls/Maximize": {
+   "type": "FRAME",
+   "x": 36,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Window controls/Maximize/.base-sys icon button": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 6 6 6",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "Window controls/Maximize/.base-sys icon button/Icon": {
+   "type": "FRAME",
+   "x": 6,
+   "y": 6,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed"
+  },
+  "Window controls/Maximize/.base-sys icon button/Icon/Shape": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 4,
+   "width": 12,
+   "height": 12,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M10 2 L2 2 L2 10 L10 10 L10 2 Z M2 0 C0.895431 0 0 0.895431 0 2 L0 10 C0 11.1046 0.895431 12 2 12 L10 12 C11.1046 12 12 11.1046 12 10 L12 2 C12 0.895431 11.1046 0 10 0 L2 0 Z"
+   ]
+  },
+  "Window controls/Close": {
+   "type": "FRAME",
+   "x": 72,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Window controls/Close/.base-sys icon button": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 32,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "6 6 6 6",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "Window controls/Close/.base-sys icon button/Icon": {
+   "type": "FRAME",
+   "x": 6,
+   "y": 6,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed"
+  },
+  "Window controls/Close/.base-sys icon button/Icon/Shape 1": {
+   "type": "VECTOR",
+   "x": 4,
+   "y": 4,
+   "width": 12,
+   "height": 12,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M12 1.41 L10.59 0 L6 4.59 L1.41 0 L0 1.41 L4.59 6 L1.66533e-16 10.59 L1.41 12 L6 7.41 L10.59 12 L12 10.59 L7.41 6 L12 1.41 Z"
+   ]
+  }
+ }
+}

@@ -1,0 +1,3316 @@
+{
+ "name": "List: -4 Density (baseline)",
+ "figma": {
+  "id": "51964:63021",
+  "key": "702779bafbb2af6b0e43b2d5e65d326554c4a24f",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51964-63021"
+ },
+ "section": "Baseline",
+ "description": "Lists are vertically organized groups of text and images (List Items).\n\nDensity can be used in denser UIs where space is limited. Density is only applied to the height.\n\n🛠 Additional options \nList item - can be edited by selecting an individual list item and  selecting states, leading icons, trailing icons, and dividers from the variant properties.",
+ "docs": [
+  "https://m3.material.io/components/lists/overview"
+ ],
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "51964:63021",
+   "size": [
+    360,
+    480
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 360,
+   "height": 480,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "fill": "md.sys.color.surface"
+  },
+  "List item 1": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 1/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 1/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 1/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 1/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 1/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 1/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 1/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 1/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 1/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 1/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 1/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 1/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 1/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 1/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "List item 2": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 40,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 2/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 2/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 2/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 2/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 2/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 2/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 2/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 2/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 2/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 2/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 2/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 2/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 2/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 2/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "List item 3": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 80,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 3/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 3/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 3/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 3/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 3/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 3/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 3/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 3/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 3/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 3/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 3/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 3/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 3/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 3/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "List item 4": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 120,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 4/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 4/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 4/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 4/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 4/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 4/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 4/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 4/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 4/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 4/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 4/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 4/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 4/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 4/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "List item 5": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 160,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 5/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 5/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 5/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 5/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 5/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 5/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 5/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 5/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 5/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 5/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 5/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 5/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 5/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 5/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "List item 6": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 200,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 6/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 6/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 6/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 6/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 6/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 6/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 6/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 6/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 6/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 6/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 6/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 6/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 6/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 6/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "List item 7": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 240,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 7/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 7/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 7/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 7/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 7/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 7/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 7/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 7/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 7/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 7/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 7/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 7/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 7/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 7/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "List item 8": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 280,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 8/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 8/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 8/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 8/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 8/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 8/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 8/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 8/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 8/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 8/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 8/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 8/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 8/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 8/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "List item 9": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 320,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 9/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 9/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 9/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 9/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 9/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 9/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 9/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 9/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 9/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 9/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 9/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 9/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 9/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 9/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "List item 10": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 360,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 10/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 10/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 10/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 10/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 10/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 10/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 10/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 10/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 10/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 10/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 10/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 10/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 10/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 10/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "List item 11": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 400,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 11/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 11/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 11/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 11/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 11/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 11/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 11/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 11/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 11/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 11/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 11/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 11/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 11/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 11/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  "List item 12": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 440,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill hug",
+   "minHeight": 40,
+   "component": {
+    "ref": "List item/List Item: -4 Density (baseline)",
+    "page": "Lists",
+    "variant": {
+     "Condition": "1 line",
+     "Leading": "None",
+     "Trailing": "Check Box",
+     "Show overline": "False",
+     "Show supporting text": "False"
+    }
+   },
+   "component.props": {
+    "Show radio button": true,
+    "Show checkbox": true,
+    "Show video thumbnail": true,
+    "Show image": true,
+    "Show leading icon": true,
+    "Show trailing supporting text": false,
+    "Show leading avatar": true,
+    "State-layer": "Building Blocks/state-layer/1. enabled",
+    "Swap divider type": "Horizontal/Full-width",
+    "Trailing supporting text": "100+",
+    "Overline": "Overline",
+    "Show switch": true,
+    "Supporting text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+    "Headline": "List item",
+    "Show divider": false,
+    "Condition": "1 line",
+    "Leading": "None",
+    "Trailing": "Check Box",
+    "Show overline": "False",
+    "Show supporting text": "False"
+   }
+  },
+  "List item 12/state-layer overlay": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": "Building Blocks/state-layer/1. enabled",
+    "page": "Lists"
+   },
+   "bindings": {
+    "mainComponent": "State-layer"
+   }
+  },
+  "List item 12/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "List item 12/state-layer/Content": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 264,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fill",
+   "clip": true
+  },
+  "List item 12/state-layer/Content/Overline": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 280,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Overline",
+   "typography": "mixed 12/16 tracking 0.5",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Overline"
+   }
+  },
+  "List item 12/state-layer/Content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 8,
+   "width": 264,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "List item",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "List item 12/state-layer/Content/Supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 30,
+   "width": 280,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting line text lorem ipsum dolor sit amet, consectetur.",
+   "typography": "mixed 14/20 tracking 0.25",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Supporting text"
+   }
+  },
+  "List item 12/state-layer/Trailing element": {
+   "type": "FRAME",
+   "x": 296,
+   "y": -4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "List item 12/state-layer/Trailing element/Trailing supporting text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": -1,
+   "y": 4,
+   "width": 27,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "100+",
+   "typography": "mixed 11/16 tracking 0.5",
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show trailing supporting text",
+    "characters": "Trailing supporting text"
+   }
+  },
+  "List item 12/state-layer/Trailing element/Checkboxes": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "component": {
+    "ref": "Checkboxes",
+    "page": "Checkboxes",
+    "variant": {
+     "Type": "Selected",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Type": "Selected",
+    "State": "Enabled"
+   }
+  },
+  "List item 12/state-layer/Trailing element/Checkboxes/state-layer": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "11 11 11 11",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": "full (100)"
+  },
+  "List item 12/state-layer/Trailing element/Checkboxes/state-layer/container": {
+   "type": "RECTANGLE",
+   "x": 11,
+   "y": 11,
+   "width": 18,
+   "height": 18,
+   "sizing": "fixed fixed",
+   "shape": 2,
+   "fill": "md.sys.color.primary"
+  },
+  "List item 12/state-layer/Trailing element/Checkboxes/state-layer/check_small": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "clip": true,
+   "icon": "check_small",
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "List item 12/Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 56,
+   "width": 360,
+   "height": 0,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   },
+   "bindings": {
+    "visible": "Show divider",
+    "mainComponent": "Swap divider type"
+   }
+  },
+  "List item 12/Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 360,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L360 0 L360 -0.5 L360 -1 L0 -1 L0 -0.5 Z"
+   ]
+  }
+ }
+}

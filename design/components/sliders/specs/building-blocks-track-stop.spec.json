@@ -1,0 +1,55 @@
+{
+ "name": ".Building Blocks/Track stop",
+ "figma": {
+  "id": "58008:12362",
+  "key": "6892211b040f554f931219f0edc189fa0eb377fe",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58008-12362"
+ },
+ "props": {
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "58008:10331"
+  },
+  "Show stops": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show icon": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show value indicator": {
+   "type": "BOOLEAN",
+   "default": true
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "58008:12362",
+   "size": [
+    4,
+    4
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed"
+  },
+  "Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.primary"
+  }
+ }
+}

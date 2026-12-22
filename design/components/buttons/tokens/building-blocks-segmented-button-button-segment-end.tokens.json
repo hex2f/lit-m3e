@@ -1,0 +1,202 @@
+{
+ "component": "Building Blocks/Segmented button/Button segment (end)",
+ "figmaId": "53923:36943",
+ "axes": [
+  "Configuration",
+  "State",
+  "Selected"
+ ],
+ "parts": {
+  "root": {
+   "width": 108,
+   "height": 48,
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 0
+  },
+  "container": {
+   "width": 108,
+   "height": 40,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": 0,
+     "Pressed": 10,
+     "Focused": 10,
+     "Hovered": 10,
+     "Enabled": 10
+    }
+   },
+   "shape": "0 100 100 0",
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Disabled": "md.sys.color.on-surface@10%",
+     "Pressed": "md.sys.color.outline",
+     "Focused": "md.sys.color.outline",
+     "Hovered": "md.sys.color.outline",
+     "Enabled": "md.sys.color.outline"
+    }
+   },
+   "stroke.width": 1,
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.secondary-container"
+    }
+   }
+  },
+  "container/state-layer": {
+   "width": 108,
+   "height": 40,
+   "layout.padding": "10 12 10 12",
+   "layout.gap": 8,
+   "fill": {
+    "by": [
+     "State",
+     "Selected"
+    ],
+    "values": {
+     "Disabled | False": null,
+     "Pressed | False": "md.sys.color.on-surface@10%",
+     "Pressed | True": "md.sys.color.on-secondary-container@10%",
+     "Focused | False": "md.sys.color.on-surface@10%",
+     "Focused | True": "md.sys.color.on-secondary-container@10%",
+     "Hovered | False": "md.sys.color.on-surface@8%",
+     "Hovered | True": "md.sys.color.on-secondary-container@8%",
+     "Enabled | False": null,
+     "Enabled | True": null
+    }
+   }
+  },
+  "container/state-layer/Selected icon": {
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": 18
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": 18
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.on-secondary-container"
+    }
+   }
+  },
+  "container/state-layer/label-text": {
+   "opacity": {
+    "by": [
+     "Configuration",
+     "State"
+    ],
+    "values": {
+     "Icon only | Disabled": null,
+     "Label only | Disabled": "0.38",
+     "Label & icon | Disabled": "0.38",
+     "Icon only | Pressed": null,
+     "Label only | Pressed": null,
+     "Label & icon | Pressed": null,
+     "Icon only | Focused": null,
+     "Label only | Focused": null,
+     "Label & icon | Focused": null,
+     "Icon only | Hovered": null,
+     "Label only | Hovered": null,
+     "Label & icon | Hovered": null,
+     "Icon only | Enabled": null,
+     "Label only | Enabled": null,
+     "Label & icon | Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": null,
+     "Label only | False": "md.sys.color.on-surface",
+     "Label & icon | False": "md.sys.color.on-surface",
+     "Icon only | True": null,
+     "Label & icon | True": "md.sys.color.on-secondary-container",
+     "Label only | True": "md.sys.color.on-secondary-container"
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Icon only": null,
+     "Label only": "md.sys.typescale.label-large",
+     "Label & icon": "md.sys.typescale.label-large"
+    }
+   }
+  },
+  "container/state-layer/Icon": {
+   "width": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": 18,
+     "Label only | False": null,
+     "Label & icon | False": 18,
+     "Icon only | True": 18,
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": 18,
+     "Label only | False": null,
+     "Label & icon | False": 18,
+     "Icon only | True": 18,
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Configuration",
+     "Selected"
+    ],
+    "values": {
+     "Icon only | False": "md.sys.color.on-surface",
+     "Label only | False": null,
+     "Label & icon | False": "md.sys.color.on-surface",
+     "Icon only | True": "md.sys.color.on-secondary-container",
+     "Label & icon | True": null,
+     "Label only | True": null
+    }
+   }
+  }
+ }
+}

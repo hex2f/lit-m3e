@@ -1,0 +1,117 @@
+{
+ "component": "XR/XR Dialog",
+ "figmaId": "58108:87558",
+ "axes": [
+  "Elevation",
+  "Show icon"
+ ],
+ "parts": {
+  "root": {
+   "width": 312,
+   "height": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 280,
+     "False": 240
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minWidth": 280,
+   "maxWidth": 560,
+   "shape": 28,
+   "fill": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container high": "md.sys.color.surface-container-high",
+     "Surface container highest": "md.sys.color.surface-container-highest"
+    }
+   }
+  },
+  "Content": {
+   "width": 312,
+   "height": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 192,
+     "False": 152
+    }
+   },
+   "layout.padding": "24 24 0 24",
+   "layout.gap": 16
+  },
+  "Content/Icon": {
+   "width": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 24,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 24,
+     "False": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "md.sys.color.secondary",
+     "False": null
+    }
+   }
+  },
+  "Content/headline": {
+   "fill": "md.sys.color.on-surface",
+   "typography": "md.sys.typescale.headline-small"
+  },
+  "Content/supporting text": {
+   "fill": "md.sys.color.on-surface-variant",
+   "typography": "md.sys.typescale.body-medium"
+  },
+  "Actions": {
+   "width": 312,
+   "height": 88,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Actions/Divider": {
+   "width": 312,
+   "height": 1,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Actions/Actions": {
+   "width": 210,
+   "height": 88,
+   "layout.padding": "24 24 24 8",
+   "layout.gap": 8
+  },
+  "Actions/Actions/Secondary button": {
+   "width": 85,
+   "height": 40,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Actions/Actions/Primary button": {
+   "width": 85,
+   "height": 40,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  }
+ }
+}

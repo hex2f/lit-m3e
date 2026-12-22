@@ -1,0 +1,97 @@
+{
+ "component": ".Building Blocks/Hour (baseline)",
+ "figmaId": "52949:28086",
+ "axes": [
+  "Selected",
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  ".Building Blocks-hour-line (baseline)": {
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 48,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 48,
+     "False": null
+    }
+   }
+  },
+  "container": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | Focused": "full (100)",
+     "True | Hovered": "full (100)",
+     "True | Enabled": "full (100)",
+     "False | Focused": "full (100)",
+     "False | Hovered": "full (100)",
+     "False | Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.primary",
+     "False": null
+    }
+   }
+  },
+  "container/state-layer": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | Focused": "md.sys.color.on-primary-container@10%",
+     "True | Hovered": "md.sys.color.on-primary-container@8%",
+     "True | Enabled": null,
+     "False | Focused": "md.sys.color.on-surface@10%",
+     "False | Hovered": "md.sys.color.on-surface@8%",
+     "False | Enabled": null
+    }
+   }
+  },
+  "container/state-layer/Hour": {
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.on-primary",
+     "False": "md.sys.color.on-surface"
+    }
+   },
+   "typography": "md.sys.typescale.body-large"
+  }
+ }
+}

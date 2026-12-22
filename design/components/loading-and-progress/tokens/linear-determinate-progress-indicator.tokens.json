@@ -1,0 +1,2443 @@
+{
+ "component": "Linear-determinate progress indicator",
+ "figmaId": "58005:7997",
+ "axes": [
+  "Type",
+  "Thickness",
+  "Progress"
+ ],
+ "parts": {
+  "root": {
+   "width": 404,
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": 12,
+     "Flat | 4 dp | 10": 12,
+     "Flat | 4 dp | 20": 12,
+     "Flat | 4 dp | 50": 12,
+     "Flat | 4 dp | 80": 12,
+     "Flat | 4 dp | 100": 12,
+     "Flat | 8 dp | 0": 12,
+     "Flat | 8 dp | 10": 12,
+     "Flat | 8 dp | 20": 12,
+     "Flat | 8 dp | 50": 12,
+     "Flat | 8 dp | 80": 12,
+     "Flat | 8 dp | 100": 12,
+     "Wave | 4 dp | 0": 12,
+     "Wave | 4 dp | 10": 12,
+     "Wave | 4 dp | 20": 12,
+     "Wave | 4 dp | 50": 12,
+     "Wave | 4 dp | 80": 12,
+     "Wave | 4 dp | 100": 12,
+     "Wave | 8 dp | 0": 12,
+     "Wave | 8 dp | 10": 14,
+     "Wave | 8 dp | 20": 14,
+     "Wave | 8 dp | 50": 14,
+     "Wave | 8 dp | 80": 14,
+     "Wave | 8 dp | 100": 14
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": "0 0 0 0",
+     "Flat | 4 dp | 10": "0 0 0 2",
+     "Flat | 4 dp | 20": "0 0 0 2",
+     "Flat | 4 dp | 50": "0 0 0 2",
+     "Flat | 4 dp | 80": "0 0 0 2",
+     "Flat | 4 dp | 100": "0 2 0 2",
+     "Flat | 8 dp | 0": "0 0 0 0",
+     "Flat | 8 dp | 10": "0 0 0 4",
+     "Flat | 8 dp | 20": "0 0 0 4",
+     "Flat | 8 dp | 50": "0 0 0 4",
+     "Flat | 8 dp | 80": "0 0 0 4",
+     "Flat | 8 dp | 100": "0 4 0 4",
+     "Wave | 4 dp | 0": "0 0 0 0",
+     "Wave | 4 dp | 10": "0 0 0 2",
+     "Wave | 4 dp | 20": "0 0 0 2",
+     "Wave | 4 dp | 50": "0 0 0 2",
+     "Wave | 4 dp | 80": "0 0 0 2",
+     "Wave | 4 dp | 100": "0 0 0 2",
+     "Wave | 8 dp | 0": "0 0 0 0",
+     "Wave | 8 dp | 10": "0 0 0 4",
+     "Wave | 8 dp | 20": "0 0 0 4",
+     "Wave | 8 dp | 50": "0 0 0 4",
+     "Wave | 8 dp | 80": "0 0 0 4",
+     "Wave | 8 dp | 100": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "4 dp | 0": 6,
+     "4 dp | 10": 6,
+     "4 dp | 20": 6,
+     "4 dp | 50": 6,
+     "4 dp | 80": 6,
+     "4 dp | 100": 6,
+     "8 dp | 0": 6,
+     "8 dp | 10": 8,
+     "8 dp | 20": 8,
+     "8 dp | 50": 8,
+     "8 dp | 80": 8,
+     "8 dp | 100": 6
+    }
+   }
+  },
+  "Active indicator": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": 400,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": 396,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": 80,
+     "Wave | 4 dp | 50": 200,
+     "Wave | 4 dp | 80": 320,
+     "Wave | 4 dp | 100": 402,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": 80,
+     "Wave | 8 dp | 50": 200,
+     "Wave | 8 dp | 80": 320,
+     "Wave | 8 dp | 100": 404
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": 12,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": 12
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": "0 0 0 0",
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": "0 0 0 0",
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": "0 0 0 0",
+     "Wave | 4 dp | 50": "0 0 0 0",
+     "Wave | 4 dp | 80": "0 0 0 0",
+     "Wave | 4 dp | 100": "0 0 0 0",
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": "0 0 0 0",
+     "Wave | 8 dp | 50": "0 0 0 0",
+     "Wave | 8 dp | 80": "0 0 0 0",
+     "Wave | 8 dp | 100": "0 4 0 4"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": 0,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 0,
+     "Wave | 50": 0,
+     "Wave | 80": 0,
+     "Wave | 100": 0
+    }
+   }
+  },
+  "Active indicator/Segment - wave - start": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": 40,
+     "Wave | 4 dp | 50": 40,
+     "Wave | 4 dp | 80": 40,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": 12,
+     "Wave | 4 dp | 50": 12,
+     "Wave | 4 dp | 80": 12,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#2": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#3": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#4": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#5": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#6": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#7": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#8": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#9": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#10": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#11": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#12": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#13": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#14": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#15": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#16": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#17": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#18": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#19": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#20": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#21": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#22": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#23": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#24": {
+   "width": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 40,
+     "Wave | 50": 40,
+     "Wave | 80": 40,
+     "Wave | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": null,
+     "Flat | 20": null,
+     "Flat | 50": null,
+     "Flat | 80": null,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": null,
+     "Wave | 20": 12,
+     "Wave | 50": 12,
+     "Wave | 80": 12,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment - wave#25": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": 40,
+     "Wave | 8 dp | 50": 40,
+     "Wave | 8 dp | 80": 40,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": 12,
+     "Wave | 8 dp | 50": 12,
+     "Wave | 8 dp | 80": 12,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "Active indicator/Segment": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": 400,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": 396,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": 402,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": 396
+    }
+   },
+   "height": {
+    "by": [
+     "Progress"
+    ],
+    "values": {
+     "0": null,
+     "10": null,
+     "20": null,
+     "50": null,
+     "80": null,
+     "100": 12
+    }
+   }
+  },
+  "Container": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 402,
+     "Flat | 4 dp | 20": 402,
+     "Flat | 4 dp | 50": 402,
+     "Flat | 4 dp | 80": 402,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 400,
+     "Flat | 8 dp | 20": 400,
+     "Flat | 8 dp | 50": 400,
+     "Flat | 8 dp | 80": 400,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 402,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": 404,
+     "Wave | 8 dp | 10": 400,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 12,
+     "Flat | 4 dp | 20": 12,
+     "Flat | 4 dp | 50": 12,
+     "Flat | 4 dp | 80": 12,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 12,
+     "Flat | 8 dp | 20": 12,
+     "Flat | 8 dp | 50": 12,
+     "Flat | 8 dp | 80": 12,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 12,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": 12,
+     "Wave | 8 dp | 10": 12,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "Container/Track and stop": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": 404,
+     "Wave | 8 dp | 10": 360.4,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": 12,
+     "Wave | 8 dp | 10": 12,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": "0 0 0 8",
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": 8,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "Container/Track and stop/Track": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": 404,
+     "Wave | 8 dp | 10": 352.4,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": 12,
+     "Wave | 8 dp | 10": 12,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "Container/Track and stop/Stop": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": 8,
+     "Wave | 8 dp | 10": 8,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": 8,
+     "Wave | 8 dp | 10": 8,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "Container/Active indicator": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 39.61,
+     "Flat | 4 dp | 20": 79.21,
+     "Flat | 4 dp | 50": 198.03,
+     "Flat | 4 dp | 80": 316.85,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 39.6,
+     "Flat | 8 dp | 20": 79.21,
+     "Flat | 8 dp | 50": 198.02,
+     "Flat | 8 dp | 80": 316.83,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 39.51,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": 39.6,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": 12,
+     "Flat | 20": 12,
+     "Flat | 50": 12,
+     "Flat | 80": 12,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": 12,
+     "Wave | 20": null,
+     "Wave | 50": null,
+     "Wave | 80": null,
+     "Wave | 100": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": "0 0 0 0",
+     "Flat | 20": "0 0 0 0",
+     "Flat | 50": "0 0 0 0",
+     "Flat | 80": "0 0 0 0",
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": "0 0 0 0",
+     "Wave | 20": null,
+     "Wave | 50": null,
+     "Wave | 80": null,
+     "Wave | 100": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 0": null,
+     "Flat | 10": 0,
+     "Flat | 20": 0,
+     "Flat | 50": 0,
+     "Flat | 80": 0,
+     "Flat | 100": null,
+     "Wave | 0": null,
+     "Wave | 10": 0,
+     "Wave | 20": null,
+     "Wave | 50": null,
+     "Wave | 80": null,
+     "Wave | 100": null
+    }
+   }
+  },
+  "Container/Active indicator/Segment - start": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 39.61,
+     "Flat | 4 dp | 20": 40,
+     "Flat | 4 dp | 50": 40,
+     "Flat | 4 dp | 80": 40,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 39.6,
+     "Flat | 8 dp | 20": 40,
+     "Flat | 8 dp | 50": 40,
+     "Flat | 8 dp | 80": 40,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 39.51,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 12,
+     "Flat | 4 dp | 20": 12,
+     "Flat | 4 dp | 50": 12,
+     "Flat | 4 dp | 80": 12,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 12,
+     "Flat | 8 dp | 20": 12,
+     "Flat | 8 dp | 50": 12,
+     "Flat | 8 dp | 80": 12,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 12,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "Container/Active indicator/Segment": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": 39.21,
+     "Flat | 4 dp | 50": 158.03,
+     "Flat | 4 dp | 80": 276.85,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": 39.21,
+     "Flat | 8 dp | 50": 158.02,
+     "Flat | 8 dp | 80": 276.83,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": 39.6,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": 12,
+     "Flat | 4 dp | 50": 12,
+     "Flat | 4 dp | 80": 12,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": 12,
+     "Flat | 8 dp | 50": 12,
+     "Flat | 8 dp | 80": 12,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": 12,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "Container/track-and-stop": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 362.39,
+     "Flat | 4 dp | 20": 322.79,
+     "Flat | 4 dp | 50": 203.97,
+     "Flat | 4 dp | 80": 85.15,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 360.4,
+     "Flat | 8 dp | 20": 320.79,
+     "Flat | 8 dp | 50": 201.98,
+     "Flat | 8 dp | 80": 83.17,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 362.49,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 12,
+     "Flat | 4 dp | 20": 12,
+     "Flat | 4 dp | 50": 12,
+     "Flat | 4 dp | 80": 12,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 12,
+     "Flat | 8 dp | 20": 12,
+     "Flat | 8 dp | 50": 12,
+     "Flat | 8 dp | 80": 12,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 12,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": "0 0 0 6",
+     "Flat | 4 dp | 20": "0 0 0 6",
+     "Flat | 4 dp | 50": "0 0 0 6",
+     "Flat | 4 dp | 80": "0 0 0 6",
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": "0 0 0 8",
+     "Flat | 8 dp | 20": "0 0 0 8",
+     "Flat | 8 dp | 50": "0 0 0 8",
+     "Flat | 8 dp | 80": "0 0 0 8",
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": "0 0 0 6",
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 8,
+     "Flat | 4 dp | 20": 8,
+     "Flat | 4 dp | 50": 8,
+     "Flat | 4 dp | 80": 8,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 8,
+     "Flat | 8 dp | 20": 8,
+     "Flat | 8 dp | 50": 8,
+     "Flat | 8 dp | 80": 8,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 0,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "Container/track-and-stop/Track": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 356.39,
+     "Flat | 4 dp | 20": 316.79,
+     "Flat | 4 dp | 50": 197.97,
+     "Flat | 4 dp | 80": 79.15,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 352.4,
+     "Flat | 8 dp | 20": 312.79,
+     "Flat | 8 dp | 50": 193.98,
+     "Flat | 8 dp | 80": 75.17,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 356.49,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 12,
+     "Flat | 4 dp | 20": 12,
+     "Flat | 4 dp | 50": 12,
+     "Flat | 4 dp | 80": 12,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 12,
+     "Flat | 8 dp | 20": 12,
+     "Flat | 8 dp | 50": 12,
+     "Flat | 8 dp | 80": 12,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 12,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "Container/track-and-stop/Stop": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 6,
+     "Flat | 4 dp | 20": 6,
+     "Flat | 4 dp | 50": 6,
+     "Flat | 4 dp | 80": 6,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 8,
+     "Flat | 8 dp | 20": 8,
+     "Flat | 8 dp | 50": 8,
+     "Flat | 8 dp | 80": 8,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 6,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": null,
+     "Flat | 4 dp | 10": 8,
+     "Flat | 4 dp | 20": 8,
+     "Flat | 4 dp | 50": 8,
+     "Flat | 4 dp | 80": 8,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": null,
+     "Flat | 8 dp | 10": 8,
+     "Flat | 8 dp | 20": 8,
+     "Flat | 8 dp | 50": 8,
+     "Flat | 8 dp | 80": 8,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": null,
+     "Wave | 4 dp | 10": 8,
+     "Wave | 4 dp | 20": null,
+     "Wave | 4 dp | 50": null,
+     "Wave | 4 dp | 80": null,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": null,
+     "Wave | 8 dp | 50": null,
+     "Wave | 8 dp | 80": null,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "track-and-stop": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": 404,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": 404,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": 404,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": 316,
+     "Wave | 4 dp | 50": 196,
+     "Wave | 4 dp | 80": 76,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": 312,
+     "Wave | 8 dp | 50": 192,
+     "Wave | 8 dp | 80": 72,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": 12,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": 12,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": 12,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": 12,
+     "Wave | 4 dp | 50": 12,
+     "Wave | 4 dp | 80": 12,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": 12,
+     "Wave | 8 dp | 50": 12,
+     "Wave | 8 dp | 80": 12,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "track-and-stop/Track": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": 404,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": 404,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": 404,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": 316,
+     "Wave | 4 dp | 50": 196,
+     "Wave | 4 dp | 80": 76,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": 312,
+     "Wave | 8 dp | 50": 192,
+     "Wave | 8 dp | 80": 72,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": 12,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": 12,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": 12,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": 12,
+     "Wave | 4 dp | 50": 12,
+     "Wave | 4 dp | 80": 12,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": 12,
+     "Wave | 8 dp | 50": 12,
+     "Wave | 8 dp | 80": 12,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  },
+  "track-and-stop/Stop": {
+   "width": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": 6,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": 8,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": 6,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": 6,
+     "Wave | 4 dp | 50": 6,
+     "Wave | 4 dp | 80": 6,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": 8,
+     "Wave | 8 dp | 50": 8,
+     "Wave | 8 dp | 80": 8,
+     "Wave | 8 dp | 100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type",
+     "Thickness",
+     "Progress"
+    ],
+    "values": {
+     "Flat | 4 dp | 0": 8,
+     "Flat | 4 dp | 10": null,
+     "Flat | 4 dp | 20": null,
+     "Flat | 4 dp | 50": null,
+     "Flat | 4 dp | 80": null,
+     "Flat | 4 dp | 100": null,
+     "Flat | 8 dp | 0": 8,
+     "Flat | 8 dp | 10": null,
+     "Flat | 8 dp | 20": null,
+     "Flat | 8 dp | 50": null,
+     "Flat | 8 dp | 80": null,
+     "Flat | 8 dp | 100": null,
+     "Wave | 4 dp | 0": 8,
+     "Wave | 4 dp | 10": null,
+     "Wave | 4 dp | 20": 8,
+     "Wave | 4 dp | 50": 8,
+     "Wave | 4 dp | 80": 8,
+     "Wave | 4 dp | 100": null,
+     "Wave | 8 dp | 0": null,
+     "Wave | 8 dp | 10": null,
+     "Wave | 8 dp | 20": 8,
+     "Wave | 8 dp | 50": 8,
+     "Wave | 8 dp | 80": 8,
+     "Wave | 8 dp | 100": null
+    }
+   }
+  }
+ }
+}

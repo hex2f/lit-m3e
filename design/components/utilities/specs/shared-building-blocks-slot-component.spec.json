@@ -1,0 +1,144 @@
+{
+ "name": "Shared Building Blocks/Slot-component",
+ "figma": {
+  "id": "57314:35492",
+  "key": "f9708076634cbb453415c4a729e6622035c895e4",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=57314-35492"
+ },
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "57314:35492",
+   "size": [
+    360,
+    379
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 360,
+   "height": 379,
+   "layout.direction": "column",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": 16,
+   "fill": "md.sys.color.primary-container",
+   "stroke": "md.sys.color.primary",
+   "stroke.width": 2,
+   "stroke.align": "inside",
+   "stroke.dash": "8 4"
+  },
+  "Text": {
+   "type": "FRAME",
+   "x": 60,
+   "y": 134,
+   "width": 240,
+   "height": 112,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "absolute": true,
+   "constraints": "center center"
+  },
+  "Text/Icon": {
+   "type": "FRAME",
+   "x": 100,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "clip": true
+  },
+  "Text/Icon/icon": {
+   "type": "VECTOR",
+   "x": 3.33,
+   "y": 6.67,
+   "width": 33.33,
+   "height": 26.67,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.primary",
+   "path.fill": [
+    "M8.125 26.6667 L0 18.5417 L8.125 10.375 L10.0833 12.3333 L5.29167 17.125 L18.0417 17.125 L18.0417 19.9167 L5.29167 19.9167 L10.0833 24.7083 L8.125 26.6667 Z M25.2083 16.2917 L23.25 14.3333 L28.0417 9.54167 L15.2917 9.54167 L15.2917 6.75 L28.0417 6.75 L23.25 1.95833 L25.2083 0 L33.3333 8.125 L25.2083 16.2917 Z"
+   ]
+  },
+  "Text/Slot": {
+   "type": "TEXT",
+   "x": 105.5,
+   "y": 44,
+   "width": 29,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "slot",
+   "typography": "Roboto Mono/Bold 12/16 tracking 0%",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Text/Replace this subcomponent in the variant properties with one you’ve built locally.": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 64,
+   "width": 240,
+   "height": 48,
+   "sizing": "hug hug",
+   "maxWidth": 240,
+   "fill": "md.sys.color.primary",
+   "text": "Replace this subcomponent in the variant properties with one you’ve built locally.",
+   "typography": "Roboto Mono/Regular 11/16 tracking 0%",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Safety-zone": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 16,
+   "width": 328,
+   "height": 347,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "shape": 8,
+   "fill": "md.sys.color.primary-container",
+   "stroke": "#ff00f5",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "stroke.dash": "12 8",
+   "stroke.cap": "round"
+  },
+  "Safety pattern": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 379,
+   "layout.direction": "column",
+   "layout.padding": "12 12 12 12",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "shape": 4,
+   "fill": "image(TILE) / 60%"
+  }
+ }
+}

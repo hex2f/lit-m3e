@@ -1,0 +1,68 @@
+{
+ "name": "Horizontal/Divider with subhead",
+ "figma": {
+  "id": "51816:5872",
+  "key": "3ac2b0a800374b5a9275c9ef8c5c222d13df79a0",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51816-5872"
+ },
+ "description": "Dividers are one way to visually group components and create hierarchy. They can also be used to imply nested parent/child relationships.",
+ "docs": [
+  "https://m3.material.io/components/divider/overview"
+ ],
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "51816:5872",
+   "size": [
+    320,
+    25
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 320,
+   "height": 25,
+   "layout.direction": "column",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fixed hug",
+   "rotation": 0
+  },
+  "Divider": {
+   "type": "LINE",
+   "x": 16,
+   "y": 1,
+   "width": 288,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 0 L288 0 L288 -1 L0 -1 L0 0 Z"
+   ]
+  },
+  "Subheader": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 5,
+   "width": 288,
+   "height": 20,
+   "sizing": "fill hug",
+   "rotation": 0,
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Subheader",
+   "typography": "md.sys.typescale.title-small",
+   "text.autosize": "height"
+  }
+ }
+}

@@ -1,0 +1,2102 @@
+{
+ "name": "FAB",
+ "figma": {
+  "id": "57998:43426",
+  "key": "48e7c889c75eb22c07f0fcfb24393127eb1d641d",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=57998-43426"
+ },
+ "section": "FAB",
+ "description": "Floating action buttons (FABs) help people take primary actions on a screen. The FAB appears in front of all other content on screen, and is recognizable for its rounded shape and icon in the center. Medium FABs are recommended to use as the default FAB site.\n\n\nUse a FAB for the most common or important action on a screen\nMake sure the icon in a FAB is clear and understandable\nFABs persist on the screen when content is scrolling",
+ "docs": [
+  "https://m3.material.io/components/floating-action-button/overview"
+ ],
+ "props": {
+  "Show focus indicator": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "stars_filled"
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Medium",
+    "Large"
+   ]
+  },
+  "Color": {
+   "type": "VARIANT",
+   "default": "Primary container",
+   "options": [
+    "Primary container",
+    "Secondary container",
+    "Tertiary container",
+    "Primary",
+    "Secondary",
+    "Tertiary"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed"
+   ]
+  }
+ },
+ "axes": [
+  "Size",
+  "Color",
+  "State"
+ ],
+ "defaultVariant": {
+  "Size": "Default",
+  "Color": "Primary container",
+  "State": "Enabled"
+ },
+ "variants": [
+  {
+   "id": "57998:43427",
+   "values": {
+    "Size": "Large",
+    "Color": "Tertiary",
+    "State": "Pressed"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43431",
+   "values": {
+    "Size": "Large",
+    "Color": "Tertiary",
+    "State": "Focused"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43434",
+   "values": {
+    "Size": "Large",
+    "Color": "Tertiary",
+    "State": "Hovered"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43437",
+   "values": {
+    "Size": "Large",
+    "Color": "Tertiary",
+    "State": "Enabled"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43440",
+   "values": {
+    "Size": "Large",
+    "Color": "Secondary",
+    "State": "Pressed"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43444",
+   "values": {
+    "Size": "Large",
+    "Color": "Secondary",
+    "State": "Focused"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43447",
+   "values": {
+    "Size": "Large",
+    "Color": "Secondary",
+    "State": "Hovered"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43450",
+   "values": {
+    "Size": "Large",
+    "Color": "Secondary",
+    "State": "Enabled"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43453",
+   "values": {
+    "Size": "Large",
+    "Color": "Primary",
+    "State": "Pressed"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43457",
+   "values": {
+    "Size": "Large",
+    "Color": "Primary",
+    "State": "Focused"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43460",
+   "values": {
+    "Size": "Large",
+    "Color": "Primary",
+    "State": "Hovered"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43463",
+   "values": {
+    "Size": "Large",
+    "Color": "Primary",
+    "State": "Enabled"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43466",
+   "values": {
+    "Size": "Large",
+    "Color": "Tertiary container",
+    "State": "Pressed"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43470",
+   "values": {
+    "Size": "Large",
+    "Color": "Tertiary container",
+    "State": "Focused"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43473",
+   "values": {
+    "Size": "Large",
+    "Color": "Tertiary container",
+    "State": "Hovered"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43476",
+   "values": {
+    "Size": "Large",
+    "Color": "Tertiary container",
+    "State": "Enabled"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43479",
+   "values": {
+    "Size": "Large",
+    "Color": "Secondary container",
+    "State": "Pressed"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43483",
+   "values": {
+    "Size": "Large",
+    "Color": "Secondary container",
+    "State": "Focused"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43486",
+   "values": {
+    "Size": "Large",
+    "Color": "Secondary container",
+    "State": "Hovered"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43489",
+   "values": {
+    "Size": "Large",
+    "Color": "Secondary container",
+    "State": "Enabled"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43492",
+   "values": {
+    "Size": "Large",
+    "Color": "Primary container",
+    "State": "Pressed"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43496",
+   "values": {
+    "Size": "Large",
+    "Color": "Primary container",
+    "State": "Focused"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43499",
+   "values": {
+    "Size": "Large",
+    "Color": "Primary container",
+    "State": "Hovered"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43502",
+   "values": {
+    "Size": "Large",
+    "Color": "Primary container",
+    "State": "Enabled"
+   },
+   "size": [
+    96,
+    96
+   ]
+  },
+  {
+   "id": "57998:43505",
+   "values": {
+    "Size": "Medium",
+    "Color": "Tertiary",
+    "State": "Pressed"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43509",
+   "values": {
+    "Size": "Medium",
+    "Color": "Tertiary",
+    "State": "Focused"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43512",
+   "values": {
+    "Size": "Medium",
+    "Color": "Tertiary",
+    "State": "Hovered"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43515",
+   "values": {
+    "Size": "Medium",
+    "Color": "Tertiary",
+    "State": "Enabled"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43518",
+   "values": {
+    "Size": "Medium",
+    "Color": "Secondary",
+    "State": "Pressed"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43522",
+   "values": {
+    "Size": "Medium",
+    "Color": "Secondary",
+    "State": "Focused"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43525",
+   "values": {
+    "Size": "Medium",
+    "Color": "Secondary",
+    "State": "Hovered"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43528",
+   "values": {
+    "Size": "Medium",
+    "Color": "Secondary",
+    "State": "Enabled"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43531",
+   "values": {
+    "Size": "Medium",
+    "Color": "Primary",
+    "State": "Pressed"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43535",
+   "values": {
+    "Size": "Medium",
+    "Color": "Primary",
+    "State": "Focused"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43538",
+   "values": {
+    "Size": "Medium",
+    "Color": "Primary",
+    "State": "Hovered"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43541",
+   "values": {
+    "Size": "Medium",
+    "Color": "Primary",
+    "State": "Enabled"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43544",
+   "values": {
+    "Size": "Medium",
+    "Color": "Tertiary container",
+    "State": "Pressed"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43548",
+   "values": {
+    "Size": "Medium",
+    "Color": "Tertiary container",
+    "State": "Focused"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43551",
+   "values": {
+    "Size": "Medium",
+    "Color": "Tertiary container",
+    "State": "Hovered"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43554",
+   "values": {
+    "Size": "Medium",
+    "Color": "Tertiary container",
+    "State": "Enabled"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43557",
+   "values": {
+    "Size": "Medium",
+    "Color": "Secondary container",
+    "State": "Pressed"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43561",
+   "values": {
+    "Size": "Medium",
+    "Color": "Secondary container",
+    "State": "Focused"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43564",
+   "values": {
+    "Size": "Medium",
+    "Color": "Secondary container",
+    "State": "Hovered"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43567",
+   "values": {
+    "Size": "Medium",
+    "Color": "Secondary container",
+    "State": "Enabled"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43570",
+   "values": {
+    "Size": "Medium",
+    "Color": "Primary container",
+    "State": "Pressed"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43574",
+   "values": {
+    "Size": "Medium",
+    "Color": "Primary container",
+    "State": "Focused"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43577",
+   "values": {
+    "Size": "Medium",
+    "Color": "Primary container",
+    "State": "Hovered"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43580",
+   "values": {
+    "Size": "Medium",
+    "Color": "Primary container",
+    "State": "Enabled"
+   },
+   "size": [
+    80,
+    80
+   ]
+  },
+  {
+   "id": "57998:43583",
+   "values": {
+    "Size": "Default",
+    "Color": "Tertiary",
+    "State": "Pressed"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43587",
+   "values": {
+    "Size": "Default",
+    "Color": "Tertiary",
+    "State": "Focused"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43590",
+   "values": {
+    "Size": "Default",
+    "Color": "Tertiary",
+    "State": "Hovered"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43593",
+   "values": {
+    "Size": "Default",
+    "Color": "Tertiary",
+    "State": "Enabled"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43596",
+   "values": {
+    "Size": "Default",
+    "Color": "Secondary",
+    "State": "Pressed"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43600",
+   "values": {
+    "Size": "Default",
+    "Color": "Secondary",
+    "State": "Focused"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43603",
+   "values": {
+    "Size": "Default",
+    "Color": "Secondary",
+    "State": "Hovered"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43606",
+   "values": {
+    "Size": "Default",
+    "Color": "Secondary",
+    "State": "Enabled"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43609",
+   "values": {
+    "Size": "Default",
+    "Color": "Primary",
+    "State": "Pressed"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43613",
+   "values": {
+    "Size": "Default",
+    "Color": "Primary",
+    "State": "Focused"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43616",
+   "values": {
+    "Size": "Default",
+    "Color": "Primary",
+    "State": "Hovered"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43619",
+   "values": {
+    "Size": "Default",
+    "Color": "Primary",
+    "State": "Enabled"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43622",
+   "values": {
+    "Size": "Default",
+    "Color": "Tertiary container",
+    "State": "Pressed"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43626",
+   "values": {
+    "Size": "Default",
+    "Color": "Tertiary container",
+    "State": "Focused"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43629",
+   "values": {
+    "Size": "Default",
+    "Color": "Tertiary container",
+    "State": "Hovered"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43632",
+   "values": {
+    "Size": "Default",
+    "Color": "Tertiary container",
+    "State": "Enabled"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43635",
+   "values": {
+    "Size": "Default",
+    "Color": "Secondary container",
+    "State": "Pressed"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43639",
+   "values": {
+    "Size": "Default",
+    "Color": "Secondary container",
+    "State": "Focused"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43642",
+   "values": {
+    "Size": "Default",
+    "Color": "Secondary container",
+    "State": "Hovered"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43645",
+   "values": {
+    "Size": "Default",
+    "Color": "Secondary container",
+    "State": "Enabled"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43648",
+   "values": {
+    "Size": "Default",
+    "Color": "Primary container",
+    "State": "Pressed"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43652",
+   "values": {
+    "Size": "Default",
+    "Color": "Primary container",
+    "State": "Focused"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43655",
+   "values": {
+    "Size": "Default",
+    "Color": "Primary container",
+    "State": "Hovered"
+   },
+   "size": [
+    56,
+    56
+   ]
+  },
+  {
+   "id": "57998:43658",
+   "values": {
+    "Size": "Default",
+    "Color": "Primary container",
+    "State": "Enabled"
+   },
+   "size": [
+    56,
+    56
+   ]
+  }
+ ],
+ "motion": [
+  "mouse leave | State: Pressed → Enabled | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Hovered → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Enabled → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 96,
+     "Medium": 80,
+     "Default": 56
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 96,
+     "Medium": 80,
+     "Default": 56
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Size",
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Large | Tertiary | Pressed": "row",
+     "Large | Tertiary | Focused": "row",
+     "Large | Tertiary | Hovered": "row",
+     "Large | Tertiary | Enabled": "row",
+     "Large | Secondary | Pressed": "row",
+     "Large | Secondary | Focused": "row",
+     "Large | Secondary | Hovered": "row",
+     "Large | Secondary | Enabled": "row",
+     "Large | Primary | Pressed": "row",
+     "Large | Primary | Focused": "row",
+     "Large | Primary | Hovered": "row",
+     "Large | Primary | Enabled": "row",
+     "Large | Tertiary container | Pressed": "row",
+     "Large | Tertiary container | Focused": "row",
+     "Large | Tertiary container | Hovered": "row",
+     "Large | Tertiary container | Enabled": "row",
+     "Large | Secondary container | Pressed": "row",
+     "Large | Secondary container | Focused": "row",
+     "Large | Secondary container | Hovered": "row",
+     "Large | Secondary container | Enabled": "row",
+     "Large | Primary container | Pressed": "column",
+     "Large | Primary container | Focused": "row",
+     "Large | Primary container | Hovered": "row",
+     "Large | Primary container | Enabled": "row",
+     "Medium | Tertiary | Pressed": "row",
+     "Medium | Tertiary | Focused": "row",
+     "Medium | Tertiary | Hovered": "row",
+     "Medium | Tertiary | Enabled": "row",
+     "Medium | Secondary | Pressed": "row",
+     "Medium | Secondary | Focused": "row",
+     "Medium | Secondary | Hovered": "row",
+     "Medium | Secondary | Enabled": "row",
+     "Medium | Primary | Pressed": "row",
+     "Medium | Primary | Focused": "row",
+     "Medium | Primary | Hovered": "row",
+     "Medium | Primary | Enabled": "row",
+     "Medium | Tertiary container | Pressed": "row",
+     "Medium | Tertiary container | Focused": "row",
+     "Medium | Tertiary container | Hovered": "row",
+     "Medium | Tertiary container | Enabled": "row",
+     "Medium | Secondary container | Pressed": "row",
+     "Medium | Secondary container | Focused": "row",
+     "Medium | Secondary container | Hovered": "row",
+     "Medium | Secondary container | Enabled": "row",
+     "Medium | Primary container | Pressed": "column",
+     "Medium | Primary container | Focused": "row",
+     "Medium | Primary container | Hovered": "row",
+     "Medium | Primary container | Enabled": "row",
+     "Default | Tertiary | Pressed": "row",
+     "Default | Tertiary | Focused": "row",
+     "Default | Tertiary | Hovered": "row",
+     "Default | Tertiary | Enabled": "row",
+     "Default | Secondary | Pressed": "row",
+     "Default | Secondary | Focused": "row",
+     "Default | Secondary | Hovered": "row",
+     "Default | Secondary | Enabled": "row",
+     "Default | Primary | Pressed": "row",
+     "Default | Primary | Focused": "row",
+     "Default | Primary | Hovered": "row",
+     "Default | Primary | Enabled": "row",
+     "Default | Tertiary container | Pressed": "row",
+     "Default | Tertiary container | Focused": "row",
+     "Default | Tertiary container | Hovered": "row",
+     "Default | Tertiary container | Enabled": "row",
+     "Default | Secondary container | Pressed": "row",
+     "Default | Secondary container | Focused": "row",
+     "Default | Secondary container | Hovered": "row",
+     "Default | Secondary container | Enabled": "row",
+     "Default | Primary container | Pressed": "row",
+     "Default | Primary container | Focused": "row",
+     "Default | Primary container | Hovered": "row",
+     "Default | Primary container | Enabled": "row"
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": true,
+     "Focused": null,
+     "Hovered": true,
+     "Enabled": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "md.sys.shape.corner.extra-large (28)",
+     "Medium": "md.sys.shape.corner.large-increased (20)",
+     "Default": "md.sys.shape.corner.large (16)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary": "md.sys.color.tertiary",
+     "Secondary": "md.sys.color.secondary",
+     "Primary": "md.sys.color.primary",
+     "Tertiary container": "md.sys.color.tertiary-container",
+     "Secondary container": "md.sys.color.secondary-container",
+     "Primary container": "md.sys.color.primary-container"
+    }
+   },
+   "elevation": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "md.sys.elevation.level3",
+     "Focused": "md.sys.elevation.level3",
+     "Hovered": "md.sys.elevation.level4",
+     "Enabled": "md.sys.elevation.level3"
+    }
+   }
+  },
+  "State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 96,
+     "Medium": 80,
+     "Default": 56
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 96,
+     "Medium": 80,
+     "Default": 56
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Size",
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Large | Tertiary | Pressed": "row",
+     "Large | Tertiary | Focused": "row",
+     "Large | Tertiary | Hovered": "row",
+     "Large | Tertiary | Enabled": "row",
+     "Large | Secondary | Pressed": "row",
+     "Large | Secondary | Focused": "row",
+     "Large | Secondary | Hovered": "row",
+     "Large | Secondary | Enabled": "row",
+     "Large | Primary | Pressed": "row",
+     "Large | Primary | Focused": "row",
+     "Large | Primary | Hovered": "row",
+     "Large | Primary | Enabled": "row",
+     "Large | Tertiary container | Pressed": "row",
+     "Large | Tertiary container | Focused": "row",
+     "Large | Tertiary container | Hovered": "row",
+     "Large | Tertiary container | Enabled": "row",
+     "Large | Secondary container | Pressed": "column",
+     "Large | Secondary container | Focused": "row",
+     "Large | Secondary container | Hovered": "row",
+     "Large | Secondary container | Enabled": "row",
+     "Large | Primary container | Pressed": "column",
+     "Large | Primary container | Focused": "row",
+     "Large | Primary container | Hovered": "row",
+     "Large | Primary container | Enabled": "row",
+     "Medium | Tertiary | Pressed": "column",
+     "Medium | Tertiary | Focused": "row",
+     "Medium | Tertiary | Hovered": "row",
+     "Medium | Tertiary | Enabled": "row",
+     "Medium | Secondary | Pressed": "column",
+     "Medium | Secondary | Focused": "row",
+     "Medium | Secondary | Hovered": "row",
+     "Medium | Secondary | Enabled": "row",
+     "Medium | Primary | Pressed": "column",
+     "Medium | Primary | Focused": "row",
+     "Medium | Primary | Hovered": "row",
+     "Medium | Primary | Enabled": "row",
+     "Medium | Tertiary container | Pressed": "column",
+     "Medium | Tertiary container | Focused": "row",
+     "Medium | Tertiary container | Hovered": "row",
+     "Medium | Tertiary container | Enabled": "row",
+     "Medium | Secondary container | Pressed": "column",
+     "Medium | Secondary container | Focused": "row",
+     "Medium | Secondary container | Hovered": "row",
+     "Medium | Secondary container | Enabled": "row",
+     "Medium | Primary container | Pressed": "column",
+     "Medium | Primary container | Focused": "row",
+     "Medium | Primary container | Hovered": "row",
+     "Medium | Primary container | Enabled": "row",
+     "Default | Tertiary | Pressed": "row",
+     "Default | Tertiary | Focused": "row",
+     "Default | Tertiary | Hovered": "row",
+     "Default | Tertiary | Enabled": "row",
+     "Default | Secondary | Pressed": "row",
+     "Default | Secondary | Focused": "row",
+     "Default | Secondary | Hovered": "row",
+     "Default | Secondary | Enabled": "row",
+     "Default | Primary | Pressed": "row",
+     "Default | Primary | Focused": "row",
+     "Default | Primary | Hovered": "row",
+     "Default | Primary | Enabled": "row",
+     "Default | Tertiary container | Pressed": "row",
+     "Default | Tertiary container | Focused": "row",
+     "Default | Tertiary container | Hovered": "row",
+     "Default | Tertiary container | Enabled": "row",
+     "Default | Secondary container | Pressed": "row",
+     "Default | Secondary container | Focused": "row",
+     "Default | Secondary container | Hovered": "row",
+     "Default | Secondary container | Enabled": "row",
+     "Default | Primary container | Pressed": "row",
+     "Default | Primary container | Focused": "row",
+     "Default | Primary container | Hovered": "row",
+     "Default | Primary container | Enabled": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "30 30 30 30",
+     "Medium": "26 26 26 26",
+     "Default": "16 16 16 16"
+    }
+   },
+   "layout.gap": 0,
+   "layout.justify": {
+    "by": [
+     "Size",
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Large | Tertiary | Pressed": "center",
+     "Large | Tertiary | Focused": "center",
+     "Large | Tertiary | Hovered": "center",
+     "Large | Tertiary | Enabled": "center",
+     "Large | Secondary | Pressed": "center",
+     "Large | Secondary | Focused": "center",
+     "Large | Secondary | Hovered": "center",
+     "Large | Secondary | Enabled": "center",
+     "Large | Primary | Pressed": "center",
+     "Large | Primary | Focused": "center",
+     "Large | Primary | Hovered": "center",
+     "Large | Primary | Enabled": "center",
+     "Large | Tertiary container | Pressed": "center",
+     "Large | Tertiary container | Focused": "center",
+     "Large | Tertiary container | Hovered": "center",
+     "Large | Tertiary container | Enabled": "center",
+     "Large | Secondary container | Pressed": "min",
+     "Large | Secondary container | Focused": "center",
+     "Large | Secondary container | Hovered": "center",
+     "Large | Secondary container | Enabled": "center",
+     "Large | Primary container | Pressed": "min",
+     "Large | Primary container | Focused": "center",
+     "Large | Primary container | Hovered": "center",
+     "Large | Primary container | Enabled": "center",
+     "Medium | Tertiary | Pressed": "center",
+     "Medium | Tertiary | Focused": "center",
+     "Medium | Tertiary | Hovered": "center",
+     "Medium | Tertiary | Enabled": "center",
+     "Medium | Secondary | Pressed": "center",
+     "Medium | Secondary | Focused": "center",
+     "Medium | Secondary | Hovered": "center",
+     "Medium | Secondary | Enabled": "center",
+     "Medium | Primary | Pressed": "center",
+     "Medium | Primary | Focused": "center",
+     "Medium | Primary | Hovered": "center",
+     "Medium | Primary | Enabled": "center",
+     "Medium | Tertiary container | Pressed": "center",
+     "Medium | Tertiary container | Focused": "center",
+     "Medium | Tertiary container | Hovered": "center",
+     "Medium | Tertiary container | Enabled": "center",
+     "Medium | Secondary container | Pressed": "center",
+     "Medium | Secondary container | Focused": "center",
+     "Medium | Secondary container | Hovered": "center",
+     "Medium | Secondary container | Enabled": "center",
+     "Medium | Primary container | Pressed": "center",
+     "Medium | Primary container | Focused": "center",
+     "Medium | Primary container | Hovered": "center",
+     "Medium | Primary container | Enabled": "center",
+     "Default | Tertiary | Pressed": "center",
+     "Default | Tertiary | Focused": "center",
+     "Default | Tertiary | Hovered": "center",
+     "Default | Tertiary | Enabled": "center",
+     "Default | Secondary | Pressed": "center",
+     "Default | Secondary | Focused": "center",
+     "Default | Secondary | Hovered": "center",
+     "Default | Secondary | Enabled": "center",
+     "Default | Primary | Pressed": "center",
+     "Default | Primary | Focused": "center",
+     "Default | Primary | Hovered": "center",
+     "Default | Primary | Enabled": "center",
+     "Default | Tertiary container | Pressed": "center",
+     "Default | Tertiary container | Focused": "center",
+     "Default | Tertiary container | Hovered": "center",
+     "Default | Tertiary container | Enabled": "center",
+     "Default | Secondary container | Pressed": "center",
+     "Default | Secondary container | Focused": "center",
+     "Default | Secondary container | Hovered": "center",
+     "Default | Secondary container | Enabled": "center",
+     "Default | Primary container | Pressed": "center",
+     "Default | Primary container | Focused": "center",
+     "Default | Primary container | Hovered": "center",
+     "Default | Primary container | Enabled": "center"
+    }
+   },
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug fixed",
+   "shape": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": "md.sys.shape.corner.extra-large (28)",
+     "Medium": "md.sys.shape.corner.large-increased (20)",
+     "Default": "md.sys.shape.corner.large (16)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Size",
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Large | Tertiary | Pressed": "md.sys.color.on-tertiary@8%",
+     "Large | Tertiary | Focused": "md.sys.color.on-tertiary@8%",
+     "Large | Tertiary | Hovered": "md.sys.color.on-tertiary@8%",
+     "Large | Tertiary | Enabled": null,
+     "Large | Secondary | Pressed": "md.sys.color.on-secondary@8%",
+     "Large | Secondary | Focused": "md.sys.color.on-secondary@8%",
+     "Large | Secondary | Hovered": "md.sys.color.on-secondary@8%",
+     "Large | Secondary | Enabled": null,
+     "Large | Primary | Pressed": "md.sys.color.on-primary@8%",
+     "Large | Primary | Focused": "md.sys.color.on-primary@8%",
+     "Large | Primary | Hovered": "md.sys.color.on-primary@8%",
+     "Large | Primary | Enabled": null,
+     "Large | Tertiary container | Pressed": "md.sys.color.on-tertiary-container@8%",
+     "Large | Tertiary container | Focused": "md.sys.color.on-tertiary-container@8%",
+     "Large | Tertiary container | Hovered": "md.sys.color.on-tertiary-container@8%",
+     "Large | Tertiary container | Enabled": null,
+     "Large | Secondary container | Pressed": "md.sys.color.on-secondary-container@8%",
+     "Large | Secondary container | Focused": "md.sys.color.on-secondary-container@10%",
+     "Large | Secondary container | Hovered": "md.sys.color.on-secondary-container@8%",
+     "Large | Secondary container | Enabled": null,
+     "Large | Primary container | Pressed": "md.sys.color.on-primary-container@8%",
+     "Large | Primary container | Focused": "md.sys.color.on-primary-container@10%",
+     "Large | Primary container | Hovered": "md.sys.color.on-primary-container@8%",
+     "Large | Primary container | Enabled": null,
+     "Medium | Tertiary | Pressed": "md.sys.color.on-tertiary@8%",
+     "Medium | Tertiary | Focused": "md.sys.color.on-tertiary@10%",
+     "Medium | Tertiary | Hovered": "md.sys.color.on-tertiary@8%",
+     "Medium | Tertiary | Enabled": null,
+     "Medium | Secondary | Pressed": "md.sys.color.on-secondary@8%",
+     "Medium | Secondary | Focused": "md.sys.color.on-secondary@10%",
+     "Medium | Secondary | Hovered": "md.sys.color.on-secondary@8%",
+     "Medium | Secondary | Enabled": null,
+     "Medium | Primary | Pressed": "md.sys.color.on-primary@8%",
+     "Medium | Primary | Focused": "md.sys.color.on-primary@10%",
+     "Medium | Primary | Hovered": "md.sys.color.on-primary@8%",
+     "Medium | Primary | Enabled": null,
+     "Medium | Tertiary container | Pressed": "md.sys.color.on-tertiary-container@8%",
+     "Medium | Tertiary container | Focused": "md.sys.color.on-tertiary-container@10%",
+     "Medium | Tertiary container | Hovered": "md.sys.color.on-tertiary-container@8%",
+     "Medium | Tertiary container | Enabled": null,
+     "Medium | Secondary container | Pressed": "md.sys.color.on-secondary-container@8%",
+     "Medium | Secondary container | Focused": "md.sys.color.on-secondary-container@10%",
+     "Medium | Secondary container | Hovered": "md.sys.color.on-secondary-container@8%",
+     "Medium | Secondary container | Enabled": null,
+     "Medium | Primary container | Pressed": "md.sys.color.on-primary-container@8%",
+     "Medium | Primary container | Focused": "md.sys.color.on-primary-container@10%",
+     "Medium | Primary container | Hovered": "md.sys.color.on-primary-container@8%",
+     "Medium | Primary container | Enabled": null,
+     "Default | Tertiary | Pressed": "md.sys.color.on-tertiary@8%",
+     "Default | Tertiary | Focused": "md.sys.color.on-tertiary@10%",
+     "Default | Tertiary | Hovered": "md.sys.color.on-tertiary@8%",
+     "Default | Tertiary | Enabled": null,
+     "Default | Secondary | Pressed": "md.sys.color.on-secondary@8%",
+     "Default | Secondary | Focused": "md.sys.color.on-secondary@10%",
+     "Default | Secondary | Hovered": "md.sys.color.on-secondary@8%",
+     "Default | Secondary | Enabled": null,
+     "Default | Primary | Pressed": "md.sys.color.on-primary@8%",
+     "Default | Primary | Focused": "md.sys.color.on-primary@10%",
+     "Default | Primary | Hovered": "md.sys.color.on-primary@8%",
+     "Default | Primary | Enabled": null,
+     "Default | Tertiary container | Pressed": "md.sys.color.on-tertiary-container@8%",
+     "Default | Tertiary container | Focused": "md.sys.color.on-tertiary-container@10%",
+     "Default | Tertiary container | Hovered": "md.sys.color.on-tertiary-container@8%",
+     "Default | Tertiary container | Enabled": null,
+     "Default | Secondary container | Pressed": "md.sys.color.on-secondary-container@8%",
+     "Default | Secondary container | Focused": "md.sys.color.on-secondary-container@10%",
+     "Default | Secondary container | Hovered": "md.sys.color.on-secondary-container@8%",
+     "Default | Secondary container | Enabled": null,
+     "Default | Primary container | Pressed": "md.sys.color.on-primary-container@8%",
+     "Default | Primary container | Focused": "md.sys.color.on-primary-container@10%",
+     "Default | Primary container | Hovered": "md.sys.color.on-primary-container@8%",
+     "Default | Primary container | Enabled": null
+    }
+   }
+  },
+  "State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 30,
+     "Medium": 26,
+     "Default": 16
+    }
+   },
+   "y": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 30,
+     "Medium": 26,
+     "Default": 16
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 36,
+     "Medium": 28,
+     "Default": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "Large": 36,
+     "Medium": 28,
+     "Default": 24
+    }
+   },
+   "sizing": "fixed fixed",
+   "icon": "stars_filled",
+   "icon.color": {
+    "by": [
+     "Color"
+    ],
+    "values": {
+     "Tertiary": "md.sys.color.on-tertiary",
+     "Secondary": "md.sys.color.on-secondary",
+     "Primary": "md.sys.color.on-primary",
+     "Tertiary container": "md.sys.color.on-tertiary-container",
+     "Secondary container": "md.sys.color.on-secondary-container",
+     "Primary container": "md.sys.color.on-primary-container"
+    }
+   },
+   "bindings": {
+    "mainComponent": "Icon"
+   },
+   "clip": {
+    "by": [
+     "Size",
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Large | Tertiary | Pressed": null,
+     "Large | Tertiary | Focused": null,
+     "Large | Tertiary | Hovered": null,
+     "Large | Tertiary | Enabled": null,
+     "Large | Secondary | Pressed": null,
+     "Large | Secondary | Focused": null,
+     "Large | Secondary | Hovered": null,
+     "Large | Secondary | Enabled": null,
+     "Large | Primary | Pressed": null,
+     "Large | Primary | Focused": null,
+     "Large | Primary | Hovered": null,
+     "Large | Primary | Enabled": null,
+     "Large | Tertiary container | Pressed": null,
+     "Large | Tertiary container | Focused": null,
+     "Large | Tertiary container | Hovered": null,
+     "Large | Tertiary container | Enabled": null,
+     "Large | Secondary container | Pressed": true,
+     "Large | Secondary container | Focused": null,
+     "Large | Secondary container | Hovered": null,
+     "Large | Secondary container | Enabled": null,
+     "Large | Primary container | Pressed": null,
+     "Large | Primary container | Focused": null,
+     "Large | Primary container | Hovered": null,
+     "Large | Primary container | Enabled": null,
+     "Medium | Tertiary | Pressed": true,
+     "Medium | Tertiary | Focused": true,
+     "Medium | Tertiary | Hovered": true,
+     "Medium | Tertiary | Enabled": true,
+     "Medium | Secondary | Pressed": true,
+     "Medium | Secondary | Focused": true,
+     "Medium | Secondary | Hovered": true,
+     "Medium | Secondary | Enabled": true,
+     "Medium | Primary | Pressed": true,
+     "Medium | Primary | Focused": true,
+     "Medium | Primary | Hovered": true,
+     "Medium | Primary | Enabled": true,
+     "Medium | Tertiary container | Pressed": true,
+     "Medium | Tertiary container | Focused": true,
+     "Medium | Tertiary container | Hovered": true,
+     "Medium | Tertiary container | Enabled": true,
+     "Medium | Secondary container | Pressed": true,
+     "Medium | Secondary container | Focused": true,
+     "Medium | Secondary container | Hovered": true,
+     "Medium | Secondary container | Enabled": true,
+     "Medium | Primary container | Pressed": true,
+     "Medium | Primary container | Focused": true,
+     "Medium | Primary container | Hovered": true,
+     "Medium | Primary container | Enabled": true,
+     "Default | Tertiary | Pressed": null,
+     "Default | Tertiary | Focused": null,
+     "Default | Tertiary | Hovered": null,
+     "Default | Tertiary | Enabled": null,
+     "Default | Secondary | Pressed": null,
+     "Default | Secondary | Focused": null,
+     "Default | Secondary | Hovered": null,
+     "Default | Secondary | Enabled": null,
+     "Default | Primary | Pressed": null,
+     "Default | Primary | Focused": null,
+     "Default | Primary | Hovered": null,
+     "Default | Primary | Enabled": null,
+     "Default | Tertiary container | Pressed": null,
+     "Default | Tertiary container | Focused": null,
+     "Default | Tertiary container | Hovered": null,
+     "Default | Tertiary container | Enabled": null,
+     "Default | Secondary container | Pressed": null,
+     "Default | Secondary container | Focused": null,
+     "Default | Secondary container | Hovered": null,
+     "Default | Secondary container | Enabled": null,
+     "Default | Primary container | Pressed": null,
+     "Default | Primary container | Focused": null,
+     "Default | Primary container | Hovered": null,
+     "Default | Primary container | Enabled": null
+    }
+   }
+  },
+  "Focus indicator": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": "INSTANCE",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": true,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": -2,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": -2,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size",
+     "State"
+    ],
+    "values": {
+     "Large | Pressed": null,
+     "Large | Focused": 100,
+     "Large | Hovered": null,
+     "Large | Enabled": null,
+     "Medium | Pressed": null,
+     "Medium | Focused": 84,
+     "Medium | Hovered": null,
+     "Medium | Enabled": null,
+     "Default | Pressed": null,
+     "Default | Focused": 60,
+     "Default | Hovered": null,
+     "Default | Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size",
+     "State"
+    ],
+    "values": {
+     "Large | Pressed": null,
+     "Large | Focused": 100,
+     "Large | Hovered": null,
+     "Large | Enabled": null,
+     "Medium | Pressed": null,
+     "Medium | Focused": 84,
+     "Medium | Hovered": null,
+     "Medium | Enabled": null,
+     "Default | Pressed": null,
+     "Default | Focused": 60,
+     "Default | Hovered": null,
+     "Default | Enabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": "fixed fixed",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": true,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": "stretch stretch",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Size",
+     "State"
+    ],
+    "values": {
+     "Large | Pressed": null,
+     "Large | Focused": 30,
+     "Large | Hovered": null,
+     "Large | Enabled": null,
+     "Medium | Pressed": null,
+     "Medium | Focused": 22,
+     "Medium | Hovered": null,
+     "Medium | Enabled": null,
+     "Default | Pressed": null,
+     "Default | Focused": 18,
+     "Default | Hovered": null,
+     "Default | Enabled": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": "md.sys.color.secondary",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": 3,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": "outside",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "component": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": null,
+     "Focused": {
+      "visible": "Show focus indicator"
+     },
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  },
+  "State-layer/Ripple": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "VECTOR",
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "Size",
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Large | Tertiary | Pressed": 4,
+     "Large | Tertiary | Focused": null,
+     "Large | Tertiary | Hovered": null,
+     "Large | Tertiary | Enabled": null,
+     "Large | Secondary | Pressed": 4,
+     "Large | Secondary | Focused": null,
+     "Large | Secondary | Hovered": null,
+     "Large | Secondary | Enabled": null,
+     "Large | Primary | Pressed": 4,
+     "Large | Primary | Focused": null,
+     "Large | Primary | Hovered": null,
+     "Large | Primary | Enabled": null,
+     "Large | Tertiary container | Pressed": 4,
+     "Large | Tertiary container | Focused": null,
+     "Large | Tertiary container | Hovered": null,
+     "Large | Tertiary container | Enabled": null,
+     "Large | Secondary container | Pressed": 6,
+     "Large | Secondary container | Focused": null,
+     "Large | Secondary container | Hovered": null,
+     "Large | Secondary container | Enabled": null,
+     "Large | Primary container | Pressed": 6,
+     "Large | Primary container | Focused": null,
+     "Large | Primary container | Hovered": null,
+     "Large | Primary container | Enabled": null,
+     "Medium | Tertiary | Pressed": 6,
+     "Medium | Tertiary | Focused": null,
+     "Medium | Tertiary | Hovered": null,
+     "Medium | Tertiary | Enabled": null,
+     "Medium | Secondary | Pressed": 6,
+     "Medium | Secondary | Focused": null,
+     "Medium | Secondary | Hovered": null,
+     "Medium | Secondary | Enabled": null,
+     "Medium | Primary | Pressed": 6,
+     "Medium | Primary | Focused": null,
+     "Medium | Primary | Hovered": null,
+     "Medium | Primary | Enabled": null,
+     "Medium | Tertiary container | Pressed": 6,
+     "Medium | Tertiary container | Focused": null,
+     "Medium | Tertiary container | Hovered": null,
+     "Medium | Tertiary container | Enabled": null,
+     "Medium | Secondary container | Pressed": 6,
+     "Medium | Secondary container | Focused": null,
+     "Medium | Secondary container | Hovered": null,
+     "Medium | Secondary container | Enabled": null,
+     "Medium | Primary container | Pressed": 6,
+     "Medium | Primary container | Focused": null,
+     "Medium | Primary container | Hovered": null,
+     "Medium | Primary container | Enabled": null,
+     "Default | Tertiary | Pressed": 6,
+     "Default | Tertiary | Focused": null,
+     "Default | Tertiary | Hovered": null,
+     "Default | Tertiary | Enabled": null,
+     "Default | Secondary | Pressed": 6,
+     "Default | Secondary | Focused": null,
+     "Default | Secondary | Hovered": null,
+     "Default | Secondary | Enabled": null,
+     "Default | Primary | Pressed": 6,
+     "Default | Primary | Focused": null,
+     "Default | Primary | Hovered": null,
+     "Default | Primary | Enabled": null,
+     "Default | Tertiary container | Pressed": 6,
+     "Default | Tertiary container | Focused": null,
+     "Default | Tertiary container | Hovered": null,
+     "Default | Tertiary container | Enabled": null,
+     "Default | Secondary container | Pressed": 6,
+     "Default | Secondary container | Focused": null,
+     "Default | Secondary container | Hovered": null,
+     "Default | Secondary container | Enabled": null,
+     "Default | Primary container | Pressed": 6,
+     "Default | Primary container | Focused": null,
+     "Default | Primary container | Hovered": null,
+     "Default | Primary container | Enabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "Size",
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Large | Tertiary | Pressed": 31,
+     "Large | Tertiary | Focused": null,
+     "Large | Tertiary | Hovered": null,
+     "Large | Tertiary | Enabled": null,
+     "Large | Secondary | Pressed": 31,
+     "Large | Secondary | Focused": null,
+     "Large | Secondary | Hovered": null,
+     "Large | Secondary | Enabled": null,
+     "Large | Primary | Pressed": 31,
+     "Large | Primary | Focused": null,
+     "Large | Primary | Hovered": null,
+     "Large | Primary | Enabled": null,
+     "Large | Tertiary container | Pressed": 31,
+     "Large | Tertiary container | Focused": null,
+     "Large | Tertiary container | Hovered": null,
+     "Large | Tertiary container | Enabled": null,
+     "Large | Secondary container | Pressed": 36,
+     "Large | Secondary container | Focused": null,
+     "Large | Secondary container | Hovered": null,
+     "Large | Secondary container | Enabled": null,
+     "Large | Primary container | Pressed": 36,
+     "Large | Primary container | Focused": null,
+     "Large | Primary container | Hovered": null,
+     "Large | Primary container | Enabled": null,
+     "Medium | Tertiary | Pressed": 36,
+     "Medium | Tertiary | Focused": null,
+     "Medium | Tertiary | Hovered": null,
+     "Medium | Tertiary | Enabled": null,
+     "Medium | Secondary | Pressed": 36,
+     "Medium | Secondary | Focused": null,
+     "Medium | Secondary | Hovered": null,
+     "Medium | Secondary | Enabled": null,
+     "Medium | Primary | Pressed": 36,
+     "Medium | Primary | Focused": null,
+     "Medium | Primary | Hovered": null,
+     "Medium | Primary | Enabled": null,
+     "Medium | Tertiary container | Pressed": 36,
+     "Medium | Tertiary container | Focused": null,
+     "Medium | Tertiary container | Hovered": null,
+     "Medium | Tertiary container | Enabled": null,
+     "Medium | Secondary container | Pressed": 36,
+     "Medium | Secondary container | Focused": null,
+     "Medium | Secondary container | Hovered": null,
+     "Medium | Secondary container | Enabled": null,
+     "Medium | Primary container | Pressed": 36,
+     "Medium | Primary container | Focused": null,
+     "Medium | Primary container | Hovered": null,
+     "Medium | Primary container | Enabled": null,
+     "Default | Tertiary | Pressed": 21,
+     "Default | Tertiary | Focused": null,
+     "Default | Tertiary | Hovered": null,
+     "Default | Tertiary | Enabled": null,
+     "Default | Secondary | Pressed": 21,
+     "Default | Secondary | Focused": null,
+     "Default | Secondary | Hovered": null,
+     "Default | Secondary | Enabled": null,
+     "Default | Primary | Pressed": 21,
+     "Default | Primary | Focused": null,
+     "Default | Primary | Hovered": null,
+     "Default | Primary | Enabled": null,
+     "Default | Tertiary container | Pressed": 21,
+     "Default | Tertiary container | Focused": null,
+     "Default | Tertiary container | Hovered": null,
+     "Default | Tertiary container | Enabled": null,
+     "Default | Secondary container | Pressed": 21,
+     "Default | Secondary container | Focused": null,
+     "Default | Secondary container | Hovered": null,
+     "Default | Secondary container | Enabled": null,
+     "Default | Primary container | Pressed": 21,
+     "Default | Primary container | Focused": null,
+     "Default | Primary container | Hovered": null,
+     "Default | Primary container | Enabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "Size",
+     "State"
+    ],
+    "values": {
+     "Large | Pressed": 92,
+     "Large | Focused": null,
+     "Large | Hovered": null,
+     "Large | Enabled": null,
+     "Medium | Pressed": 80,
+     "Medium | Focused": null,
+     "Medium | Hovered": null,
+     "Medium | Enabled": null,
+     "Default | Pressed": 50,
+     "Default | Focused": null,
+     "Default | Hovered": null,
+     "Default | Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size",
+     "State"
+    ],
+    "values": {
+     "Large | Pressed": 65,
+     "Large | Focused": null,
+     "Large | Hovered": null,
+     "Large | Enabled": null,
+     "Medium | Pressed": 56,
+     "Medium | Focused": null,
+     "Medium | Hovered": null,
+     "Medium | Enabled": null,
+     "Default | Pressed": 35,
+     "Default | Focused": null,
+     "Default | Hovered": null,
+     "Default | Enabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "fixed fixed",
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": true,
+     "Focused": null,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Size",
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Large | Tertiary | Pressed": "max max",
+     "Large | Tertiary | Focused": null,
+     "Large | Tertiary | Hovered": null,
+     "Large | Tertiary | Enabled": null,
+     "Large | Secondary | Pressed": "max max",
+     "Large | Secondary | Focused": null,
+     "Large | Secondary | Hovered": null,
+     "Large | Secondary | Enabled": null,
+     "Large | Primary | Pressed": "max max",
+     "Large | Primary | Focused": null,
+     "Large | Primary | Hovered": null,
+     "Large | Primary | Enabled": null,
+     "Large | Tertiary container | Pressed": "max max",
+     "Large | Tertiary container | Focused": null,
+     "Large | Tertiary container | Hovered": null,
+     "Large | Tertiary container | Enabled": null,
+     "Large | Secondary container | Pressed": "min min",
+     "Large | Secondary container | Focused": null,
+     "Large | Secondary container | Hovered": null,
+     "Large | Secondary container | Enabled": null,
+     "Large | Primary container | Pressed": "min min",
+     "Large | Primary container | Focused": null,
+     "Large | Primary container | Hovered": null,
+     "Large | Primary container | Enabled": null,
+     "Medium | Tertiary | Pressed": "min min",
+     "Medium | Tertiary | Focused": null,
+     "Medium | Tertiary | Hovered": null,
+     "Medium | Tertiary | Enabled": null,
+     "Medium | Secondary | Pressed": "min min",
+     "Medium | Secondary | Focused": null,
+     "Medium | Secondary | Hovered": null,
+     "Medium | Secondary | Enabled": null,
+     "Medium | Primary | Pressed": "min min",
+     "Medium | Primary | Focused": null,
+     "Medium | Primary | Hovered": null,
+     "Medium | Primary | Enabled": null,
+     "Medium | Tertiary container | Pressed": "min min",
+     "Medium | Tertiary container | Focused": null,
+     "Medium | Tertiary container | Hovered": null,
+     "Medium | Tertiary container | Enabled": null,
+     "Medium | Secondary container | Pressed": "min min",
+     "Medium | Secondary container | Focused": null,
+     "Medium | Secondary container | Hovered": null,
+     "Medium | Secondary container | Enabled": null,
+     "Medium | Primary container | Pressed": "min min",
+     "Medium | Primary container | Focused": null,
+     "Medium | Primary container | Hovered": null,
+     "Medium | Primary container | Enabled": null,
+     "Default | Tertiary | Pressed": "max max",
+     "Default | Tertiary | Focused": null,
+     "Default | Tertiary | Hovered": null,
+     "Default | Tertiary | Enabled": null,
+     "Default | Secondary | Pressed": "max max",
+     "Default | Secondary | Focused": null,
+     "Default | Secondary | Hovered": null,
+     "Default | Secondary | Enabled": null,
+     "Default | Primary | Pressed": "max max",
+     "Default | Primary | Focused": null,
+     "Default | Primary | Hovered": null,
+     "Default | Primary | Enabled": null,
+     "Default | Tertiary container | Pressed": "max max",
+     "Default | Tertiary container | Focused": null,
+     "Default | Tertiary container | Hovered": null,
+     "Default | Tertiary container | Enabled": null,
+     "Default | Secondary container | Pressed": "max max",
+     "Default | Secondary container | Focused": null,
+     "Default | Secondary container | Hovered": null,
+     "Default | Secondary container | Enabled": null,
+     "Default | Primary container | Pressed": "max max",
+     "Default | Primary container | Focused": null,
+     "Default | Primary container | Hovered": null,
+     "Default | Primary container | Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Color",
+     "State"
+    ],
+    "values": {
+     "Tertiary | Pressed": "md.sys.color.on-tertiary@10%",
+     "Tertiary | Focused": null,
+     "Tertiary | Hovered": null,
+     "Tertiary | Enabled": null,
+     "Secondary | Pressed": "md.sys.color.on-secondary@10%",
+     "Secondary | Focused": null,
+     "Secondary | Hovered": null,
+     "Secondary | Enabled": null,
+     "Primary | Pressed": "md.sys.color.on-primary@10%",
+     "Primary | Focused": null,
+     "Primary | Hovered": null,
+     "Primary | Enabled": null,
+     "Tertiary container | Pressed": "md.sys.color.on-tertiary-container@10%",
+     "Tertiary container | Focused": null,
+     "Tertiary container | Hovered": null,
+     "Tertiary container | Enabled": null,
+     "Secondary container | Pressed": "md.sys.color.on-secondary-container@10%",
+     "Secondary container | Focused": null,
+     "Secondary container | Hovered": null,
+     "Secondary container | Enabled": null,
+     "Primary container | Pressed": "md.sys.color.on-primary-container@10%",
+     "Primary container | Focused": null,
+     "Primary container | Hovered": null,
+     "Primary container | Enabled": null
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Size",
+     "State"
+    ],
+    "values": {
+     "Large | Pressed": [
+      "M92 8.38499 L92 56.875 C92 61.3623 88.9299 65 85.1426 65 L0 65 C4.18469 28.2958 30.7316 0 62.8562 0 C73.3633 0 83.2736 3.02694 92 8.38499 Z"
+     ],
+     "Large | Focused": null,
+     "Large | Hovered": null,
+     "Large | Enabled": null,
+     "Medium | Pressed": [
+      "M80 7.22399 L80 49 C80 52.866 77.3303 56 74.0371 56 L0 56 C3.63886 24.3779 26.7231 0 54.6576 0 C63.7941 0 72.4118 2.60782 80 7.22399 Z"
+     ],
+     "Medium | Focused": null,
+     "Medium | Hovered": null,
+     "Medium | Enabled": null,
+     "Default | Pressed": [
+      "M50 4.515 L50 30.625 C50 33.0412 48.3314 35 46.2732 35 L0 35 C2.27429 15.2362 16.702 0 34.161 0 C39.8713 0 45.2574 1.62989 50 4.515 Z"
+     ],
+     "Default | Focused": null,
+     "Default | Hovered": null,
+     "Default | Enabled": null
+    }
+   }
+  }
+ }
+}

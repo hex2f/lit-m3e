@@ -1,0 +1,2241 @@
+{
+ "name": "Text field",
+ "figma": {
+  "id": "59576:11076",
+  "key": "4b39b63224a09ba32ce25ea697edb8f6c25a2e7d",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59576-11076"
+ },
+ "description": "Use a text field when someone needs to enter text into a UI, such as filling in contact or payment information.\n\n🛠 Additional options\nSupport text - you can toggle supporting text between hide and show.",
+ "docs": [
+  "https://carbon.googleplex.com/google-material-3/pages/text-fields/overview?utm_source=web-dk&utm_medium=figma"
+ ],
+ "props": {
+  "Label text": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Placeholder text": {
+   "type": "TEXT",
+   "default": "Placeholder"
+  },
+  "Input text": {
+   "type": "TEXT",
+   "default": "Input"
+  },
+  "Show supporting text": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Supporting text": {
+   "type": "TEXT",
+   "default": "Supporting text"
+  },
+  "Show trailing icon": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Show leading icon": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Leading icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "search"
+  },
+  "Character count text": {
+   "type": "TEXT",
+   "default": "5/20"
+  },
+  "Show character count": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Trailing icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "cancel"
+  },
+  "Style": {
+   "type": "VARIANT",
+   "default": "Filled",
+   "options": [
+    "Filled",
+    "Outlined"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Error",
+    "Disabled",
+    "Focused"
+   ]
+  },
+  "Configuration": {
+   "type": "VARIANT",
+   "default": "Input text",
+   "options": [
+    "Input text",
+    "Label text",
+    "Placeholder text"
+   ]
+  }
+ },
+ "axes": [
+  "Style",
+  "State",
+  "Configuration"
+ ],
+ "defaultVariant": {
+  "Style": "Filled",
+  "State": "Enabled",
+  "Configuration": "Input text"
+ },
+ "variants": [
+  {
+   "id": "59576:11077",
+   "values": {
+    "Style": "Filled",
+    "State": "Enabled",
+    "Configuration": "Input text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11091",
+   "values": {
+    "Style": "Filled",
+    "State": "Hovered",
+    "Configuration": "Input text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11105",
+   "values": {
+    "Style": "Filled",
+    "State": "Error",
+    "Configuration": "Input text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11119",
+   "values": {
+    "Style": "Filled",
+    "State": "Disabled",
+    "Configuration": "Input text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11133",
+   "values": {
+    "Style": "Filled",
+    "State": "Enabled",
+    "Configuration": "Label text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11145",
+   "values": {
+    "Style": "Filled",
+    "State": "Hovered",
+    "Configuration": "Label text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11157",
+   "values": {
+    "Style": "Filled",
+    "State": "Error",
+    "Configuration": "Label text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11169",
+   "values": {
+    "Style": "Filled",
+    "State": "Disabled",
+    "Configuration": "Label text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11181",
+   "values": {
+    "Style": "Filled",
+    "State": "Enabled",
+    "Configuration": "Placeholder text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11195",
+   "values": {
+    "Style": "Filled",
+    "State": "Hovered",
+    "Configuration": "Placeholder text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11209",
+   "values": {
+    "Style": "Filled",
+    "State": "Error",
+    "Configuration": "Placeholder text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11223",
+   "values": {
+    "Style": "Filled",
+    "State": "Disabled",
+    "Configuration": "Placeholder text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11237",
+   "values": {
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Configuration": "Input text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11251",
+   "values": {
+    "Style": "Outlined",
+    "State": "Hovered",
+    "Configuration": "Input text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11265",
+   "values": {
+    "Style": "Outlined",
+    "State": "Error",
+    "Configuration": "Input text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11279",
+   "values": {
+    "Style": "Outlined",
+    "State": "Disabled",
+    "Configuration": "Input text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11293",
+   "values": {
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Configuration": "Label text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11305",
+   "values": {
+    "Style": "Outlined",
+    "State": "Hovered",
+    "Configuration": "Label text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11317",
+   "values": {
+    "Style": "Outlined",
+    "State": "Error",
+    "Configuration": "Label text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11329",
+   "values": {
+    "Style": "Outlined",
+    "State": "Disabled",
+    "Configuration": "Label text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11341",
+   "values": {
+    "Style": "Outlined",
+    "State": "Enabled",
+    "Configuration": "Placeholder text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11355",
+   "values": {
+    "Style": "Outlined",
+    "State": "Hovered",
+    "Configuration": "Placeholder text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11369",
+   "values": {
+    "Style": "Outlined",
+    "State": "Error",
+    "Configuration": "Placeholder text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11383",
+   "values": {
+    "Style": "Outlined",
+    "State": "Disabled",
+    "Configuration": "Placeholder text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11397",
+   "values": {
+    "Style": "Filled",
+    "State": "Focused",
+    "Configuration": "Input text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11412",
+   "values": {
+    "Style": "Filled",
+    "State": "Focused",
+    "Configuration": "Placeholder text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11427",
+   "values": {
+    "Style": "Outlined",
+    "State": "Focused",
+    "Configuration": "Input text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11442",
+   "values": {
+    "Style": "Outlined",
+    "State": "Focused",
+    "Configuration": "Placeholder text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11457",
+   "values": {
+    "Style": "Outlined",
+    "State": "Focused",
+    "Configuration": "Label text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  },
+  {
+   "id": "59576:11471",
+   "values": {
+    "Style": "Filled",
+    "State": "Focused",
+    "Configuration": "Label text"
+   },
+   "size": [
+    210,
+    70
+   ]
+  }
+ ],
+ "motion": [
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 210,
+   "height": 70,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug"
+  },
+  "Container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 210,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Container/Shape": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 210,
+   "height": 56,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "clip": true,
+   "shape": "md.sys.shape.corner.medium (12)",
+   "fill": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": "md.sys.color.surface-container",
+     "Filled | Hovered": "md.sys.color.surface-container",
+     "Filled | Error": "md.sys.color.error-container",
+     "Filled | Disabled": "md.sys.color.on-surface",
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": "md.sys.color.on-surface@8%",
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": "md.sys.color.surface-container",
+     "Outlined | Focused": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": "0.04",
+     "Focused": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": null,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": "md.sys.color.outline-variant",
+     "Outlined | Hovered": "md.sys.color.outline-variant",
+     "Outlined | Error": "md.sys.color.error",
+     "Outlined | Disabled": "md.sys.color.on-surface",
+     "Filled | Focused": null,
+     "Outlined | Focused": "md.sys.color.outline-variant"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Filled": null,
+     "Outlined": 1
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Filled": null,
+     "Outlined": "inside"
+    }
+   }
+  },
+  "Container/Shape/State": {
+   "type": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": "FRAME",
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   },
+   "x": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": 0,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   },
+   "y": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": 0,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   },
+   "width": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": 210,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   },
+   "height": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": 56,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": "stretch stretch",
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": true,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": "md.sys.shape.corner.medium (12)",
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": "md.sys.color.on-surface@8%",
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": null,
+     "Outlined | Disabled": null,
+     "Filled | Focused": null,
+     "Outlined | Focused": null
+    }
+   }
+  },
+  "Container/Leading icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "icon": "search",
+   "icon.color": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.color.on-surface-variant",
+     "Hovered": "md.sys.color.on-surface-variant",
+     "Error": "md.sys.color.on-surface-variant",
+     "Disabled": "md.sys.color.on-surface",
+     "Focused": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "visible": "Show leading icon",
+    "mainComponent": "Leading icon"
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": "0.38",
+     "Focused": null
+    }
+   }
+  },
+  "Container/Body": {
+   "type": "FRAME",
+   "x": 56,
+   "y": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 8,
+     "Hovered | Input text": 8,
+     "Error | Input text": 8,
+     "Disabled | Input text": 8,
+     "Enabled | Label text": 16,
+     "Hovered | Label text": 16,
+     "Error | Label text": 16,
+     "Disabled | Label text": 16,
+     "Enabled | Placeholder text": 8,
+     "Hovered | Placeholder text": 8,
+     "Error | Placeholder text": 8,
+     "Disabled | Placeholder text": 8,
+     "Focused | Input text": 8,
+     "Focused | Placeholder text": 8,
+     "Focused | Label text": 8
+    }
+   },
+   "width": 98,
+   "height": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 40,
+     "Hovered | Input text": 40,
+     "Error | Input text": 40,
+     "Disabled | Input text": 40,
+     "Enabled | Label text": 24,
+     "Hovered | Label text": 24,
+     "Error | Label text": 24,
+     "Disabled | Label text": 24,
+     "Enabled | Placeholder text": 40,
+     "Hovered | Placeholder text": 40,
+     "Error | Placeholder text": 40,
+     "Disabled | Placeholder text": 40,
+     "Focused | Input text": 40,
+     "Focused | Placeholder text": 40,
+     "Focused | Label text": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "column",
+     "Hovered | Input text": "column",
+     "Error | Input text": "column",
+     "Disabled | Input text": "column",
+     "Enabled | Label text": "row",
+     "Hovered | Label text": "row",
+     "Error | Label text": "row",
+     "Disabled | Label text": "row",
+     "Enabled | Placeholder text": "column",
+     "Hovered | Placeholder text": "column",
+     "Error | Placeholder text": "column",
+     "Disabled | Placeholder text": "column",
+     "Focused | Input text": "column",
+     "Focused | Placeholder text": "column",
+     "Focused | Label text": "column"
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "center",
+     "Hovered | Input text": "center",
+     "Error | Input text": "center",
+     "Disabled | Input text": "center",
+     "Enabled | Label text": "min",
+     "Hovered | Label text": "min",
+     "Error | Label text": "min",
+     "Disabled | Label text": "min",
+     "Enabled | Placeholder text": "center",
+     "Hovered | Placeholder text": "center",
+     "Error | Placeholder text": "center",
+     "Disabled | Placeholder text": "center",
+     "Focused | Input text": "center",
+     "Focused | Placeholder text": "center",
+     "Focused | Label text": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "min",
+     "Hovered | Input text": "min",
+     "Error | Input text": "min",
+     "Disabled | Input text": "min",
+     "Enabled | Label text": "center",
+     "Hovered | Label text": "center",
+     "Error | Label text": "center",
+     "Disabled | Label text": "center",
+     "Enabled | Placeholder text": "min",
+     "Hovered | Placeholder text": "min",
+     "Error | Placeholder text": "min",
+     "Disabled | Placeholder text": "min",
+     "Focused | Input text": "min",
+     "Focused | Placeholder text": "min",
+     "Focused | Label text": "min"
+    }
+   },
+   "sizing": "fill fixed",
+   "clip": true,
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": "0.38",
+     "Focused": null
+    }
+   }
+  },
+  "Container/Body/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 29,
+     "Hovered | Input text": 29,
+     "Error | Input text": 29,
+     "Disabled | Input text": 29,
+     "Enabled | Label text": 41,
+     "Hovered | Label text": 41,
+     "Error | Label text": 41,
+     "Disabled | Label text": 41,
+     "Enabled | Placeholder text": 29,
+     "Hovered | Placeholder text": 29,
+     "Error | Placeholder text": 29,
+     "Disabled | Placeholder text": 29,
+     "Focused | Input text": 29,
+     "Focused | Placeholder text": 29,
+     "Focused | Label text": 29
+    }
+   },
+   "height": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 16,
+     "Hovered | Input text": 16,
+     "Error | Input text": 16,
+     "Disabled | Input text": 16,
+     "Enabled | Label text": 24,
+     "Hovered | Label text": 24,
+     "Error | Label text": 24,
+     "Disabled | Label text": 24,
+     "Enabled | Placeholder text": 16,
+     "Hovered | Placeholder text": 16,
+     "Error | Placeholder text": 16,
+     "Disabled | Placeholder text": 16,
+     "Focused | Input text": 16,
+     "Focused | Placeholder text": 16,
+     "Focused | Label text": 16
+    }
+   },
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.color.on-surface-variant",
+     "Hovered": "md.sys.color.on-surface-variant",
+     "Error": "md.sys.color.error",
+     "Disabled": "md.sys.color.on-surface",
+     "Focused": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": "Label",
+   "typography": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "md.sys.typescale.label-small",
+     "Hovered | Input text": "md.sys.typescale.label-small",
+     "Error | Input text": "md.sys.typescale.label-small",
+     "Disabled | Input text": "md.sys.typescale.label-small",
+     "Enabled | Label text": "md.sys.typescale.body-large",
+     "Hovered | Label text": "md.sys.typescale.body-large",
+     "Error | Label text": "md.sys.typescale.body-large",
+     "Disabled | Label text": "md.sys.typescale.body-large",
+     "Enabled | Placeholder text": "md.sys.typescale.label-small",
+     "Hovered | Placeholder text": "md.sys.typescale.label-small",
+     "Error | Placeholder text": "md.sys.typescale.label-small",
+     "Disabled | Placeholder text": "md.sys.typescale.label-small",
+     "Focused | Input text": "md.sys.typescale.label-small",
+     "Focused | Placeholder text": "md.sys.typescale.label-small",
+     "Focused | Label text": "md.sys.typescale.label-small"
+    }
+   },
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Container/Body/Configuration": {
+   "type": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "FRAME",
+     "Hovered | Input text": "FRAME",
+     "Error | Input text": "FRAME",
+     "Disabled | Input text": "FRAME",
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": "FRAME",
+     "Hovered | Placeholder text": "FRAME",
+     "Error | Placeholder text": "FRAME",
+     "Disabled | Placeholder text": "FRAME",
+     "Focused | Input text": "FRAME",
+     "Focused | Placeholder text": "FRAME",
+     "Focused | Label text": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 0,
+     "Hovered | Input text": 0,
+     "Error | Input text": 0,
+     "Disabled | Input text": 0,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": 0,
+     "Hovered | Placeholder text": 0,
+     "Error | Placeholder text": 0,
+     "Disabled | Placeholder text": 0,
+     "Focused | Input text": 0,
+     "Focused | Placeholder text": 0,
+     "Focused | Label text": 0
+    }
+   },
+   "y": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 16,
+     "Hovered | Input text": 16,
+     "Error | Input text": 16,
+     "Disabled | Input text": 16,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": 16,
+     "Hovered | Placeholder text": 16,
+     "Error | Placeholder text": 16,
+     "Disabled | Placeholder text": 16,
+     "Focused | Input text": 16,
+     "Focused | Placeholder text": 16,
+     "Focused | Label text": 16
+    }
+   },
+   "width": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 98,
+     "Hovered | Input text": 98,
+     "Error | Input text": 98,
+     "Disabled | Input text": 98,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": 98,
+     "Hovered | Placeholder text": 98,
+     "Error | Placeholder text": 98,
+     "Disabled | Placeholder text": 98,
+     "Focused | Input text": 98,
+     "Focused | Placeholder text": 98,
+     "Focused | Label text": 98
+    }
+   },
+   "height": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 24,
+     "Hovered | Input text": 24,
+     "Error | Input text": 24,
+     "Disabled | Input text": 24,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": 24,
+     "Hovered | Placeholder text": 24,
+     "Error | Placeholder text": 24,
+     "Disabled | Placeholder text": 24,
+     "Focused | Input text": 24,
+     "Focused | Placeholder text": 24,
+     "Focused | Label text": 24
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "row",
+     "Hovered | Input text": "row",
+     "Error | Input text": "row",
+     "Disabled | Input text": "row",
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": "row",
+     "Hovered | Placeholder text": "row",
+     "Error | Placeholder text": "row",
+     "Disabled | Placeholder text": "row",
+     "Focused | Input text": "row",
+     "Focused | Placeholder text": "row",
+     "Focused | Label text": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "0 0 0 0",
+     "Hovered | Input text": "0 0 0 0",
+     "Error | Input text": "0 0 0 0",
+     "Disabled | Input text": "0 0 0 0",
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": "0 0 0 0",
+     "Hovered | Placeholder text": "0 0 0 0",
+     "Error | Placeholder text": "0 0 0 0",
+     "Disabled | Placeholder text": "0 0 0 0",
+     "Focused | Input text": "0 0 0 0",
+     "Focused | Placeholder text": "0 0 0 0",
+     "Focused | Label text": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": 0,
+     "Hovered | Input text": 0,
+     "Error | Input text": 0,
+     "Disabled | Input text": 0,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": 0,
+     "Hovered | Placeholder text": 0,
+     "Error | Placeholder text": 0,
+     "Disabled | Placeholder text": 0,
+     "Focused | Input text": 0,
+     "Focused | Placeholder text": 0,
+     "Focused | Label text": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "min",
+     "Hovered | Input text": "min",
+     "Error | Input text": "min",
+     "Disabled | Input text": "min",
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": "min",
+     "Hovered | Placeholder text": "min",
+     "Error | Placeholder text": "min",
+     "Disabled | Placeholder text": "min",
+     "Focused | Input text": "min",
+     "Focused | Placeholder text": "min",
+     "Focused | Label text": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "center",
+     "Hovered | Input text": "center",
+     "Error | Input text": "center",
+     "Disabled | Input text": "center",
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": "center",
+     "Hovered | Placeholder text": "center",
+     "Error | Placeholder text": "center",
+     "Disabled | Placeholder text": "center",
+     "Focused | Input text": "center",
+     "Focused | Placeholder text": "center",
+     "Focused | Label text": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": "fill hug",
+     "Hovered | Input text": "fill hug",
+     "Error | Input text": "fill hug",
+     "Disabled | Input text": "fill hug",
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": "fill hug",
+     "Hovered | Placeholder text": "fill hug",
+     "Error | Placeholder text": "fill hug",
+     "Disabled | Placeholder text": "fill hug",
+     "Focused | Input text": "fill hug",
+     "Focused | Placeholder text": "fill hug",
+     "Focused | Label text": "fill fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": true,
+     "Hovered | Input text": true,
+     "Error | Input text": true,
+     "Disabled | Input text": true,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": true,
+     "Hovered | Placeholder text": true,
+     "Error | Placeholder text": true,
+     "Disabled | Placeholder text": true,
+     "Focused | Input text": true,
+     "Focused | Placeholder text": true,
+     "Focused | Label text": true
+    }
+   }
+  },
+  "Container/Body/Configuration/Placeholder text": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Label text": null,
+     "Placeholder text": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": null,
+     "Hovered | Input text": null,
+     "Error | Input text": null,
+     "Disabled | Input text": null,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": 0,
+     "Hovered | Placeholder text": 0,
+     "Error | Placeholder text": 0,
+     "Disabled | Placeholder text": 0,
+     "Focused | Input text": null,
+     "Focused | Placeholder text": 1,
+     "Focused | Label text": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Label text": null,
+     "Placeholder text": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Label text": null,
+     "Placeholder text": 90
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Label text": null,
+     "Placeholder text": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Label text": null,
+     "Placeholder text": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": null,
+     "Hovered | Input text": null,
+     "Error | Input text": null,
+     "Disabled | Input text": null,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": "md.sys.color.on-surface-variant",
+     "Hovered | Placeholder text": "md.sys.color.on-surface-variant",
+     "Error | Placeholder text": "md.sys.color.on-surface-variant",
+     "Disabled | Placeholder text": "md.sys.color.on-surface",
+     "Focused | Input text": null,
+     "Focused | Placeholder text": "md.sys.color.on-surface-variant",
+     "Focused | Label text": null
+    }
+   },
+   "text": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Label text": null,
+     "Placeholder text": "Placeholder"
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Label text": null,
+     "Placeholder text": "md.sys.typescale.body-large"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Label text": null,
+     "Placeholder text": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Label text": null,
+     "Placeholder text": "width_and_height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": null,
+     "Label text": null,
+     "Placeholder text": {
+      "characters": "Placeholder text"
+     }
+    }
+   }
+  },
+  "Container/Body/Configuration/Input text": {
+   "type": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "TEXT",
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "x": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "y": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 0,
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "width": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 39,
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "height": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": 24,
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "hug hug",
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "md.sys.color.on-surface",
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "text": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "Input",
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "md.sys.typescale.body-large",
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "center",
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": "width_and_height",
+     "Label text": null,
+     "Placeholder text": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Configuration"
+    ],
+    "values": {
+     "Input text": {
+      "characters": "Input text"
+     },
+     "Label text": null,
+     "Placeholder text": null
+    }
+   }
+  },
+  "Container/Body/Configuration/Caret": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": null,
+     "Focused": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "State",
+     "Configuration"
+    ],
+    "values": {
+     "Enabled | Input text": null,
+     "Hovered | Input text": null,
+     "Error | Input text": null,
+     "Disabled | Input text": null,
+     "Enabled | Label text": null,
+     "Hovered | Label text": null,
+     "Error | Label text": null,
+     "Disabled | Label text": null,
+     "Enabled | Placeholder text": null,
+     "Hovered | Placeholder text": null,
+     "Error | Placeholder text": null,
+     "Disabled | Placeholder text": null,
+     "Focused | Input text": 39,
+     "Focused | Placeholder text": 0,
+     "Focused | Label text": 0
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": null,
+     "Focused": 2
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": null,
+     "Focused": 1
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": null,
+     "Focused": 20
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": null,
+     "Focused": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": null,
+     "Focused": true
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": null,
+     "Focused": "md.sys.color.primary"
+    }
+   }
+  },
+  "Container/Trailing icon wrapper": {
+   "type": "FRAME",
+   "x": 170,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "bindings": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": {
+      "visible": "Show trailing icon"
+     },
+     "Filled | Hovered": {
+      "visible": "Show trailing icon"
+     },
+     "Filled | Error": null,
+     "Filled | Disabled": {
+      "visible": "Show trailing icon"
+     },
+     "Outlined | Enabled": {
+      "visible": "Show trailing icon"
+     },
+     "Outlined | Hovered": {
+      "visible": "Show trailing icon"
+     },
+     "Outlined | Error": {
+      "visible": "Show trailing icon"
+     },
+     "Outlined | Disabled": {
+      "visible": "Show trailing icon"
+     },
+     "Filled | Focused": {
+      "visible": "Show trailing icon"
+     },
+     "Outlined | Focused": {
+      "visible": "Show trailing icon"
+     }
+    }
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": "0.38",
+     "Focused": null
+    }
+   }
+  },
+  "Container/Trailing icon wrapper/Trailing icon target": {
+   "type": "FRAME",
+   "x": -12,
+   "y": -12,
+   "width": 48,
+   "height": 48,
+   "constraints": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": "min min",
+     "Filled | Hovered": "min min",
+     "Filled | Error": "min min",
+     "Filled | Disabled": "min min",
+     "Outlined | Enabled": "min min",
+     "Outlined | Hovered": "min min",
+     "Outlined | Error": "center center",
+     "Outlined | Disabled": "min min",
+     "Filled | Focused": "min min",
+     "Outlined | Focused": "min min"
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": null,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": "row",
+     "Outlined | Hovered": "row",
+     "Outlined | Error": null,
+     "Outlined | Disabled": "row",
+     "Filled | Focused": null,
+     "Outlined | Focused": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": null,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": "0 0 0 0",
+     "Outlined | Hovered": "0 0 0 0",
+     "Outlined | Error": null,
+     "Outlined | Disabled": "0 0 0 0",
+     "Filled | Focused": null,
+     "Outlined | Focused": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": null,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": 0,
+     "Outlined | Hovered": 0,
+     "Outlined | Error": null,
+     "Outlined | Disabled": 0,
+     "Filled | Focused": null,
+     "Outlined | Focused": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": null,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": "center",
+     "Outlined | Hovered": "center",
+     "Outlined | Error": null,
+     "Outlined | Disabled": "center",
+     "Filled | Focused": null,
+     "Outlined | Focused": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": null,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": "center",
+     "Outlined | Hovered": "center",
+     "Outlined | Error": null,
+     "Outlined | Disabled": "center",
+     "Filled | Focused": null,
+     "Outlined | Focused": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": null,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": "fixed fixed",
+     "Outlined | Hovered": "fixed fixed",
+     "Outlined | Error": null,
+     "Outlined | Disabled": "fixed fixed",
+     "Filled | Focused": null,
+     "Outlined | Focused": "fixed fixed"
+    }
+   }
+  },
+  "Container/Trailing icon wrapper/Trailing icon target/Icon": {
+   "type": "INSTANCE",
+   "x": 12,
+   "y": 12,
+   "width": 24,
+   "height": 24,
+   "constraints": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": "min min",
+     "Filled | Hovered": "min min",
+     "Filled | Error": "min min",
+     "Filled | Disabled": "min min",
+     "Outlined | Enabled": null,
+     "Outlined | Hovered": null,
+     "Outlined | Error": "min min",
+     "Outlined | Disabled": null,
+     "Filled | Focused": "min min",
+     "Outlined | Focused": null
+    }
+   },
+   "clip": true,
+   "icon": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "cancel",
+     "Hovered": "cancel",
+     "Error": "error",
+     "Disabled": "cancel",
+     "Focused": "cancel"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.color.on-surface-variant",
+     "Hovered": "md.sys.color.on-surface-variant",
+     "Error": "md.sys.color.error",
+     "Disabled": "md.sys.color.on-surface",
+     "Focused": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": {
+      "mainComponent": "Trailing icon"
+     },
+     "Hovered": {
+      "mainComponent": "Trailing icon"
+     },
+     "Error": null,
+     "Disabled": {
+      "mainComponent": "Trailing icon"
+     },
+     "Focused": {
+      "mainComponent": "Trailing icon"
+     }
+    }
+   },
+   "sizing": {
+    "by": [
+     "Style",
+     "State"
+    ],
+    "values": {
+     "Filled | Enabled": null,
+     "Filled | Hovered": null,
+     "Filled | Error": null,
+     "Filled | Disabled": null,
+     "Outlined | Enabled": "fixed fixed",
+     "Outlined | Hovered": "fixed fixed",
+     "Outlined | Error": null,
+     "Outlined | Disabled": "fixed fixed",
+     "Filled | Focused": null,
+     "Outlined | Focused": "fixed fixed"
+    }
+   }
+  },
+  "Supporting text container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 58,
+   "width": 210,
+   "height": 12,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "bindings": {
+    "visible": "Show supporting text"
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": null,
+     "Disabled": "0.38",
+     "Focused": null
+    }
+   }
+  },
+  "Supporting text container/Error text": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": "TEXT",
+     "Disabled": null,
+     "Focused": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": 16,
+     "Disabled": null,
+     "Focused": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": 0,
+     "Disabled": null,
+     "Focused": null
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": 137,
+     "Disabled": null,
+     "Focused": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": 12,
+     "Disabled": null,
+     "Focused": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": "fill fixed",
+     "Disabled": null,
+     "Focused": null
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": "md.sys.color.error",
+     "Disabled": null,
+     "Focused": null
+    }
+   },
+   "text": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": "Supporting text",
+     "Disabled": null,
+     "Focused": null
+    }
+   },
+   "typography": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": "md.sys.typescale.label-small",
+     "Disabled": null,
+     "Focused": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Error": {
+      "characters": "Supporting text"
+     },
+     "Disabled": null,
+     "Focused": null
+    }
+   }
+  },
+  "Supporting text container/Supporting text": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "TEXT",
+     "Hovered": "TEXT",
+     "Error": null,
+     "Disabled": "TEXT",
+     "Focused": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": 16,
+     "Hovered": 16,
+     "Error": null,
+     "Disabled": 16,
+     "Focused": 16
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": 0,
+     "Hovered": 0,
+     "Error": null,
+     "Disabled": 0,
+     "Focused": 0
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": 137,
+     "Hovered": 137,
+     "Error": null,
+     "Disabled": 137,
+     "Focused": 137
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": 12,
+     "Hovered": 12,
+     "Error": null,
+     "Disabled": 12,
+     "Focused": 12
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "fill fixed",
+     "Hovered": "fill fixed",
+     "Error": null,
+     "Disabled": "fill fixed",
+     "Focused": "fill fixed"
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.color.on-surface-variant",
+     "Hovered": "md.sys.color.on-surface-variant",
+     "Error": null,
+     "Disabled": "md.sys.color.on-surface",
+     "Focused": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "Supporting text",
+     "Hovered": "Supporting text",
+     "Error": null,
+     "Disabled": "Supporting text",
+     "Focused": "Supporting text"
+    }
+   },
+   "typography": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.typescale.label-small",
+     "Hovered": "md.sys.typescale.label-small",
+     "Error": null,
+     "Disabled": "md.sys.typescale.label-small",
+     "Focused": "md.sys.typescale.label-small"
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": {
+      "characters": "Supporting text"
+     },
+     "Hovered": {
+      "characters": "Supporting text"
+     },
+     "Error": null,
+     "Disabled": {
+      "characters": "Supporting text"
+     },
+     "Focused": {
+      "characters": "Supporting text"
+     }
+    }
+   }
+  },
+  "Supporting text container/Character count text": {
+   "type": "TEXT",
+   "x": 169,
+   "y": 0,
+   "width": 25,
+   "height": 12,
+   "sizing": "fixed fixed",
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.color.on-surface-variant",
+     "Hovered": "md.sys.color.on-surface-variant",
+     "Error": "md.sys.color.error",
+     "Disabled": "md.sys.color.on-surface",
+     "Focused": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": "5/20",
+   "typography": "md.sys.typescale.label-small",
+   "bindings": {
+    "visible": "Show character count",
+    "characters": "Character count text"
+   }
+  }
+ }
+}

@@ -1,0 +1,2449 @@
+{
+ "name": "XR/XR Toolbar",
+ "figma": {
+  "id": "58823:1688",
+  "key": "312dbbabcb60551263c07ebb73a121b656cb0c41",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58823-1688"
+ },
+ "props": {
+  "Show spatial FAB": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Content": {
+   "type": "SLOT"
+  },
+  "Elevation": {
+   "type": "VARIANT",
+   "default": "Surface container",
+   "options": [
+    "Surface container",
+    "Surface container high",
+    "Surface container highest",
+    "Tertiary container"
+   ]
+  },
+  "Orientation": {
+   "type": "VARIANT",
+   "default": "Horizontal",
+   "options": [
+    "Horizontal",
+    "Vertical"
+   ]
+  }
+ },
+ "axes": [
+  "Elevation",
+  "Orientation"
+ ],
+ "defaultVariant": {
+  "Elevation": "Surface container",
+  "Orientation": "Horizontal"
+ },
+ "variants": [
+  {
+   "id": "58823:1689",
+   "values": {
+    "Elevation": "Surface container",
+    "Orientation": "Horizontal"
+   },
+   "size": [
+    292,
+    72
+   ]
+  },
+  {
+   "id": "58823:1698",
+   "values": {
+    "Elevation": "Surface container high",
+    "Orientation": "Horizontal"
+   },
+   "size": [
+    292,
+    72
+   ]
+  },
+  {
+   "id": "58823:1707",
+   "values": {
+    "Elevation": "Surface container highest",
+    "Orientation": "Horizontal"
+   },
+   "size": [
+    292,
+    72
+   ]
+  },
+  {
+   "id": "58823:1716",
+   "values": {
+    "Elevation": "Tertiary container",
+    "Orientation": "Horizontal"
+   },
+   "size": [
+    292,
+    72
+   ]
+  },
+  {
+   "id": "58823:1725",
+   "values": {
+    "Elevation": "Surface container",
+    "Orientation": "Vertical"
+   },
+   "size": [
+    72,
+    292
+   ]
+  },
+  {
+   "id": "58823:1734",
+   "values": {
+    "Elevation": "Surface container high",
+    "Orientation": "Vertical"
+   },
+   "size": [
+    72,
+    292
+   ]
+  },
+  {
+   "id": "58823:1743",
+   "values": {
+    "Elevation": "Surface container highest",
+    "Orientation": "Vertical"
+   },
+   "size": [
+    72,
+    292
+   ]
+  },
+  {
+   "id": "58823:1752",
+   "values": {
+    "Elevation": "Tertiary container",
+    "Orientation": "Vertical"
+   },
+   "size": [
+    72,
+    292
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 292,
+     "Vertical": 72
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 72,
+     "Vertical": 292
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": "row",
+     "Vertical": "column"
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Toolbar": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 228,
+     "Vertical": 72
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 72,
+     "Vertical": 228
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": "row",
+     "Vertical": "column"
+    }
+   },
+   "layout.padding": "12 12 12 12",
+   "layout.gap": 4,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "shape": 72,
+   "fill": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.surface-container",
+     "Surface container high": "md.sys.color.surface-container-highest",
+     "Surface container highest": "md.sys.color.surface-container-highest",
+     "Tertiary container": "md.sys.color.tertiary-container"
+    }
+   }
+  },
+  "Toolbar/Content": {
+   "type": "SLOT",
+   "x": 12,
+   "y": 12,
+   "width": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 204,
+     "Vertical": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 48,
+     "Vertical": 204
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": "row",
+     "Vertical": "column"
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": "hug fixed",
+     "Vertical": "fixed hug"
+    }
+   },
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Toolbar/Content/Slot 01": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "ref": "XR/Building Blocks/Surface/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled"
+      }
+     },
+     "Surface container high": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled"
+      }
+     },
+     "Surface container highest": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled"
+      }
+     },
+     "Tertiary container": {
+      "ref": "XR/Building Blocks/Tertiary container/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "True",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Surface container high": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Surface container highest": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "True",
+      "State": "Enabled"
+     },
+     "Tertiary container": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Selected": "True",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 01/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.secondary-container",
+     "Surface container high": "md.sys.color.secondary-fixed-dim",
+     "Surface container highest": "md.sys.color.secondary-fixed-dim",
+     "Tertiary container": "md.sys.color.tertiary-fixed-dim"
+    }
+   }
+  },
+  "Toolbar/Content/Slot 01/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Toolbar/Content/Slot 01/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 7.8,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8.25,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": true,
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "center center",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "0",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars",
+     "Surface container high": "stars_filled",
+     "Surface container highest": "stars_filled",
+     "Tertiary container": "stars_filled"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-surface-variant",
+     "Surface container high": "md.sys.color.on-secondary-fixed",
+     "Surface container highest": "md.sys.color.on-secondary-fixed",
+     "Tertiary container": "md.sys.color.on-tertiary-fixed"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 01/Content/State-layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 7.8,
+     "Surface container highest": 7.8,
+     "Tertiary container": 7.8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 7.75,
+     "Surface container highest": 7.75,
+     "Tertiary container": 7.75
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars_filled",
+     "Surface container high": "stars",
+     "Surface container highest": "stars",
+     "Tertiary container": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-secondary-container",
+     "Surface container high": "md.sys.color.on-surface-variant",
+     "Surface container highest": "md.sys.color.on-surface-variant",
+     "Tertiary container": "md.sys.color.on-tertiary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon"
+     }
+    }
+   },
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": true,
+     "Surface container highest": true,
+     "Tertiary container": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "center center",
+     "Surface container highest": "center center",
+     "Tertiary container": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "0",
+     "Surface container highest": "0",
+     "Tertiary container": "0"
+    }
+   }
+  },
+  "Toolbar/Content/Slot 02": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 52,
+     "Vertical": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 0,
+     "Vertical": 52
+    }
+   },
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "ref": "XR/Building Blocks/Surface/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Surface container high": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Surface container highest": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Tertiary container": {
+      "ref": "XR/Building Blocks/Tertiary container/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Surface container high": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Surface container highest": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Tertiary container": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 02/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Toolbar/Content/Slot 02/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Toolbar/Content/Slot 02/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 7.8,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 7.75,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": true,
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "center center",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "0",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars_filled",
+     "Surface container high": "stars",
+     "Surface container highest": "stars",
+     "Tertiary container": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-secondary-container",
+     "Surface container high": "md.sys.color.on-surface-variant",
+     "Surface container highest": "md.sys.color.on-surface-variant",
+     "Tertiary container": "md.sys.color.on-tertiary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 02/Content/State-layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 7.8,
+     "Surface container highest": 7.8,
+     "Tertiary container": 7.8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 8.25,
+     "Surface container highest": 8.25,
+     "Tertiary container": 8.25
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars",
+     "Surface container high": "stars_filled",
+     "Surface container highest": "stars_filled",
+     "Tertiary container": "stars_filled"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-surface-variant",
+     "Surface container high": "md.sys.color.on-secondary-fixed",
+     "Surface container highest": "md.sys.color.on-secondary-fixed",
+     "Tertiary container": "md.sys.color.on-tertiary-fixed"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   },
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": true,
+     "Surface container highest": true,
+     "Tertiary container": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "center center",
+     "Surface container highest": "center center",
+     "Tertiary container": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "0",
+     "Surface container highest": "0",
+     "Tertiary container": "0"
+    }
+   }
+  },
+  "Toolbar/Content/Slot 03": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 104,
+     "Vertical": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 0,
+     "Vertical": 104
+    }
+   },
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "ref": "XR/Building Blocks/Surface/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Surface container high": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Surface container highest": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Tertiary container": {
+      "ref": "XR/Building Blocks/Tertiary container/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Surface container high": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Surface container highest": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Tertiary container": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 03/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Toolbar/Content/Slot 03/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Toolbar/Content/Slot 03/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 7.8,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 7.75,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": true,
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "center center",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "0",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars_filled",
+     "Surface container high": "stars",
+     "Surface container highest": "stars",
+     "Tertiary container": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-secondary-container",
+     "Surface container high": "md.sys.color.on-surface-variant",
+     "Surface container highest": "md.sys.color.on-surface-variant",
+     "Tertiary container": "md.sys.color.on-tertiary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 03/Content/State-layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 7.8,
+     "Surface container highest": 7.8,
+     "Tertiary container": 7.8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 8.25,
+     "Surface container highest": 8.25,
+     "Tertiary container": 8.25
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars",
+     "Surface container high": "stars_filled",
+     "Surface container highest": "stars_filled",
+     "Tertiary container": "stars_filled"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-surface-variant",
+     "Surface container high": "md.sys.color.on-secondary-fixed",
+     "Surface container highest": "md.sys.color.on-secondary-fixed",
+     "Tertiary container": "md.sys.color.on-tertiary-fixed"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   },
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": true,
+     "Surface container highest": true,
+     "Tertiary container": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "center center",
+     "Surface container highest": "center center",
+     "Tertiary container": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "0",
+     "Surface container highest": "0",
+     "Tertiary container": "0"
+    }
+   }
+  },
+  "Toolbar/Content/Slot 04": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 156,
+     "Vertical": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 0,
+     "Vertical": 156
+    }
+   },
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "ref": "XR/Building Blocks/Surface/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Surface container high": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Surface container highest": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Tertiary container": {
+      "ref": "XR/Building Blocks/Tertiary container/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Surface container high": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Surface container highest": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Tertiary container": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 04/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Toolbar/Content/Slot 04/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Toolbar/Content/Slot 04/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 7.8,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 7.75,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": true,
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "center center",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "0",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars_filled",
+     "Surface container high": "stars",
+     "Surface container highest": "stars",
+     "Tertiary container": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-secondary-container",
+     "Surface container high": "md.sys.color.on-surface-variant",
+     "Surface container highest": "md.sys.color.on-surface-variant",
+     "Tertiary container": "md.sys.color.on-tertiary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 04/Content/State-layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 7.8,
+     "Surface container highest": 7.8,
+     "Tertiary container": 7.8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 8.25,
+     "Surface container highest": 8.25,
+     "Tertiary container": 8.25
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars",
+     "Surface container high": "stars_filled",
+     "Surface container highest": "stars_filled",
+     "Tertiary container": "stars_filled"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-surface-variant",
+     "Surface container high": "md.sys.color.on-secondary-fixed",
+     "Surface container highest": "md.sys.color.on-secondary-fixed",
+     "Tertiary container": "md.sys.color.on-tertiary-fixed"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   },
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": true,
+     "Surface container highest": true,
+     "Tertiary container": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "center center",
+     "Surface container highest": "center center",
+     "Tertiary container": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "0",
+     "Surface container highest": "0",
+     "Tertiary container": "0"
+    }
+   }
+  },
+  "Toolbar/Content/Slot 05": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 208,
+     "Vertical": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 0,
+     "Vertical": 208
+    }
+   },
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "ref": "XR/Building Blocks/Surface/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Surface container high": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Surface container highest": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Tertiary container": {
+      "ref": "XR/Building Blocks/Tertiary container/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Surface container high": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Surface container highest": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Tertiary container": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 05/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Toolbar/Content/Slot 05/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Toolbar/Content/Slot 05/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 7.8,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 7.75,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": true,
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "center center",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "0",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars_filled",
+     "Surface container high": "stars",
+     "Surface container highest": "stars",
+     "Tertiary container": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-secondary-container",
+     "Surface container high": "md.sys.color.on-surface-variant",
+     "Surface container highest": "md.sys.color.on-surface-variant",
+     "Tertiary container": "md.sys.color.on-tertiary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 05/Content/State-layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 7.8,
+     "Surface container highest": 7.8,
+     "Tertiary container": 7.8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 8.25,
+     "Surface container highest": 8.25,
+     "Tertiary container": 8.25
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars",
+     "Surface container high": "stars_filled",
+     "Surface container highest": "stars_filled",
+     "Tertiary container": "stars_filled"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-surface-variant",
+     "Surface container high": "md.sys.color.on-secondary-fixed",
+     "Surface container highest": "md.sys.color.on-secondary-fixed",
+     "Tertiary container": "md.sys.color.on-tertiary-fixed"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   },
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": true,
+     "Surface container highest": true,
+     "Tertiary container": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "center center",
+     "Surface container highest": "center center",
+     "Tertiary container": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "0",
+     "Surface container highest": "0",
+     "Tertiary container": "0"
+    }
+   }
+  },
+  "Toolbar/Content/Slot 06": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 260,
+     "Vertical": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 0,
+     "Vertical": 260
+    }
+   },
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "ref": "XR/Building Blocks/Surface/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Surface container high": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Surface container highest": {
+      "ref": "XR/Building Blocks/Surface high/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     },
+     "Tertiary container": {
+      "ref": "XR/Building Blocks/Tertiary container/Icon button toggleable",
+      "page": "Toolbars",
+      "variant": {
+       "Selected": "False",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Surface container high": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Surface container highest": {
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     },
+     "Tertiary container": {
+      "Icon (selected)": "stars_filled",
+      "Show focus indicator": false,
+      "Icon": "stars",
+      "Selected": "False",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 06/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Toolbar/Content/Slot 06/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Toolbar/Content/Slot 06/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 7.8,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 7.75,
+     "Surface container high": 8,
+     "Surface container highest": 8,
+     "Tertiary container": 8
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": true,
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "center center",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "0",
+     "Surface container high": null,
+     "Surface container highest": null,
+     "Tertiary container": null
+    }
+   },
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars_filled",
+     "Surface container high": "stars",
+     "Surface container highest": "stars",
+     "Tertiary container": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-secondary-container",
+     "Surface container high": "md.sys.color.on-surface-variant",
+     "Surface container highest": "md.sys.color.on-surface-variant",
+     "Tertiary container": "md.sys.color.on-tertiary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Toolbar/Content/Slot 06/Content/State-layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 7.8,
+     "Surface container highest": 7.8,
+     "Tertiary container": 7.8
+    }
+   },
+   "y": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": 8,
+     "Surface container high": 8.25,
+     "Surface container highest": 8.25,
+     "Tertiary container": 8.25
+    }
+   },
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "stars",
+     "Surface container high": "stars_filled",
+     "Surface container highest": "stars_filled",
+     "Tertiary container": "stars_filled"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-surface-variant",
+     "Surface container high": "md.sys.color.on-secondary-fixed",
+     "Surface container highest": "md.sys.color.on-secondary-fixed",
+     "Tertiary container": "md.sys.color.on-tertiary-fixed"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "mainComponent": "Icon"
+     },
+     "Surface container high": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Surface container highest": {
+      "mainComponent": "Icon (selected)"
+     },
+     "Tertiary container": {
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   },
+   "absolute": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": true,
+     "Surface container highest": true,
+     "Tertiary container": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "center center",
+     "Surface container highest": "center center",
+     "Tertiary container": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": null,
+     "Surface container high": "0",
+     "Surface container highest": "0",
+     "Tertiary container": "0"
+    }
+   }
+  },
+  "FAB": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 236,
+     "Vertical": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": 8,
+     "Vertical": 236
+    }
+   },
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.large (16)",
+   "fill": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.tertiary-container",
+     "Surface container high": "md.sys.color.tertiary-fixed-dim",
+     "Surface container highest": "md.sys.color.tertiary-fixed-dim",
+     "Tertiary container": "md.sys.color.primary"
+    }
+   },
+   "component": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "ref": "FAB",
+      "page": "Buttons",
+      "variant": {
+       "Size": "Default",
+       "Color": "Tertiary container",
+       "State": "Enabled"
+      }
+     },
+     "Surface container high": {
+      "ref": "FAB",
+      "page": "Buttons",
+      "variant": {
+       "Size": "Default",
+       "Color": "Tertiary container",
+       "State": "Enabled"
+      }
+     },
+     "Surface container highest": {
+      "ref": "FAB",
+      "page": "Buttons",
+      "variant": {
+       "Size": "Default",
+       "Color": "Tertiary container",
+       "State": "Enabled"
+      }
+     },
+     "Tertiary container": {
+      "ref": "FAB",
+      "page": "Buttons",
+      "variant": {
+       "Size": "Default",
+       "Color": "Primary",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": {
+      "Icon": "stars_filled",
+      "Show focus indicator": false,
+      "Size": "Default",
+      "Color": "Tertiary container",
+      "State": "Enabled"
+     },
+     "Surface container high": {
+      "Icon": "stars_filled",
+      "Show focus indicator": false,
+      "Size": "Default",
+      "Color": "Tertiary container",
+      "State": "Enabled"
+     },
+     "Surface container highest": {
+      "Icon": "stars_filled",
+      "Show focus indicator": false,
+      "Size": "Default",
+      "Color": "Tertiary container",
+      "State": "Enabled"
+     },
+     "Tertiary container": {
+      "Icon": "stars_filled",
+      "Show focus indicator": false,
+      "Size": "Default",
+      "Color": "Primary",
+      "State": "Enabled"
+     }
+    }
+   },
+   "bindings": {
+    "visible": "Show spatial FAB"
+   }
+  },
+  "FAB/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "hug fixed",
+   "shape": "md.sys.shape.corner.large (16)"
+  },
+  "FAB/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 16,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "icon": "stars_filled",
+   "icon.color": {
+    "by": [
+     "Elevation"
+    ],
+    "values": {
+     "Surface container": "md.sys.color.on-tertiary-container",
+     "Surface container high": "md.sys.color.on-tertiary-fixed",
+     "Surface container highest": "md.sys.color.on-tertiary-fixed",
+     "Tertiary container": "md.sys.color.on-primary"
+    }
+   },
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  }
+ }
+}

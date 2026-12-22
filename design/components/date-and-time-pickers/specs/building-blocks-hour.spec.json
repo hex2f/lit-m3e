@@ -1,0 +1,455 @@
+{
+ "name": "Building Blocks/Hour",
+ "figma": {
+  "id": "59452:5434",
+  "key": "71b966fc1c6fc47f7d2b904aa72006e53f7ce5fe",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59452-5434"
+ },
+ "description": "Hour line building block",
+ "props": {
+  "Value": {
+   "type": "TEXT",
+   "default": "00"
+  },
+  "Selected": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "False",
+    "True"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "enabled",
+   "options": [
+    "enabled",
+    "hovered",
+    "focused"
+   ]
+  }
+ },
+ "axes": [
+  "Selected",
+  "State"
+ ],
+ "defaultVariant": {
+  "Selected": "False",
+  "State": "enabled"
+ },
+ "variants": [
+  {
+   "id": "59452:5435",
+   "values": {
+    "Selected": "True",
+    "State": "focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "59452:5440",
+   "values": {
+    "Selected": "True",
+    "State": "hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "59452:5445",
+   "values": {
+    "Selected": "True",
+    "State": "enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "59452:5450",
+   "values": {
+    "Selected": "False",
+    "State": "focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "59452:5454",
+   "values": {
+    "Selected": "False",
+    "State": "hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "59452:5458",
+   "values": {
+    "Selected": "False",
+    "State": "enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour line": {
+   "type": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "INSTANCE",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 48,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 48,
+     "False": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "fixed fixed",
+     "False": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": true,
+     "False": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "scale scale",
+     "False": null
+    }
+   },
+   "component": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": {
+      "ref": "Building Blocks/Hour line",
+      "page": "Date & time pickers",
+      "variant": {
+       "Line-angle": "1"
+      }
+     },
+     "False": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": {
+      "Line-angle": "1"
+     },
+     "False": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": true,
+     "False": null
+    }
+   }
+  },
+  "Hour line/Line": {
+   "type": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "LINE",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": -26.5,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 111.5,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 104,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "scale scale",
+     "False": null
+    }
+   },
+   "rotation": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 60,
+     "False": null
+    }
+   },
+   "mirrored": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": true,
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.primary",
+     "False": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.primary",
+     "False": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 2,
+     "False": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "path.stroke": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": [
+      "M0 -1 L0 0 L104 0 L104 -1 L104 -2 L0 -2 L0 -1 Z"
+     ],
+     "False": null
+    }
+   }
+  },
+  "container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | focused": true,
+     "True | hovered": true,
+     "True | enabled": true,
+     "False | focused": true,
+     "False | hovered": true,
+     "False | enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | focused": "full (100)",
+     "True | hovered": "full (100)",
+     "True | enabled": "full (100)",
+     "False | focused": "full (100)",
+     "False | hovered": "full (100)",
+     "False | enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.primary",
+     "False": null
+    }
+   }
+  },
+  "container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | focused": "md.sys.color.on-primary@10%",
+     "True | hovered": "md.sys.color.on-primary@8%",
+     "True | enabled": null,
+     "False | focused": "md.sys.color.on-surface@10%",
+     "False | hovered": "md.sys.color.on-surface@8%",
+     "False | enabled": null
+    }
+   }
+  },
+  "container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.on-primary",
+     "False": "md.sys.color.on-surface"
+    }
+   },
+   "text": "00",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Value"
+   }
+  }
+ }
+}

@@ -1,0 +1,1791 @@
+{
+ "name": ".Building Blocks/Clock face - 24 hour (baseline)",
+ "figma": {
+  "id": "54504:34071",
+  "key": "618942d4902b829cd9dc0de9bfa50a5d4178d35b",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=54504-34071"
+ },
+ "section": "Baseline",
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "54504:34071",
+   "size": [
+    256,
+    256
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 256,
+   "height": 256,
+   "sizing": "fixed fixed",
+   "shape": "full (500)",
+   "fill": "md.sys.color.surface-container-highest"
+  },
+  "Hour 24": {
+   "type": "INSTANCE",
+   "x": 104,
+   "y": 30,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "24",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 24/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 24/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 24/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "24",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 23": {
+   "type": "INSTANCE",
+   "x": 70,
+   "y": 40,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "23",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 23/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 23/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 23/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "23",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 22": {
+   "type": "INSTANCE",
+   "x": 41,
+   "y": 66,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "22",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 22/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 22/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 22/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "22",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 21": {
+   "type": "INSTANCE",
+   "x": 30,
+   "y": 104,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "21",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 21/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 21/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 21/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "21",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 20": {
+   "type": "INSTANCE",
+   "x": 41,
+   "y": 141,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "True",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour text": "20",
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Selected": "True",
+    "State": "Enabled"
+   }
+  },
+  "Hour 20/.Building Blocks-hour-line (baseline)": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/hour-line (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Line-angle": "20"
+    }
+   },
+   "component.props": {
+    "Line-angle": "20"
+   },
+   "bindings": {
+    "mainComponent": "Hour Line"
+   }
+  },
+  "Hour 20/.Building Blocks-hour-line (baseline)/Line": {
+   "type": "LINE",
+   "x": 89,
+   "y": -15,
+   "width": 75.8,
+   "height": 0,
+   "constraints": "scale scale",
+   "rotation": -149.04,
+   "fill": "md.sys.color.primary",
+   "stroke": "md.sys.color.primary",
+   "stroke.width": 2,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -1 L0 0 L75.8024 0 L75.8024 -1 L75.8024 -2 L0 -2 L0 -1 Z"
+   ]
+  },
+  "Hour 20/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary"
+  },
+  "Hour 20/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 20/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-primary",
+   "text": "20",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 19": {
+   "type": "INSTANCE",
+   "x": 70,
+   "y": 166,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "19",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 19/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 19/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 19/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "19",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 18": {
+   "type": "INSTANCE",
+   "x": 104,
+   "y": 178,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "18",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 18/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 18/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 18/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "18",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 17": {
+   "type": "INSTANCE",
+   "x": 142,
+   "y": 166,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "17",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 17/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 17/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 17/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "17",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 16": {
+   "type": "INSTANCE",
+   "x": 172,
+   "y": 141,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "16",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 16/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 16/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 16/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "16",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 15": {
+   "type": "INSTANCE",
+   "x": 177,
+   "y": 104,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "15",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 15/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 15/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 15/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "15",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 14": {
+   "type": "INSTANCE",
+   "x": 168,
+   "y": 66,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "14",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 14/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 14/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 14/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "14",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 13": {
+   "type": "INSTANCE",
+   "x": 141,
+   "y": 40,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "13",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 13/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 13/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 13/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "13",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 12": {
+   "type": "INSTANCE",
+   "x": 104,
+   "y": 2,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "12",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 12/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 12/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 12/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "12",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 11": {
+   "type": "INSTANCE",
+   "x": 54,
+   "y": 16,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "11",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 11/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 11/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 11/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "11",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 10": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 54,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "10",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 10/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 10/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 10/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "10",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 9": {
+   "type": "INSTANCE",
+   "x": 2,
+   "y": 104,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "9",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 9/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 9/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 9/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 19.5,
+   "y": 12,
+   "width": 9,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "9",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 8": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 154,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "8",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 8/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 8/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 8/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 19.5,
+   "y": 12,
+   "width": 9,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "8",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 7": {
+   "type": "INSTANCE",
+   "x": 54,
+   "y": 192,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "7",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 7/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 7/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 7/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 19.5,
+   "y": 12,
+   "width": 9,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "7",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 6": {
+   "type": "INSTANCE",
+   "x": 104,
+   "y": 206,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "6",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 6/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 6/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 6/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 19.5,
+   "y": 12,
+   "width": 9,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "6",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 5": {
+   "type": "INSTANCE",
+   "x": 154,
+   "y": 192,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "5",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 5/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 5/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 5/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 19.5,
+   "y": 12,
+   "width": 9,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "5",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 4": {
+   "type": "INSTANCE",
+   "x": 192,
+   "y": 154,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "4",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 4/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 4/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 4/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 19.5,
+   "y": 12,
+   "width": 9,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "4",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 3": {
+   "type": "INSTANCE",
+   "x": 206,
+   "y": 104,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "3",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 3/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 3/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 3/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 19.5,
+   "y": 12,
+   "width": 9,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "3",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 2": {
+   "type": "INSTANCE",
+   "x": 192,
+   "y": 54,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "2",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 2/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 2/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 2/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 19.5,
+   "y": 12,
+   "width": 9,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "2",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Hour 1": {
+   "type": "INSTANCE",
+   "x": 154,
+   "y": 16,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale",
+   "component": {
+    "ref": ".Building Blocks/Hour (baseline)",
+    "page": "Date & time pickers",
+    "variant": {
+     "Selected": "False",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Hour Line": ".Building Blocks/hour-line (baseline)",
+    "Hour text": "1",
+    "Selected": "False",
+    "State": "Enabled"
+   }
+  },
+  "Hour 1/container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Hour 1/container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Hour 1/container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 19.5,
+   "y": 12,
+   "width": 9,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "1",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  },
+  "Center Ellipse": {
+   "type": "ELLIPSE",
+   "x": 124,
+   "y": 132,
+   "width": 8,
+   "height": 8,
+   "constraints": "scale scale",
+   "rotation": 90,
+   "fill": "md.sys.color.primary",
+   "stroke": "md.sys.color.primary",
+   "stroke.width": 1,
+   "stroke.align": "inside"
+  }
+ }
+}

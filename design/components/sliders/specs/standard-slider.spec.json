@@ -1,0 +1,6252 @@
+{
+ "name": "Standard slider",
+ "figma": {
+  "id": "58008:10356",
+  "key": "8a36e1bf4d9236415738caaf81a214cdbbe0c7cf",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58008-10356"
+ },
+ "description": "Standard sliders can be freely dragged to any value in the range. A slider can be either continuous or discrete.",
+ "docs": [
+  "https://m3.material.io/components/sliders/overview"
+ ],
+ "props": {
+  "Show value indicator": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Show stops": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "volume_up"
+  },
+  "Show icon": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Orientation": {
+   "type": "VARIANT",
+   "default": "Horizontal",
+   "options": [
+    "Horizontal",
+    "Vertical"
+   ]
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "XSmall",
+   "options": [
+    "Large",
+    "XLarge",
+    "Medium",
+    "Small",
+    "XSmall"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Pressed",
+    "Disabled"
+   ]
+  },
+  "Value": {
+   "type": "VARIANT",
+   "default": "50",
+   "options": [
+    "0",
+    "50",
+    "100"
+   ]
+  }
+ },
+ "axes": [
+  "Orientation",
+  "Size",
+  "State",
+  "Value"
+ ],
+ "defaultVariant": {
+  "Orientation": "Horizontal",
+  "Size": "XSmall",
+  "State": "Enabled",
+  "Value": "50"
+ },
+ "variants": [
+  {
+   "id": "58008:10357",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Enabled",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10362",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Enabled",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10366",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Enabled",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10370",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Hovered",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10375",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Hovered",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10379",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Hovered",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10383",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Pressed",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10389",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Pressed",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10394",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Pressed",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10399",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Disabled",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10404",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Disabled",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10408",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XSmall",
+    "State": "Disabled",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10412",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Enabled",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10417",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Enabled",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10421",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Enabled",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10425",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Hovered",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10430",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Hovered",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10434",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Hovered",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10438",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Pressed",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10444",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Pressed",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10449",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Pressed",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10454",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Disabled",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10459",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Disabled",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10463",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Small",
+    "State": "Disabled",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    44
+   ]
+  },
+  {
+   "id": "58008:10467",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Enabled",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10473",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Enabled",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10478",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Enabled",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10483",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Hovered",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10489",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Hovered",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10494",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Hovered",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10499",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Pressed",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10506",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Pressed",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10512",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Pressed",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10518",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Disabled",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10524",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Disabled",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10529",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Medium",
+    "State": "Disabled",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    52
+   ]
+  },
+  {
+   "id": "58008:10534",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Enabled",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10540",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Enabled",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10545",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Enabled",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10550",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Hovered",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10556",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Hovered",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10561",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Hovered",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10566",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Pressed",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10573",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Pressed",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10579",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Pressed",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10585",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Disabled",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10591",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Disabled",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10596",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "Large",
+    "State": "Disabled",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    68
+   ]
+  },
+  {
+   "id": "58008:10601",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Enabled",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    108
+   ]
+  },
+  {
+   "id": "58008:10607",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Enabled",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    108
+   ]
+  },
+  {
+   "id": "58008:10612",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Enabled",
+    "Value": "0"
+   },
+   "size": [
+    360,
+    108
+   ]
+  },
+  {
+   "id": "58008:10617",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Hovered",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    108
+   ]
+  },
+  {
+   "id": "58008:10623",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Hovered",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    108
+   ]
+  },
+  {
+   "id": "58008:10628",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Hovered",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    108
+   ]
+  },
+  {
+   "id": "58008:10633",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Pressed",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    108
+   ]
+  },
+  {
+   "id": "58008:10640",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Pressed",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    108
+   ]
+  },
+  {
+   "id": "58008:10646",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Pressed",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    108
+   ]
+  },
+  {
+   "id": "58008:10652",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Disabled",
+    "Value": "50"
+   },
+   "size": [
+    354,
+    108
+   ]
+  },
+  {
+   "id": "58008:10658",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Disabled",
+    "Value": "100"
+   },
+   "size": [
+    354,
+    108
+   ]
+  },
+  {
+   "id": "58008:10663",
+   "values": {
+    "Orientation": "Horizontal",
+    "Size": "XLarge",
+    "State": "Disabled",
+    "Value": "0"
+   },
+   "size": [
+    354,
+    108
+   ]
+  },
+  {
+   "id": "58008:10668",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Enabled",
+    "Value": "50"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10673",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Enabled",
+    "Value": "100"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10677",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Enabled",
+    "Value": "0"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10681",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Hovered",
+    "Value": "50"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10686",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Hovered",
+    "Value": "100"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10690",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Hovered",
+    "Value": "0"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10694",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Pressed",
+    "Value": "50"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10700",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Pressed",
+    "Value": "100"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10705",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Pressed",
+    "Value": "0"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10710",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Disabled",
+    "Value": "50"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10715",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Disabled",
+    "Value": "100"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10719",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XSmall",
+    "State": "Disabled",
+    "Value": "0"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10723",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Enabled",
+    "Value": "50"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10728",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Enabled",
+    "Value": "100"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10732",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Enabled",
+    "Value": "0"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10736",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Hovered",
+    "Value": "50"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10741",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Hovered",
+    "Value": "100"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10745",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Hovered",
+    "Value": "0"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10749",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Pressed",
+    "Value": "50"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10755",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Pressed",
+    "Value": "100"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10760",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Pressed",
+    "Value": "0"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10765",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Disabled",
+    "Value": "50"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10770",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Disabled",
+    "Value": "100"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10774",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Small",
+    "State": "Disabled",
+    "Value": "0"
+   },
+   "size": [
+    44,
+    354
+   ]
+  },
+  {
+   "id": "58008:10778",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Enabled",
+    "Value": "50"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10784",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Enabled",
+    "Value": "100"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10789",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Enabled",
+    "Value": "0"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10794",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Hovered",
+    "Value": "50"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10800",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Hovered",
+    "Value": "100"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10805",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Hovered",
+    "Value": "0"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10810",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Pressed",
+    "Value": "50"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10817",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Pressed",
+    "Value": "100"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10823",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Pressed",
+    "Value": "0"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10829",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Disabled",
+    "Value": "50"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10835",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Disabled",
+    "Value": "100"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10840",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Medium",
+    "State": "Disabled",
+    "Value": "0"
+   },
+   "size": [
+    52,
+    354
+   ]
+  },
+  {
+   "id": "58008:10845",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Enabled",
+    "Value": "50"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10851",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Enabled",
+    "Value": "100"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10856",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Enabled",
+    "Value": "0"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10861",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Hovered",
+    "Value": "50"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10867",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Hovered",
+    "Value": "100"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10872",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Hovered",
+    "Value": "0"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10877",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Pressed",
+    "Value": "50"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10884",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Pressed",
+    "Value": "100"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10890",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Pressed",
+    "Value": "0"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10896",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Disabled",
+    "Value": "50"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10902",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Disabled",
+    "Value": "100"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10907",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "Large",
+    "State": "Disabled",
+    "Value": "0"
+   },
+   "size": [
+    68,
+    354
+   ]
+  },
+  {
+   "id": "58008:10912",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Enabled",
+    "Value": "50"
+   },
+   "size": [
+    108,
+    354
+   ]
+  },
+  {
+   "id": "58008:10918",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Enabled",
+    "Value": "100"
+   },
+   "size": [
+    108,
+    354
+   ]
+  },
+  {
+   "id": "58008:10923",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Enabled",
+    "Value": "0"
+   },
+   "size": [
+    108,
+    354
+   ]
+  },
+  {
+   "id": "58008:10928",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Hovered",
+    "Value": "50"
+   },
+   "size": [
+    108,
+    354
+   ]
+  },
+  {
+   "id": "58008:10934",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Hovered",
+    "Value": "100"
+   },
+   "size": [
+    108,
+    354
+   ]
+  },
+  {
+   "id": "58008:10939",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Hovered",
+    "Value": "0"
+   },
+   "size": [
+    108,
+    354
+   ]
+  },
+  {
+   "id": "58008:10944",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Pressed",
+    "Value": "50"
+   },
+   "size": [
+    108,
+    354
+   ]
+  },
+  {
+   "id": "58008:10951",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Pressed",
+    "Value": "100"
+   },
+   "size": [
+    108,
+    354
+   ]
+  },
+  {
+   "id": "58008:10957",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Pressed",
+    "Value": "0"
+   },
+   "size": [
+    108,
+    354
+   ]
+  },
+  {
+   "id": "58008:10963",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Disabled",
+    "Value": "50"
+   },
+   "size": [
+    108,
+    354
+   ]
+  },
+  {
+   "id": "58008:10969",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Disabled",
+    "Value": "100"
+   },
+   "size": [
+    108,
+    354
+   ]
+  },
+  {
+   "id": "58008:10974",
+   "values": {
+    "Orientation": "Vertical",
+    "Size": "XLarge",
+    "State": "Disabled",
+    "Value": "0"
+   },
+   "size": [
+    108,
+    354
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": 354,
+     "Horizontal | XSmall | Enabled | 100": 354,
+     "Horizontal | XSmall | Enabled | 0": 354,
+     "Horizontal | XSmall | Hovered | 50": 354,
+     "Horizontal | XSmall | Hovered | 100": 354,
+     "Horizontal | XSmall | Hovered | 0": 354,
+     "Horizontal | XSmall | Pressed | 50": 354,
+     "Horizontal | XSmall | Pressed | 100": 354,
+     "Horizontal | XSmall | Pressed | 0": 354,
+     "Horizontal | XSmall | Disabled | 50": 354,
+     "Horizontal | XSmall | Disabled | 100": 354,
+     "Horizontal | XSmall | Disabled | 0": 354,
+     "Horizontal | Small | Enabled | 50": 354,
+     "Horizontal | Small | Enabled | 100": 354,
+     "Horizontal | Small | Enabled | 0": 354,
+     "Horizontal | Small | Hovered | 50": 354,
+     "Horizontal | Small | Hovered | 100": 354,
+     "Horizontal | Small | Hovered | 0": 354,
+     "Horizontal | Small | Pressed | 50": 354,
+     "Horizontal | Small | Pressed | 100": 354,
+     "Horizontal | Small | Pressed | 0": 354,
+     "Horizontal | Small | Disabled | 50": 354,
+     "Horizontal | Small | Disabled | 100": 354,
+     "Horizontal | Small | Disabled | 0": 354,
+     "Horizontal | Medium | Enabled | 50": 354,
+     "Horizontal | Medium | Enabled | 100": 354,
+     "Horizontal | Medium | Enabled | 0": 354,
+     "Horizontal | Medium | Hovered | 50": 354,
+     "Horizontal | Medium | Hovered | 100": 354,
+     "Horizontal | Medium | Hovered | 0": 354,
+     "Horizontal | Medium | Pressed | 50": 354,
+     "Horizontal | Medium | Pressed | 100": 354,
+     "Horizontal | Medium | Pressed | 0": 354,
+     "Horizontal | Medium | Disabled | 50": 354,
+     "Horizontal | Medium | Disabled | 100": 354,
+     "Horizontal | Medium | Disabled | 0": 354,
+     "Horizontal | Large | Enabled | 50": 354,
+     "Horizontal | Large | Enabled | 100": 354,
+     "Horizontal | Large | Enabled | 0": 354,
+     "Horizontal | Large | Hovered | 50": 354,
+     "Horizontal | Large | Hovered | 100": 354,
+     "Horizontal | Large | Hovered | 0": 354,
+     "Horizontal | Large | Pressed | 50": 354,
+     "Horizontal | Large | Pressed | 100": 354,
+     "Horizontal | Large | Pressed | 0": 354,
+     "Horizontal | Large | Disabled | 50": 354,
+     "Horizontal | Large | Disabled | 100": 354,
+     "Horizontal | Large | Disabled | 0": 354,
+     "Horizontal | XLarge | Enabled | 50": 354,
+     "Horizontal | XLarge | Enabled | 100": 354,
+     "Horizontal | XLarge | Enabled | 0": 360,
+     "Horizontal | XLarge | Hovered | 50": 354,
+     "Horizontal | XLarge | Hovered | 100": 354,
+     "Horizontal | XLarge | Hovered | 0": 354,
+     "Horizontal | XLarge | Pressed | 50": 354,
+     "Horizontal | XLarge | Pressed | 100": 354,
+     "Horizontal | XLarge | Pressed | 0": 354,
+     "Horizontal | XLarge | Disabled | 50": 354,
+     "Horizontal | XLarge | Disabled | 100": 354,
+     "Horizontal | XLarge | Disabled | 0": 354,
+     "Vertical | XSmall | Enabled | 50": 44,
+     "Vertical | XSmall | Enabled | 100": 44,
+     "Vertical | XSmall | Enabled | 0": 44,
+     "Vertical | XSmall | Hovered | 50": 44,
+     "Vertical | XSmall | Hovered | 100": 44,
+     "Vertical | XSmall | Hovered | 0": 44,
+     "Vertical | XSmall | Pressed | 50": 44,
+     "Vertical | XSmall | Pressed | 100": 44,
+     "Vertical | XSmall | Pressed | 0": 44,
+     "Vertical | XSmall | Disabled | 50": 44,
+     "Vertical | XSmall | Disabled | 100": 44,
+     "Vertical | XSmall | Disabled | 0": 44,
+     "Vertical | Small | Enabled | 50": 44,
+     "Vertical | Small | Enabled | 100": 44,
+     "Vertical | Small | Enabled | 0": 44,
+     "Vertical | Small | Hovered | 50": 44,
+     "Vertical | Small | Hovered | 100": 44,
+     "Vertical | Small | Hovered | 0": 44,
+     "Vertical | Small | Pressed | 50": 44,
+     "Vertical | Small | Pressed | 100": 44,
+     "Vertical | Small | Pressed | 0": 44,
+     "Vertical | Small | Disabled | 50": 44,
+     "Vertical | Small | Disabled | 100": 44,
+     "Vertical | Small | Disabled | 0": 44,
+     "Vertical | Medium | Enabled | 50": 52,
+     "Vertical | Medium | Enabled | 100": 52,
+     "Vertical | Medium | Enabled | 0": 52,
+     "Vertical | Medium | Hovered | 50": 52,
+     "Vertical | Medium | Hovered | 100": 52,
+     "Vertical | Medium | Hovered | 0": 52,
+     "Vertical | Medium | Pressed | 50": 52,
+     "Vertical | Medium | Pressed | 100": 52,
+     "Vertical | Medium | Pressed | 0": 52,
+     "Vertical | Medium | Disabled | 50": 52,
+     "Vertical | Medium | Disabled | 100": 52,
+     "Vertical | Medium | Disabled | 0": 52,
+     "Vertical | Large | Enabled | 50": 68,
+     "Vertical | Large | Enabled | 100": 68,
+     "Vertical | Large | Enabled | 0": 68,
+     "Vertical | Large | Hovered | 50": 68,
+     "Vertical | Large | Hovered | 100": 68,
+     "Vertical | Large | Hovered | 0": 68,
+     "Vertical | Large | Pressed | 50": 68,
+     "Vertical | Large | Pressed | 100": 68,
+     "Vertical | Large | Pressed | 0": 68,
+     "Vertical | Large | Disabled | 50": 68,
+     "Vertical | Large | Disabled | 100": 68,
+     "Vertical | Large | Disabled | 0": 68,
+     "Vertical | XLarge | Enabled | 50": 108,
+     "Vertical | XLarge | Enabled | 100": 108,
+     "Vertical | XLarge | Enabled | 0": 108,
+     "Vertical | XLarge | Hovered | 50": 108,
+     "Vertical | XLarge | Hovered | 100": 108,
+     "Vertical | XLarge | Hovered | 0": 108,
+     "Vertical | XLarge | Pressed | 50": 108,
+     "Vertical | XLarge | Pressed | 100": 108,
+     "Vertical | XLarge | Pressed | 0": 108,
+     "Vertical | XLarge | Disabled | 50": 108,
+     "Vertical | XLarge | Disabled | 100": 108,
+     "Vertical | XLarge | Disabled | 0": 108
+    }
+   },
+   "height": {
+    "by": [
+     "Orientation",
+     "Size"
+    ],
+    "values": {
+     "Horizontal | XSmall": 44,
+     "Horizontal | Small": 44,
+     "Horizontal | Medium": 52,
+     "Horizontal | Large": 68,
+     "Horizontal | XLarge": 108,
+     "Vertical | XSmall": 354,
+     "Vertical | Small": 354,
+     "Vertical | Medium": 354,
+     "Vertical | Large": 354,
+     "Vertical | XLarge": 354
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": "row",
+     "Vertical": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Orientation",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | Enabled | 50": "0 0 0 0",
+     "Horizontal | Enabled | 100": "0 4 0 0",
+     "Horizontal | Enabled | 0": "0 0 0 4",
+     "Horizontal | Hovered | 50": "0 0 0 0",
+     "Horizontal | Hovered | 100": "0 4 0 0",
+     "Horizontal | Hovered | 0": "0 0 0 4",
+     "Horizontal | Pressed | 50": "0 0 0 0",
+     "Horizontal | Pressed | 100": "0 5 0 0",
+     "Horizontal | Pressed | 0": "0 0 0 5",
+     "Horizontal | Disabled | 50": "0 0 0 0",
+     "Horizontal | Disabled | 100": "0 4 0 0",
+     "Horizontal | Disabled | 0": "0 0 0 4",
+     "Vertical | Enabled | 50": "0 0 0 0",
+     "Vertical | Enabled | 100": "4 0 0 0",
+     "Vertical | Enabled | 0": "0 0 4 0",
+     "Vertical | Hovered | 50": "0 0 0 0",
+     "Vertical | Hovered | 100": "4 0 0 0",
+     "Vertical | Hovered | 0": "0 0 4 0",
+     "Vertical | Pressed | 50": "0 0 0 0",
+     "Vertical | Pressed | 100": "5 0 0 0",
+     "Vertical | Pressed | 0": "0 0 5 0",
+     "Vertical | Disabled | 50": "0 0 0 0",
+     "Vertical | Disabled | 100": "4 0 0 0",
+     "Vertical | Disabled | 0": "0 0 4 0"
+    }
+   },
+   "layout.gap": 6,
+   "layout.justify": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": "min",
+     "Vertical": "center"
+    }
+   },
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": "fixed hug",
+     "Horizontal | XSmall | Enabled | 100": "fixed hug",
+     "Horizontal | XSmall | Enabled | 0": "fixed hug",
+     "Horizontal | XSmall | Hovered | 50": "fixed hug",
+     "Horizontal | XSmall | Hovered | 100": "fixed hug",
+     "Horizontal | XSmall | Hovered | 0": "fixed hug",
+     "Horizontal | XSmall | Pressed | 50": "fixed hug",
+     "Horizontal | XSmall | Pressed | 100": "fixed hug",
+     "Horizontal | XSmall | Pressed | 0": "fixed hug",
+     "Horizontal | XSmall | Disabled | 50": "fixed hug",
+     "Horizontal | XSmall | Disabled | 100": "fixed hug",
+     "Horizontal | XSmall | Disabled | 0": "fixed hug",
+     "Horizontal | Small | Enabled | 50": "fixed hug",
+     "Horizontal | Small | Enabled | 100": "fixed hug",
+     "Horizontal | Small | Enabled | 0": "fixed hug",
+     "Horizontal | Small | Hovered | 50": "fixed hug",
+     "Horizontal | Small | Hovered | 100": "fixed hug",
+     "Horizontal | Small | Hovered | 0": "fixed hug",
+     "Horizontal | Small | Pressed | 50": "fixed hug",
+     "Horizontal | Small | Pressed | 100": "fixed hug",
+     "Horizontal | Small | Pressed | 0": "fixed hug",
+     "Horizontal | Small | Disabled | 50": "fixed hug",
+     "Horizontal | Small | Disabled | 100": "fixed hug",
+     "Horizontal | Small | Disabled | 0": "fixed hug",
+     "Horizontal | Medium | Enabled | 50": "fixed hug",
+     "Horizontal | Medium | Enabled | 100": "fixed hug",
+     "Horizontal | Medium | Enabled | 0": "fixed hug",
+     "Horizontal | Medium | Hovered | 50": "fixed hug",
+     "Horizontal | Medium | Hovered | 100": "fixed hug",
+     "Horizontal | Medium | Hovered | 0": "fixed hug",
+     "Horizontal | Medium | Pressed | 50": "fixed hug",
+     "Horizontal | Medium | Pressed | 100": "fixed hug",
+     "Horizontal | Medium | Pressed | 0": "fixed hug",
+     "Horizontal | Medium | Disabled | 50": "fixed hug",
+     "Horizontal | Medium | Disabled | 100": "fixed hug",
+     "Horizontal | Medium | Disabled | 0": "fixed hug",
+     "Horizontal | Large | Enabled | 50": "fixed fixed",
+     "Horizontal | Large | Enabled | 100": "fixed fixed",
+     "Horizontal | Large | Enabled | 0": "fixed fixed",
+     "Horizontal | Large | Hovered | 50": "fixed fixed",
+     "Horizontal | Large | Hovered | 100": "fixed fixed",
+     "Horizontal | Large | Hovered | 0": "fixed fixed",
+     "Horizontal | Large | Pressed | 50": "fixed fixed",
+     "Horizontal | Large | Pressed | 100": "fixed fixed",
+     "Horizontal | Large | Pressed | 0": "fixed fixed",
+     "Horizontal | Large | Disabled | 50": "fixed fixed",
+     "Horizontal | Large | Disabled | 100": "fixed fixed",
+     "Horizontal | Large | Disabled | 0": "fixed fixed",
+     "Horizontal | XLarge | Enabled | 50": "fixed fixed",
+     "Horizontal | XLarge | Enabled | 100": "hug fixed",
+     "Horizontal | XLarge | Enabled | 0": "fixed fixed",
+     "Horizontal | XLarge | Hovered | 50": "fixed fixed",
+     "Horizontal | XLarge | Hovered | 100": "fixed fixed",
+     "Horizontal | XLarge | Hovered | 0": "fixed fixed",
+     "Horizontal | XLarge | Pressed | 50": "fixed fixed",
+     "Horizontal | XLarge | Pressed | 100": "fixed fixed",
+     "Horizontal | XLarge | Pressed | 0": "fixed fixed",
+     "Horizontal | XLarge | Disabled | 50": "fixed fixed",
+     "Horizontal | XLarge | Disabled | 100": "fixed fixed",
+     "Horizontal | XLarge | Disabled | 0": "fixed fixed",
+     "Vertical | XSmall | Enabled | 50": "hug fixed",
+     "Vertical | XSmall | Enabled | 100": "fixed fixed",
+     "Vertical | XSmall | Enabled | 0": "fixed fixed",
+     "Vertical | XSmall | Hovered | 50": "fixed fixed",
+     "Vertical | XSmall | Hovered | 100": "fixed fixed",
+     "Vertical | XSmall | Hovered | 0": "fixed fixed",
+     "Vertical | XSmall | Pressed | 50": "fixed fixed",
+     "Vertical | XSmall | Pressed | 100": "fixed fixed",
+     "Vertical | XSmall | Pressed | 0": "fixed fixed",
+     "Vertical | XSmall | Disabled | 50": "fixed fixed",
+     "Vertical | XSmall | Disabled | 100": "fixed fixed",
+     "Vertical | XSmall | Disabled | 0": "fixed fixed",
+     "Vertical | Small | Enabled | 50": "fixed fixed",
+     "Vertical | Small | Enabled | 100": "hug fixed",
+     "Vertical | Small | Enabled | 0": "fixed fixed",
+     "Vertical | Small | Hovered | 50": "fixed fixed",
+     "Vertical | Small | Hovered | 100": "fixed fixed",
+     "Vertical | Small | Hovered | 0": "fixed fixed",
+     "Vertical | Small | Pressed | 50": "fixed fixed",
+     "Vertical | Small | Pressed | 100": "fixed fixed",
+     "Vertical | Small | Pressed | 0": "fixed fixed",
+     "Vertical | Small | Disabled | 50": "fixed fixed",
+     "Vertical | Small | Disabled | 100": "fixed fixed",
+     "Vertical | Small | Disabled | 0": "fixed fixed",
+     "Vertical | Medium | Enabled | 50": "hug fixed",
+     "Vertical | Medium | Enabled | 100": "fixed fixed",
+     "Vertical | Medium | Enabled | 0": "fixed fixed",
+     "Vertical | Medium | Hovered | 50": "fixed fixed",
+     "Vertical | Medium | Hovered | 100": "fixed fixed",
+     "Vertical | Medium | Hovered | 0": "fixed fixed",
+     "Vertical | Medium | Pressed | 50": "fixed fixed",
+     "Vertical | Medium | Pressed | 100": "fixed fixed",
+     "Vertical | Medium | Pressed | 0": "fixed fixed",
+     "Vertical | Medium | Disabled | 50": "fixed fixed",
+     "Vertical | Medium | Disabled | 100": "fixed fixed",
+     "Vertical | Medium | Disabled | 0": "fixed fixed",
+     "Vertical | Large | Enabled | 50": "hug fixed",
+     "Vertical | Large | Enabled | 100": "fixed fixed",
+     "Vertical | Large | Enabled | 0": "fixed fixed",
+     "Vertical | Large | Hovered | 50": "fixed fixed",
+     "Vertical | Large | Hovered | 100": "fixed fixed",
+     "Vertical | Large | Hovered | 0": "fixed fixed",
+     "Vertical | Large | Pressed | 50": "fixed fixed",
+     "Vertical | Large | Pressed | 100": "fixed fixed",
+     "Vertical | Large | Pressed | 0": "fixed fixed",
+     "Vertical | Large | Disabled | 50": "fixed fixed",
+     "Vertical | Large | Disabled | 100": "fixed fixed",
+     "Vertical | Large | Disabled | 0": "fixed fixed",
+     "Vertical | XLarge | Enabled | 50": "fixed fixed",
+     "Vertical | XLarge | Enabled | 100": "fixed fixed",
+     "Vertical | XLarge | Enabled | 0": "fixed fixed",
+     "Vertical | XLarge | Hovered | 50": "fixed fixed",
+     "Vertical | XLarge | Hovered | 100": "fixed fixed",
+     "Vertical | XLarge | Hovered | 0": "fixed fixed",
+     "Vertical | XLarge | Pressed | 50": "fixed fixed",
+     "Vertical | XLarge | Pressed | 100": "fixed fixed",
+     "Vertical | XLarge | Pressed | 0": "fixed fixed",
+     "Vertical | XLarge | Disabled | 50": "fixed fixed",
+     "Vertical | XLarge | Disabled | 100": "fixed fixed",
+     "Vertical | XLarge | Disabled | 0": "fixed fixed"
+    }
+   },
+   "rotation": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": null,
+     "Vertical": 0
+    }
+   }
+  },
+  "Active track": {
+   "type": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": null,
+     "50": "INSTANCE",
+     "100": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Orientation",
+     "Size",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | 50": 0,
+     "Horizontal | XSmall | 100": 0,
+     "Horizontal | XSmall | 0": null,
+     "Horizontal | Small | 50": 0,
+     "Horizontal | Small | 100": 0,
+     "Horizontal | Small | 0": null,
+     "Horizontal | Medium | 50": 0,
+     "Horizontal | Medium | 100": 0,
+     "Horizontal | Medium | 0": null,
+     "Horizontal | Large | 50": 0,
+     "Horizontal | Large | 100": 0,
+     "Horizontal | Large | 0": null,
+     "Horizontal | XLarge | 50": 0,
+     "Horizontal | XLarge | 100": 0,
+     "Horizontal | XLarge | 0": null,
+     "Vertical | XSmall | 50": 14,
+     "Vertical | XSmall | 100": 14,
+     "Vertical | XSmall | 0": null,
+     "Vertical | Small | 50": 10,
+     "Vertical | Small | 100": 10,
+     "Vertical | Small | 0": null,
+     "Vertical | Medium | 50": 6,
+     "Vertical | Medium | 100": 6,
+     "Vertical | Medium | 0": null,
+     "Vertical | Large | 50": 6,
+     "Vertical | Large | 100": 6,
+     "Vertical | Large | 0": null,
+     "Vertical | XLarge | 50": 6,
+     "Vertical | XLarge | 100": 6,
+     "Vertical | XLarge | 0": null
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "Size",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | 50": 14,
+     "Horizontal | XSmall | 100": 14,
+     "Horizontal | XSmall | 0": null,
+     "Horizontal | Small | 50": 10,
+     "Horizontal | Small | 100": 10,
+     "Horizontal | Small | 0": null,
+     "Horizontal | Medium | 50": 6,
+     "Horizontal | Medium | 100": 6,
+     "Horizontal | Medium | 0": null,
+     "Horizontal | Large | 50": 6,
+     "Horizontal | Large | 100": 6,
+     "Horizontal | Large | 0": null,
+     "Horizontal | XLarge | 50": 6,
+     "Horizontal | XLarge | 100": 6,
+     "Horizontal | XLarge | 0": null,
+     "Vertical | XSmall | 50": 354,
+     "Vertical | XSmall | 100": 354,
+     "Vertical | XSmall | 0": null,
+     "Vertical | Small | 50": 354,
+     "Vertical | Small | 100": 354,
+     "Vertical | Small | 0": null,
+     "Vertical | Medium | 50": 354,
+     "Vertical | Medium | 100": 354,
+     "Vertical | Medium | 0": null,
+     "Vertical | Large | 50": 354,
+     "Vertical | Large | 100": 354,
+     "Vertical | Large | 0": null,
+     "Vertical | XLarge | 50": 354,
+     "Vertical | XLarge | 100": 354,
+     "Vertical | XLarge | 0": null
+    }
+   },
+   "width": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": 169,
+     "Enabled | 100": 340,
+     "Enabled | 0": null,
+     "Hovered | 50": 169,
+     "Hovered | 100": 340,
+     "Hovered | 0": null,
+     "Pressed | 50": 170,
+     "Pressed | 100": 341,
+     "Pressed | 0": null,
+     "Disabled | 50": 169,
+     "Disabled | 100": 340,
+     "Disabled | 0": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size",
+     "Value"
+    ],
+    "values": {
+     "XSmall | 50": 16,
+     "XSmall | 100": 16,
+     "XSmall | 0": null,
+     "Small | 50": 24,
+     "Small | 100": 24,
+     "Small | 0": null,
+     "Medium | 50": 40,
+     "Medium | 100": 40,
+     "Medium | 0": null,
+     "Large | 50": 56,
+     "Large | 100": 56,
+     "Large | 0": null,
+     "XLarge | 50": 96,
+     "XLarge | 100": 96,
+     "XLarge | 0": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": null,
+     "50": "column",
+     "100": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": null,
+     "50": "0 0 0 0",
+     "100": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": null,
+     "50": 0,
+     "100": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": null,
+     "50": "center",
+     "100": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": null,
+     "50": "center",
+     "100": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": "fill fixed",
+     "Horizontal | XSmall | Enabled | 100": "fill fixed",
+     "Horizontal | XSmall | Enabled | 0": null,
+     "Horizontal | XSmall | Hovered | 50": "fill fixed",
+     "Horizontal | XSmall | Hovered | 100": "fill fixed",
+     "Horizontal | XSmall | Hovered | 0": null,
+     "Horizontal | XSmall | Pressed | 50": "fill fixed",
+     "Horizontal | XSmall | Pressed | 100": "fill fixed",
+     "Horizontal | XSmall | Pressed | 0": null,
+     "Horizontal | XSmall | Disabled | 50": "fill fixed",
+     "Horizontal | XSmall | Disabled | 100": "fill fixed",
+     "Horizontal | XSmall | Disabled | 0": null,
+     "Horizontal | Small | Enabled | 50": "fill fixed",
+     "Horizontal | Small | Enabled | 100": "fill fixed",
+     "Horizontal | Small | Enabled | 0": null,
+     "Horizontal | Small | Hovered | 50": "fill fixed",
+     "Horizontal | Small | Hovered | 100": "fill fixed",
+     "Horizontal | Small | Hovered | 0": null,
+     "Horizontal | Small | Pressed | 50": "fill fixed",
+     "Horizontal | Small | Pressed | 100": "fill fixed",
+     "Horizontal | Small | Pressed | 0": null,
+     "Horizontal | Small | Disabled | 50": "fill fixed",
+     "Horizontal | Small | Disabled | 100": "fill fixed",
+     "Horizontal | Small | Disabled | 0": null,
+     "Horizontal | Medium | Enabled | 50": "fill fixed",
+     "Horizontal | Medium | Enabled | 100": "fill fixed",
+     "Horizontal | Medium | Enabled | 0": null,
+     "Horizontal | Medium | Hovered | 50": "fill fixed",
+     "Horizontal | Medium | Hovered | 100": "fill fixed",
+     "Horizontal | Medium | Hovered | 0": null,
+     "Horizontal | Medium | Pressed | 50": "fill fixed",
+     "Horizontal | Medium | Pressed | 100": "fill fixed",
+     "Horizontal | Medium | Pressed | 0": null,
+     "Horizontal | Medium | Disabled | 50": "fill fixed",
+     "Horizontal | Medium | Disabled | 100": "fill fixed",
+     "Horizontal | Medium | Disabled | 0": null,
+     "Horizontal | Large | Enabled | 50": "fill fixed",
+     "Horizontal | Large | Enabled | 100": "fill fixed",
+     "Horizontal | Large | Enabled | 0": null,
+     "Horizontal | Large | Hovered | 50": "fill fixed",
+     "Horizontal | Large | Hovered | 100": "fill fixed",
+     "Horizontal | Large | Hovered | 0": null,
+     "Horizontal | Large | Pressed | 50": "fill fixed",
+     "Horizontal | Large | Pressed | 100": "fill fixed",
+     "Horizontal | Large | Pressed | 0": null,
+     "Horizontal | Large | Disabled | 50": "fill fixed",
+     "Horizontal | Large | Disabled | 100": "fill fixed",
+     "Horizontal | Large | Disabled | 0": null,
+     "Horizontal | XLarge | Enabled | 50": "fill fixed",
+     "Horizontal | XLarge | Enabled | 100": "fixed fixed",
+     "Horizontal | XLarge | Enabled | 0": null,
+     "Horizontal | XLarge | Hovered | 50": "fill fixed",
+     "Horizontal | XLarge | Hovered | 100": "fill fixed",
+     "Horizontal | XLarge | Hovered | 0": null,
+     "Horizontal | XLarge | Pressed | 50": "fill fixed",
+     "Horizontal | XLarge | Pressed | 100": "fill fixed",
+     "Horizontal | XLarge | Pressed | 0": null,
+     "Horizontal | XLarge | Disabled | 50": "fill fixed",
+     "Horizontal | XLarge | Disabled | 100": "fill fixed",
+     "Horizontal | XLarge | Disabled | 0": null,
+     "Vertical | XSmall | Enabled | 50": "fixed fill",
+     "Vertical | XSmall | Enabled | 100": "fixed fill",
+     "Vertical | XSmall | Enabled | 0": null,
+     "Vertical | XSmall | Hovered | 50": "fixed fill",
+     "Vertical | XSmall | Hovered | 100": "fixed fill",
+     "Vertical | XSmall | Hovered | 0": null,
+     "Vertical | XSmall | Pressed | 50": "fixed fill",
+     "Vertical | XSmall | Pressed | 100": "fixed fill",
+     "Vertical | XSmall | Pressed | 0": null,
+     "Vertical | XSmall | Disabled | 50": "fixed fill",
+     "Vertical | XSmall | Disabled | 100": "fixed fill",
+     "Vertical | XSmall | Disabled | 0": null,
+     "Vertical | Small | Enabled | 50": "fixed fill",
+     "Vertical | Small | Enabled | 100": "fixed fill",
+     "Vertical | Small | Enabled | 0": null,
+     "Vertical | Small | Hovered | 50": "fixed fill",
+     "Vertical | Small | Hovered | 100": "fixed fill",
+     "Vertical | Small | Hovered | 0": null,
+     "Vertical | Small | Pressed | 50": "fixed fill",
+     "Vertical | Small | Pressed | 100": "fixed fill",
+     "Vertical | Small | Pressed | 0": null,
+     "Vertical | Small | Disabled | 50": "fixed fill",
+     "Vertical | Small | Disabled | 100": "fixed fill",
+     "Vertical | Small | Disabled | 0": null,
+     "Vertical | Medium | Enabled | 50": "fixed fill",
+     "Vertical | Medium | Enabled | 100": "fixed fill",
+     "Vertical | Medium | Enabled | 0": null,
+     "Vertical | Medium | Hovered | 50": "fixed fill",
+     "Vertical | Medium | Hovered | 100": "fixed fill",
+     "Vertical | Medium | Hovered | 0": null,
+     "Vertical | Medium | Pressed | 50": "fixed fill",
+     "Vertical | Medium | Pressed | 100": "fixed fill",
+     "Vertical | Medium | Pressed | 0": null,
+     "Vertical | Medium | Disabled | 50": "fixed fill",
+     "Vertical | Medium | Disabled | 100": "fixed fill",
+     "Vertical | Medium | Disabled | 0": null,
+     "Vertical | Large | Enabled | 50": "fixed fill",
+     "Vertical | Large | Enabled | 100": "fixed fill",
+     "Vertical | Large | Enabled | 0": null,
+     "Vertical | Large | Hovered | 50": "fixed fill",
+     "Vertical | Large | Hovered | 100": "fixed fill",
+     "Vertical | Large | Hovered | 0": null,
+     "Vertical | Large | Pressed | 50": "fixed fill",
+     "Vertical | Large | Pressed | 100": "fixed fill",
+     "Vertical | Large | Pressed | 0": null,
+     "Vertical | Large | Disabled | 50": "fixed fill",
+     "Vertical | Large | Disabled | 100": "fixed fill",
+     "Vertical | Large | Disabled | 0": null,
+     "Vertical | XLarge | Enabled | 50": "fixed fill",
+     "Vertical | XLarge | Enabled | 100": "fixed fill",
+     "Vertical | XLarge | Enabled | 0": null,
+     "Vertical | XLarge | Hovered | 50": "fixed fill",
+     "Vertical | XLarge | Hovered | 100": "fixed fill",
+     "Vertical | XLarge | Hovered | 0": null,
+     "Vertical | XLarge | Pressed | 50": "fixed fill",
+     "Vertical | XLarge | Pressed | 100": "fixed fill",
+     "Vertical | XLarge | Pressed | 0": null,
+     "Vertical | XLarge | Disabled | 50": "fixed fill",
+     "Vertical | XLarge | Disabled | 100": "fixed fill",
+     "Vertical | XLarge | Disabled | 0": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": null,
+     "50": true,
+     "100": true
+    }
+   },
+   "component": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": null,
+     "50": {
+      "ref": ".Building Blocks/Active track",
+      "page": "Sliders"
+     },
+     "100": {
+      "ref": ".Building Blocks/Active track",
+      "page": "Sliders"
+     }
+    }
+   },
+   "opacity": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": null,
+     "Pressed | 100": null,
+     "Pressed | 0": null,
+     "Disabled | 50": "0.38",
+     "Disabled | 100": "0.38",
+     "Disabled | 0": null
+    }
+   },
+   "rotation": {
+    "by": [
+     "Orientation",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | 50": null,
+     "Horizontal | 100": null,
+     "Horizontal | 0": null,
+     "Vertical | 50": 90,
+     "Vertical | 100": 90,
+     "Vertical | 0": null
+    }
+   }
+  },
+  "Active track/Track": {
+   "type": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": null,
+     "50": "RECTANGLE",
+     "100": "RECTANGLE"
+    }
+   },
+   "x": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": null,
+     "50": 0,
+     "100": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": null,
+     "50": 0,
+     "100": 0
+    }
+   },
+   "width": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": 169,
+     "Enabled | 100": 340,
+     "Enabled | 0": null,
+     "Hovered | 50": 169,
+     "Hovered | 100": 340,
+     "Hovered | 0": null,
+     "Pressed | 50": 170,
+     "Pressed | 100": 341,
+     "Pressed | 0": null,
+     "Disabled | 50": 169,
+     "Disabled | 100": 340,
+     "Disabled | 0": null
+    }
+   },
+   "height": {
+    "by": [
+     "Size",
+     "Value"
+    ],
+    "values": {
+     "XSmall | 50": 16,
+     "XSmall | 100": 16,
+     "XSmall | 0": null,
+     "Small | 50": 24,
+     "Small | 100": 24,
+     "Small | 0": null,
+     "Medium | 50": 40,
+     "Medium | 100": 40,
+     "Medium | 0": null,
+     "Large | 50": 56,
+     "Large | 100": 56,
+     "Large | 0": null,
+     "XLarge | 50": 96,
+     "XLarge | 100": 96,
+     "XLarge | 0": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": "fill fill",
+     "Horizontal | XSmall | Enabled | 100": "fill fill",
+     "Horizontal | XSmall | Enabled | 0": null,
+     "Horizontal | XSmall | Hovered | 50": "fill fill",
+     "Horizontal | XSmall | Hovered | 100": "fill fill",
+     "Horizontal | XSmall | Hovered | 0": null,
+     "Horizontal | XSmall | Pressed | 50": "fill fill",
+     "Horizontal | XSmall | Pressed | 100": "fill fill",
+     "Horizontal | XSmall | Pressed | 0": null,
+     "Horizontal | XSmall | Disabled | 50": "fill fill",
+     "Horizontal | XSmall | Disabled | 100": "fill fill",
+     "Horizontal | XSmall | Disabled | 0": null,
+     "Horizontal | Small | Enabled | 50": "fill fill",
+     "Horizontal | Small | Enabled | 100": "fill fill",
+     "Horizontal | Small | Enabled | 0": null,
+     "Horizontal | Small | Hovered | 50": "fill fill",
+     "Horizontal | Small | Hovered | 100": "fill fill",
+     "Horizontal | Small | Hovered | 0": null,
+     "Horizontal | Small | Pressed | 50": "fill fill",
+     "Horizontal | Small | Pressed | 100": "fill fill",
+     "Horizontal | Small | Pressed | 0": null,
+     "Horizontal | Small | Disabled | 50": "fill fill",
+     "Horizontal | Small | Disabled | 100": "fill fill",
+     "Horizontal | Small | Disabled | 0": null,
+     "Horizontal | Medium | Enabled | 50": "fill fill",
+     "Horizontal | Medium | Enabled | 100": "fill fill",
+     "Horizontal | Medium | Enabled | 0": null,
+     "Horizontal | Medium | Hovered | 50": "fill fill",
+     "Horizontal | Medium | Hovered | 100": "fill fill",
+     "Horizontal | Medium | Hovered | 0": null,
+     "Horizontal | Medium | Pressed | 50": "fill fill",
+     "Horizontal | Medium | Pressed | 100": "fill fill",
+     "Horizontal | Medium | Pressed | 0": null,
+     "Horizontal | Medium | Disabled | 50": "fill fill",
+     "Horizontal | Medium | Disabled | 100": "fill fill",
+     "Horizontal | Medium | Disabled | 0": null,
+     "Horizontal | Large | Enabled | 50": "fill fill",
+     "Horizontal | Large | Enabled | 100": "fill fill",
+     "Horizontal | Large | Enabled | 0": null,
+     "Horizontal | Large | Hovered | 50": "fill fill",
+     "Horizontal | Large | Hovered | 100": "fill fill",
+     "Horizontal | Large | Hovered | 0": null,
+     "Horizontal | Large | Pressed | 50": "fill fill",
+     "Horizontal | Large | Pressed | 100": "fill fill",
+     "Horizontal | Large | Pressed | 0": null,
+     "Horizontal | Large | Disabled | 50": "fill fill",
+     "Horizontal | Large | Disabled | 100": "fill fill",
+     "Horizontal | Large | Disabled | 0": null,
+     "Horizontal | XLarge | Enabled | 50": "fill fill",
+     "Horizontal | XLarge | Enabled | 100": "fill fill",
+     "Horizontal | XLarge | Enabled | 0": null,
+     "Horizontal | XLarge | Hovered | 50": "fill fill",
+     "Horizontal | XLarge | Hovered | 100": "fill fill",
+     "Horizontal | XLarge | Hovered | 0": null,
+     "Horizontal | XLarge | Pressed | 50": "fill fill",
+     "Horizontal | XLarge | Pressed | 100": "fill fill",
+     "Horizontal | XLarge | Pressed | 0": null,
+     "Horizontal | XLarge | Disabled | 50": "fill fill",
+     "Horizontal | XLarge | Disabled | 100": "fill fill",
+     "Horizontal | XLarge | Disabled | 0": null,
+     "Vertical | XSmall | Enabled | 50": "fill fixed",
+     "Vertical | XSmall | Enabled | 100": "fill fill",
+     "Vertical | XSmall | Enabled | 0": null,
+     "Vertical | XSmall | Hovered | 50": "fill fill",
+     "Vertical | XSmall | Hovered | 100": "fill fill",
+     "Vertical | XSmall | Hovered | 0": null,
+     "Vertical | XSmall | Pressed | 50": "fill fill",
+     "Vertical | XSmall | Pressed | 100": "fill fill",
+     "Vertical | XSmall | Pressed | 0": null,
+     "Vertical | XSmall | Disabled | 50": "fill fill",
+     "Vertical | XSmall | Disabled | 100": "fill fill",
+     "Vertical | XSmall | Disabled | 0": null,
+     "Vertical | Small | Enabled | 50": "fill fill",
+     "Vertical | Small | Enabled | 100": "fill fill",
+     "Vertical | Small | Enabled | 0": null,
+     "Vertical | Small | Hovered | 50": "fill fill",
+     "Vertical | Small | Hovered | 100": "fill fill",
+     "Vertical | Small | Hovered | 0": null,
+     "Vertical | Small | Pressed | 50": "fill fill",
+     "Vertical | Small | Pressed | 100": "fill fill",
+     "Vertical | Small | Pressed | 0": null,
+     "Vertical | Small | Disabled | 50": "fill fill",
+     "Vertical | Small | Disabled | 100": "fill fill",
+     "Vertical | Small | Disabled | 0": null,
+     "Vertical | Medium | Enabled | 50": "fill fill",
+     "Vertical | Medium | Enabled | 100": "fill fill",
+     "Vertical | Medium | Enabled | 0": null,
+     "Vertical | Medium | Hovered | 50": "fill fill",
+     "Vertical | Medium | Hovered | 100": "fill fill",
+     "Vertical | Medium | Hovered | 0": null,
+     "Vertical | Medium | Pressed | 50": "fill fill",
+     "Vertical | Medium | Pressed | 100": "fill fill",
+     "Vertical | Medium | Pressed | 0": null,
+     "Vertical | Medium | Disabled | 50": "fill fill",
+     "Vertical | Medium | Disabled | 100": "fill fill",
+     "Vertical | Medium | Disabled | 0": null,
+     "Vertical | Large | Enabled | 50": "fill fill",
+     "Vertical | Large | Enabled | 100": "fill fill",
+     "Vertical | Large | Enabled | 0": null,
+     "Vertical | Large | Hovered | 50": "fill fill",
+     "Vertical | Large | Hovered | 100": "fill fill",
+     "Vertical | Large | Hovered | 0": null,
+     "Vertical | Large | Pressed | 50": "fill fill",
+     "Vertical | Large | Pressed | 100": "fill fill",
+     "Vertical | Large | Pressed | 0": null,
+     "Vertical | Large | Disabled | 50": "fill fill",
+     "Vertical | Large | Disabled | 100": "fill fill",
+     "Vertical | Large | Disabled | 0": null,
+     "Vertical | XLarge | Enabled | 50": "fill fill",
+     "Vertical | XLarge | Enabled | 100": "fill fill",
+     "Vertical | XLarge | Enabled | 0": null,
+     "Vertical | XLarge | Hovered | 50": "fill fill",
+     "Vertical | XLarge | Hovered | 100": "fill fill",
+     "Vertical | XLarge | Hovered | 0": null,
+     "Vertical | XLarge | Pressed | 50": "fill fill",
+     "Vertical | XLarge | Pressed | 100": "fill fill",
+     "Vertical | XLarge | Pressed | 0": null,
+     "Vertical | XLarge | Disabled | 50": "fill fill",
+     "Vertical | XLarge | Disabled | 100": "fill fill",
+     "Vertical | XLarge | Disabled | 0": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "XSmall | Enabled | 50": "md.sys.shape.corner.large (16 2 2 16)",
+     "XSmall | Enabled | 100": "md.sys.shape.corner.large (16 2 2 16)",
+     "XSmall | Enabled | 0": null,
+     "XSmall | Hovered | 50": "md.sys.shape.corner.large (16 2 2 16)",
+     "XSmall | Hovered | 100": "md.sys.shape.corner.large (16 2 2 16)",
+     "XSmall | Hovered | 0": null,
+     "XSmall | Pressed | 50": "md.sys.shape.corner.large (16 2 2 16)",
+     "XSmall | Pressed | 100": "md.sys.shape.corner.large (16 2 2 16)",
+     "XSmall | Pressed | 0": null,
+     "XSmall | Disabled | 50": null,
+     "XSmall | Disabled | 100": null,
+     "XSmall | Disabled | 0": null,
+     "Small | Enabled | 50": "md.sys.shape.corner.small (8 2 2 8)",
+     "Small | Enabled | 100": "md.sys.shape.corner.small (8 2 2 8)",
+     "Small | Enabled | 0": null,
+     "Small | Hovered | 50": "md.sys.shape.corner.small (8 2 2 8)",
+     "Small | Hovered | 100": "md.sys.shape.corner.small (8 2 2 8)",
+     "Small | Hovered | 0": null,
+     "Small | Pressed | 50": "md.sys.shape.corner.small (8 2 2 8)",
+     "Small | Pressed | 100": "md.sys.shape.corner.small (8 2 2 8)",
+     "Small | Pressed | 0": null,
+     "Small | Disabled | 50": "md.sys.shape.corner.small (8 2 2 8)",
+     "Small | Disabled | 100": "md.sys.shape.corner.small (8 2 2 8)",
+     "Small | Disabled | 0": null,
+     "Medium | Enabled | 50": "md.sys.shape.corner.medium (12 2 2 12)",
+     "Medium | Enabled | 100": "md.sys.shape.corner.medium (12 2 2 12)",
+     "Medium | Enabled | 0": null,
+     "Medium | Hovered | 50": "md.sys.shape.corner.medium (12 2 2 12)",
+     "Medium | Hovered | 100": "md.sys.shape.corner.medium (12 2 2 12)",
+     "Medium | Hovered | 0": null,
+     "Medium | Pressed | 50": "md.sys.shape.corner.medium (12 2 2 12)",
+     "Medium | Pressed | 100": "md.sys.shape.corner.medium (12 2 2 12)",
+     "Medium | Pressed | 0": null,
+     "Medium | Disabled | 50": "md.sys.shape.corner.medium (12 2 2 12)",
+     "Medium | Disabled | 100": "md.sys.shape.corner.medium (12 2 2 12)",
+     "Medium | Disabled | 0": null,
+     "Large | Enabled | 50": "md.sys.shape.corner.large (16 2 2 16)",
+     "Large | Enabled | 100": "md.sys.shape.corner.large (16 2 2 16)",
+     "Large | Enabled | 0": null,
+     "Large | Hovered | 50": "md.sys.shape.corner.large (16 2 2 16)",
+     "Large | Hovered | 100": "md.sys.shape.corner.large (16 2 2 16)",
+     "Large | Hovered | 0": null,
+     "Large | Pressed | 50": "md.sys.shape.corner.large (16 2 2 16)",
+     "Large | Pressed | 100": "md.sys.shape.corner.large (16 2 2 16)",
+     "Large | Pressed | 0": null,
+     "Large | Disabled | 50": "md.sys.shape.corner.large (16 2 2 16)",
+     "Large | Disabled | 100": "md.sys.shape.corner.large (16 2 2 16)",
+     "Large | Disabled | 0": null,
+     "XLarge | Enabled | 50": "md.sys.shape.corner.extra-large (28 2 2 28)",
+     "XLarge | Enabled | 100": "md.sys.shape.corner.extra-large (28 2 2 28)",
+     "XLarge | Enabled | 0": null,
+     "XLarge | Hovered | 50": "md.sys.shape.corner.extra-large (28 2 2 28)",
+     "XLarge | Hovered | 100": "md.sys.shape.corner.extra-large (28 2 2 28)",
+     "XLarge | Hovered | 0": null,
+     "XLarge | Pressed | 50": "md.sys.shape.corner.extra-large (28 2 2 28)",
+     "XLarge | Pressed | 100": "md.sys.shape.corner.extra-large (28 2 2 28)",
+     "XLarge | Pressed | 0": null,
+     "XLarge | Disabled | 50": "md.sys.shape.corner.extra-large (28 2 2 28)",
+     "XLarge | Disabled | 100": "md.sys.shape.corner.extra-large (28 2 2 28)",
+     "XLarge | Disabled | 0": null
+    }
+   },
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.primary",
+     "Enabled | 100": "md.sys.color.primary",
+     "Enabled | 0": null,
+     "Hovered | 50": "md.sys.color.primary",
+     "Hovered | 100": "md.sys.color.primary",
+     "Hovered | 0": null,
+     "Pressed | 50": "md.sys.color.primary",
+     "Pressed | 100": "md.sys.color.primary",
+     "Pressed | 0": null,
+     "Disabled | 50": "md.sys.color.on-surface",
+     "Disabled | 100": "md.sys.color.on-surface",
+     "Disabled | 0": null
+    }
+   }
+  },
+  "Handle": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Orientation",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | Enabled | 50": 175,
+     "Horizontal | Enabled | 100": 346,
+     "Horizontal | Enabled | 0": 4,
+     "Horizontal | Hovered | 50": 175,
+     "Horizontal | Hovered | 100": 346,
+     "Horizontal | Hovered | 0": 4,
+     "Horizontal | Pressed | 50": 176,
+     "Horizontal | Pressed | 100": 347,
+     "Horizontal | Pressed | 0": 5,
+     "Horizontal | Disabled | 50": 175,
+     "Horizontal | Disabled | 100": 346,
+     "Horizontal | Disabled | 0": 4,
+     "Vertical | Enabled | 50": 0,
+     "Vertical | Enabled | 100": 0,
+     "Vertical | Enabled | 0": 0,
+     "Vertical | Hovered | 50": 0,
+     "Vertical | Hovered | 100": 0,
+     "Vertical | Hovered | 0": 0,
+     "Vertical | Pressed | 50": 0,
+     "Vertical | Pressed | 100": 0,
+     "Vertical | Pressed | 0": 0,
+     "Vertical | Disabled | 50": 0,
+     "Vertical | Disabled | 100": 0,
+     "Vertical | Disabled | 0": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | Enabled | 50": 0,
+     "Horizontal | Enabled | 100": 0,
+     "Horizontal | Enabled | 0": 0,
+     "Horizontal | Hovered | 50": 0,
+     "Horizontal | Hovered | 100": 0,
+     "Horizontal | Hovered | 0": 0,
+     "Horizontal | Pressed | 50": 0,
+     "Horizontal | Pressed | 100": 0,
+     "Horizontal | Pressed | 0": 0,
+     "Horizontal | Disabled | 50": 0,
+     "Horizontal | Disabled | 100": 0,
+     "Horizontal | Disabled | 0": 0,
+     "Vertical | Enabled | 50": 179,
+     "Vertical | Enabled | 100": 8,
+     "Vertical | Enabled | 0": 350,
+     "Vertical | Hovered | 50": 179,
+     "Vertical | Hovered | 100": 8,
+     "Vertical | Hovered | 0": 350,
+     "Vertical | Pressed | 50": 178,
+     "Vertical | Pressed | 100": 7,
+     "Vertical | Pressed | 0": 349,
+     "Vertical | Disabled | 50": 179,
+     "Vertical | Disabled | 100": 8,
+     "Vertical | Disabled | 0": 350
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": 4,
+     "Hovered": 4,
+     "Pressed": 2,
+     "Disabled": 4
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XSmall": 44,
+     "Small": 44,
+     "Medium": 52,
+     "Large": 68,
+     "XLarge": 108
+    }
+   },
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": 2,
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.color.primary",
+     "Hovered": "md.sys.color.primary",
+     "Pressed": "md.sys.color.primary",
+     "Disabled": "md.sys.color.on-surface"
+    }
+   },
+   "component": {
+    "ref": ".Building Blocks/Handle",
+    "page": "Sliders"
+   },
+   "opacity": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": null,
+     "Disabled": "0.38"
+    }
+   },
+   "rotation": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": null,
+     "Vertical": 90
+    }
+   }
+  },
+  "Handle/State-layer": {
+   "type": "RECTANGLE",
+   "hidden": {
+    "by": [
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "XSmall | Enabled | 50": true,
+     "XSmall | Enabled | 100": true,
+     "XSmall | Enabled | 0": null,
+     "XSmall | Hovered | 50": null,
+     "XSmall | Hovered | 100": null,
+     "XSmall | Hovered | 0": true,
+     "XSmall | Pressed | 50": null,
+     "XSmall | Pressed | 100": null,
+     "XSmall | Pressed | 0": null,
+     "XSmall | Disabled | 50": true,
+     "XSmall | Disabled | 100": true,
+     "XSmall | Disabled | 0": true,
+     "Small | Enabled | 50": true,
+     "Small | Enabled | 100": true,
+     "Small | Enabled | 0": null,
+     "Small | Hovered | 50": null,
+     "Small | Hovered | 100": null,
+     "Small | Hovered | 0": true,
+     "Small | Pressed | 50": null,
+     "Small | Pressed | 100": null,
+     "Small | Pressed | 0": null,
+     "Small | Disabled | 50": true,
+     "Small | Disabled | 100": true,
+     "Small | Disabled | 0": true,
+     "Medium | Enabled | 50": true,
+     "Medium | Enabled | 100": true,
+     "Medium | Enabled | 0": null,
+     "Medium | Hovered | 50": null,
+     "Medium | Hovered | 100": null,
+     "Medium | Hovered | 0": true,
+     "Medium | Pressed | 50": null,
+     "Medium | Pressed | 100": null,
+     "Medium | Pressed | 0": null,
+     "Medium | Disabled | 50": true,
+     "Medium | Disabled | 100": true,
+     "Medium | Disabled | 0": true,
+     "Large | Enabled | 50": true,
+     "Large | Enabled | 100": true,
+     "Large | Enabled | 0": null,
+     "Large | Hovered | 50": null,
+     "Large | Hovered | 100": null,
+     "Large | Hovered | 0": true,
+     "Large | Pressed | 50": null,
+     "Large | Pressed | 100": null,
+     "Large | Pressed | 0": null,
+     "Large | Disabled | 50": true,
+     "Large | Disabled | 100": true,
+     "Large | Disabled | 0": true,
+     "XLarge | Enabled | 50": true,
+     "XLarge | Enabled | 100": true,
+     "XLarge | Enabled | 0": true,
+     "XLarge | Hovered | 50": null,
+     "XLarge | Hovered | 100": null,
+     "XLarge | Hovered | 0": null,
+     "XLarge | Pressed | 50": null,
+     "XLarge | Pressed | 100": null,
+     "XLarge | Pressed | 0": null,
+     "XLarge | Disabled | 50": true,
+     "XLarge | Disabled | 100": true,
+     "XLarge | Disabled | 0": true
+    }
+   },
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": 4,
+     "Hovered": 4,
+     "Pressed": 2,
+     "Disabled": 4
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XSmall": 44,
+     "Small": 44,
+     "Medium": 52,
+     "Large": 68,
+     "XLarge": 108
+    }
+   },
+   "constraints": "stretch stretch",
+   "shape": 4,
+   "fill": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | XSmall | Enabled | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | XSmall | Enabled | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | XSmall | Hovered | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | XSmall | Hovered | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | XSmall | Hovered | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | XSmall | Pressed | 50": "md.sys.color.on-primary@10%",
+     "Horizontal | XSmall | Pressed | 100": "md.sys.color.on-primary@10%",
+     "Horizontal | XSmall | Pressed | 0": "md.sys.color.on-primary@10%",
+     "Horizontal | XSmall | Disabled | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | XSmall | Disabled | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | XSmall | Disabled | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | Small | Enabled | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | Small | Enabled | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | Small | Enabled | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | Small | Hovered | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | Small | Hovered | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | Small | Hovered | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | Small | Pressed | 50": "md.sys.color.on-primary@10%",
+     "Horizontal | Small | Pressed | 100": "md.sys.color.on-primary@10%",
+     "Horizontal | Small | Pressed | 0": "md.sys.color.on-primary@10%",
+     "Horizontal | Small | Disabled | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | Small | Disabled | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | Small | Disabled | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | Medium | Enabled | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | Medium | Enabled | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | Medium | Enabled | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | Medium | Hovered | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | Medium | Hovered | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | Medium | Hovered | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | Medium | Pressed | 50": "md.sys.color.on-primary@10%",
+     "Horizontal | Medium | Pressed | 100": "md.sys.color.on-primary@10%",
+     "Horizontal | Medium | Pressed | 0": "md.sys.color.on-primary@10%",
+     "Horizontal | Medium | Disabled | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | Medium | Disabled | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | Medium | Disabled | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | Large | Enabled | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | Large | Enabled | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | Large | Enabled | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | Large | Hovered | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | Large | Hovered | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | Large | Hovered | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | Large | Pressed | 50": "md.sys.color.on-primary@10%",
+     "Horizontal | Large | Pressed | 100": "md.sys.color.on-primary@10%",
+     "Horizontal | Large | Pressed | 0": "md.sys.color.on-primary@10%",
+     "Horizontal | Large | Disabled | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | Large | Disabled | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | Large | Disabled | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | XLarge | Enabled | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | XLarge | Enabled | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | XLarge | Enabled | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | XLarge | Hovered | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | XLarge | Hovered | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | XLarge | Hovered | 0": "md.sys.color.on-primary@8%",
+     "Horizontal | XLarge | Pressed | 50": "md.sys.color.on-primary@10%",
+     "Horizontal | XLarge | Pressed | 100": "md.sys.color.on-primary@10%",
+     "Horizontal | XLarge | Pressed | 0": "md.sys.color.on-primary@10%",
+     "Horizontal | XLarge | Disabled | 50": "md.sys.color.on-primary@8%",
+     "Horizontal | XLarge | Disabled | 100": "md.sys.color.on-primary@8%",
+     "Horizontal | XLarge | Disabled | 0": "md.sys.color.on-primary@8%",
+     "Vertical | XSmall | Enabled | 50": "md.sys.color.on-primary@8%",
+     "Vertical | XSmall | Enabled | 100": "md.sys.color.on-primary@8%",
+     "Vertical | XSmall | Enabled | 0": "md.sys.color.on-primary@8%",
+     "Vertical | XSmall | Hovered | 50": "md.sys.color.on-primary@8%",
+     "Vertical | XSmall | Hovered | 100": "md.sys.color.on-primary@8%",
+     "Vertical | XSmall | Hovered | 0": "md.sys.color.on-primary@8%",
+     "Vertical | XSmall | Pressed | 50": "md.sys.color.on-primary@10%",
+     "Vertical | XSmall | Pressed | 100": "md.sys.color.on-primary@10%",
+     "Vertical | XSmall | Pressed | 0": "md.sys.color.on-primary@10%",
+     "Vertical | XSmall | Disabled | 50": "md.sys.color.on-primary@8%",
+     "Vertical | XSmall | Disabled | 100": "md.sys.color.on-primary@8%",
+     "Vertical | XSmall | Disabled | 0": "md.sys.color.on-primary@8%",
+     "Vertical | Small | Enabled | 50": "md.sys.color.on-primary@8%",
+     "Vertical | Small | Enabled | 100": "md.sys.color.on-primary@8%",
+     "Vertical | Small | Enabled | 0": "md.sys.color.on-primary@8%",
+     "Vertical | Small | Hovered | 50": "md.sys.color.on-primary@8%",
+     "Vertical | Small | Hovered | 100": "md.sys.color.on-primary@8%",
+     "Vertical | Small | Hovered | 0": "md.sys.color.on-primary@8%",
+     "Vertical | Small | Pressed | 50": "md.sys.color.on-primary@10%",
+     "Vertical | Small | Pressed | 100": "md.sys.color.on-primary@10%",
+     "Vertical | Small | Pressed | 0": "md.sys.color.on-primary@10%",
+     "Vertical | Small | Disabled | 50": "md.sys.color.on-primary@8%",
+     "Vertical | Small | Disabled | 100": "md.sys.color.on-primary@8%",
+     "Vertical | Small | Disabled | 0": "md.sys.color.on-primary@8%",
+     "Vertical | Medium | Enabled | 50": "md.sys.color.on-primary@8%",
+     "Vertical | Medium | Enabled | 100": "md.sys.color.on-primary@8%",
+     "Vertical | Medium | Enabled | 0": "md.sys.color.on-primary@8%",
+     "Vertical | Medium | Hovered | 50": "md.sys.color.on-primary@8%",
+     "Vertical | Medium | Hovered | 100": "md.sys.color.on-primary@8%",
+     "Vertical | Medium | Hovered | 0": "md.sys.color.on-primary@8%",
+     "Vertical | Medium | Pressed | 50": "md.sys.color.on-primary@10%",
+     "Vertical | Medium | Pressed | 100": "md.sys.color.on-primary@10%",
+     "Vertical | Medium | Pressed | 0": "md.sys.color.on-primary@10%",
+     "Vertical | Medium | Disabled | 50": "md.sys.color.on-primary@8%",
+     "Vertical | Medium | Disabled | 100": "md.sys.color.on-primary@8%",
+     "Vertical | Medium | Disabled | 0": "md.sys.color.on-primary@8%",
+     "Vertical | Large | Enabled | 50": "md.sys.color.on-primary@8%",
+     "Vertical | Large | Enabled | 100": "md.sys.color.on-primary@8%",
+     "Vertical | Large | Enabled | 0": "md.sys.color.on-primary@8%",
+     "Vertical | Large | Hovered | 50": "md.sys.color.on-primary@8%",
+     "Vertical | Large | Hovered | 100": "md.sys.color.on-primary@8%",
+     "Vertical | Large | Hovered | 0": "md.sys.color.on-primary@8%",
+     "Vertical | Large | Pressed | 50": "md.sys.color.on-primary@10%",
+     "Vertical | Large | Pressed | 100": "md.sys.color.on-primary@8%",
+     "Vertical | Large | Pressed | 0": "md.sys.color.on-primary@10%",
+     "Vertical | Large | Disabled | 50": "md.sys.color.on-primary@8%",
+     "Vertical | Large | Disabled | 100": "md.sys.color.on-primary@8%",
+     "Vertical | Large | Disabled | 0": "md.sys.color.on-primary@8%",
+     "Vertical | XLarge | Enabled | 50": "md.sys.color.on-primary@8%",
+     "Vertical | XLarge | Enabled | 100": "md.sys.color.on-primary@8%",
+     "Vertical | XLarge | Enabled | 0": "md.sys.color.on-primary@8%",
+     "Vertical | XLarge | Hovered | 50": "md.sys.color.on-primary@8%",
+     "Vertical | XLarge | Hovered | 100": "md.sys.color.on-primary@8%",
+     "Vertical | XLarge | Hovered | 0": "md.sys.color.on-primary@8%",
+     "Vertical | XLarge | Pressed | 50": "md.sys.color.on-primary@10%",
+     "Vertical | XLarge | Pressed | 100": "md.sys.color.on-primary@10%",
+     "Vertical | XLarge | Pressed | 0": "md.sys.color.on-primary@10%",
+     "Vertical | XLarge | Disabled | 50": "md.sys.color.on-primary@8%",
+     "Vertical | XLarge | Disabled | 100": "md.sys.color.on-primary@8%",
+     "Vertical | XLarge | Disabled | 0": "md.sys.color.on-primary@8%"
+    }
+   }
+  },
+  "Inactive track": {
+   "type": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": "INSTANCE",
+     "50": "INSTANCE",
+     "100": null
+    }
+   },
+   "x": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": 185,
+     "Horizontal | XSmall | Enabled | 100": null,
+     "Horizontal | XSmall | Enabled | 0": 14,
+     "Horizontal | XSmall | Hovered | 50": 185,
+     "Horizontal | XSmall | Hovered | 100": null,
+     "Horizontal | XSmall | Hovered | 0": 14,
+     "Horizontal | XSmall | Pressed | 50": 184,
+     "Horizontal | XSmall | Pressed | 100": null,
+     "Horizontal | XSmall | Pressed | 0": 13,
+     "Horizontal | XSmall | Disabled | 50": 185,
+     "Horizontal | XSmall | Disabled | 100": null,
+     "Horizontal | XSmall | Disabled | 0": 14,
+     "Horizontal | Small | Enabled | 50": 185,
+     "Horizontal | Small | Enabled | 100": null,
+     "Horizontal | Small | Enabled | 0": 14,
+     "Horizontal | Small | Hovered | 50": 185,
+     "Horizontal | Small | Hovered | 100": null,
+     "Horizontal | Small | Hovered | 0": 14,
+     "Horizontal | Small | Pressed | 50": 184,
+     "Horizontal | Small | Pressed | 100": null,
+     "Horizontal | Small | Pressed | 0": 13,
+     "Horizontal | Small | Disabled | 50": 185,
+     "Horizontal | Small | Disabled | 100": null,
+     "Horizontal | Small | Disabled | 0": 14,
+     "Horizontal | Medium | Enabled | 50": 185,
+     "Horizontal | Medium | Enabled | 100": null,
+     "Horizontal | Medium | Enabled | 0": 14,
+     "Horizontal | Medium | Hovered | 50": 185,
+     "Horizontal | Medium | Hovered | 100": null,
+     "Horizontal | Medium | Hovered | 0": 14,
+     "Horizontal | Medium | Pressed | 50": 184,
+     "Horizontal | Medium | Pressed | 100": null,
+     "Horizontal | Medium | Pressed | 0": 13,
+     "Horizontal | Medium | Disabled | 50": 185,
+     "Horizontal | Medium | Disabled | 100": null,
+     "Horizontal | Medium | Disabled | 0": 14,
+     "Horizontal | Large | Enabled | 50": 185,
+     "Horizontal | Large | Enabled | 100": null,
+     "Horizontal | Large | Enabled | 0": 14,
+     "Horizontal | Large | Hovered | 50": 185,
+     "Horizontal | Large | Hovered | 100": null,
+     "Horizontal | Large | Hovered | 0": 14,
+     "Horizontal | Large | Pressed | 50": 184,
+     "Horizontal | Large | Pressed | 100": null,
+     "Horizontal | Large | Pressed | 0": 13,
+     "Horizontal | Large | Disabled | 50": 185,
+     "Horizontal | Large | Disabled | 100": null,
+     "Horizontal | Large | Disabled | 0": 14,
+     "Horizontal | XLarge | Enabled | 50": 185,
+     "Horizontal | XLarge | Enabled | 100": null,
+     "Horizontal | XLarge | Enabled | 0": 14,
+     "Horizontal | XLarge | Hovered | 50": 185,
+     "Horizontal | XLarge | Hovered | 100": null,
+     "Horizontal | XLarge | Hovered | 0": 14,
+     "Horizontal | XLarge | Pressed | 50": 184,
+     "Horizontal | XLarge | Pressed | 100": null,
+     "Horizontal | XLarge | Pressed | 0": 13,
+     "Horizontal | XLarge | Disabled | 50": 185,
+     "Horizontal | XLarge | Disabled | 100": null,
+     "Horizontal | XLarge | Disabled | 0": 14,
+     "Vertical | XSmall | Enabled | 50": 14,
+     "Vertical | XSmall | Enabled | 100": null,
+     "Vertical | XSmall | Enabled | 0": 14,
+     "Vertical | XSmall | Hovered | 50": 14,
+     "Vertical | XSmall | Hovered | 100": null,
+     "Vertical | XSmall | Hovered | 0": 14,
+     "Vertical | XSmall | Pressed | 50": 14,
+     "Vertical | XSmall | Pressed | 100": null,
+     "Vertical | XSmall | Pressed | 0": 14,
+     "Vertical | XSmall | Disabled | 50": 14,
+     "Vertical | XSmall | Disabled | 100": null,
+     "Vertical | XSmall | Disabled | 0": 14,
+     "Vertical | Small | Enabled | 50": 10,
+     "Vertical | Small | Enabled | 100": null,
+     "Vertical | Small | Enabled | 0": 10,
+     "Vertical | Small | Hovered | 50": 10,
+     "Vertical | Small | Hovered | 100": null,
+     "Vertical | Small | Hovered | 0": 10,
+     "Vertical | Small | Pressed | 50": 10,
+     "Vertical | Small | Pressed | 100": null,
+     "Vertical | Small | Pressed | 0": 10,
+     "Vertical | Small | Disabled | 50": 10,
+     "Vertical | Small | Disabled | 100": null,
+     "Vertical | Small | Disabled | 0": 10,
+     "Vertical | Medium | Enabled | 50": 6,
+     "Vertical | Medium | Enabled | 100": null,
+     "Vertical | Medium | Enabled | 0": 6,
+     "Vertical | Medium | Hovered | 50": 6,
+     "Vertical | Medium | Hovered | 100": null,
+     "Vertical | Medium | Hovered | 0": 6,
+     "Vertical | Medium | Pressed | 50": 6,
+     "Vertical | Medium | Pressed | 100": null,
+     "Vertical | Medium | Pressed | 0": 6,
+     "Vertical | Medium | Disabled | 50": 6,
+     "Vertical | Medium | Disabled | 100": null,
+     "Vertical | Medium | Disabled | 0": 6,
+     "Vertical | Large | Enabled | 50": 6,
+     "Vertical | Large | Enabled | 100": null,
+     "Vertical | Large | Enabled | 0": 6,
+     "Vertical | Large | Hovered | 50": 6,
+     "Vertical | Large | Hovered | 100": null,
+     "Vertical | Large | Hovered | 0": 6,
+     "Vertical | Large | Pressed | 50": 6,
+     "Vertical | Large | Pressed | 100": null,
+     "Vertical | Large | Pressed | 0": 6,
+     "Vertical | Large | Disabled | 50": 6,
+     "Vertical | Large | Disabled | 100": null,
+     "Vertical | Large | Disabled | 0": 6,
+     "Vertical | XLarge | Enabled | 50": 6,
+     "Vertical | XLarge | Enabled | 100": null,
+     "Vertical | XLarge | Enabled | 0": 6,
+     "Vertical | XLarge | Hovered | 50": 6,
+     "Vertical | XLarge | Hovered | 100": null,
+     "Vertical | XLarge | Hovered | 0": 6,
+     "Vertical | XLarge | Pressed | 50": 6,
+     "Vertical | XLarge | Pressed | 100": null,
+     "Vertical | XLarge | Pressed | 0": 6,
+     "Vertical | XLarge | Disabled | 50": 6,
+     "Vertical | XLarge | Disabled | 100": null,
+     "Vertical | XLarge | Disabled | 0": 6
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": 14,
+     "Horizontal | XSmall | Enabled | 100": null,
+     "Horizontal | XSmall | Enabled | 0": 14,
+     "Horizontal | XSmall | Hovered | 50": 14,
+     "Horizontal | XSmall | Hovered | 100": null,
+     "Horizontal | XSmall | Hovered | 0": 14,
+     "Horizontal | XSmall | Pressed | 50": 14,
+     "Horizontal | XSmall | Pressed | 100": null,
+     "Horizontal | XSmall | Pressed | 0": 14,
+     "Horizontal | XSmall | Disabled | 50": 14,
+     "Horizontal | XSmall | Disabled | 100": null,
+     "Horizontal | XSmall | Disabled | 0": 14,
+     "Horizontal | Small | Enabled | 50": 10,
+     "Horizontal | Small | Enabled | 100": null,
+     "Horizontal | Small | Enabled | 0": 10,
+     "Horizontal | Small | Hovered | 50": 10,
+     "Horizontal | Small | Hovered | 100": null,
+     "Horizontal | Small | Hovered | 0": 10,
+     "Horizontal | Small | Pressed | 50": 10,
+     "Horizontal | Small | Pressed | 100": null,
+     "Horizontal | Small | Pressed | 0": 10,
+     "Horizontal | Small | Disabled | 50": 10,
+     "Horizontal | Small | Disabled | 100": null,
+     "Horizontal | Small | Disabled | 0": 10,
+     "Horizontal | Medium | Enabled | 50": 6,
+     "Horizontal | Medium | Enabled | 100": null,
+     "Horizontal | Medium | Enabled | 0": 6,
+     "Horizontal | Medium | Hovered | 50": 6,
+     "Horizontal | Medium | Hovered | 100": null,
+     "Horizontal | Medium | Hovered | 0": 6,
+     "Horizontal | Medium | Pressed | 50": 6,
+     "Horizontal | Medium | Pressed | 100": null,
+     "Horizontal | Medium | Pressed | 0": 6,
+     "Horizontal | Medium | Disabled | 50": 6,
+     "Horizontal | Medium | Disabled | 100": null,
+     "Horizontal | Medium | Disabled | 0": 6,
+     "Horizontal | Large | Enabled | 50": 6,
+     "Horizontal | Large | Enabled | 100": null,
+     "Horizontal | Large | Enabled | 0": 6,
+     "Horizontal | Large | Hovered | 50": 6,
+     "Horizontal | Large | Hovered | 100": null,
+     "Horizontal | Large | Hovered | 0": 6,
+     "Horizontal | Large | Pressed | 50": 6,
+     "Horizontal | Large | Pressed | 100": null,
+     "Horizontal | Large | Pressed | 0": 6,
+     "Horizontal | Large | Disabled | 50": 6,
+     "Horizontal | Large | Disabled | 100": null,
+     "Horizontal | Large | Disabled | 0": 6,
+     "Horizontal | XLarge | Enabled | 50": 6,
+     "Horizontal | XLarge | Enabled | 100": null,
+     "Horizontal | XLarge | Enabled | 0": 6,
+     "Horizontal | XLarge | Hovered | 50": 6,
+     "Horizontal | XLarge | Hovered | 100": null,
+     "Horizontal | XLarge | Hovered | 0": 6,
+     "Horizontal | XLarge | Pressed | 50": 6,
+     "Horizontal | XLarge | Pressed | 100": null,
+     "Horizontal | XLarge | Pressed | 0": 6,
+     "Horizontal | XLarge | Disabled | 50": 6,
+     "Horizontal | XLarge | Disabled | 100": null,
+     "Horizontal | XLarge | Disabled | 0": 6,
+     "Vertical | XSmall | Enabled | 50": 169,
+     "Vertical | XSmall | Enabled | 100": null,
+     "Vertical | XSmall | Enabled | 0": 340,
+     "Vertical | XSmall | Hovered | 50": 169,
+     "Vertical | XSmall | Hovered | 100": null,
+     "Vertical | XSmall | Hovered | 0": 340,
+     "Vertical | XSmall | Pressed | 50": 170,
+     "Vertical | XSmall | Pressed | 100": null,
+     "Vertical | XSmall | Pressed | 0": 341,
+     "Vertical | XSmall | Disabled | 50": 169,
+     "Vertical | XSmall | Disabled | 100": null,
+     "Vertical | XSmall | Disabled | 0": 340,
+     "Vertical | Small | Enabled | 50": 169,
+     "Vertical | Small | Enabled | 100": null,
+     "Vertical | Small | Enabled | 0": 340,
+     "Vertical | Small | Hovered | 50": 169,
+     "Vertical | Small | Hovered | 100": null,
+     "Vertical | Small | Hovered | 0": 340,
+     "Vertical | Small | Pressed | 50": 170,
+     "Vertical | Small | Pressed | 100": null,
+     "Vertical | Small | Pressed | 0": 341,
+     "Vertical | Small | Disabled | 50": 169,
+     "Vertical | Small | Disabled | 100": null,
+     "Vertical | Small | Disabled | 0": 340,
+     "Vertical | Medium | Enabled | 50": 169,
+     "Vertical | Medium | Enabled | 100": null,
+     "Vertical | Medium | Enabled | 0": 340,
+     "Vertical | Medium | Hovered | 50": 169,
+     "Vertical | Medium | Hovered | 100": null,
+     "Vertical | Medium | Hovered | 0": 340,
+     "Vertical | Medium | Pressed | 50": 170,
+     "Vertical | Medium | Pressed | 100": null,
+     "Vertical | Medium | Pressed | 0": 341,
+     "Vertical | Medium | Disabled | 50": 169,
+     "Vertical | Medium | Disabled | 100": null,
+     "Vertical | Medium | Disabled | 0": 340,
+     "Vertical | Large | Enabled | 50": 169,
+     "Vertical | Large | Enabled | 100": null,
+     "Vertical | Large | Enabled | 0": 340,
+     "Vertical | Large | Hovered | 50": 169,
+     "Vertical | Large | Hovered | 100": null,
+     "Vertical | Large | Hovered | 0": 340,
+     "Vertical | Large | Pressed | 50": 170,
+     "Vertical | Large | Pressed | 100": null,
+     "Vertical | Large | Pressed | 0": 341,
+     "Vertical | Large | Disabled | 50": 169,
+     "Vertical | Large | Disabled | 100": null,
+     "Vertical | Large | Disabled | 0": 340,
+     "Vertical | XLarge | Enabled | 50": 169,
+     "Vertical | XLarge | Enabled | 100": null,
+     "Vertical | XLarge | Enabled | 0": 340,
+     "Vertical | XLarge | Hovered | 50": 169,
+     "Vertical | XLarge | Hovered | 100": null,
+     "Vertical | XLarge | Hovered | 0": 340,
+     "Vertical | XLarge | Pressed | 50": 170,
+     "Vertical | XLarge | Pressed | 100": null,
+     "Vertical | XLarge | Pressed | 0": 341,
+     "Vertical | XLarge | Disabled | 50": 169,
+     "Vertical | XLarge | Disabled | 100": null,
+     "Vertical | XLarge | Disabled | 0": 340
+    }
+   },
+   "width": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": 169,
+     "Horizontal | XSmall | Enabled | 100": null,
+     "Horizontal | XSmall | Enabled | 0": 340,
+     "Horizontal | XSmall | Hovered | 50": 169,
+     "Horizontal | XSmall | Hovered | 100": null,
+     "Horizontal | XSmall | Hovered | 0": 340,
+     "Horizontal | XSmall | Pressed | 50": 170,
+     "Horizontal | XSmall | Pressed | 100": null,
+     "Horizontal | XSmall | Pressed | 0": 341,
+     "Horizontal | XSmall | Disabled | 50": 169,
+     "Horizontal | XSmall | Disabled | 100": null,
+     "Horizontal | XSmall | Disabled | 0": 340,
+     "Horizontal | Small | Enabled | 50": 169,
+     "Horizontal | Small | Enabled | 100": null,
+     "Horizontal | Small | Enabled | 0": 340,
+     "Horizontal | Small | Hovered | 50": 169,
+     "Horizontal | Small | Hovered | 100": null,
+     "Horizontal | Small | Hovered | 0": 340,
+     "Horizontal | Small | Pressed | 50": 170,
+     "Horizontal | Small | Pressed | 100": null,
+     "Horizontal | Small | Pressed | 0": 341,
+     "Horizontal | Small | Disabled | 50": 169,
+     "Horizontal | Small | Disabled | 100": null,
+     "Horizontal | Small | Disabled | 0": 340,
+     "Horizontal | Medium | Enabled | 50": 169,
+     "Horizontal | Medium | Enabled | 100": null,
+     "Horizontal | Medium | Enabled | 0": 340,
+     "Horizontal | Medium | Hovered | 50": 169,
+     "Horizontal | Medium | Hovered | 100": null,
+     "Horizontal | Medium | Hovered | 0": 340,
+     "Horizontal | Medium | Pressed | 50": 170,
+     "Horizontal | Medium | Pressed | 100": null,
+     "Horizontal | Medium | Pressed | 0": 341,
+     "Horizontal | Medium | Disabled | 50": 169,
+     "Horizontal | Medium | Disabled | 100": null,
+     "Horizontal | Medium | Disabled | 0": 340,
+     "Horizontal | Large | Enabled | 50": 169,
+     "Horizontal | Large | Enabled | 100": null,
+     "Horizontal | Large | Enabled | 0": 340,
+     "Horizontal | Large | Hovered | 50": 169,
+     "Horizontal | Large | Hovered | 100": null,
+     "Horizontal | Large | Hovered | 0": 340,
+     "Horizontal | Large | Pressed | 50": 170,
+     "Horizontal | Large | Pressed | 100": null,
+     "Horizontal | Large | Pressed | 0": 341,
+     "Horizontal | Large | Disabled | 50": 169,
+     "Horizontal | Large | Disabled | 100": null,
+     "Horizontal | Large | Disabled | 0": 340,
+     "Horizontal | XLarge | Enabled | 50": 169,
+     "Horizontal | XLarge | Enabled | 100": null,
+     "Horizontal | XLarge | Enabled | 0": 346,
+     "Horizontal | XLarge | Hovered | 50": 169,
+     "Horizontal | XLarge | Hovered | 100": null,
+     "Horizontal | XLarge | Hovered | 0": 340,
+     "Horizontal | XLarge | Pressed | 50": 170,
+     "Horizontal | XLarge | Pressed | 100": null,
+     "Horizontal | XLarge | Pressed | 0": 341,
+     "Horizontal | XLarge | Disabled | 50": 169,
+     "Horizontal | XLarge | Disabled | 100": null,
+     "Horizontal | XLarge | Disabled | 0": 340,
+     "Vertical | XSmall | Enabled | 50": 169,
+     "Vertical | XSmall | Enabled | 100": null,
+     "Vertical | XSmall | Enabled | 0": 340,
+     "Vertical | XSmall | Hovered | 50": 169,
+     "Vertical | XSmall | Hovered | 100": null,
+     "Vertical | XSmall | Hovered | 0": 340,
+     "Vertical | XSmall | Pressed | 50": 170,
+     "Vertical | XSmall | Pressed | 100": null,
+     "Vertical | XSmall | Pressed | 0": 341,
+     "Vertical | XSmall | Disabled | 50": 169,
+     "Vertical | XSmall | Disabled | 100": null,
+     "Vertical | XSmall | Disabled | 0": 340,
+     "Vertical | Small | Enabled | 50": 169,
+     "Vertical | Small | Enabled | 100": null,
+     "Vertical | Small | Enabled | 0": 340,
+     "Vertical | Small | Hovered | 50": 169,
+     "Vertical | Small | Hovered | 100": null,
+     "Vertical | Small | Hovered | 0": 340,
+     "Vertical | Small | Pressed | 50": 170,
+     "Vertical | Small | Pressed | 100": null,
+     "Vertical | Small | Pressed | 0": 341,
+     "Vertical | Small | Disabled | 50": 169,
+     "Vertical | Small | Disabled | 100": null,
+     "Vertical | Small | Disabled | 0": 340,
+     "Vertical | Medium | Enabled | 50": 169,
+     "Vertical | Medium | Enabled | 100": null,
+     "Vertical | Medium | Enabled | 0": 340,
+     "Vertical | Medium | Hovered | 50": 169,
+     "Vertical | Medium | Hovered | 100": null,
+     "Vertical | Medium | Hovered | 0": 340,
+     "Vertical | Medium | Pressed | 50": 170,
+     "Vertical | Medium | Pressed | 100": null,
+     "Vertical | Medium | Pressed | 0": 341,
+     "Vertical | Medium | Disabled | 50": 169,
+     "Vertical | Medium | Disabled | 100": null,
+     "Vertical | Medium | Disabled | 0": 340,
+     "Vertical | Large | Enabled | 50": 169,
+     "Vertical | Large | Enabled | 100": null,
+     "Vertical | Large | Enabled | 0": 340,
+     "Vertical | Large | Hovered | 50": 169,
+     "Vertical | Large | Hovered | 100": null,
+     "Vertical | Large | Hovered | 0": 340,
+     "Vertical | Large | Pressed | 50": 170,
+     "Vertical | Large | Pressed | 100": null,
+     "Vertical | Large | Pressed | 0": 341,
+     "Vertical | Large | Disabled | 50": 169,
+     "Vertical | Large | Disabled | 100": null,
+     "Vertical | Large | Disabled | 0": 340,
+     "Vertical | XLarge | Enabled | 50": 169,
+     "Vertical | XLarge | Enabled | 100": null,
+     "Vertical | XLarge | Enabled | 0": 340,
+     "Vertical | XLarge | Hovered | 50": 169,
+     "Vertical | XLarge | Hovered | 100": null,
+     "Vertical | XLarge | Hovered | 0": 340,
+     "Vertical | XLarge | Pressed | 50": 170,
+     "Vertical | XLarge | Pressed | 100": null,
+     "Vertical | XLarge | Pressed | 0": 341,
+     "Vertical | XLarge | Disabled | 50": 169,
+     "Vertical | XLarge | Disabled | 100": null,
+     "Vertical | XLarge | Disabled | 0": 340
+    }
+   },
+   "height": {
+    "by": [
+     "Size",
+     "Value"
+    ],
+    "values": {
+     "XSmall | 50": 16,
+     "XSmall | 100": null,
+     "XSmall | 0": 16,
+     "Small | 50": 24,
+     "Small | 100": null,
+     "Small | 0": 24,
+     "Medium | 50": 40,
+     "Medium | 100": null,
+     "Medium | 0": 40,
+     "Large | 50": 56,
+     "Large | 100": null,
+     "Large | 0": 56,
+     "XLarge | 50": 96,
+     "XLarge | 100": null,
+     "XLarge | 0": 96
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": "row",
+     "50": "row",
+     "100": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": "0 0 0 0",
+     "50": "0 0 0 0",
+     "100": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Orientation",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | Enabled | 50": "auto",
+     "Horizontal | Enabled | 100": null,
+     "Horizontal | Enabled | 0": "auto",
+     "Horizontal | Hovered | 50": "auto",
+     "Horizontal | Hovered | 100": null,
+     "Horizontal | Hovered | 0": "auto",
+     "Horizontal | Pressed | 50": "auto",
+     "Horizontal | Pressed | 100": null,
+     "Horizontal | Pressed | 0": "auto",
+     "Horizontal | Disabled | 50": "auto",
+     "Horizontal | Disabled | 100": null,
+     "Horizontal | Disabled | 0": "auto",
+     "Vertical | Enabled | 50": "auto",
+     "Vertical | Enabled | 100": null,
+     "Vertical | Enabled | 0": 0,
+     "Vertical | Hovered | 50": "auto",
+     "Vertical | Hovered | 100": null,
+     "Vertical | Hovered | 0": 0,
+     "Vertical | Pressed | 50": 0,
+     "Vertical | Pressed | 100": null,
+     "Vertical | Pressed | 0": "auto",
+     "Vertical | Disabled | 50": "auto",
+     "Vertical | Disabled | 100": null,
+     "Vertical | Disabled | 0": "auto"
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Orientation",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | Enabled | 50": "space_between",
+     "Horizontal | Enabled | 100": null,
+     "Horizontal | Enabled | 0": "space_between",
+     "Horizontal | Hovered | 50": "space_between",
+     "Horizontal | Hovered | 100": null,
+     "Horizontal | Hovered | 0": "space_between",
+     "Horizontal | Pressed | 50": "space_between",
+     "Horizontal | Pressed | 100": null,
+     "Horizontal | Pressed | 0": "space_between",
+     "Horizontal | Disabled | 50": "space_between",
+     "Horizontal | Disabled | 100": null,
+     "Horizontal | Disabled | 0": "space_between",
+     "Vertical | Enabled | 50": "space_between",
+     "Vertical | Enabled | 100": null,
+     "Vertical | Enabled | 0": "center",
+     "Vertical | Hovered | 50": "space_between",
+     "Vertical | Hovered | 100": null,
+     "Vertical | Hovered | 0": "center",
+     "Vertical | Pressed | 50": "center",
+     "Vertical | Pressed | 100": null,
+     "Vertical | Pressed | 0": "space_between",
+     "Vertical | Disabled | 50": "space_between",
+     "Vertical | Disabled | 100": null,
+     "Vertical | Disabled | 0": "space_between"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": "center",
+     "50": "center",
+     "100": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Orientation",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | 50": "fill fixed",
+     "Horizontal | 100": null,
+     "Horizontal | 0": "fill fixed",
+     "Vertical | 50": "fixed fill",
+     "Vertical | 100": null,
+     "Vertical | 0": "fixed fill"
+    }
+   },
+   "clip": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": true,
+     "50": true,
+     "100": null
+    }
+   },
+   "component": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": {
+      "ref": ".Building Blocks/Inactive track",
+      "page": "Sliders"
+     },
+     "50": {
+      "ref": ".Building Blocks/Inactive track",
+      "page": "Sliders"
+     },
+     "100": null
+    }
+   },
+   "rotation": {
+    "by": [
+     "Orientation",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | 50": null,
+     "Horizontal | 100": null,
+     "Horizontal | 0": null,
+     "Vertical | 50": 90,
+     "Vertical | 100": null,
+     "Vertical | 0": 90
+    }
+   }
+  },
+  "Inactive track/Track": {
+   "type": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": "RECTANGLE",
+     "50": "RECTANGLE",
+     "100": null
+    }
+   },
+   "x": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": 0,
+     "50": 0,
+     "100": null
+    }
+   },
+   "y": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": 0,
+     "50": 0,
+     "100": null
+    }
+   },
+   "width": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": 169,
+     "Horizontal | XSmall | Enabled | 100": null,
+     "Horizontal | XSmall | Enabled | 0": 340,
+     "Horizontal | XSmall | Hovered | 50": 169,
+     "Horizontal | XSmall | Hovered | 100": null,
+     "Horizontal | XSmall | Hovered | 0": 340,
+     "Horizontal | XSmall | Pressed | 50": 170,
+     "Horizontal | XSmall | Pressed | 100": null,
+     "Horizontal | XSmall | Pressed | 0": 341,
+     "Horizontal | XSmall | Disabled | 50": 169,
+     "Horizontal | XSmall | Disabled | 100": null,
+     "Horizontal | XSmall | Disabled | 0": 340,
+     "Horizontal | Small | Enabled | 50": 169,
+     "Horizontal | Small | Enabled | 100": null,
+     "Horizontal | Small | Enabled | 0": 340,
+     "Horizontal | Small | Hovered | 50": 169,
+     "Horizontal | Small | Hovered | 100": null,
+     "Horizontal | Small | Hovered | 0": 340,
+     "Horizontal | Small | Pressed | 50": 170,
+     "Horizontal | Small | Pressed | 100": null,
+     "Horizontal | Small | Pressed | 0": 341,
+     "Horizontal | Small | Disabled | 50": 169,
+     "Horizontal | Small | Disabled | 100": null,
+     "Horizontal | Small | Disabled | 0": 340,
+     "Horizontal | Medium | Enabled | 50": 169,
+     "Horizontal | Medium | Enabled | 100": null,
+     "Horizontal | Medium | Enabled | 0": 340,
+     "Horizontal | Medium | Hovered | 50": 169,
+     "Horizontal | Medium | Hovered | 100": null,
+     "Horizontal | Medium | Hovered | 0": 340,
+     "Horizontal | Medium | Pressed | 50": 170,
+     "Horizontal | Medium | Pressed | 100": null,
+     "Horizontal | Medium | Pressed | 0": 341,
+     "Horizontal | Medium | Disabled | 50": 169,
+     "Horizontal | Medium | Disabled | 100": null,
+     "Horizontal | Medium | Disabled | 0": 340,
+     "Horizontal | Large | Enabled | 50": 169,
+     "Horizontal | Large | Enabled | 100": null,
+     "Horizontal | Large | Enabled | 0": 340,
+     "Horizontal | Large | Hovered | 50": 169,
+     "Horizontal | Large | Hovered | 100": null,
+     "Horizontal | Large | Hovered | 0": 340,
+     "Horizontal | Large | Pressed | 50": 170,
+     "Horizontal | Large | Pressed | 100": null,
+     "Horizontal | Large | Pressed | 0": 341,
+     "Horizontal | Large | Disabled | 50": 169,
+     "Horizontal | Large | Disabled | 100": null,
+     "Horizontal | Large | Disabled | 0": 340,
+     "Horizontal | XLarge | Enabled | 50": 169,
+     "Horizontal | XLarge | Enabled | 100": null,
+     "Horizontal | XLarge | Enabled | 0": 346,
+     "Horizontal | XLarge | Hovered | 50": 169,
+     "Horizontal | XLarge | Hovered | 100": null,
+     "Horizontal | XLarge | Hovered | 0": 340,
+     "Horizontal | XLarge | Pressed | 50": 170,
+     "Horizontal | XLarge | Pressed | 100": null,
+     "Horizontal | XLarge | Pressed | 0": 341,
+     "Horizontal | XLarge | Disabled | 50": 169,
+     "Horizontal | XLarge | Disabled | 100": null,
+     "Horizontal | XLarge | Disabled | 0": 340,
+     "Vertical | XSmall | Enabled | 50": 169,
+     "Vertical | XSmall | Enabled | 100": null,
+     "Vertical | XSmall | Enabled | 0": 340,
+     "Vertical | XSmall | Hovered | 50": 169,
+     "Vertical | XSmall | Hovered | 100": null,
+     "Vertical | XSmall | Hovered | 0": 340,
+     "Vertical | XSmall | Pressed | 50": 170,
+     "Vertical | XSmall | Pressed | 100": null,
+     "Vertical | XSmall | Pressed | 0": 341,
+     "Vertical | XSmall | Disabled | 50": 169,
+     "Vertical | XSmall | Disabled | 100": null,
+     "Vertical | XSmall | Disabled | 0": 340,
+     "Vertical | Small | Enabled | 50": 169,
+     "Vertical | Small | Enabled | 100": null,
+     "Vertical | Small | Enabled | 0": 340,
+     "Vertical | Small | Hovered | 50": 169,
+     "Vertical | Small | Hovered | 100": null,
+     "Vertical | Small | Hovered | 0": 340,
+     "Vertical | Small | Pressed | 50": 170,
+     "Vertical | Small | Pressed | 100": null,
+     "Vertical | Small | Pressed | 0": 341,
+     "Vertical | Small | Disabled | 50": 169,
+     "Vertical | Small | Disabled | 100": null,
+     "Vertical | Small | Disabled | 0": 340,
+     "Vertical | Medium | Enabled | 50": 169,
+     "Vertical | Medium | Enabled | 100": null,
+     "Vertical | Medium | Enabled | 0": 340,
+     "Vertical | Medium | Hovered | 50": 169,
+     "Vertical | Medium | Hovered | 100": null,
+     "Vertical | Medium | Hovered | 0": 340,
+     "Vertical | Medium | Pressed | 50": 170,
+     "Vertical | Medium | Pressed | 100": null,
+     "Vertical | Medium | Pressed | 0": 341,
+     "Vertical | Medium | Disabled | 50": 169,
+     "Vertical | Medium | Disabled | 100": null,
+     "Vertical | Medium | Disabled | 0": 340,
+     "Vertical | Large | Enabled | 50": 169,
+     "Vertical | Large | Enabled | 100": null,
+     "Vertical | Large | Enabled | 0": 340,
+     "Vertical | Large | Hovered | 50": 169,
+     "Vertical | Large | Hovered | 100": null,
+     "Vertical | Large | Hovered | 0": 340,
+     "Vertical | Large | Pressed | 50": 170,
+     "Vertical | Large | Pressed | 100": null,
+     "Vertical | Large | Pressed | 0": 341,
+     "Vertical | Large | Disabled | 50": 169,
+     "Vertical | Large | Disabled | 100": null,
+     "Vertical | Large | Disabled | 0": 340,
+     "Vertical | XLarge | Enabled | 50": 169,
+     "Vertical | XLarge | Enabled | 100": null,
+     "Vertical | XLarge | Enabled | 0": 340,
+     "Vertical | XLarge | Hovered | 50": 169,
+     "Vertical | XLarge | Hovered | 100": null,
+     "Vertical | XLarge | Hovered | 0": 340,
+     "Vertical | XLarge | Pressed | 50": 170,
+     "Vertical | XLarge | Pressed | 100": null,
+     "Vertical | XLarge | Pressed | 0": 341,
+     "Vertical | XLarge | Disabled | 50": 169,
+     "Vertical | XLarge | Disabled | 100": null,
+     "Vertical | XLarge | Disabled | 0": 340
+    }
+   },
+   "height": {
+    "by": [
+     "Size",
+     "Value"
+    ],
+    "values": {
+     "XSmall | 50": 16,
+     "XSmall | 100": null,
+     "XSmall | 0": 16,
+     "Small | 50": 24,
+     "Small | 100": null,
+     "Small | 0": 24,
+     "Medium | 50": 40,
+     "Medium | 100": null,
+     "Medium | 0": 40,
+     "Large | 50": 56,
+     "Large | 100": null,
+     "Large | 0": 56,
+     "XLarge | 50": 96,
+     "XLarge | 100": null,
+     "XLarge | 0": 96
+    }
+   },
+   "sizing": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": "fill fill",
+     "Horizontal | XSmall | Enabled | 100": null,
+     "Horizontal | XSmall | Enabled | 0": "fill fill",
+     "Horizontal | XSmall | Hovered | 50": "fill fill",
+     "Horizontal | XSmall | Hovered | 100": null,
+     "Horizontal | XSmall | Hovered | 0": "fill fill",
+     "Horizontal | XSmall | Pressed | 50": "fill fill",
+     "Horizontal | XSmall | Pressed | 100": null,
+     "Horizontal | XSmall | Pressed | 0": "fill fill",
+     "Horizontal | XSmall | Disabled | 50": "fill fill",
+     "Horizontal | XSmall | Disabled | 100": null,
+     "Horizontal | XSmall | Disabled | 0": "fill fill",
+     "Horizontal | Small | Enabled | 50": "fill fill",
+     "Horizontal | Small | Enabled | 100": null,
+     "Horizontal | Small | Enabled | 0": "fill fill",
+     "Horizontal | Small | Hovered | 50": "fill fill",
+     "Horizontal | Small | Hovered | 100": null,
+     "Horizontal | Small | Hovered | 0": "fill fill",
+     "Horizontal | Small | Pressed | 50": "fill fill",
+     "Horizontal | Small | Pressed | 100": null,
+     "Horizontal | Small | Pressed | 0": "fill fill",
+     "Horizontal | Small | Disabled | 50": "fill fill",
+     "Horizontal | Small | Disabled | 100": null,
+     "Horizontal | Small | Disabled | 0": "fill fill",
+     "Horizontal | Medium | Enabled | 50": "fill fill",
+     "Horizontal | Medium | Enabled | 100": null,
+     "Horizontal | Medium | Enabled | 0": "fill fill",
+     "Horizontal | Medium | Hovered | 50": "fill fill",
+     "Horizontal | Medium | Hovered | 100": null,
+     "Horizontal | Medium | Hovered | 0": "fill fill",
+     "Horizontal | Medium | Pressed | 50": "fill fill",
+     "Horizontal | Medium | Pressed | 100": null,
+     "Horizontal | Medium | Pressed | 0": "fill fill",
+     "Horizontal | Medium | Disabled | 50": "fill fill",
+     "Horizontal | Medium | Disabled | 100": null,
+     "Horizontal | Medium | Disabled | 0": "fill fill",
+     "Horizontal | Large | Enabled | 50": "fill fill",
+     "Horizontal | Large | Enabled | 100": null,
+     "Horizontal | Large | Enabled | 0": "fill fill",
+     "Horizontal | Large | Hovered | 50": "fill fill",
+     "Horizontal | Large | Hovered | 100": null,
+     "Horizontal | Large | Hovered | 0": "fill fill",
+     "Horizontal | Large | Pressed | 50": "fill fill",
+     "Horizontal | Large | Pressed | 100": null,
+     "Horizontal | Large | Pressed | 0": "fill fill",
+     "Horizontal | Large | Disabled | 50": "fill fill",
+     "Horizontal | Large | Disabled | 100": null,
+     "Horizontal | Large | Disabled | 0": "fill fill",
+     "Horizontal | XLarge | Enabled | 50": "fill fill",
+     "Horizontal | XLarge | Enabled | 100": null,
+     "Horizontal | XLarge | Enabled | 0": "fill fill",
+     "Horizontal | XLarge | Hovered | 50": "fill fill",
+     "Horizontal | XLarge | Hovered | 100": null,
+     "Horizontal | XLarge | Hovered | 0": "fill fill",
+     "Horizontal | XLarge | Pressed | 50": "fill fill",
+     "Horizontal | XLarge | Pressed | 100": null,
+     "Horizontal | XLarge | Pressed | 0": "fill fill",
+     "Horizontal | XLarge | Disabled | 50": "fill fill",
+     "Horizontal | XLarge | Disabled | 100": null,
+     "Horizontal | XLarge | Disabled | 0": "fill fill",
+     "Vertical | XSmall | Enabled | 50": "fill fixed",
+     "Vertical | XSmall | Enabled | 100": null,
+     "Vertical | XSmall | Enabled | 0": "fill fill",
+     "Vertical | XSmall | Hovered | 50": "fill fill",
+     "Vertical | XSmall | Hovered | 100": null,
+     "Vertical | XSmall | Hovered | 0": "fill fill",
+     "Vertical | XSmall | Pressed | 50": "fill fill",
+     "Vertical | XSmall | Pressed | 100": null,
+     "Vertical | XSmall | Pressed | 0": "fill fill",
+     "Vertical | XSmall | Disabled | 50": "fill fill",
+     "Vertical | XSmall | Disabled | 100": null,
+     "Vertical | XSmall | Disabled | 0": "fill fill",
+     "Vertical | Small | Enabled | 50": "fill fill",
+     "Vertical | Small | Enabled | 100": null,
+     "Vertical | Small | Enabled | 0": "fill fill",
+     "Vertical | Small | Hovered | 50": "fill fill",
+     "Vertical | Small | Hovered | 100": null,
+     "Vertical | Small | Hovered | 0": "fill fill",
+     "Vertical | Small | Pressed | 50": "fill fill",
+     "Vertical | Small | Pressed | 100": null,
+     "Vertical | Small | Pressed | 0": "fill fill",
+     "Vertical | Small | Disabled | 50": "fill fill",
+     "Vertical | Small | Disabled | 100": null,
+     "Vertical | Small | Disabled | 0": "fill fill",
+     "Vertical | Medium | Enabled | 50": "fill fill",
+     "Vertical | Medium | Enabled | 100": null,
+     "Vertical | Medium | Enabled | 0": "fill fill",
+     "Vertical | Medium | Hovered | 50": "fill fill",
+     "Vertical | Medium | Hovered | 100": null,
+     "Vertical | Medium | Hovered | 0": "fill fill",
+     "Vertical | Medium | Pressed | 50": "fill fill",
+     "Vertical | Medium | Pressed | 100": null,
+     "Vertical | Medium | Pressed | 0": "fill fill",
+     "Vertical | Medium | Disabled | 50": "fill fill",
+     "Vertical | Medium | Disabled | 100": null,
+     "Vertical | Medium | Disabled | 0": "fill fill",
+     "Vertical | Large | Enabled | 50": "fill fill",
+     "Vertical | Large | Enabled | 100": null,
+     "Vertical | Large | Enabled | 0": "fill fill",
+     "Vertical | Large | Hovered | 50": "fill fill",
+     "Vertical | Large | Hovered | 100": null,
+     "Vertical | Large | Hovered | 0": "fill fill",
+     "Vertical | Large | Pressed | 50": "fill fill",
+     "Vertical | Large | Pressed | 100": null,
+     "Vertical | Large | Pressed | 0": "fill fill",
+     "Vertical | Large | Disabled | 50": "fill fill",
+     "Vertical | Large | Disabled | 100": null,
+     "Vertical | Large | Disabled | 0": "fill fill",
+     "Vertical | XLarge | Enabled | 50": "fill fill",
+     "Vertical | XLarge | Enabled | 100": null,
+     "Vertical | XLarge | Enabled | 0": "fill fill",
+     "Vertical | XLarge | Hovered | 50": "fill fill",
+     "Vertical | XLarge | Hovered | 100": null,
+     "Vertical | XLarge | Hovered | 0": "fill fill",
+     "Vertical | XLarge | Pressed | 50": "fill fill",
+     "Vertical | XLarge | Pressed | 100": null,
+     "Vertical | XLarge | Pressed | 0": "fill fill",
+     "Vertical | XLarge | Disabled | 50": "fill fill",
+     "Vertical | XLarge | Disabled | 100": null,
+     "Vertical | XLarge | Disabled | 0": "fill fill"
+    }
+   },
+   "shape": {
+    "by": [
+     "Size",
+     "Value"
+    ],
+    "values": {
+     "XSmall | 50": "md.sys.shape.corner.large (2 16 16 2)",
+     "XSmall | 100": null,
+     "XSmall | 0": "md.sys.shape.corner.large (2 16 16 2)",
+     "Small | 50": "md.sys.shape.corner.small (2 8 8 2)",
+     "Small | 100": null,
+     "Small | 0": "md.sys.shape.corner.small (2 8 8 2)",
+     "Medium | 50": "md.sys.shape.corner.medium (2 12 12 2)",
+     "Medium | 100": null,
+     "Medium | 0": "md.sys.shape.corner.medium (2 12 12 2)",
+     "Large | 50": "md.sys.shape.corner.large (2 16 16 2)",
+     "Large | 100": null,
+     "Large | 0": "md.sys.shape.corner.large (2 16 16 2)",
+     "XLarge | 50": "md.sys.shape.corner.extra-large (2 28 28 2)",
+     "XLarge | 100": null,
+     "XLarge | 0": "md.sys.shape.corner.extra-large (2 28 28 2)"
+    }
+   },
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.secondary-container",
+     "Enabled | 100": null,
+     "Enabled | 0": "md.sys.color.secondary-container",
+     "Hovered | 50": "md.sys.color.secondary-container",
+     "Hovered | 100": null,
+     "Hovered | 0": "md.sys.color.secondary-container",
+     "Pressed | 50": "md.sys.color.secondary-container",
+     "Pressed | 100": null,
+     "Pressed | 0": "md.sys.color.secondary-container",
+     "Disabled | 50": "md.sys.color.on-surface@10%",
+     "Disabled | 100": null,
+     "Disabled | 0": "md.sys.color.on-surface@10%"
+    }
+   }
+  },
+  "Inactive track/.Building Blocks-Track stop": {
+   "type": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": "INSTANCE",
+     "50": "INSTANCE",
+     "100": null
+    }
+   },
+   "x": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": 161,
+     "Horizontal | XSmall | Enabled | 100": null,
+     "Horizontal | XSmall | Enabled | 0": 332,
+     "Horizontal | XSmall | Hovered | 50": 161,
+     "Horizontal | XSmall | Hovered | 100": null,
+     "Horizontal | XSmall | Hovered | 0": 332,
+     "Horizontal | XSmall | Pressed | 50": 162,
+     "Horizontal | XSmall | Pressed | 100": null,
+     "Horizontal | XSmall | Pressed | 0": 333,
+     "Horizontal | XSmall | Disabled | 50": 161,
+     "Horizontal | XSmall | Disabled | 100": null,
+     "Horizontal | XSmall | Disabled | 0": 332,
+     "Horizontal | Small | Enabled | 50": 161,
+     "Horizontal | Small | Enabled | 100": null,
+     "Horizontal | Small | Enabled | 0": 332,
+     "Horizontal | Small | Hovered | 50": 161,
+     "Horizontal | Small | Hovered | 100": null,
+     "Horizontal | Small | Hovered | 0": 332,
+     "Horizontal | Small | Pressed | 50": 162,
+     "Horizontal | Small | Pressed | 100": null,
+     "Horizontal | Small | Pressed | 0": 333,
+     "Horizontal | Small | Disabled | 50": 161,
+     "Horizontal | Small | Disabled | 100": null,
+     "Horizontal | Small | Disabled | 0": 332,
+     "Horizontal | Medium | Enabled | 50": 161,
+     "Horizontal | Medium | Enabled | 100": null,
+     "Horizontal | Medium | Enabled | 0": 332,
+     "Horizontal | Medium | Hovered | 50": 161,
+     "Horizontal | Medium | Hovered | 100": null,
+     "Horizontal | Medium | Hovered | 0": 332,
+     "Horizontal | Medium | Pressed | 50": 162,
+     "Horizontal | Medium | Pressed | 100": null,
+     "Horizontal | Medium | Pressed | 0": 333,
+     "Horizontal | Medium | Disabled | 50": 161,
+     "Horizontal | Medium | Disabled | 100": null,
+     "Horizontal | Medium | Disabled | 0": 332,
+     "Horizontal | Large | Enabled | 50": 161,
+     "Horizontal | Large | Enabled | 100": null,
+     "Horizontal | Large | Enabled | 0": 332,
+     "Horizontal | Large | Hovered | 50": 161,
+     "Horizontal | Large | Hovered | 100": null,
+     "Horizontal | Large | Hovered | 0": 332,
+     "Horizontal | Large | Pressed | 50": 162,
+     "Horizontal | Large | Pressed | 100": null,
+     "Horizontal | Large | Pressed | 0": 333,
+     "Horizontal | Large | Disabled | 50": 161,
+     "Horizontal | Large | Disabled | 100": null,
+     "Horizontal | Large | Disabled | 0": 332,
+     "Horizontal | XLarge | Enabled | 50": 161,
+     "Horizontal | XLarge | Enabled | 100": null,
+     "Horizontal | XLarge | Enabled | 0": 338,
+     "Horizontal | XLarge | Hovered | 50": 161,
+     "Horizontal | XLarge | Hovered | 100": null,
+     "Horizontal | XLarge | Hovered | 0": 332,
+     "Horizontal | XLarge | Pressed | 50": 162,
+     "Horizontal | XLarge | Pressed | 100": null,
+     "Horizontal | XLarge | Pressed | 0": 333,
+     "Horizontal | XLarge | Disabled | 50": 161,
+     "Horizontal | XLarge | Disabled | 100": null,
+     "Horizontal | XLarge | Disabled | 0": 332,
+     "Vertical | XSmall | Enabled | 50": 161,
+     "Vertical | XSmall | Enabled | 100": null,
+     "Vertical | XSmall | Enabled | 0": 332,
+     "Vertical | XSmall | Hovered | 50": 161,
+     "Vertical | XSmall | Hovered | 100": null,
+     "Vertical | XSmall | Hovered | 0": 332,
+     "Vertical | XSmall | Pressed | 50": 162,
+     "Vertical | XSmall | Pressed | 100": null,
+     "Vertical | XSmall | Pressed | 0": 333,
+     "Vertical | XSmall | Disabled | 50": 161,
+     "Vertical | XSmall | Disabled | 100": null,
+     "Vertical | XSmall | Disabled | 0": 332,
+     "Vertical | Small | Enabled | 50": 161,
+     "Vertical | Small | Enabled | 100": null,
+     "Vertical | Small | Enabled | 0": 332,
+     "Vertical | Small | Hovered | 50": 161,
+     "Vertical | Small | Hovered | 100": null,
+     "Vertical | Small | Hovered | 0": 332,
+     "Vertical | Small | Pressed | 50": 162,
+     "Vertical | Small | Pressed | 100": null,
+     "Vertical | Small | Pressed | 0": 333,
+     "Vertical | Small | Disabled | 50": 161,
+     "Vertical | Small | Disabled | 100": null,
+     "Vertical | Small | Disabled | 0": 332,
+     "Vertical | Medium | Enabled | 50": 161,
+     "Vertical | Medium | Enabled | 100": null,
+     "Vertical | Medium | Enabled | 0": 332,
+     "Vertical | Medium | Hovered | 50": 161,
+     "Vertical | Medium | Hovered | 100": null,
+     "Vertical | Medium | Hovered | 0": 332,
+     "Vertical | Medium | Pressed | 50": 162,
+     "Vertical | Medium | Pressed | 100": null,
+     "Vertical | Medium | Pressed | 0": 333,
+     "Vertical | Medium | Disabled | 50": 161,
+     "Vertical | Medium | Disabled | 100": null,
+     "Vertical | Medium | Disabled | 0": 332,
+     "Vertical | Large | Enabled | 50": 161,
+     "Vertical | Large | Enabled | 100": null,
+     "Vertical | Large | Enabled | 0": 332,
+     "Vertical | Large | Hovered | 50": 161,
+     "Vertical | Large | Hovered | 100": null,
+     "Vertical | Large | Hovered | 0": 332,
+     "Vertical | Large | Pressed | 50": 162,
+     "Vertical | Large | Pressed | 100": null,
+     "Vertical | Large | Pressed | 0": 333,
+     "Vertical | Large | Disabled | 50": 161,
+     "Vertical | Large | Disabled | 100": null,
+     "Vertical | Large | Disabled | 0": 332,
+     "Vertical | XLarge | Enabled | 50": 161,
+     "Vertical | XLarge | Enabled | 100": null,
+     "Vertical | XLarge | Enabled | 0": 332,
+     "Vertical | XLarge | Hovered | 50": 161,
+     "Vertical | XLarge | Hovered | 100": null,
+     "Vertical | XLarge | Hovered | 0": 332,
+     "Vertical | XLarge | Pressed | 50": 162,
+     "Vertical | XLarge | Pressed | 100": null,
+     "Vertical | XLarge | Pressed | 0": 333,
+     "Vertical | XLarge | Disabled | 50": 161,
+     "Vertical | XLarge | Disabled | 100": null,
+     "Vertical | XLarge | Disabled | 0": 332
+    }
+   },
+   "y": {
+    "by": [
+     "Size",
+     "Value"
+    ],
+    "values": {
+     "XSmall | 50": 6,
+     "XSmall | 100": null,
+     "XSmall | 0": 6,
+     "Small | 50": 10,
+     "Small | 100": null,
+     "Small | 0": 10,
+     "Medium | 50": 18,
+     "Medium | 100": null,
+     "Medium | 0": 18,
+     "Large | 50": 26,
+     "Large | 100": null,
+     "Large | 0": 26,
+     "XLarge | 50": 46,
+     "XLarge | 100": null,
+     "XLarge | 0": 46
+    }
+   },
+   "width": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": 4,
+     "50": 4,
+     "100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": 4,
+     "50": 4,
+     "100": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": "fixed fixed",
+     "50": "fixed fixed",
+     "100": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": true,
+     "50": true,
+     "100": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": "max center",
+     "50": "max center",
+     "100": null
+    }
+   },
+   "component": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": {
+      "ref": ".Building Blocks/Track stop",
+      "page": "Sliders"
+     },
+     "50": {
+      "ref": ".Building Blocks/Track stop",
+      "page": "Sliders"
+     },
+     "100": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": {
+      "Show value indicator": true,
+      "Show icon": false,
+      "Show stops": false,
+      "Icon": "58008:10331"
+     },
+     "50": {
+      "Show value indicator": true,
+      "Show icon": false,
+      "Show stops": false,
+      "Icon": "58008:10331"
+     },
+     "100": null
+    }
+   }
+  },
+  "Inactive track/.Building Blocks-Track stop/Dot": {
+   "type": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": "ELLIPSE",
+     "50": "ELLIPSE",
+     "100": null
+    }
+   },
+   "x": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": 0,
+     "50": 0,
+     "100": null
+    }
+   },
+   "y": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": 0,
+     "50": 0,
+     "100": null
+    }
+   },
+   "width": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": 4,
+     "50": 4,
+     "100": null
+    }
+   },
+   "height": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": 4,
+     "50": 4,
+     "100": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Value"
+    ],
+    "values": {
+     "0": "scale scale",
+     "50": "scale scale",
+     "100": null
+    }
+   },
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.on-secondary-container",
+     "Enabled | 100": null,
+     "Enabled | 0": "md.sys.color.on-secondary-container",
+     "Hovered | 50": "md.sys.color.on-secondary-container",
+     "Hovered | 100": null,
+     "Hovered | 0": "md.sys.color.on-secondary-container",
+     "Pressed | 50": "md.sys.color.on-secondary-container",
+     "Pressed | 100": null,
+     "Pressed | 0": "md.sys.color.on-secondary-container",
+     "Disabled | 50": "md.sys.color.on-surface",
+     "Disabled | 100": null,
+     "Disabled | 0": "md.sys.color.on-surface"
+    }
+   },
+   "opacity": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": null,
+     "Pressed | 100": null,
+     "Pressed | 0": null,
+     "Disabled | 50": "0.38",
+     "Disabled | 100": null,
+     "Disabled | 0": "0.38"
+    }
+   }
+  },
+  "Value indicator": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "INSTANCE",
+     "Disabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "Orientation",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | Enabled | 50": null,
+     "Horizontal | Enabled | 100": null,
+     "Horizontal | Enabled | 0": null,
+     "Horizontal | Hovered | 50": null,
+     "Horizontal | Hovered | 100": null,
+     "Horizontal | Hovered | 0": null,
+     "Horizontal | Pressed | 50": 153,
+     "Horizontal | Pressed | 100": 324,
+     "Horizontal | Pressed | 0": -18,
+     "Horizontal | Disabled | 50": null,
+     "Horizontal | Disabled | 100": null,
+     "Horizontal | Disabled | 0": null,
+     "Vertical | Enabled | 50": null,
+     "Vertical | Enabled | 100": null,
+     "Vertical | Enabled | 0": null,
+     "Vertical | Hovered | 50": null,
+     "Vertical | Hovered | 100": null,
+     "Vertical | Hovered | 0": null,
+     "Vertical | Pressed | 50": -52,
+     "Vertical | Pressed | 100": -52,
+     "Vertical | Pressed | 0": -52,
+     "Vertical | Disabled | 50": null,
+     "Vertical | Disabled | 100": null,
+     "Vertical | Disabled | 0": null
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | Enabled | 50": null,
+     "Horizontal | Enabled | 100": null,
+     "Horizontal | Enabled | 0": null,
+     "Horizontal | Hovered | 50": null,
+     "Horizontal | Hovered | 100": null,
+     "Horizontal | Hovered | 0": null,
+     "Horizontal | Pressed | 50": -48,
+     "Horizontal | Pressed | 100": -48,
+     "Horizontal | Pressed | 0": -48,
+     "Horizontal | Disabled | 50": null,
+     "Horizontal | Disabled | 100": null,
+     "Horizontal | Disabled | 0": null,
+     "Vertical | Enabled | 50": null,
+     "Vertical | Enabled | 100": null,
+     "Vertical | Enabled | 0": null,
+     "Vertical | Hovered | 50": null,
+     "Vertical | Hovered | 100": null,
+     "Vertical | Hovered | 0": null,
+     "Vertical | Pressed | 50": 155,
+     "Vertical | Pressed | 100": -16,
+     "Vertical | Pressed | 0": 326,
+     "Vertical | Disabled | 50": null,
+     "Vertical | Disabled | 100": null,
+     "Vertical | Disabled | 0": null
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": 48,
+     "Disabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": 44,
+     "Disabled": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "row",
+     "Disabled": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "12 16 12 16",
+     "Disabled": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": 8,
+     "Disabled": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "center",
+     "Disabled": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "center",
+     "Disabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "fixed hug",
+     "Disabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": true,
+     "Disabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Orientation",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | Enabled | 50": null,
+     "Horizontal | Enabled | 100": null,
+     "Horizontal | Enabled | 0": null,
+     "Horizontal | Hovered | 50": null,
+     "Horizontal | Hovered | 100": null,
+     "Horizontal | Hovered | 0": null,
+     "Horizontal | Pressed | 50": "center center",
+     "Horizontal | Pressed | 100": "max center",
+     "Horizontal | Pressed | 0": "min center",
+     "Horizontal | Disabled | 50": null,
+     "Horizontal | Disabled | 100": null,
+     "Horizontal | Disabled | 0": null,
+     "Vertical | Enabled | 50": null,
+     "Vertical | Enabled | 100": null,
+     "Vertical | Enabled | 0": null,
+     "Vertical | Hovered | 50": null,
+     "Vertical | Hovered | 100": null,
+     "Vertical | Hovered | 0": null,
+     "Vertical | Pressed | 50": "center center",
+     "Vertical | Pressed | 100": "center min",
+     "Vertical | Pressed | 0": "center max",
+     "Vertical | Disabled | 50": null,
+     "Vertical | Disabled | 100": null,
+     "Vertical | Disabled | 0": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "full (1000)",
+     "Disabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "md.sys.color.inverse-surface",
+     "Disabled": null
+    }
+   },
+   "component": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": {
+      "ref": ".Building Blocks/Value indicator",
+      "page": "Sliders"
+     },
+     "Disabled": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": {
+      "Label text": "50"
+     },
+     "Pressed | 100": {
+      "Label text": "100"
+     },
+     "Pressed | 0": {
+      "Label text": "0"
+     },
+     "Disabled | 50": null,
+     "Disabled | 100": null,
+     "Disabled | 0": null
+    }
+   },
+   "exposed": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": true,
+     "Disabled": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": {
+      "visible": "Show value indicator"
+     },
+     "Disabled": null
+    }
+   }
+  },
+  "Value indicator/Label text": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "TEXT",
+     "Disabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": 15.5,
+     "Pressed | 100": 11.5,
+     "Pressed | 0": 20,
+     "Disabled | 50": null,
+     "Disabled | 100": null,
+     "Disabled | 0": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": 12,
+     "Disabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": 17,
+     "Pressed | 100": 25,
+     "Pressed | 0": 8,
+     "Disabled | 50": null,
+     "Disabled | 100": null,
+     "Disabled | 0": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": 20,
+     "Disabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "hug hug",
+     "Disabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "md.sys.color.inverse-on-surface",
+     "Disabled": null
+    }
+   },
+   "text": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": "50",
+     "Pressed | 100": "100",
+     "Pressed | 0": "0",
+     "Disabled | 50": null,
+     "Disabled | 100": null,
+     "Disabled | 0": null
+    }
+   },
+   "typography": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "md.sys.typescale.label-large",
+     "Disabled": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "center",
+     "Disabled": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "center",
+     "Disabled": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Pressed": "width_and_height",
+     "Disabled": null
+    }
+   }
+  },
+  "Stops": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": {
+    "by": [
+     "Orientation",
+     "Size"
+    ],
+    "values": {
+     "Horizontal | XSmall": 0,
+     "Horizontal | Small": 0,
+     "Horizontal | Medium": 0,
+     "Horizontal | Large": 0,
+     "Horizontal | XLarge": 0,
+     "Vertical | XSmall": 20,
+     "Vertical | Small": 20,
+     "Vertical | Medium": 24,
+     "Vertical | Large": 32,
+     "Vertical | XLarge": 52
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "Size"
+    ],
+    "values": {
+     "Horizontal | XSmall": 20,
+     "Horizontal | Small": 20,
+     "Horizontal | Medium": 24,
+     "Horizontal | Large": 32,
+     "Horizontal | XLarge": 52,
+     "Vertical | XSmall": 354,
+     "Vertical | Small": 354,
+     "Vertical | Medium": 354,
+     "Vertical | Large": 354,
+     "Vertical | XLarge": 354
+    }
+   },
+   "width": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": 354,
+     "Horizontal | XSmall | Enabled | 100": 354,
+     "Horizontal | XSmall | Enabled | 0": 354,
+     "Horizontal | XSmall | Hovered | 50": 354,
+     "Horizontal | XSmall | Hovered | 100": 354,
+     "Horizontal | XSmall | Hovered | 0": 354,
+     "Horizontal | XSmall | Pressed | 50": 354,
+     "Horizontal | XSmall | Pressed | 100": 354,
+     "Horizontal | XSmall | Pressed | 0": 354,
+     "Horizontal | XSmall | Disabled | 50": 354,
+     "Horizontal | XSmall | Disabled | 100": 354,
+     "Horizontal | XSmall | Disabled | 0": 354,
+     "Horizontal | Small | Enabled | 50": 354,
+     "Horizontal | Small | Enabled | 100": 354,
+     "Horizontal | Small | Enabled | 0": 354,
+     "Horizontal | Small | Hovered | 50": 354,
+     "Horizontal | Small | Hovered | 100": 354,
+     "Horizontal | Small | Hovered | 0": 354,
+     "Horizontal | Small | Pressed | 50": 354,
+     "Horizontal | Small | Pressed | 100": 354,
+     "Horizontal | Small | Pressed | 0": 354,
+     "Horizontal | Small | Disabled | 50": 354,
+     "Horizontal | Small | Disabled | 100": 354,
+     "Horizontal | Small | Disabled | 0": 354,
+     "Horizontal | Medium | Enabled | 50": 354,
+     "Horizontal | Medium | Enabled | 100": 354,
+     "Horizontal | Medium | Enabled | 0": 354,
+     "Horizontal | Medium | Hovered | 50": 354,
+     "Horizontal | Medium | Hovered | 100": 354,
+     "Horizontal | Medium | Hovered | 0": 354,
+     "Horizontal | Medium | Pressed | 50": 354,
+     "Horizontal | Medium | Pressed | 100": 354,
+     "Horizontal | Medium | Pressed | 0": 354,
+     "Horizontal | Medium | Disabled | 50": 354,
+     "Horizontal | Medium | Disabled | 100": 354,
+     "Horizontal | Medium | Disabled | 0": 354,
+     "Horizontal | Large | Enabled | 50": 354,
+     "Horizontal | Large | Enabled | 100": 354,
+     "Horizontal | Large | Enabled | 0": 354,
+     "Horizontal | Large | Hovered | 50": 354,
+     "Horizontal | Large | Hovered | 100": 354,
+     "Horizontal | Large | Hovered | 0": 354,
+     "Horizontal | Large | Pressed | 50": 354,
+     "Horizontal | Large | Pressed | 100": 354,
+     "Horizontal | Large | Pressed | 0": 354,
+     "Horizontal | Large | Disabled | 50": 354,
+     "Horizontal | Large | Disabled | 100": 354,
+     "Horizontal | Large | Disabled | 0": 354,
+     "Horizontal | XLarge | Enabled | 50": 354,
+     "Horizontal | XLarge | Enabled | 100": 354,
+     "Horizontal | XLarge | Enabled | 0": 360,
+     "Horizontal | XLarge | Hovered | 50": 354,
+     "Horizontal | XLarge | Hovered | 100": 354,
+     "Horizontal | XLarge | Hovered | 0": 354,
+     "Horizontal | XLarge | Pressed | 50": 354,
+     "Horizontal | XLarge | Pressed | 100": 354,
+     "Horizontal | XLarge | Pressed | 0": 354,
+     "Horizontal | XLarge | Disabled | 50": 354,
+     "Horizontal | XLarge | Disabled | 100": 354,
+     "Horizontal | XLarge | Disabled | 0": 354,
+     "Vertical | XSmall | Enabled | 50": 354,
+     "Vertical | XSmall | Enabled | 100": 354,
+     "Vertical | XSmall | Enabled | 0": 354,
+     "Vertical | XSmall | Hovered | 50": 354,
+     "Vertical | XSmall | Hovered | 100": 354,
+     "Vertical | XSmall | Hovered | 0": 354,
+     "Vertical | XSmall | Pressed | 50": 354,
+     "Vertical | XSmall | Pressed | 100": 354,
+     "Vertical | XSmall | Pressed | 0": 354,
+     "Vertical | XSmall | Disabled | 50": 354,
+     "Vertical | XSmall | Disabled | 100": 354,
+     "Vertical | XSmall | Disabled | 0": 354,
+     "Vertical | Small | Enabled | 50": 354,
+     "Vertical | Small | Enabled | 100": 354,
+     "Vertical | Small | Enabled | 0": 354,
+     "Vertical | Small | Hovered | 50": 354,
+     "Vertical | Small | Hovered | 100": 354,
+     "Vertical | Small | Hovered | 0": 354,
+     "Vertical | Small | Pressed | 50": 354,
+     "Vertical | Small | Pressed | 100": 354,
+     "Vertical | Small | Pressed | 0": 354,
+     "Vertical | Small | Disabled | 50": 354,
+     "Vertical | Small | Disabled | 100": 354,
+     "Vertical | Small | Disabled | 0": 354,
+     "Vertical | Medium | Enabled | 50": 354,
+     "Vertical | Medium | Enabled | 100": 354,
+     "Vertical | Medium | Enabled | 0": 354,
+     "Vertical | Medium | Hovered | 50": 354,
+     "Vertical | Medium | Hovered | 100": 354,
+     "Vertical | Medium | Hovered | 0": 354,
+     "Vertical | Medium | Pressed | 50": 354,
+     "Vertical | Medium | Pressed | 100": 354,
+     "Vertical | Medium | Pressed | 0": 354,
+     "Vertical | Medium | Disabled | 50": 354,
+     "Vertical | Medium | Disabled | 100": 354,
+     "Vertical | Medium | Disabled | 0": 354,
+     "Vertical | Large | Enabled | 50": 354,
+     "Vertical | Large | Enabled | 100": 354,
+     "Vertical | Large | Enabled | 0": 354,
+     "Vertical | Large | Hovered | 50": 354,
+     "Vertical | Large | Hovered | 100": 354,
+     "Vertical | Large | Hovered | 0": 354,
+     "Vertical | Large | Pressed | 50": 354,
+     "Vertical | Large | Pressed | 100": 354,
+     "Vertical | Large | Pressed | 0": 354,
+     "Vertical | Large | Disabled | 50": 354,
+     "Vertical | Large | Disabled | 100": 354,
+     "Vertical | Large | Disabled | 0": 354,
+     "Vertical | XLarge | Enabled | 50": 354,
+     "Vertical | XLarge | Enabled | 100": 354,
+     "Vertical | XLarge | Enabled | 0": 354,
+     "Vertical | XLarge | Hovered | 50": 354,
+     "Vertical | XLarge | Hovered | 100": 354,
+     "Vertical | XLarge | Hovered | 0": 354,
+     "Vertical | XLarge | Pressed | 50": 354,
+     "Vertical | XLarge | Pressed | 100": 354,
+     "Vertical | XLarge | Pressed | 0": 354,
+     "Vertical | XLarge | Disabled | 50": 354,
+     "Vertical | XLarge | Disabled | 100": 354,
+     "Vertical | XLarge | Disabled | 0": 354
+    }
+   },
+   "height": 4,
+   "layout.direction": "row",
+   "layout.padding": "0 4 0 4",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": "fixed hug",
+     "Vertical": "fixed fixed"
+    }
+   },
+   "absolute": true,
+   "constraints": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": "stretch center",
+     "Vertical": "center stretch"
+    }
+   },
+   "component": {
+    "ref": ".Building Blocks/Stops",
+    "page": "Sliders"
+   },
+   "bindings": {
+    "visible": "Show stops"
+   },
+   "opacity": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": null,
+     "Pressed | 100": null,
+     "Pressed | 0": null,
+     "Disabled | 50": null,
+     "Disabled | 100": null,
+     "Disabled | 0": "0.38"
+    }
+   },
+   "rotation": {
+    "by": [
+     "Orientation"
+    ],
+    "values": {
+     "Horizontal": null,
+     "Vertical": 90
+    }
+   }
+  },
+  "Stops/Track stop 1": {
+   "type": "INSTANCE",
+   "x": 4,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  "Stops/Track stop 1/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.on-primary",
+     "Enabled | 100": "md.sys.color.on-primary",
+     "Enabled | 0": null,
+     "Hovered | 50": "md.sys.color.on-primary",
+     "Hovered | 100": "md.sys.color.on-primary",
+     "Hovered | 0": null,
+     "Pressed | 50": "md.sys.color.on-primary",
+     "Pressed | 100": "md.sys.color.on-primary",
+     "Pressed | 0": null,
+     "Disabled | 50": "md.sys.color.inverse-on-surface",
+     "Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Disabled | 0": null
+    }
+   }
+  },
+  "Stops/Track stop 2": {
+   "type": "INSTANCE",
+   "x": 38.2,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  "Stops/Track stop 2/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.on-primary",
+     "Enabled | 100": "md.sys.color.on-primary",
+     "Enabled | 0": "md.sys.color.on-secondary-container",
+     "Hovered | 50": "md.sys.color.on-primary",
+     "Hovered | 100": "md.sys.color.on-primary",
+     "Hovered | 0": "md.sys.color.on-secondary-container",
+     "Pressed | 50": "md.sys.color.on-primary",
+     "Pressed | 100": "md.sys.color.on-primary",
+     "Pressed | 0": "md.sys.color.on-secondary-container",
+     "Disabled | 50": "md.sys.color.inverse-on-surface",
+     "Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Disabled | 0": "md.sys.color.on-surface"
+    }
+   }
+  },
+  "Stops/Track stop 3": {
+   "type": "INSTANCE",
+   "x": 72.4,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  "Stops/Track stop 3/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.on-primary",
+     "Enabled | 100": "md.sys.color.on-primary",
+     "Enabled | 0": "md.sys.color.on-secondary-container",
+     "Hovered | 50": "md.sys.color.on-primary",
+     "Hovered | 100": "md.sys.color.on-primary",
+     "Hovered | 0": "md.sys.color.on-secondary-container",
+     "Pressed | 50": "md.sys.color.on-primary",
+     "Pressed | 100": "md.sys.color.on-primary",
+     "Pressed | 0": "md.sys.color.on-secondary-container",
+     "Disabled | 50": "md.sys.color.inverse-on-surface",
+     "Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Disabled | 0": "md.sys.color.on-surface"
+    }
+   }
+  },
+  "Stops/Track stop 4": {
+   "type": "INSTANCE",
+   "x": 106.6,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  "Stops/Track stop 4/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.on-primary",
+     "Enabled | 100": "md.sys.color.on-primary",
+     "Enabled | 0": "md.sys.color.on-secondary-container",
+     "Hovered | 50": "md.sys.color.on-primary",
+     "Hovered | 100": "md.sys.color.on-primary",
+     "Hovered | 0": "md.sys.color.on-secondary-container",
+     "Pressed | 50": "md.sys.color.on-primary",
+     "Pressed | 100": "md.sys.color.on-primary",
+     "Pressed | 0": "md.sys.color.on-secondary-container",
+     "Disabled | 50": "md.sys.color.inverse-on-surface",
+     "Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Disabled | 0": "md.sys.color.on-surface"
+    }
+   }
+  },
+  "Stops/Track stop 5": {
+   "type": "INSTANCE",
+   "x": 140.8,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  "Stops/Track stop 5/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.on-primary",
+     "Enabled | 100": "md.sys.color.on-primary",
+     "Enabled | 0": "md.sys.color.on-secondary-container",
+     "Hovered | 50": "md.sys.color.on-primary",
+     "Hovered | 100": "md.sys.color.on-primary",
+     "Hovered | 0": "md.sys.color.on-secondary-container",
+     "Pressed | 50": "md.sys.color.on-primary",
+     "Pressed | 100": "md.sys.color.on-primary",
+     "Pressed | 0": "md.sys.color.on-secondary-container",
+     "Disabled | 50": "md.sys.color.inverse-on-surface",
+     "Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Disabled | 0": "md.sys.color.on-surface"
+    }
+   }
+  },
+  "Stops/Track stop 6": {
+   "type": "INSTANCE",
+   "x": 175,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  "Stops/Track stop 6/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": "md.sys.color.on-primary",
+     "Enabled | 0": "md.sys.color.on-secondary-container",
+     "Hovered | 50": null,
+     "Hovered | 100": "md.sys.color.on-primary",
+     "Hovered | 0": "md.sys.color.on-secondary-container",
+     "Pressed | 50": null,
+     "Pressed | 100": "md.sys.color.on-primary",
+     "Pressed | 0": "md.sys.color.on-secondary-container",
+     "Disabled | 50": null,
+     "Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Disabled | 0": "md.sys.color.on-surface"
+    }
+   }
+  },
+  "Stops/Track stop 7": {
+   "type": "INSTANCE",
+   "x": 209.2,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  "Stops/Track stop 7/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.on-secondary-container",
+     "Enabled | 100": "md.sys.color.on-primary",
+     "Enabled | 0": "md.sys.color.on-secondary-container",
+     "Hovered | 50": "md.sys.color.on-secondary-container",
+     "Hovered | 100": "md.sys.color.on-primary",
+     "Hovered | 0": "md.sys.color.on-secondary-container",
+     "Pressed | 50": "md.sys.color.on-secondary-container",
+     "Pressed | 100": "md.sys.color.on-primary",
+     "Pressed | 0": "md.sys.color.on-secondary-container",
+     "Disabled | 50": "md.sys.color.on-surface",
+     "Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Disabled | 0": "md.sys.color.on-surface"
+    }
+   },
+   "opacity": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": null,
+     "Pressed | 100": null,
+     "Pressed | 0": null,
+     "Disabled | 50": "0.38",
+     "Disabled | 100": null,
+     "Disabled | 0": null
+    }
+   }
+  },
+  "Stops/Track stop 8": {
+   "type": "INSTANCE",
+   "x": 243.4,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  "Stops/Track stop 8/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.on-secondary-container",
+     "Enabled | 100": "md.sys.color.on-primary",
+     "Enabled | 0": "md.sys.color.on-secondary-container",
+     "Hovered | 50": "md.sys.color.on-secondary-container",
+     "Hovered | 100": "md.sys.color.on-primary",
+     "Hovered | 0": "md.sys.color.on-secondary-container",
+     "Pressed | 50": "md.sys.color.on-secondary-container",
+     "Pressed | 100": "md.sys.color.on-primary",
+     "Pressed | 0": "md.sys.color.on-secondary-container",
+     "Disabled | 50": "md.sys.color.on-surface",
+     "Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Disabled | 0": "md.sys.color.on-surface"
+    }
+   },
+   "opacity": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": null,
+     "Pressed | 100": null,
+     "Pressed | 0": null,
+     "Disabled | 50": "0.38",
+     "Disabled | 100": null,
+     "Disabled | 0": null
+    }
+   }
+  },
+  "Stops/Track stop 9": {
+   "type": "INSTANCE",
+   "x": 277.6,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  "Stops/Track stop 9/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.on-secondary-container",
+     "Enabled | 100": "md.sys.color.on-primary",
+     "Enabled | 0": "md.sys.color.on-secondary-container",
+     "Hovered | 50": "md.sys.color.on-secondary-container",
+     "Hovered | 100": "md.sys.color.on-primary",
+     "Hovered | 0": "md.sys.color.on-secondary-container",
+     "Pressed | 50": "md.sys.color.on-secondary-container",
+     "Pressed | 100": "md.sys.color.on-primary",
+     "Pressed | 0": "md.sys.color.on-secondary-container",
+     "Disabled | 50": "md.sys.color.on-surface",
+     "Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Disabled | 0": "md.sys.color.on-surface"
+    }
+   },
+   "opacity": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": null,
+     "Pressed | 100": null,
+     "Pressed | 0": null,
+     "Disabled | 50": "0.38",
+     "Disabled | 100": null,
+     "Disabled | 0": null
+    }
+   }
+  },
+  "Stops/Track stop 10": {
+   "type": "INSTANCE",
+   "x": 311.8,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  "Stops/Track stop 10/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.on-secondary-container",
+     "Enabled | 100": "md.sys.color.on-primary",
+     "Enabled | 0": "md.sys.color.on-secondary-container",
+     "Hovered | 50": "md.sys.color.on-secondary-container",
+     "Hovered | 100": "md.sys.color.on-primary",
+     "Hovered | 0": "md.sys.color.on-secondary-container",
+     "Pressed | 50": "md.sys.color.on-secondary-container",
+     "Pressed | 100": "md.sys.color.on-primary",
+     "Pressed | 0": "md.sys.color.on-secondary-container",
+     "Disabled | 50": "md.sys.color.on-surface",
+     "Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Disabled | 0": "md.sys.color.on-surface"
+    }
+   },
+   "opacity": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": null,
+     "Pressed | 100": null,
+     "Pressed | 0": null,
+     "Disabled | 50": "0.38",
+     "Disabled | 100": null,
+     "Disabled | 0": null
+    }
+   }
+  },
+  "Stops/Track stop 11": {
+   "type": "INSTANCE",
+   "x": 346,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Track stop",
+    "page": "Sliders"
+   },
+   "component.props": {
+    "Show value indicator": true,
+    "Show icon": false,
+    "Show stops": false,
+    "Icon": "58008:10331"
+   }
+  },
+  "Stops/Track stop 11/Dot": {
+   "type": "ELLIPSE",
+   "x": 0,
+   "y": 0,
+   "width": 4,
+   "height": 4,
+   "constraints": "scale scale",
+   "fill": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": "md.sys.color.on-secondary-container",
+     "Enabled | 100": null,
+     "Enabled | 0": "md.sys.color.on-secondary-container",
+     "Hovered | 50": "md.sys.color.on-secondary-container",
+     "Hovered | 100": null,
+     "Hovered | 0": "md.sys.color.on-secondary-container",
+     "Pressed | 50": "md.sys.color.on-secondary-container",
+     "Pressed | 100": null,
+     "Pressed | 0": "md.sys.color.on-secondary-container",
+     "Disabled | 50": null,
+     "Disabled | 100": null,
+     "Disabled | 0": null
+    }
+   },
+   "opacity": {
+    "by": [
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Enabled | 50": null,
+     "Enabled | 100": null,
+     "Enabled | 0": null,
+     "Hovered | 50": null,
+     "Hovered | 100": null,
+     "Hovered | 0": null,
+     "Pressed | 50": null,
+     "Pressed | 100": null,
+     "Pressed | 0": null,
+     "Disabled | 50": "0.38",
+     "Disabled | 100": "0.38",
+     "Disabled | 0": null
+    }
+   }
+  },
+  "Icon": {
+   "type": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XSmall": null,
+     "Small": null,
+     "Medium": "INSTANCE",
+     "Large": "INSTANCE",
+     "XLarge": "INSTANCE"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XSmall": null,
+     "Small": null,
+     "Medium": true,
+     "Large": true,
+     "XLarge": true
+    }
+   },
+   "x": {
+    "by": [
+     "Orientation",
+     "Size",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | 50": null,
+     "Horizontal | XSmall | 100": null,
+     "Horizontal | XSmall | 0": null,
+     "Horizontal | Small | 50": null,
+     "Horizontal | Small | 100": null,
+     "Horizontal | Small | 0": null,
+     "Horizontal | Medium | 50": 8,
+     "Horizontal | Medium | 100": 8,
+     "Horizontal | Medium | 0": 22,
+     "Horizontal | Large | 50": 8,
+     "Horizontal | Large | 100": 8,
+     "Horizontal | Large | 0": 22,
+     "Horizontal | XLarge | 50": 8,
+     "Horizontal | XLarge | 100": 8,
+     "Horizontal | XLarge | 0": 22,
+     "Vertical | XSmall | 50": null,
+     "Vertical | XSmall | 100": null,
+     "Vertical | XSmall | 0": null,
+     "Vertical | Small | 50": null,
+     "Vertical | Small | 100": null,
+     "Vertical | Small | 0": null,
+     "Vertical | Medium | 50": 14,
+     "Vertical | Medium | 100": 14,
+     "Vertical | Medium | 0": 14,
+     "Vertical | Large | 50": 22,
+     "Vertical | Large | 100": 22,
+     "Vertical | Large | 0": 22,
+     "Vertical | XLarge | 50": 38,
+     "Vertical | XLarge | 100": 38,
+     "Vertical | XLarge | 0": 38
+    }
+   },
+   "y": {
+    "by": [
+     "Orientation",
+     "Size",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | 50": null,
+     "Horizontal | XSmall | 100": null,
+     "Horizontal | XSmall | 0": null,
+     "Horizontal | Small | 50": null,
+     "Horizontal | Small | 100": null,
+     "Horizontal | Small | 0": null,
+     "Horizontal | Medium | 50": 14,
+     "Horizontal | Medium | 100": 14,
+     "Horizontal | Medium | 0": 14,
+     "Horizontal | Large | 50": 22,
+     "Horizontal | Large | 100": 22,
+     "Horizontal | Large | 0": 22,
+     "Horizontal | XLarge | 50": 38,
+     "Horizontal | XLarge | 100": 38,
+     "Horizontal | XLarge | 0": 38,
+     "Vertical | XSmall | 50": null,
+     "Vertical | XSmall | 100": null,
+     "Vertical | XSmall | 0": null,
+     "Vertical | Small | 50": null,
+     "Vertical | Small | 100": null,
+     "Vertical | Small | 0": null,
+     "Vertical | Medium | 50": 322,
+     "Vertical | Medium | 100": 322,
+     "Vertical | Medium | 0": 308,
+     "Vertical | Large | 50": 322,
+     "Vertical | Large | 100": 322,
+     "Vertical | Large | 0": 308,
+     "Vertical | XLarge | 50": 314,
+     "Vertical | XLarge | 100": 314,
+     "Vertical | XLarge | 0": 300
+    }
+   },
+   "width": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XSmall": null,
+     "Small": null,
+     "Medium": 24,
+     "Large": 24,
+     "XLarge": 32
+    }
+   },
+   "height": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XSmall": null,
+     "Small": null,
+     "Medium": 24,
+     "Large": 24,
+     "XLarge": 32
+    }
+   },
+   "sizing": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XSmall": null,
+     "Small": null,
+     "Medium": "fixed fixed",
+     "Large": "fixed fixed",
+     "XLarge": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XSmall": null,
+     "Small": null,
+     "Medium": true,
+     "Large": true,
+     "XLarge": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": null,
+     "Horizontal | XSmall | Enabled | 100": null,
+     "Horizontal | XSmall | Enabled | 0": null,
+     "Horizontal | XSmall | Hovered | 50": null,
+     "Horizontal | XSmall | Hovered | 100": null,
+     "Horizontal | XSmall | Hovered | 0": null,
+     "Horizontal | XSmall | Pressed | 50": null,
+     "Horizontal | XSmall | Pressed | 100": null,
+     "Horizontal | XSmall | Pressed | 0": null,
+     "Horizontal | XSmall | Disabled | 50": null,
+     "Horizontal | XSmall | Disabled | 100": null,
+     "Horizontal | XSmall | Disabled | 0": null,
+     "Horizontal | Small | Enabled | 50": null,
+     "Horizontal | Small | Enabled | 100": null,
+     "Horizontal | Small | Enabled | 0": null,
+     "Horizontal | Small | Hovered | 50": null,
+     "Horizontal | Small | Hovered | 100": null,
+     "Horizontal | Small | Hovered | 0": null,
+     "Horizontal | Small | Pressed | 50": null,
+     "Horizontal | Small | Pressed | 100": null,
+     "Horizontal | Small | Pressed | 0": null,
+     "Horizontal | Small | Disabled | 50": null,
+     "Horizontal | Small | Disabled | 100": null,
+     "Horizontal | Small | Disabled | 0": null,
+     "Horizontal | Medium | Enabled | 50": "min center",
+     "Horizontal | Medium | Enabled | 100": "min center",
+     "Horizontal | Medium | Enabled | 0": "min center",
+     "Horizontal | Medium | Hovered | 50": "min center",
+     "Horizontal | Medium | Hovered | 100": "min center",
+     "Horizontal | Medium | Hovered | 0": "min center",
+     "Horizontal | Medium | Pressed | 50": "min center",
+     "Horizontal | Medium | Pressed | 100": "min center",
+     "Horizontal | Medium | Pressed | 0": "min center",
+     "Horizontal | Medium | Disabled | 50": "min center",
+     "Horizontal | Medium | Disabled | 100": "min center",
+     "Horizontal | Medium | Disabled | 0": "min center",
+     "Horizontal | Large | Enabled | 50": "min center",
+     "Horizontal | Large | Enabled | 100": "min center",
+     "Horizontal | Large | Enabled | 0": "min center",
+     "Horizontal | Large | Hovered | 50": "min center",
+     "Horizontal | Large | Hovered | 100": "min center",
+     "Horizontal | Large | Hovered | 0": "min center",
+     "Horizontal | Large | Pressed | 50": "min center",
+     "Horizontal | Large | Pressed | 100": "min center",
+     "Horizontal | Large | Pressed | 0": "min center",
+     "Horizontal | Large | Disabled | 50": "min center",
+     "Horizontal | Large | Disabled | 100": "min center",
+     "Horizontal | Large | Disabled | 0": "min center",
+     "Horizontal | XLarge | Enabled | 50": "min center",
+     "Horizontal | XLarge | Enabled | 100": "min center",
+     "Horizontal | XLarge | Enabled | 0": "min center",
+     "Horizontal | XLarge | Hovered | 50": "min center",
+     "Horizontal | XLarge | Hovered | 100": "min center",
+     "Horizontal | XLarge | Hovered | 0": "min center",
+     "Horizontal | XLarge | Pressed | 50": "min center",
+     "Horizontal | XLarge | Pressed | 100": "min center",
+     "Horizontal | XLarge | Pressed | 0": "min center",
+     "Horizontal | XLarge | Disabled | 50": "min center",
+     "Horizontal | XLarge | Disabled | 100": "min center",
+     "Horizontal | XLarge | Disabled | 0": "min center",
+     "Vertical | XSmall | Enabled | 50": null,
+     "Vertical | XSmall | Enabled | 100": null,
+     "Vertical | XSmall | Enabled | 0": null,
+     "Vertical | XSmall | Hovered | 50": null,
+     "Vertical | XSmall | Hovered | 100": null,
+     "Vertical | XSmall | Hovered | 0": null,
+     "Vertical | XSmall | Pressed | 50": null,
+     "Vertical | XSmall | Pressed | 100": null,
+     "Vertical | XSmall | Pressed | 0": null,
+     "Vertical | XSmall | Disabled | 50": null,
+     "Vertical | XSmall | Disabled | 100": null,
+     "Vertical | XSmall | Disabled | 0": null,
+     "Vertical | Small | Enabled | 50": null,
+     "Vertical | Small | Enabled | 100": null,
+     "Vertical | Small | Enabled | 0": null,
+     "Vertical | Small | Hovered | 50": null,
+     "Vertical | Small | Hovered | 100": null,
+     "Vertical | Small | Hovered | 0": null,
+     "Vertical | Small | Pressed | 50": null,
+     "Vertical | Small | Pressed | 100": null,
+     "Vertical | Small | Pressed | 0": null,
+     "Vertical | Small | Disabled | 50": null,
+     "Vertical | Small | Disabled | 100": null,
+     "Vertical | Small | Disabled | 0": null,
+     "Vertical | Medium | Enabled | 50": "center max",
+     "Vertical | Medium | Enabled | 100": "center max",
+     "Vertical | Medium | Enabled | 0": "center max",
+     "Vertical | Medium | Hovered | 50": "center max",
+     "Vertical | Medium | Hovered | 100": "center max",
+     "Vertical | Medium | Hovered | 0": "center max",
+     "Vertical | Medium | Pressed | 50": "center max",
+     "Vertical | Medium | Pressed | 100": "center max",
+     "Vertical | Medium | Pressed | 0": "center max",
+     "Vertical | Medium | Disabled | 50": "center max",
+     "Vertical | Medium | Disabled | 100": "center max",
+     "Vertical | Medium | Disabled | 0": "center max",
+     "Vertical | Large | Enabled | 50": "center max",
+     "Vertical | Large | Enabled | 100": "center max",
+     "Vertical | Large | Enabled | 0": "min max",
+     "Vertical | Large | Hovered | 50": "center max",
+     "Vertical | Large | Hovered | 100": "min max",
+     "Vertical | Large | Hovered | 0": "min max",
+     "Vertical | Large | Pressed | 50": "min max",
+     "Vertical | Large | Pressed | 100": "min max",
+     "Vertical | Large | Pressed | 0": "min max",
+     "Vertical | Large | Disabled | 50": "center max",
+     "Vertical | Large | Disabled | 100": "min max",
+     "Vertical | Large | Disabled | 0": "min max",
+     "Vertical | XLarge | Enabled | 50": "center max",
+     "Vertical | XLarge | Enabled | 100": "center max",
+     "Vertical | XLarge | Enabled | 0": "center max",
+     "Vertical | XLarge | Hovered | 50": "center max",
+     "Vertical | XLarge | Hovered | 100": "center max",
+     "Vertical | XLarge | Hovered | 0": "center max",
+     "Vertical | XLarge | Pressed | 50": "center max",
+     "Vertical | XLarge | Pressed | 100": "center max",
+     "Vertical | XLarge | Pressed | 0": "center max",
+     "Vertical | XLarge | Disabled | 50": "center max",
+     "Vertical | XLarge | Disabled | 100": "center max",
+     "Vertical | XLarge | Disabled | 0": "center max"
+    }
+   },
+   "clip": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XSmall": null,
+     "Small": null,
+     "Medium": true,
+     "Large": true,
+     "XLarge": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XSmall": null,
+     "Small": null,
+     "Medium": "volume_up",
+     "Large": "volume_up",
+     "XLarge": "volume_up"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "XSmall | Enabled | 50": null,
+     "XSmall | Enabled | 100": null,
+     "XSmall | Enabled | 0": null,
+     "XSmall | Hovered | 50": null,
+     "XSmall | Hovered | 100": null,
+     "XSmall | Hovered | 0": null,
+     "XSmall | Pressed | 50": null,
+     "XSmall | Pressed | 100": null,
+     "XSmall | Pressed | 0": null,
+     "XSmall | Disabled | 50": null,
+     "XSmall | Disabled | 100": null,
+     "XSmall | Disabled | 0": null,
+     "Small | Enabled | 50": null,
+     "Small | Enabled | 100": null,
+     "Small | Enabled | 0": null,
+     "Small | Hovered | 50": null,
+     "Small | Hovered | 100": null,
+     "Small | Hovered | 0": null,
+     "Small | Pressed | 50": null,
+     "Small | Pressed | 100": null,
+     "Small | Pressed | 0": null,
+     "Small | Disabled | 50": null,
+     "Small | Disabled | 100": null,
+     "Small | Disabled | 0": null,
+     "Medium | Enabled | 50": "md.sys.color.on-primary",
+     "Medium | Enabled | 100": "md.sys.color.on-primary",
+     "Medium | Enabled | 0": "md.sys.color.on-secondary-container",
+     "Medium | Hovered | 50": "md.sys.color.on-primary",
+     "Medium | Hovered | 100": "md.sys.color.on-primary",
+     "Medium | Hovered | 0": "md.sys.color.on-secondary-container",
+     "Medium | Pressed | 50": "md.sys.color.on-primary",
+     "Medium | Pressed | 100": "md.sys.color.on-primary",
+     "Medium | Pressed | 0": "md.sys.color.on-secondary-container",
+     "Medium | Disabled | 50": "md.sys.color.inverse-on-surface",
+     "Medium | Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Medium | Disabled | 0": "md.sys.color.on-surface",
+     "Large | Enabled | 50": "md.sys.color.on-primary",
+     "Large | Enabled | 100": "md.sys.color.on-primary",
+     "Large | Enabled | 0": "md.sys.color.on-secondary-container",
+     "Large | Hovered | 50": "md.sys.color.on-primary",
+     "Large | Hovered | 100": "md.sys.color.on-primary",
+     "Large | Hovered | 0": "md.sys.color.on-secondary-container",
+     "Large | Pressed | 50": "md.sys.color.on-primary",
+     "Large | Pressed | 100": "md.sys.color.on-primary",
+     "Large | Pressed | 0": "md.sys.color.on-secondary-container",
+     "Large | Disabled | 50": "md.sys.color.inverse-on-surface",
+     "Large | Disabled | 100": "md.sys.color.inverse-on-surface",
+     "Large | Disabled | 0": "md.sys.color.on-surface",
+     "XLarge | Enabled | 50": "md.sys.color.on-primary",
+     "XLarge | Enabled | 100": "md.sys.color.on-primary",
+     "XLarge | Enabled | 0": "md.sys.color.on-secondary-container",
+     "XLarge | Hovered | 50": "md.sys.color.on-primary",
+     "XLarge | Hovered | 100": "md.sys.color.on-primary",
+     "XLarge | Hovered | 0": "md.sys.color.on-secondary-container",
+     "XLarge | Pressed | 50": "md.sys.color.on-primary",
+     "XLarge | Pressed | 100": "md.sys.color.on-primary",
+     "XLarge | Pressed | 0": "md.sys.color.on-secondary-container",
+     "XLarge | Disabled | 50": "md.sys.color.inverse-on-surface",
+     "XLarge | Disabled | 100": "md.sys.color.inverse-on-surface",
+     "XLarge | Disabled | 0": "md.sys.color.on-surface"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Size"
+    ],
+    "values": {
+     "XSmall": null,
+     "Small": null,
+     "Medium": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "Large": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     },
+     "XLarge": {
+      "visible": "Show icon",
+      "mainComponent": "Icon"
+     }
+    }
+   },
+   "opacity": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": null,
+     "Horizontal | XSmall | Enabled | 100": null,
+     "Horizontal | XSmall | Enabled | 0": null,
+     "Horizontal | XSmall | Hovered | 50": null,
+     "Horizontal | XSmall | Hovered | 100": null,
+     "Horizontal | XSmall | Hovered | 0": null,
+     "Horizontal | XSmall | Pressed | 50": null,
+     "Horizontal | XSmall | Pressed | 100": null,
+     "Horizontal | XSmall | Pressed | 0": null,
+     "Horizontal | XSmall | Disabled | 50": null,
+     "Horizontal | XSmall | Disabled | 100": null,
+     "Horizontal | XSmall | Disabled | 0": null,
+     "Horizontal | Small | Enabled | 50": null,
+     "Horizontal | Small | Enabled | 100": null,
+     "Horizontal | Small | Enabled | 0": null,
+     "Horizontal | Small | Hovered | 50": null,
+     "Horizontal | Small | Hovered | 100": null,
+     "Horizontal | Small | Hovered | 0": null,
+     "Horizontal | Small | Pressed | 50": null,
+     "Horizontal | Small | Pressed | 100": null,
+     "Horizontal | Small | Pressed | 0": null,
+     "Horizontal | Small | Disabled | 50": null,
+     "Horizontal | Small | Disabled | 100": null,
+     "Horizontal | Small | Disabled | 0": null,
+     "Horizontal | Medium | Enabled | 50": null,
+     "Horizontal | Medium | Enabled | 100": null,
+     "Horizontal | Medium | Enabled | 0": null,
+     "Horizontal | Medium | Hovered | 50": null,
+     "Horizontal | Medium | Hovered | 100": null,
+     "Horizontal | Medium | Hovered | 0": null,
+     "Horizontal | Medium | Pressed | 50": null,
+     "Horizontal | Medium | Pressed | 100": null,
+     "Horizontal | Medium | Pressed | 0": null,
+     "Horizontal | Medium | Disabled | 50": null,
+     "Horizontal | Medium | Disabled | 100": null,
+     "Horizontal | Medium | Disabled | 0": "0.38",
+     "Horizontal | Large | Enabled | 50": null,
+     "Horizontal | Large | Enabled | 100": null,
+     "Horizontal | Large | Enabled | 0": null,
+     "Horizontal | Large | Hovered | 50": null,
+     "Horizontal | Large | Hovered | 100": null,
+     "Horizontal | Large | Hovered | 0": null,
+     "Horizontal | Large | Pressed | 50": null,
+     "Horizontal | Large | Pressed | 100": null,
+     "Horizontal | Large | Pressed | 0": null,
+     "Horizontal | Large | Disabled | 50": null,
+     "Horizontal | Large | Disabled | 100": null,
+     "Horizontal | Large | Disabled | 0": "0.38",
+     "Horizontal | XLarge | Enabled | 50": null,
+     "Horizontal | XLarge | Enabled | 100": null,
+     "Horizontal | XLarge | Enabled | 0": null,
+     "Horizontal | XLarge | Hovered | 50": null,
+     "Horizontal | XLarge | Hovered | 100": null,
+     "Horizontal | XLarge | Hovered | 0": null,
+     "Horizontal | XLarge | Pressed | 50": null,
+     "Horizontal | XLarge | Pressed | 100": null,
+     "Horizontal | XLarge | Pressed | 0": null,
+     "Horizontal | XLarge | Disabled | 50": null,
+     "Horizontal | XLarge | Disabled | 100": null,
+     "Horizontal | XLarge | Disabled | 0": "0.38",
+     "Vertical | XSmall | Enabled | 50": null,
+     "Vertical | XSmall | Enabled | 100": null,
+     "Vertical | XSmall | Enabled | 0": null,
+     "Vertical | XSmall | Hovered | 50": null,
+     "Vertical | XSmall | Hovered | 100": null,
+     "Vertical | XSmall | Hovered | 0": null,
+     "Vertical | XSmall | Pressed | 50": null,
+     "Vertical | XSmall | Pressed | 100": null,
+     "Vertical | XSmall | Pressed | 0": null,
+     "Vertical | XSmall | Disabled | 50": null,
+     "Vertical | XSmall | Disabled | 100": null,
+     "Vertical | XSmall | Disabled | 0": null,
+     "Vertical | Small | Enabled | 50": null,
+     "Vertical | Small | Enabled | 100": null,
+     "Vertical | Small | Enabled | 0": null,
+     "Vertical | Small | Hovered | 50": null,
+     "Vertical | Small | Hovered | 100": null,
+     "Vertical | Small | Hovered | 0": null,
+     "Vertical | Small | Pressed | 50": null,
+     "Vertical | Small | Pressed | 100": null,
+     "Vertical | Small | Pressed | 0": null,
+     "Vertical | Small | Disabled | 50": null,
+     "Vertical | Small | Disabled | 100": null,
+     "Vertical | Small | Disabled | 0": null,
+     "Vertical | Medium | Enabled | 50": null,
+     "Vertical | Medium | Enabled | 100": null,
+     "Vertical | Medium | Enabled | 0": null,
+     "Vertical | Medium | Hovered | 50": null,
+     "Vertical | Medium | Hovered | 100": null,
+     "Vertical | Medium | Hovered | 0": null,
+     "Vertical | Medium | Pressed | 50": null,
+     "Vertical | Medium | Pressed | 100": null,
+     "Vertical | Medium | Pressed | 0": null,
+     "Vertical | Medium | Disabled | 50": null,
+     "Vertical | Medium | Disabled | 100": null,
+     "Vertical | Medium | Disabled | 0": null,
+     "Vertical | Large | Enabled | 50": null,
+     "Vertical | Large | Enabled | 100": null,
+     "Vertical | Large | Enabled | 0": null,
+     "Vertical | Large | Hovered | 50": null,
+     "Vertical | Large | Hovered | 100": null,
+     "Vertical | Large | Hovered | 0": null,
+     "Vertical | Large | Pressed | 50": null,
+     "Vertical | Large | Pressed | 100": null,
+     "Vertical | Large | Pressed | 0": null,
+     "Vertical | Large | Disabled | 50": null,
+     "Vertical | Large | Disabled | 100": null,
+     "Vertical | Large | Disabled | 0": null,
+     "Vertical | XLarge | Enabled | 50": null,
+     "Vertical | XLarge | Enabled | 100": null,
+     "Vertical | XLarge | Enabled | 0": null,
+     "Vertical | XLarge | Hovered | 50": null,
+     "Vertical | XLarge | Hovered | 100": null,
+     "Vertical | XLarge | Hovered | 0": null,
+     "Vertical | XLarge | Pressed | 50": null,
+     "Vertical | XLarge | Pressed | 100": null,
+     "Vertical | XLarge | Pressed | 0": null,
+     "Vertical | XLarge | Disabled | 50": null,
+     "Vertical | XLarge | Disabled | 100": null,
+     "Vertical | XLarge | Disabled | 0": null
+    }
+   },
+   "rotation": {
+    "by": [
+     "Orientation",
+     "Size",
+     "State",
+     "Value"
+    ],
+    "values": {
+     "Horizontal | XSmall | Enabled | 50": null,
+     "Horizontal | XSmall | Enabled | 100": null,
+     "Horizontal | XSmall | Enabled | 0": null,
+     "Horizontal | XSmall | Hovered | 50": null,
+     "Horizontal | XSmall | Hovered | 100": null,
+     "Horizontal | XSmall | Hovered | 0": null,
+     "Horizontal | XSmall | Pressed | 50": null,
+     "Horizontal | XSmall | Pressed | 100": null,
+     "Horizontal | XSmall | Pressed | 0": null,
+     "Horizontal | XSmall | Disabled | 50": null,
+     "Horizontal | XSmall | Disabled | 100": null,
+     "Horizontal | XSmall | Disabled | 0": null,
+     "Horizontal | Small | Enabled | 50": null,
+     "Horizontal | Small | Enabled | 100": null,
+     "Horizontal | Small | Enabled | 0": null,
+     "Horizontal | Small | Hovered | 50": null,
+     "Horizontal | Small | Hovered | 100": null,
+     "Horizontal | Small | Hovered | 0": null,
+     "Horizontal | Small | Pressed | 50": null,
+     "Horizontal | Small | Pressed | 100": null,
+     "Horizontal | Small | Pressed | 0": null,
+     "Horizontal | Small | Disabled | 50": null,
+     "Horizontal | Small | Disabled | 100": null,
+     "Horizontal | Small | Disabled | 0": null,
+     "Horizontal | Medium | Enabled | 50": null,
+     "Horizontal | Medium | Enabled | 100": null,
+     "Horizontal | Medium | Enabled | 0": null,
+     "Horizontal | Medium | Hovered | 50": null,
+     "Horizontal | Medium | Hovered | 100": null,
+     "Horizontal | Medium | Hovered | 0": null,
+     "Horizontal | Medium | Pressed | 50": null,
+     "Horizontal | Medium | Pressed | 100": null,
+     "Horizontal | Medium | Pressed | 0": null,
+     "Horizontal | Medium | Disabled | 50": null,
+     "Horizontal | Medium | Disabled | 100": null,
+     "Horizontal | Medium | Disabled | 0": null,
+     "Horizontal | Large | Enabled | 50": null,
+     "Horizontal | Large | Enabled | 100": null,
+     "Horizontal | Large | Enabled | 0": null,
+     "Horizontal | Large | Hovered | 50": null,
+     "Horizontal | Large | Hovered | 100": null,
+     "Horizontal | Large | Hovered | 0": null,
+     "Horizontal | Large | Pressed | 50": null,
+     "Horizontal | Large | Pressed | 100": null,
+     "Horizontal | Large | Pressed | 0": null,
+     "Horizontal | Large | Disabled | 50": null,
+     "Horizontal | Large | Disabled | 100": null,
+     "Horizontal | Large | Disabled | 0": null,
+     "Horizontal | XLarge | Enabled | 50": null,
+     "Horizontal | XLarge | Enabled | 100": null,
+     "Horizontal | XLarge | Enabled | 0": null,
+     "Horizontal | XLarge | Hovered | 50": null,
+     "Horizontal | XLarge | Hovered | 100": null,
+     "Horizontal | XLarge | Hovered | 0": null,
+     "Horizontal | XLarge | Pressed | 50": null,
+     "Horizontal | XLarge | Pressed | 100": null,
+     "Horizontal | XLarge | Pressed | 0": null,
+     "Horizontal | XLarge | Disabled | 50": null,
+     "Horizontal | XLarge | Disabled | 100": null,
+     "Horizontal | XLarge | Disabled | 0": null,
+     "Vertical | XSmall | Enabled | 50": null,
+     "Vertical | XSmall | Enabled | 100": null,
+     "Vertical | XSmall | Enabled | 0": null,
+     "Vertical | XSmall | Hovered | 50": null,
+     "Vertical | XSmall | Hovered | 100": null,
+     "Vertical | XSmall | Hovered | 0": null,
+     "Vertical | XSmall | Pressed | 50": null,
+     "Vertical | XSmall | Pressed | 100": null,
+     "Vertical | XSmall | Pressed | 0": null,
+     "Vertical | XSmall | Disabled | 50": null,
+     "Vertical | XSmall | Disabled | 100": null,
+     "Vertical | XSmall | Disabled | 0": null,
+     "Vertical | Small | Enabled | 50": null,
+     "Vertical | Small | Enabled | 100": null,
+     "Vertical | Small | Enabled | 0": null,
+     "Vertical | Small | Hovered | 50": null,
+     "Vertical | Small | Hovered | 100": null,
+     "Vertical | Small | Hovered | 0": null,
+     "Vertical | Small | Pressed | 50": null,
+     "Vertical | Small | Pressed | 100": null,
+     "Vertical | Small | Pressed | 0": null,
+     "Vertical | Small | Disabled | 50": null,
+     "Vertical | Small | Disabled | 100": null,
+     "Vertical | Small | Disabled | 0": null,
+     "Vertical | Medium | Enabled | 50": 0,
+     "Vertical | Medium | Enabled | 100": 0,
+     "Vertical | Medium | Enabled | 0": 0,
+     "Vertical | Medium | Hovered | 50": 0,
+     "Vertical | Medium | Hovered | 100": 0,
+     "Vertical | Medium | Hovered | 0": 0,
+     "Vertical | Medium | Pressed | 50": 0,
+     "Vertical | Medium | Pressed | 100": 0,
+     "Vertical | Medium | Pressed | 0": 0,
+     "Vertical | Medium | Disabled | 50": 0,
+     "Vertical | Medium | Disabled | 100": 0,
+     "Vertical | Medium | Disabled | 0": 0,
+     "Vertical | Large | Enabled | 50": null,
+     "Vertical | Large | Enabled | 100": 0,
+     "Vertical | Large | Enabled | 0": 0,
+     "Vertical | Large | Hovered | 50": 0,
+     "Vertical | Large | Hovered | 100": 0,
+     "Vertical | Large | Hovered | 0": 0,
+     "Vertical | Large | Pressed | 50": 0,
+     "Vertical | Large | Pressed | 100": 0,
+     "Vertical | Large | Pressed | 0": 0,
+     "Vertical | Large | Disabled | 50": 0,
+     "Vertical | Large | Disabled | 100": 0,
+     "Vertical | Large | Disabled | 0": 0,
+     "Vertical | XLarge | Enabled | 50": 0,
+     "Vertical | XLarge | Enabled | 100": 0,
+     "Vertical | XLarge | Enabled | 0": 0,
+     "Vertical | XLarge | Hovered | 50": 0,
+     "Vertical | XLarge | Hovered | 100": 0,
+     "Vertical | XLarge | Hovered | 0": 0,
+     "Vertical | XLarge | Pressed | 50": 0,
+     "Vertical | XLarge | Pressed | 100": 0,
+     "Vertical | XLarge | Pressed | 0": 0,
+     "Vertical | XLarge | Disabled | 50": 0,
+     "Vertical | XLarge | Disabled | 100": 0,
+     "Vertical | XLarge | Disabled | 0": 0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "component": "Generic layout base",
+ "figmaId": "59514:26771",
+ "axes": [
+  "Device",
+  "Show nav",
+  "Expanded nav rail",
+  "Show app bar",
+  "Show rails"
+ ],
+ "parts": {
+  "root": {
+   "width": {
+    "by": [
+     "Device"
+    ],
+    "values": {
+     "Generic: compact": 412,
+     "Generic: medium": 768,
+     "Generic: expanded": 1080,
+     "Generic: large": 1280,
+     "Generic: extra large": 1600
+    }
+   },
+   "height": {
+    "by": [
+     "Device"
+    ],
+    "values": {
+     "Generic: compact": 919,
+     "Generic: medium": 520,
+     "Generic: expanded": 768,
+     "Generic: large": 768,
+     "Generic: extra large": 1080
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": 16,
+   "fill": "md.sys.color.surface"
+  },
+  "App Header": {
+   "width": {
+    "by": [
+     "Device"
+    ],
+    "values": {
+     "Generic: compact": 412,
+     "Generic: medium": 768,
+     "Generic: expanded": 1080,
+     "Generic: large": 1280,
+     "Generic: extra large": 1600
+    }
+   },
+   "height": 44,
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Content": {
+   "width": {
+    "by": [
+     "Device"
+    ],
+    "values": {
+     "Generic: compact": 412,
+     "Generic: medium": 768,
+     "Generic: expanded": 1080,
+     "Generic: large": 1280,
+     "Generic: extra large": 1600
+    }
+   },
+   "height": {
+    "by": [
+     "Device"
+    ],
+    "values": {
+     "Generic: compact": 919,
+     "Generic: medium": 520,
+     "Generic: expanded": 768,
+     "Generic: large": 768,
+     "Generic: extra large": 1080
+    }
+   },
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  }
+ }
+}

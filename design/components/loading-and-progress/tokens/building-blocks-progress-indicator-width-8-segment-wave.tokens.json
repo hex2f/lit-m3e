@@ -1,0 +1,77 @@
+{
+ "component": ".Building Blocks/Progress indicator/Width 8/Segment - wave",
+ "figmaId": "58005:7976",
+ "axes": [
+  "Wave height",
+  "Thickness",
+  "Wavelength"
+ ],
+ "parts": {
+  "root": {
+   "width": 40,
+   "height": 12
+  },
+  "wave-increment": {
+   "width": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 20,
+     "40": 40
+    }
+   },
+   "height": 12,
+   "shape": 24,
+   "stroke": "md.sys.color.primary",
+   "stroke.width": 8
+  },
+  "wave-increment#2": {
+   "width": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 20,
+     "40": null
+    }
+   },
+   "height": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 12,
+     "40": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 24,
+     "40": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": "md.sys.color.primary",
+     "40": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Wavelength"
+    ],
+    "values": {
+     "20": 8,
+     "40": null
+    }
+   }
+  }
+ }
+}

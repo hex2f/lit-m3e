@@ -1,0 +1,121 @@
+{
+ "component": ".Building Blocks/Card states/Outlined",
+ "figmaId": "52347:27855",
+ "axes": [
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": 360,
+   "height": 360,
+   "shape": 12,
+   "fill": "md.sys.color.surface",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "elevation": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": "md.sys.elevation.level1",
+     "Focused": null,
+     "Pressed": null,
+     "Dragged": "md.sys.elevation.level3"
+    }
+   }
+  },
+  "State-layer": {
+   "width": 360,
+   "height": 360,
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": "md.sys.color.on-surface@8%",
+     "Focused": "md.sys.color.on-surface@10%",
+     "Pressed": "md.sys.color.on-surface@10%",
+     "Dragged": "md.sys.color.on-surface@16%"
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 12,
+     "Pressed": null,
+     "Dragged": null
+    }
+   }
+  },
+  "Focus indicator": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 364,
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 364,
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 14,
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "md.sys.color.secondary",
+     "Pressed": null,
+     "Dragged": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 3,
+     "Pressed": null,
+     "Dragged": null
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,2103 @@
+{
+ "name": "Horizontal card",
+ "figma": {
+  "id": "52350:27876",
+  "key": "5ede2a76962b70660367fff1cd0ca1ca4c077dda",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52350-27876"
+ },
+ "description": "Cards are used to display content and actions on a single topic. They should be easy to scan for relevant and actionable information. Cards can be displayed together in a grid, vertical list, or carousel.",
+ "docs": [
+  "http://m3.material.io/components/cards/overview"
+ ],
+ "props": {
+  "Slot swap": {
+   "type": "INSTANCE_SWAP",
+   "default": "Shared Building Blocks/Slot-component"
+  },
+  "Header text": {
+   "type": "TEXT",
+   "default": "Header"
+  },
+  "Subhead text": {
+   "type": "TEXT",
+   "default": "Subhead"
+  },
+  "Content": {
+   "type": "SLOT"
+  },
+  "Style": {
+   "type": "VARIANT",
+   "default": "Outlined",
+   "options": [
+    "Outlined",
+    "Elevated",
+    "Filled"
+   ]
+  },
+  "Layout": {
+   "type": "VARIANT",
+   "default": "Media & text",
+   "options": [
+    "Slot",
+    "Media & text"
+   ]
+  }
+ },
+ "axes": [
+  "Style",
+  "Layout"
+ ],
+ "defaultVariant": {
+  "Style": "Outlined",
+  "Layout": "Media & text"
+ },
+ "variants": [
+  {
+   "id": "52350:27877",
+   "values": {
+    "Style": "Outlined",
+    "Layout": "Media & text"
+   },
+   "size": [
+    360,
+    80
+   ]
+  },
+  {
+   "id": "58710:12488",
+   "values": {
+    "Style": "Outlined",
+    "Layout": "Slot"
+   },
+   "size": [
+    360,
+    80
+   ]
+  },
+  {
+   "id": "52350:28183",
+   "values": {
+    "Style": "Elevated",
+    "Layout": "Media & text"
+   },
+   "size": [
+    360,
+    80
+   ]
+  },
+  {
+   "id": "58710:12491",
+   "values": {
+    "Style": "Elevated",
+    "Layout": "Slot"
+   },
+   "size": [
+    360,
+    80
+   ]
+  },
+  {
+   "id": "52350:28197",
+   "values": {
+    "Style": "Filled",
+    "Layout": "Media & text"
+   },
+   "size": [
+    360,
+    80
+   ]
+  },
+  {
+   "id": "58710:12494",
+   "values": {
+    "Style": "Filled",
+    "Layout": "Slot"
+   },
+   "size": [
+    360,
+    80
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 360,
+   "height": 80,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "layout.reverseZ": true,
+   "sizing": "fixed fixed",
+   "shape": 12
+  },
+  "Content": {
+   "type": "SLOT",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 80,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "center",
+     "Slot": "min"
+    }
+   },
+   "sizing": "fill hug",
+   "clip": true,
+   "shape": 12,
+   "bindings": {
+    "slotContentId": "Content"
+   }
+  },
+  "Content/Slot-component": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 360
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 80
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "16 16 16 16"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "layout.reverseZ": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": true
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "fill fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 16
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "md.sys.color.primary-container"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 2
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "inside"
+    }
+   },
+   "stroke.dash": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "8 4"
+    }
+   },
+   "component": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": {
+      "ref": "Shared Building Blocks/Slot-component",
+      "page": "Utilities"
+     }
+    }
+   },
+   "bindings": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": {
+      "mainComponent": "Slot swap"
+     }
+    }
+   }
+  },
+  "Content/Slot-component/Text": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 165.5
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 32
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 29
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 16
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "hug hug"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center center"
+    }
+   }
+  },
+  "Content/Slot-component/Text/Icon": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "FRAME"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": true
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 100
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 40
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": true
+    }
+   }
+  },
+  "Content/Slot-component/Text/Icon/icon": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "VECTOR"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 3.33
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 6.67
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 33.33
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 26.67
+    }
+   },
+   "constraints": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "scale scale"
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "path.fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": [
+      "M8.125 26.6667 L0 18.5417 L8.125 10.375 L10.0833 12.3333 L5.29167 17.125 L18.0417 17.125 L18.0417 19.9167 L5.29167 19.9167 L10.0833 24.7083 L8.125 26.6667 Z M25.2083 16.2917 L23.25 14.3333 L28.0417 9.54167 L15.2917 9.54167 L15.2917 6.75 L28.0417 6.75 L23.25 1.95833 L25.2083 0 L33.3333 8.125 L25.2083 16.2917 Z"
+     ]
+    }
+   }
+  },
+  "Content/Slot-component/Text/Slot": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 29
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 16
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "text": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "slot"
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "Roboto Mono/Bold 12/16 tracking 0%"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "width_and_height"
+    }
+   }
+  },
+  "Content/Slot-component/Text/Replace this subcomponent in the variant properties with one you’ve built locally.": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "TEXT"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": true
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 64
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 240
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 48
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "maxWidth": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 240
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "md.sys.color.primary"
+    }
+   },
+   "text": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "Replace this subcomponent in the variant properties with one you’ve built locally."
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "Roboto Mono/Regular 11/16 tracking 0%"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "width_and_height"
+    }
+   }
+  },
+  "Content/Slot-component/Safety-zone": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 16
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 16
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 328
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "fill fill"
+    }
+   },
+   "shape": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 8
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "md.sys.color.primary-container"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "#ff00f5"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 1
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "inside"
+    }
+   },
+   "stroke.dash": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "12 8"
+    }
+   },
+   "stroke.cap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "round"
+    }
+   }
+  },
+  "Content/Slot-component/Safety pattern": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 360
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 80
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "12 12 12 12"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "stretch stretch"
+    }
+   },
+   "shape": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": 4
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": null,
+     "Slot": "image(TILE) / 60%"
+    }
+   }
+  },
+  "Content/Content": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "FRAME",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 280,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 80,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "row",
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "16 16 16 16",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 16,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "min",
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "center",
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "fill fill",
+     "Slot": null
+    }
+   }
+  },
+  "Content/Content/Avatar": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "INSTANCE",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 16,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 20,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 40,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 40,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "fixed fixed",
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": true,
+     "Slot": null
+    }
+   },
+   "component": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": {
+      "ref": "Generic avatar",
+      "page": "Avatars",
+      "variant": {
+       "Style": "Monogram"
+      }
+     },
+     "Slot": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": {
+      "Letter": "A",
+      "Style": "Monogram"
+     },
+     "Slot": null
+    }
+   }
+  },
+  "Content/Content/Avatar/Background": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "ELLIPSE",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 40,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 40,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "scale scale",
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.primary-container",
+     "Slot": null
+    }
+   }
+  },
+  "Content/Content/Avatar/Initial": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "TEXT",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 40,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 40,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "center center",
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.on-primary-container",
+     "Slot": null
+    }
+   },
+   "text": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "A",
+     "Slot": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "mixed 16/24 tracking 0.1",
+     "Slot": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "center",
+     "Slot": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "center",
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": {
+      "characters": "Letter"
+     },
+     "Slot": null
+    }
+   }
+  },
+  "Content/Content/Text": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "FRAME",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 72,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 16,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 192,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 48,
+     "Slot": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "column",
+     "Slot": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "0 0 0 0",
+     "Slot": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 4,
+     "Slot": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "min",
+     "Slot": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "min",
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "fill hug",
+     "Slot": null
+    }
+   }
+  },
+  "Content/Content/Text/Header": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "TEXT",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 192,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 24,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "fill hug",
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.on-surface",
+     "Slot": null
+    }
+   },
+   "text": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "Header",
+     "Slot": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.typescale.title-medium",
+     "Slot": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "height",
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": {
+      "characters": "Header text"
+     },
+     "Slot": null
+    }
+   }
+  },
+  "Content/Content/Text/Subhead": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "TEXT",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 28,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 192,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 20,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "fill hug",
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.on-surface",
+     "Slot": null
+    }
+   },
+   "text": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "Subhead",
+     "Slot": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.typescale.body-medium",
+     "Slot": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "height",
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": {
+      "characters": "Subhead text"
+     },
+     "Slot": null
+    }
+   }
+  },
+  "Content/Media": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "FRAME",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 280,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 80,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 80,
+     "Slot": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "fixed fill",
+     "Slot": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.outline-variant",
+     "Slot": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "1 1 1 0",
+     "Slot": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "inside",
+     "Slot": null
+    }
+   }
+  },
+  "Content/Media/Media": {
+   "type": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "RECTANGLE",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 0,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 80,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": 80,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "stretch stretch",
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Layout"
+    ],
+    "values": {
+     "Media & text": "md.sys.color.surface-container-high + image(FIT)",
+     "Slot": null
+    }
+   }
+  },
+  "Background": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 80,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "scale scale",
+   "clip": true,
+   "shape": 12,
+   "fill": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Outlined": "md.sys.color.surface",
+     "Elevated": "md.sys.color.surface-container-low",
+     "Filled": "md.sys.color.surface-container-highest"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Outlined": "md.sys.color.outline-variant",
+     "Elevated": null,
+     "Filled": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Outlined": 1,
+     "Elevated": null,
+     "Filled": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Outlined": "inside",
+     "Elevated": null,
+     "Filled": null
+    }
+   },
+   "component": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Outlined": {
+      "ref": ".Building Blocks/Card states/Outlined",
+      "page": "Cards",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Elevated": {
+      "ref": ".Building Blocks/Card states/Elevated",
+      "page": "Cards",
+      "variant": {
+       "State": "Enabled"
+      }
+     },
+     "Filled": {
+      "ref": ".Building Blocks/Card states/Filled",
+      "page": "Cards",
+      "variant": {
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "elevation": {
+    "by": [
+     "Style"
+    ],
+    "values": {
+     "Outlined": null,
+     "Elevated": "md.sys.elevation.level1",
+     "Filled": null
+    }
+   }
+  },
+  "Background/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 80,
+   "layout.direction": "column",
+   "layout.padding": "10 10 10 10",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "scale scale"
+  }
+ }
+}

@@ -1,0 +1,464 @@
+{
+ "name": ".Building Blocks/Hour (baseline)",
+ "figma": {
+  "id": "52949:28086",
+  "key": "86030a4700f0c298e0637a3c8d695c33be58932f",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52949-28086"
+ },
+ "section": "Baseline",
+ "description": "Hour line building block",
+ "props": {
+  "Hour Line": {
+   "type": "INSTANCE_SWAP",
+   "default": ".Building Blocks/hour-line (baseline)"
+  },
+  "Hour text": {
+   "type": "TEXT",
+   "default": "00"
+  },
+  "Selected": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "False",
+    "True"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused"
+   ]
+  }
+ },
+ "axes": [
+  "Selected",
+  "State"
+ ],
+ "defaultVariant": {
+  "Selected": "False",
+  "State": "Enabled"
+ },
+ "variants": [
+  {
+   "id": "52949:28109",
+   "values": {
+    "Selected": "True",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "52949:28100",
+   "values": {
+    "Selected": "True",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "52949:28095",
+   "values": {
+    "Selected": "True",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "52949:28105",
+   "values": {
+    "Selected": "False",
+    "State": "Focused"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "52949:28091",
+   "values": {
+    "Selected": "False",
+    "State": "Hovered"
+   },
+   "size": [
+    48,
+    48
+   ]
+  },
+  {
+   "id": "52949:28087",
+   "values": {
+    "Selected": "False",
+    "State": "Enabled"
+   },
+   "size": [
+    48,
+    48
+   ]
+  }
+ ],
+ "motion": [
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  ".Building Blocks-hour-line (baseline)": {
+   "type": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "INSTANCE",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 48,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 48,
+     "False": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "fixed fixed",
+     "False": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": true,
+     "False": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "scale scale",
+     "False": null
+    }
+   },
+   "component": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": {
+      "ref": ".Building Blocks/hour-line (baseline)",
+      "page": "Date & time pickers",
+      "variant": {
+       "Line-angle": "1"
+      }
+     },
+     "False": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": {
+      "Line-angle": "1"
+     },
+     "False": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": {
+      "mainComponent": "Hour Line"
+     },
+     "False": null
+    }
+   }
+  },
+  ".Building Blocks-hour-line (baseline)/Line": {
+   "type": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "LINE",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": -26.5,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 111.5,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 104,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "scale scale",
+     "False": null
+    }
+   },
+   "rotation": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 60,
+     "False": null
+    }
+   },
+   "mirrored": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": true,
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.primary",
+     "False": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.primary",
+     "False": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 2,
+     "False": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "path.stroke": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": [
+      "M0 -1 L0 0 L104 0 L104 -1 L104 -2 L0 -2 L0 -1 Z"
+     ],
+     "False": null
+    }
+   }
+  },
+  "container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | Focused": true,
+     "True | Hovered": true,
+     "True | Enabled": true,
+     "False | Focused": true,
+     "False | Hovered": true,
+     "False | Enabled": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | Focused": "full (100)",
+     "True | Hovered": "full (100)",
+     "True | Enabled": "full (100)",
+     "False | Focused": "full (100)",
+     "False | Hovered": "full (100)",
+     "False | Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.primary",
+     "False": null
+    }
+   }
+  },
+  "container/state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | Focused": "md.sys.color.on-primary-container@10%",
+     "True | Hovered": "md.sys.color.on-primary-container@8%",
+     "True | Enabled": null,
+     "False | Focused": "md.sys.color.on-surface@10%",
+     "False | Hovered": "md.sys.color.on-surface@8%",
+     "False | Enabled": null
+    }
+   }
+  },
+  "container/state-layer/Hour": {
+   "type": "TEXT",
+   "x": 14.5,
+   "y": 12,
+   "width": 19,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.on-primary",
+     "False": "md.sys.color.on-surface"
+    }
+   },
+   "text": "00",
+   "typography": "md.sys.typescale.body-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Hour text"
+   }
+  }
+ }
+}

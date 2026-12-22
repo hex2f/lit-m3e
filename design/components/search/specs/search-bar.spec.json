@@ -1,0 +1,1342 @@
+{
+ "name": "Search bar",
+ "figma": {
+  "id": "52977:33813",
+  "key": "84ac6ec5c80f9ebfd2d374cc79edfa299880daf8",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52977-33813"
+ },
+ "description": "Search allows users to enter a keyword or phrase and get relevant information. It’s an alternative to other forms of navigation.",
+ "docs": [
+  "https://m3.material.io/components/search/overview"
+ ],
+ "props": {
+  "Show 2nd trailing icon": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show 1st trailing icon": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Placeholder text": {
+   "type": "TEXT",
+   "default": "Hinted search text"
+  },
+  "Show leading icon": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Pressed"
+   ]
+  },
+  "Show avatar": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "False",
+    "True"
+   ]
+  }
+ },
+ "axes": [
+  "State",
+  "Show avatar"
+ ],
+ "defaultVariant": {
+  "State": "Enabled",
+  "Show avatar": "False"
+ },
+ "variants": [
+  {
+   "id": "52977:33897",
+   "values": {
+    "State": "Pressed",
+    "Show avatar": "True"
+   },
+   "size": [
+    360,
+    56
+   ]
+  },
+  {
+   "id": "52977:33909",
+   "values": {
+    "State": "Hovered",
+    "Show avatar": "True"
+   },
+   "size": [
+    360,
+    56
+   ]
+  },
+  {
+   "id": "52977:33920",
+   "values": {
+    "State": "Enabled",
+    "Show avatar": "True"
+   },
+   "size": [
+    360,
+    56
+   ]
+  },
+  {
+   "id": "52977:33931",
+   "values": {
+    "State": "Pressed",
+    "Show avatar": "False"
+   },
+   "size": [
+    360,
+    56
+   ]
+  },
+  {
+   "id": "52977:33940",
+   "values": {
+    "State": "Hovered",
+    "Show avatar": "False"
+   },
+   "size": [
+    360,
+    56
+   ]
+  },
+  {
+   "id": "52977:33948",
+   "values": {
+    "State": "Enabled",
+    "Show avatar": "False"
+   },
+   "size": [
+    360,
+    56
+   ]
+  }
+ ],
+ "motion": [
+  "on press | State: Hovered → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 360,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "maxWidth": 720,
+   "clip": true,
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 360,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "4 4 4 4",
+   "layout.gap": -16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "md.sys.color.on-surface@8%",
+     "Hovered": "md.sys.color.on-surface@8%",
+     "Enabled": null
+    }
+   }
+  },
+  "state-layer/Ripple": {
+   "type": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "VECTOR",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "x": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": 178,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "y": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": -24,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": 178,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": 125,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "fixed fixed",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": true,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "min max",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "rotation": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": -180,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "mirrored": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": true,
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": "md.sys.color.on-surface@10%",
+     "Hovered": null,
+     "Enabled": null
+    }
+   },
+   "path.fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Pressed": [
+      "M178 13.9459 L178 111.486 C178 118.95 172.097 125 164.815 125 L0 125 C0 55.9644 54.6047 0 121.963 0 C142.166 0 161.221 5.0344 178 13.9459 Z"
+     ],
+     "Hovered": null,
+     "Enabled": null
+    }
+   }
+  },
+  "state-layer/Leading-icon": {
+   "type": "INSTANCE",
+   "x": 4,
+   "y": 4,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "menu",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "bindings": {
+    "visible": "Show leading icon"
+   }
+  },
+  "state-layer/Leading-icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "state-layer/Leading-icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "state-layer/Leading-icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "menu",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "state-layer/Content": {
+   "type": "FRAME",
+   "x": 36,
+   "y": 4,
+   "width": 320,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 20 0 20",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "state-layer/Content/supporting-text": {
+   "type": "TEXT",
+   "x": 20,
+   "y": 12,
+   "width": 139,
+   "height": 24,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Hinted search text",
+   "typography": "md.sys.typescale.body-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Placeholder text"
+   }
+  },
+  "state-layer/Trailing-Elements": {
+   "type": "FRAME",
+   "x": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 258,
+     "False": 308
+    }
+   },
+   "y": 4,
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 98,
+     "False": 48
+    }
+   },
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "absolute": true,
+   "constraints": "max center"
+  },
+  "state-layer/Trailing-Elements/1st trailing-icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "search",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "bindings": {
+    "visible": "Show 1st trailing icon"
+   }
+  },
+  "state-layer/Trailing-Elements/1st trailing-icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "state-layer/Trailing-Elements/1st trailing-icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "state-layer/Trailing-Elements/1st trailing-icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "search",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "state-layer/Trailing-Elements/2nd trailing-icon": {
+   "type": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "INSTANCE"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": true
+    }
+   },
+   "x": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 48
+    }
+   },
+   "y": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 48
+    }
+   },
+   "height": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 48
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "fixed fixed"
+    }
+   },
+   "component": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": {
+      "ref": "Icon button - standard",
+      "page": "Buttons",
+      "variant": {
+       "Type": "Round",
+       "Size": "Small",
+       "Width": "Default",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": {
+      "Show focus indicator": false,
+      "Icon": "stars_filled",
+      "Type": "Round",
+      "Size": "Small",
+      "Width": "Default",
+      "State": "Enabled"
+     }
+    }
+   },
+   "bindings": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": {
+      "visible": "Show 2nd trailing icon"
+     }
+    }
+   }
+  },
+  "state-layer/Trailing-Elements/2nd trailing-icon/Content": {
+   "type": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 4
+    }
+   },
+   "y": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "fixed hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "full (100)"
+    }
+   }
+  },
+  "state-layer/Trailing-Elements/2nd trailing-icon/Content/State-layer": {
+   "type": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 40
+    }
+   },
+   "height": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 40
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "fill fixed"
+    }
+   }
+  },
+  "state-layer/Trailing-Elements/2nd trailing-icon/Content/State-layer/Icon": {
+   "type": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 8
+    }
+   },
+   "y": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 8
+    }
+   },
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "stars_filled"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": null,
+     "False": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "state-layer/Trailing-Elements/Avatar-target": {
+   "type": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "FRAME",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 48,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 50,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 48,
+     "False": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "row",
+     "False": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "0 12 0 8",
+     "False": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 10,
+     "False": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "hug fixed",
+     "False": null
+    }
+   }
+  },
+  "state-layer/Trailing-Elements/Avatar-target/Avatar": {
+   "type": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "INSTANCE",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 8,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 9,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 30,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 30,
+     "False": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "fixed fixed",
+     "False": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": true,
+     "False": null
+    }
+   },
+   "component": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": {
+      "ref": "Generic avatar",
+      "page": "Avatars",
+      "variant": {
+       "Style": "Monogram"
+      }
+     },
+     "False": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": {
+      "Letter": "A",
+      "Style": "Monogram"
+     },
+     "False": null
+    }
+   }
+  },
+  "state-layer/Trailing-Elements/Avatar-target/Avatar/Background": {
+   "type": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "ELLIPSE",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 0,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 30,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 30,
+     "False": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "scale scale",
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "md.sys.color.primary",
+     "False": null
+    }
+   }
+  },
+  "state-layer/Trailing-Elements/Avatar-target/Avatar/Initial": {
+   "type": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "TEXT",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": -5,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": -5,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 40,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": 40,
+     "False": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "center center",
+     "False": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "md.sys.color.on-primary",
+     "False": null
+    }
+   },
+   "text": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "A",
+     "False": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "mixed 16/24 tracking 0.15",
+     "False": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": "center",
+     "False": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Show avatar"
+    ],
+    "values": {
+     "True": {
+      "characters": "Letter"
+     },
+     "False": null
+    }
+   }
+  }
+ }
+}

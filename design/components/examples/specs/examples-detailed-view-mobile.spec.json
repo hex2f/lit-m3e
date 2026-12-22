@@ -1,0 +1,1773 @@
+{
+ "name": "Examples/Detailed view-Mobile",
+ "figma": {
+  "id": "56615:47726",
+  "key": "9051cef624bfbd7716a05bee4b45a3ff4168419a",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=56615-47726"
+ },
+ "props": {},
+ "axes": [],
+ "variants": [
+  {
+   "id": "56615:47726",
+   "size": [
+    412,
+    1072
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 412,
+   "height": 1072,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": 28,
+   "fill": "md.sys.color.surface",
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 8,
+   "stroke.align": "outside"
+  },
+  "Status bar": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 412,
+   "height": 52,
+   "layout.direction": "row",
+   "layout.padding": "10 24 10 24",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "max",
+   "sizing": "fill fixed",
+   "component": {
+    "ref": "Building Blocks/status-bar",
+    "page": "Utilities"
+   },
+   "component.props": {
+    "Camera Cutout": true
+   }
+  },
+  "Status bar/Time": {
+   "type": "TEXT",
+   "x": 24,
+   "y": 22,
+   "width": 29,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "9:30",
+   "typography": "mixed 14/20 tracking 1%",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Status bar/right icons": {
+   "type": "GROUP",
+   "x": 342,
+   "y": 25,
+   "width": 46,
+   "height": 17,
+   "sizing": "fixed fixed"
+  },
+  "Status bar/right icons/Wifi": {
+   "type": "GROUP",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17
+  },
+  "Status bar/right icons/Wifi/Path": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Wifi/Rectangle": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Wifi/Path#2": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Wifi/Path#3": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 1.42,
+   "width": 17,
+   "height": 14.17,
+   "constraints": "scale scale",
+   "opacity": "0.1",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M8.5 0 C5.1 0 2.125 1.4875 0 3.825 L8.5 14.1667 L17 3.825 C14.875 1.4875 11.9 0 8.5 0 Z"
+   ]
+  },
+  "Status bar/right icons/Signal": {
+   "type": "GROUP",
+   "x": 16,
+   "y": 0,
+   "width": 17,
+   "height": 17
+  },
+  "Status bar/right icons/Signal/Path": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 17,
+   "height": 17,
+   "constraints": "scale scale"
+  },
+  "Status bar/right icons/Signal/Path#2": {
+   "type": "VECTOR",
+   "x": 1.42,
+   "y": 1.42,
+   "width": 14.17,
+   "height": 14.17,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M14.1667 0 L0 14.1667 L14.1667 14.1667 L14.1667 0 L14.1667 0 Z"
+   ]
+  },
+  "Status bar/right icons/Battery": {
+   "type": "FRAME",
+   "x": 38,
+   "y": 1,
+   "width": 8,
+   "height": 15,
+   "constraints": "min min"
+  },
+  "Status bar/right icons/Battery/Base": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 8,
+   "height": 15,
+   "constraints": "min min",
+   "opacity": "0.3",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M5.5 0 L2.5 0 L2.5 1.5 L1 1.5 C0.447715 1.5 0 2.00368 0 2.625 L0 13.875 C0 14.4963 0.447715 15 1 15 L7 15 C7.55228 15 8 14.4963 8 13.875 L8 2.625 C8 2.00368 7.55228 1.5 7 1.5 L5.5 1.5 L5.5 0 Z"
+   ]
+  },
+  "Status bar/right icons/Battery/Charge": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 8,
+   "width": 8,
+   "height": 7,
+   "constraints": "min min",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M6.17902e-06 0 C-1.48833e-06 0.583333 1.46004e-07 5.36667 1.46004e-07 5.95 C1.46004e-07 6.5299 0.447715 7 1 7 L7 7 C7.55228 7 8 6.5299 8 5.95 C8 5.36667 8 0.583333 8 0 L6.17902e-06 0 Z"
+   ]
+  },
+  "Status bar/Camera Cutout": {
+   "type": "VECTOR",
+   "x": 194,
+   "y": 18,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center min",
+   "fill": "md.sys.color.on-surface",
+   "path.fill": [
+    "M12 0 C5.37313 0 0 5.37313 0 12 C0 18.6269 5.37313 24 12 24 C18.6269 24 24 18.6269 24 12 C24 5.37313 18.6269 0 12 0 Z"
+   ],
+   "bindings": {
+    "visible": "Camera Cutout"
+   }
+  },
+  "App bar": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 52,
+   "width": 412,
+   "height": 64,
+   "layout.direction": "row",
+   "layout.padding": "8 4 8 4",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "App bar",
+    "page": "App bars",
+    "variant": {
+     "Configuration": "Small",
+     "Elevation": "Flat"
+    }
+   },
+   "component.props": {
+    "Image": ".Building Blocks/App bar/Content/Thumbnail",
+    "Show 3rd trailing action": false,
+    "Show 2nd trailing action": true,
+    "Show 1st trailing action": true,
+    "Configuration": "Small",
+    "Elevation": "Flat"
+   }
+  },
+  "App bar/Leading icon": {
+   "type": "INSTANCE",
+   "x": 4,
+   "y": 8,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "arrow_back",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true
+  },
+  "App bar/Leading icon/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Leading icon/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Leading icon/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "arrow_back",
+   "icon.color": "md.sys.color.on-surface",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "App bar/Text content": {
+   "type": "INSTANCE",
+   "x": 56,
+   "y": 18,
+   "width": 300,
+   "height": 28,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "absolute": true,
+   "constraints": "stretch center",
+   "component": {
+    "ref": ".Building Blocks/App bar/Content/Text Small",
+    "page": "App bars",
+    "variant": {
+     "Size": "Small",
+     "Alignment": "Left"
+    }
+   },
+   "component.props": {
+    "Supporting Text": "Supporting text",
+    "Show-supporting-text": false,
+    "Headline": "Label",
+    "Size": "Small",
+    "Alignment": "Left"
+   },
+   "exposed": true
+  },
+  "App bar/Text content/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 300,
+   "height": 28,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Label",
+   "typography": "md.sys.typescale.title-large",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "text.maxLines": 1,
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "App bar/Text content/Supporting-text": {
+   "type": "TEXT",
+   "hidden": true,
+   "x": 0,
+   "y": 28,
+   "width": 528,
+   "height": 16,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Supporting text",
+   "typography": "md.sys.typescale.label-medium",
+   "text.autosize": "height",
+   "text.maxLines": 1,
+   "bindings": {
+    "visible": "Show-supporting-text",
+    "characters": "Supporting Text"
+   }
+  },
+  "App bar/Trailing elements": {
+   "type": "FRAME",
+   "x": 312,
+   "y": 8,
+   "width": 96,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "max",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "clip": true
+  },
+  "App bar/Trailing elements/Trailing action 3": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 3rd trailing action"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 3/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Trailing elements/Trailing action 3/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Trailing elements/Trailing action 3/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 2": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "bookmark",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 2nd trailing action"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 2/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Trailing elements/Trailing action 2/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Trailing elements/Trailing action 2/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "bookmark",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 1": {
+   "type": "INSTANCE",
+   "x": 48,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "more_vert",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   },
+   "exposed": true,
+   "bindings": {
+    "visible": "Show 1st trailing action"
+   }
+  },
+  "App bar/Trailing elements/Trailing action 1/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "App bar/Trailing elements/Trailing action 1/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "App bar/Trailing elements/Trailing action 1/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "more_vert",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Header": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 116,
+   "width": 412,
+   "height": 152,
+   "layout.direction": "row",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 24,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface"
+  },
+  "Header/Image": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 8,
+   "width": 136,
+   "height": 136,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Header/Text column": {
+   "type": "FRAME",
+   "x": 176,
+   "y": 8,
+   "width": 220,
+   "height": 124,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 24,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Header/Text column/Headline + Supporting text": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 220,
+   "height": 60,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Header/Text column/Headline + Supporting text/Headline": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 220,
+   "height": 32,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Headline",
+   "typography": "md.sys.typescale.headline-small",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Header/Text column/Headline + Supporting text/Supporting text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 36,
+   "width": 220,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "supporting text",
+   "typography": "md.sys.typescale.title-medium",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "text.maxLines": 2
+  },
+  "Header/Text column/Button": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 84,
+   "width": 95,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "component": {
+    "ref": "Button",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Show icon": false,
+    "Label text": "Download",
+    "Type": "Round",
+    "Size": "Small",
+    "State": "Enabled"
+   }
+  },
+  "Header/Text column/Button/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 95,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": "md.sys.color.primary"
+  },
+  "Header/Text column/Button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 95,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Header/Text column/Button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Header/Text column/Button/Content/State-layer/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 63,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-primary",
+   "text": "Download",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Text content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 268,
+   "width": 412,
+   "height": 240,
+   "layout.direction": "column",
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "fill": "md.sys.color.surface"
+  },
+  "Text content/Published date": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 8,
+   "width": 380,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Published date",
+   "typography": "md.sys.typescale.label-small",
+   "text.valign": "center",
+   "text.autosize": "height"
+  },
+  "Text content/Detailed paragraph": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 32,
+   "width": 380,
+   "height": 200,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. \n\nDuis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height"
+  },
+  "Simple card grid": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 508,
+   "width": 412,
+   "height": 472,
+   "layout.direction": "column",
+   "layout.padding": "0 0 32 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "clip": true,
+   "fill": "md.sys.color.surface"
+  },
+  "Simple card grid/Title header": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 412,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Simple card grid/Title header/Title": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 8,
+   "width": 127,
+   "height": 32,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Section title",
+   "typography": "md.sys.typescale.headline-small",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  },
+  "Simple card grid/Title header/Icon button - standard": {
+   "type": "INSTANCE",
+   "x": 143,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "stars_filled",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   }
+  },
+  "Simple card grid/Title header/Icon button - standard/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Simple card grid/Title header/Icon button - standard/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Simple card grid/Title header/Icon button - standard/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Simple card grid/column 01": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 48,
+   "width": 412,
+   "height": 392,
+   "layout.direction": "column",
+   "layout.padding": "0 16 0 16",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Simple card grid/column 01/List item 01": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 0,
+   "width": 380,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "shape": 12
+  },
+  "Simple card grid/column 01/List item 01/Text and image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 380,
+   "height": 120,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 120,
+   "sizing": "fixed fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Content": {
+   "type": "FRAME",
+   "x": 136,
+   "y": 0,
+   "width": 244,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "min",
+   "sizing": "fill fill"
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Content/Title+description": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 244,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Content/Title+description/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 244,
+   "height": 28,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-large",
+   "text.autosize": "height"
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Content/Title+description/Secondary Text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 32,
+   "width": 244,
+   "height": 40,
+   "sizing": "fill hug",
+   "maxHeight": 52,
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Description duis aute irure dolor in reprehenderit in voluptate velit.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Content/Leading & Trailing icons": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 96,
+   "width": 244,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fill hug"
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Content/Leading & Trailing icons/Leading": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 220,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Content/Leading & Trailing icons/Leading/Icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "add_circle",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Content/Leading & Trailing icons/Leading/Date": {
+   "type": "TEXT",
+   "x": 28,
+   "y": 4,
+   "width": 34,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Today",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "width_and_height",
+   "text.maxLines": 1
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Content/Leading & Trailing icons/Leading/Separator": {
+   "type": "TEXT",
+   "x": 66,
+   "y": 4,
+   "width": 5,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "•",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "width_and_height"
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Content/Leading & Trailing icons/Leading/Time": {
+   "type": "TEXT",
+   "x": 75,
+   "y": 4,
+   "width": 145,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "23 min",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Simple card grid/column 01/List item 01/Text and image/Content/Leading & Trailing icons/Icon": {
+   "type": "INSTANCE",
+   "x": 220,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "play_arrow_filled",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Simple card grid/column 01/List item 02": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 136,
+   "width": 380,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "shape": 12
+  },
+  "Simple card grid/column 01/List item 02/Text and image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 380,
+   "height": 120,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 120,
+   "sizing": "fixed fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Content": {
+   "type": "FRAME",
+   "x": 136,
+   "y": 0,
+   "width": 244,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "min",
+   "sizing": "fill fill"
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Content/Title+description": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 244,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Content/Title+description/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 244,
+   "height": 28,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-large",
+   "text.autosize": "height"
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Content/Title+description/Secondary Text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 32,
+   "width": 244,
+   "height": 40,
+   "sizing": "fill hug",
+   "maxHeight": 52,
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Description duis aute irure dolor in reprehenderit in voluptate velit.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Content/Leading & Trailing icons": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 96,
+   "width": 244,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fill hug"
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Content/Leading & Trailing icons/Leading": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 220,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Content/Leading & Trailing icons/Leading/Icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "add_circle",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Content/Leading & Trailing icons/Leading/Date": {
+   "type": "TEXT",
+   "x": 28,
+   "y": 4,
+   "width": 34,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Today",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "width_and_height",
+   "text.maxLines": 1
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Content/Leading & Trailing icons/Leading/Separator": {
+   "type": "TEXT",
+   "x": 66,
+   "y": 4,
+   "width": 5,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "•",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "width_and_height"
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Content/Leading & Trailing icons/Leading/Time": {
+   "type": "TEXT",
+   "x": 75,
+   "y": 4,
+   "width": 145,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "23 min",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Simple card grid/column 01/List item 02/Text and image/Content/Leading & Trailing icons/Icon": {
+   "type": "INSTANCE",
+   "x": 220,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "play_arrow_filled",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Simple card grid/column 01/List item 03": {
+   "type": "FRAME",
+   "x": 16,
+   "y": 272,
+   "width": 380,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug",
+   "shape": 12
+  },
+  "Simple card grid/column 01/List item 03/Text and image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 380,
+   "height": 120,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 120,
+   "height": 120,
+   "sizing": "fixed fixed",
+   "shape": 16,
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Content": {
+   "type": "FRAME",
+   "x": 136,
+   "y": 0,
+   "width": 244,
+   "height": 120,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "min",
+   "sizing": "fill fill"
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Content/Title+description": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 244,
+   "height": 72,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Content/Title+description/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 244,
+   "height": 28,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-large",
+   "text.autosize": "height"
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Content/Title+description/Secondary Text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 32,
+   "width": 244,
+   "height": 40,
+   "sizing": "fill hug",
+   "maxHeight": 52,
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Description duis aute irure dolor in reprehenderit in voluptate velit.",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Content/Leading & Trailing icons": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 96,
+   "width": 244,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fill hug"
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Content/Leading & Trailing icons/Leading": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 220,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Content/Leading & Trailing icons/Leading/Icon": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "add_circle",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Content/Leading & Trailing icons/Leading/Date": {
+   "type": "TEXT",
+   "x": 28,
+   "y": 4,
+   "width": 34,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Today",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "width_and_height",
+   "text.maxLines": 1
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Content/Leading & Trailing icons/Leading/Separator": {
+   "type": "TEXT",
+   "x": 66,
+   "y": 4,
+   "width": 5,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "•",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "width_and_height"
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Content/Leading & Trailing icons/Leading/Time": {
+   "type": "TEXT",
+   "x": 75,
+   "y": 4,
+   "width": 145,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "23 min",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "height",
+   "text.maxLines": 1
+  },
+  "Simple card grid/column 01/List item 03/Text and image/Content/Leading & Trailing icons/Icon": {
+   "type": "INSTANCE",
+   "x": 220,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "play_arrow_filled",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Compact media player": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 980,
+   "width": 412,
+   "height": 68,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.surface"
+  },
+  "Compact media player/Linear-determinate progress indicator": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": -4,
+   "width": 412,
+   "height": 12,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 2",
+   "layout.gap": 6,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed hug",
+   "constraints": "scale center",
+   "component": {
+    "ref": "Linear-determinate progress indicator",
+    "page": "Loading & progress",
+    "variant": {
+     "Type": "Flat",
+     "Thickness": "4 dp",
+     "Progress": "20"
+    }
+   },
+   "component.props": {
+    "Type": "Flat",
+    "Thickness": "4 dp",
+    "Progress": "20"
+   }
+  },
+  "Compact media player/Linear-determinate progress indicator/Container": {
+   "type": "FRAME",
+   "x": 2,
+   "y": 0,
+   "width": 410,
+   "height": 12,
+   "sizing": "fill fixed"
+  },
+  "Compact media player/Linear-determinate progress indicator/Container/Active indicator": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 80.79,
+   "height": 12,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "constraints": "scale stretch"
+  },
+  "Compact media player/Linear-determinate progress indicator/Container/Active indicator/Segment - start": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 12,
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": ".Building Blocks/Progress indicator/Width 4/Segment - flat",
+    "page": "Loading & progress"
+   }
+  },
+  "Compact media player/Linear-determinate progress indicator/Container/Active indicator/Segment - start/wave-increment": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 6,
+   "width": 40,
+   "height": 0,
+   "constraints": "stretch stretch",
+   "shape": 24,
+   "stroke": "md.sys.color.primary",
+   "stroke.width": 4,
+   "stroke.align": "center",
+   "stroke.cap": "round",
+   "path.stroke": [
+    "M0 -2 C-1.10457 -2 -2 -1.10457 -2 0 C-2 1.10457 -1.10457 2 0 2 L0 0 L0 -2 Z M40 2 C41.1046 2 42 1.10457 42 0 C42 -1.10457 41.1046 -2 40 -2 L40 0 L40 2 Z M10 0 L10 2 L30 2 L30 0 L30 -2 L10 -2 L10 0 Z M0 0 L0 2 L10 2 L10 0 L10 -2 L0 -2 L0 0 Z M30 0 L30 2 L40 2 L40 0 L40 -2 L30 -2 L30 0 Z"
+   ]
+  },
+  "Compact media player/Linear-determinate progress indicator/Container/Active indicator/Segment": {
+   "type": "INSTANCE",
+   "x": 40,
+   "y": 0,
+   "width": 40.79,
+   "height": 12,
+   "sizing": "fill fixed",
+   "component": {
+    "ref": ".Building Blocks/Progress indicator/Width 4/Segment - flat",
+    "page": "Loading & progress"
+   }
+  },
+  "Compact media player/Linear-determinate progress indicator/Container/Active indicator/Segment/wave-increment": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 6,
+   "width": 41,
+   "height": 0,
+   "constraints": "stretch stretch",
+   "shape": 24,
+   "stroke": "md.sys.color.primary",
+   "stroke.width": 4,
+   "stroke.align": "center",
+   "stroke.cap": "round",
+   "path.stroke": [
+    "M0 -2 C-1.10457 -2 -2 -1.10457 -2 0 C-2 1.10457 -1.10457 2 0 2 L0 0 L0 -2 Z M41 2 C42.1046 2 43 1.10457 43 0 C43 -1.10457 42.1046 -2 41 -2 L41 0 L41 2 Z M10.25 0 L10.25 2 L30.75 2 L30.75 0 L30.75 -2 L10.25 -2 L10.25 0 Z M0 0 L0 2 L10.25 2 L10.25 0 L10.25 -2 L0 -2 L0 0 Z M30.75 0 L30.75 2 L41 2 L41 0 L41 -2 L30.75 -2 L30.75 0 Z"
+   ]
+  },
+  "Compact media player/Linear-determinate progress indicator/Container/track-and-stop": {
+   "type": "FRAME",
+   "x": 80.79,
+   "y": 0,
+   "width": 329.21,
+   "height": 12,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 6",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "constraints": "scale stretch"
+  },
+  "Compact media player/Linear-determinate progress indicator/Container/track-and-stop/Track": {
+   "type": "INSTANCE",
+   "x": 6,
+   "y": 0,
+   "width": 323.21,
+   "height": 12,
+   "sizing": "fill fixed",
+   "component": {
+    "ref": ".Building Blocks/Progress indicator/Width 4/Track",
+    "page": "Loading & progress"
+   }
+  },
+  "Compact media player/Linear-determinate progress indicator/Container/track-and-stop/Track/Track shape": {
+   "type": "RECTANGLE",
+   "x": 0,
+   "y": 4,
+   "width": 323,
+   "height": 4,
+   "constraints": "stretch center",
+   "shape": 2,
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Compact media player/Linear-determinate progress indicator/Container/track-and-stop/Stop": {
+   "type": "INSTANCE",
+   "x": 323,
+   "y": 2,
+   "width": 6,
+   "height": 8,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "max center",
+   "component": {
+    "ref": ".Building Blocks/Progress indicator/Width 4/Stop",
+    "page": "Loading & progress"
+   }
+  },
+  "Compact media player/Linear-determinate progress indicator/Container/track-and-stop/Stop/Stop shape": {
+   "type": "RECTANGLE",
+   "x": 2,
+   "y": 2,
+   "width": 4,
+   "height": 4,
+   "constraints": "max center",
+   "shape": 26,
+   "fill": "md.sys.color.primary"
+  },
+  "Compact media player/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4,
+   "width": 412,
+   "height": 64,
+   "layout.direction": "row",
+   "layout.padding": "0 20 0 0",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "constraints": "stretch stretch",
+   "fill": "md.sys.color.surface-container"
+  },
+  "Compact media player/Content/Image": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 64,
+   "height": 64,
+   "sizing": "fixed fixed",
+   "fill": "md.sys.color.surface-container-high + image(FIT)"
+  },
+  "Compact media player/Content/Track info": {
+   "type": "FRAME",
+   "x": 80,
+   "y": 13,
+   "width": 236,
+   "height": 38,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Compact media player/Content/Track info/Title": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 236,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Title",
+   "typography": "md.sys.typescale.body-medium",
+   "text.autosize": "height"
+  },
+  "Compact media player/Content/Track info/Artist": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 22,
+   "width": 236,
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Artist",
+   "typography": "md.sys.typescale.body-small",
+   "text.autosize": "height"
+  },
+  "Compact media player/Content/Playback controls": {
+   "type": "FRAME",
+   "x": 332,
+   "y": 20,
+   "width": 60,
+   "height": 24,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Compact media player/Content/Playback controls/pause": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "pause",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Compact media player/Content/Playback controls/skip_next_filled": {
+   "type": "INSTANCE",
+   "x": 36,
+   "y": 0,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "skip_next_filled",
+   "icon.color": "md.sys.color.on-surface"
+  },
+  "Gesture bar": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 1048,
+   "width": 412,
+   "height": 24,
+   "sizing": "fill fixed",
+   "fill": "md.sys.color.surface-container",
+   "component": {
+    "ref": "Building Blocks/navigation",
+    "page": "Utilities"
+   }
+  },
+  "Gesture bar/handle": {
+   "type": "RECTANGLE",
+   "x": 152,
+   "y": 10,
+   "width": 108,
+   "height": 4,
+   "constraints": "center center",
+   "shape": 12,
+   "fill": "md.sys.color.on-surface"
+  }
+ }
+}

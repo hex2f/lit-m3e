@@ -1,0 +1,56 @@
+{
+ "name": ".Building Blocks / Headline",
+ "figma": {
+  "id": "53033:28556",
+  "key": "b2596bd4e4ae1eeee2dcfc38b6643a02b41182ef",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=53033-28556"
+ },
+ "section": "Deprecated",
+ "props": {
+  "Title": {
+   "type": "TEXT",
+   "default": "Title"
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "53033:28556",
+   "size": [
+    616,
+    56
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 616,
+   "height": 56,
+   "layout.direction": "column",
+   "layout.padding": "8 8 8 16",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "sizing": "fill fixed"
+  },
+  "Title": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 18,
+   "width": 592,
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Title",
+   "typography": "md.sys.typescale.title-small",
+   "text.valign": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Title"
+   }
+  }
+ }
+}

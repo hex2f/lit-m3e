@@ -1,0 +1,509 @@
+{
+ "name": "Building Blocks/Trailing element",
+ "figma": {
+  "id": "54061:37105",
+  "key": "f5186572c798cb6abe6a74327c4f60e17494ea78",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=54061-37105"
+ },
+ "section": "Baseline",
+ "props": {
+  "Trailing icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "arrow_right"
+  },
+  "Trailing text": {
+   "type": "TEXT",
+   "default": "⌘C"
+  },
+  "Content": {
+   "type": "SLOT"
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Icon",
+   "options": [
+    "Icon",
+    "Text",
+    "Slot"
+   ]
+  }
+ },
+ "axes": [
+  "Type"
+ ],
+ "defaultVariant": {
+  "Type": "Icon"
+ },
+ "variants": [
+  {
+   "id": "54061:37106",
+   "values": {
+    "Type": "Icon"
+   },
+   "size": [
+    24,
+    24
+   ]
+  },
+  {
+   "id": "54061:37108",
+   "values": {
+    "Type": "Text"
+   },
+   "size": [
+    37,
+    24
+   ]
+  },
+  {
+   "id": "59325:8899",
+   "values": {
+    "Type": "Slot"
+   },
+   "size": [
+    24,
+    24
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 24,
+     "Text": 37,
+     "Slot": 24
+    }
+   },
+   "height": 24,
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "fixed fixed",
+     "Text": "fixed fixed",
+     "Slot": "hug hug"
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": "max"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": "center"
+    }
+   }
+  },
+  "Content": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": "SLOT"
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": 24
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": 8
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": "max"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": "hug hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": true
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": null,
+     "Slot": {
+      "slotContentId": "Content"
+     }
+    }
+   }
+  },
+  "Trailing text": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": "TEXT",
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": 13,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": 0,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": 24,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": 24,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": "scale scale",
+     "Slot": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": "md.sys.color.on-surface-variant",
+     "Slot": null
+    }
+   },
+   "text": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": "⌘C",
+     "Slot": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": "md.sys.typescale.body-large",
+     "Slot": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": "right",
+     "Slot": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": "width_and_height",
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": null,
+     "Text": {
+      "characters": "Trailing text"
+     },
+     "Slot": null
+    }
+   }
+  },
+  "icon": {
+   "type": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "INSTANCE",
+     "Text": null,
+     "Slot": null
+    }
+   },
+   "x": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 0,
+     "Text": null,
+     "Slot": null
+    }
+   },
+   "y": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 0,
+     "Text": null,
+     "Slot": null
+    }
+   },
+   "width": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 24,
+     "Text": null,
+     "Slot": null
+    }
+   },
+   "height": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": 24,
+     "Text": null,
+     "Slot": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "scale scale",
+     "Text": null,
+     "Slot": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": true,
+     "Text": null,
+     "Slot": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "arrow_right",
+     "Text": null,
+     "Slot": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": "md.sys.color.on-surface-variant",
+     "Text": null,
+     "Slot": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Type"
+    ],
+    "values": {
+     "Icon": {
+      "mainComponent": "Trailing icon"
+     },
+     "Text": null,
+     "Slot": null
+    }
+   }
+  }
+ }
+}

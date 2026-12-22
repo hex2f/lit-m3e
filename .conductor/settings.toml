@@ -1,0 +1,6 @@
+"$schema" = "https://conductor.build/schemas/settings.repo.schema.json"
+
+# Share one copy of the Material 3 site (3 GB, not in git) between workspaces. Does nothing where there is no copy.
+[scripts]
+setup = "node design/_tools/m3-site/link.mjs"
+archive = "node design/_tools/m3-site/link.mjs --remove"

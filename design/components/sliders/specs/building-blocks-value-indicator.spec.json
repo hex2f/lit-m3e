@@ -1,0 +1,55 @@
+{
+ "name": ".Building Blocks/Value indicator",
+ "figma": {
+  "id": "58008:12384",
+  "key": "3c92e3bc4de4ff4a77d1cded72af5936ed059805",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58008-12384"
+ },
+ "props": {
+  "Label text": {
+   "type": "TEXT",
+   "default": "50"
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "58008:12384",
+   "size": [
+    48,
+    44
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 48,
+   "height": 44,
+   "layout.direction": "row",
+   "layout.padding": "12 16 12 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "shape": "full (1000)",
+   "fill": "md.sys.color.inverse-surface"
+  },
+  "Label text": {
+   "type": "TEXT",
+   "x": 15.5,
+   "y": 12,
+   "width": 17,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.inverse-on-surface",
+   "text": "50",
+   "typography": "md.sys.typescale.label-large",
+   "text.align": "center",
+   "text.valign": "center",
+   "text.autosize": "width_and_height"
+  }
+ }
+}

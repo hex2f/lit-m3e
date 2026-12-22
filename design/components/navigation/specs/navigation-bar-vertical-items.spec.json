@@ -1,0 +1,2060 @@
+{
+ "name": "Navigation Bar: Vertical items",
+ "figma": {
+  "id": "58016:37259",
+  "key": "6322a3ab62d975fe08876972ed4d2a5e8df18acb",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=58016-37259"
+ },
+ "description": "Navigation bars (nav bars) provide access to three to five destinations. This design is specifically for the Compact Window Size Class (Mobile Portrait).\n\n\nThe nav bar is positioned at the bottom of screens for convenient access. Each destination is represented by an icon and optional text label.\nWhen a navigation bar icon is tapped or focused, the user is taken to the navigation destination associated with that icon.\n\n\n\n\n🛠 Additional options\nSegments - can be edited by selecting individual segments and selecting states, labels, and badges from the variant properties.",
+ "docs": [
+  "https://m3.material.io/components/navigation-bar/overview"
+ ],
+ "props": {
+  "Nav items": {
+   "type": "VARIANT",
+   "default": "3",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ]
+  }
+ },
+ "axes": [
+  "Nav items"
+ ],
+ "defaultVariant": {
+  "Nav items": "3"
+ },
+ "variants": [
+  {
+   "id": "58016:37260",
+   "values": {
+    "Nav items": "3"
+   },
+   "size": [
+    412,
+    64
+   ]
+  },
+  {
+   "id": "58016:37264",
+   "values": {
+    "Nav items": "4"
+   },
+   "size": [
+    412,
+    64
+   ]
+  },
+  {
+   "id": "58016:37269",
+   "values": {
+    "Nav items": "5"
+   },
+   "size": [
+    412,
+    64
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 412,
+   "height": 64,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "fill": "md.sys.color.surface-container"
+  },
+  "Nav item 01": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": 137.33,
+     "4": 103,
+     "5": 82.4
+    }
+   },
+   "height": 64,
+   "layout.direction": "column",
+   "layout.padding": "6 0 6 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "component": {
+    "ref": "Building Blocks/Navigation bars/Vertical nav item",
+    "page": "Navigation",
+    "variant": {
+     "State": "Enabled",
+     "Badge": "None",
+     "Selected": "True"
+    }
+   },
+   "component.props": {
+    "Icon": "stars",
+    "Icon (selected)": "stars_filled",
+    "Label text": "Label",
+    "Show focus indicator": false,
+    "Show Label Text": true,
+    "State": "Enabled",
+    "Badge": "None",
+    "Selected": "True"
+   }
+  },
+  "Nav item 01/Icon container": {
+   "type": "FRAME",
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": 40.67,
+     "4": 23.5,
+     "5": 13.2
+    }
+   },
+   "y": 6,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16,
+   "fill": "md.sys.color.secondary-container"
+  },
+  "Nav item 01/Icon container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed"
+  },
+  "Nav item 01/Icon container/State layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "opacity": "0",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Nav item 01/Icon container/State layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon (selected)"
+   }
+  },
+  "Nav item 01/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 42,
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": 137.33,
+     "4": 103,
+     "5": 82.4
+    }
+   },
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.secondary",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show Label Text",
+    "characters": "Label text"
+   }
+  },
+  "Nav item 02": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": 137.33,
+     "4": 103,
+     "5": 82.4
+    }
+   },
+   "y": 0,
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": 137.33,
+     "4": 103,
+     "5": 82.4
+    }
+   },
+   "height": 64,
+   "layout.direction": "column",
+   "layout.padding": "6 0 6 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "component": {
+    "ref": "Building Blocks/Navigation bars/Vertical nav item",
+    "page": "Navigation",
+    "variant": {
+     "State": "Enabled",
+     "Badge": "None",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Icon": "stars",
+    "Show focus indicator": false,
+    "Icon (selected)": "stars_filled",
+    "Label text": "Label",
+    "Show Label Text": true,
+    "State": "Enabled",
+    "Badge": "None",
+    "Selected": "False"
+   }
+  },
+  "Nav item 02/Icon container": {
+   "type": "FRAME",
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": 40.67,
+     "4": 23.5,
+     "5": 13.2
+    }
+   },
+   "y": 6,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "Nav item 02/Icon container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fixed fixed"
+  },
+  "Nav item 02/Icon container/State layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "opacity": "0",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon (selected)"
+   }
+  },
+  "Nav item 02/Icon container/State layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Nav item 02/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 42,
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": 137.33,
+     "4": 103,
+     "5": 82.4
+    }
+   },
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show Label Text",
+    "characters": "Label text"
+   }
+  },
+  "Nav item 03": {
+   "type": "INSTANCE",
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": 274.67,
+     "4": 206,
+     "5": 164.8
+    }
+   },
+   "y": 0,
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": 137.33,
+     "4": 103,
+     "5": 82.4
+    }
+   },
+   "height": 64,
+   "layout.direction": "column",
+   "layout.padding": "6 0 6 0",
+   "layout.gap": 4,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "component": {
+    "ref": "Building Blocks/Navigation bars/Vertical nav item",
+    "page": "Navigation",
+    "variant": {
+     "State": "Enabled",
+     "Badge": "None",
+     "Selected": "False"
+    }
+   },
+   "component.props": {
+    "Icon": "stars",
+    "Show focus indicator": false,
+    "Icon (selected)": "stars_filled",
+    "Label text": "Label",
+    "Show Label Text": true,
+    "State": "Enabled",
+    "Badge": "None",
+    "Selected": "False"
+   }
+  },
+  "Nav item 03/Icon container": {
+   "type": "FRAME",
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": 40.67,
+     "4": 23.5,
+     "5": 13.2
+    }
+   },
+   "y": 6,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": 16
+  },
+  "Nav item 03/Icon container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 56,
+   "height": 32,
+   "layout.direction": "row",
+   "layout.padding": "4 0 4 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "layout.reverseZ": true,
+   "sizing": "fixed fixed"
+  },
+  "Nav item 03/Icon container/State layer/Icon": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "center center",
+   "opacity": "0",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.on-secondary-container",
+   "bindings": {
+    "mainComponent": "Icon (selected)"
+   }
+  },
+  "Nav item 03/Icon container/State layer/Icon#2": {
+   "type": "INSTANCE",
+   "x": 16,
+   "y": 4,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Nav item 03/Label text": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 42,
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": 137.33,
+     "4": 103,
+     "5": 82.4
+    }
+   },
+   "height": 16,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Label",
+   "typography": "md.sys.typescale.label-medium",
+   "text.align": "center",
+   "text.autosize": "height",
+   "bindings": {
+    "visible": "Show Label Text",
+    "characters": "Label text"
+   }
+  },
+  "Nav item 04": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "INSTANCE",
+     "5": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 309,
+     "5": 247.2
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 103,
+     "5": 82.4
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 64,
+     "5": 64
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "column",
+     "5": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "6 0 6 0",
+     "5": "6 0 6 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 4,
+     "5": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "min",
+     "5": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "fill fill",
+     "5": "fill fill"
+    }
+   },
+   "component": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": {
+      "ref": "Building Blocks/Navigation bars/Vertical nav item",
+      "page": "Navigation",
+      "variant": {
+       "State": "Enabled",
+       "Badge": "None",
+       "Selected": "False"
+      }
+     },
+     "5": {
+      "ref": "Building Blocks/Navigation bars/Vertical nav item",
+      "page": "Navigation",
+      "variant": {
+       "State": "Enabled",
+       "Badge": "None",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": {
+      "Icon": "stars",
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Label text": "Label",
+      "Show Label Text": true,
+      "State": "Enabled",
+      "Badge": "None",
+      "Selected": "False"
+     },
+     "5": {
+      "Icon": "stars",
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Label text": "Label",
+      "Show Label Text": true,
+      "State": "Enabled",
+      "Badge": "None",
+      "Selected": "False"
+     }
+    }
+   }
+  },
+  "Nav item 04/Icon container": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "FRAME",
+     "5": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 23.5,
+     "5": 13.2
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 6,
+     "5": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 56,
+     "5": 56
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 32,
+     "5": 32
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "row",
+     "5": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "0 0 0 0",
+     "5": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "hug hug",
+     "5": "hug hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": true,
+     "5": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 16,
+     "5": 16
+    }
+   }
+  },
+  "Nav item 04/Icon container/State layer": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "FRAME",
+     "5": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 56,
+     "5": 56
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 32,
+     "5": 32
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "row",
+     "5": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "4 0 4 0",
+     "5": "4 0 4 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 10,
+     "5": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "layout.reverseZ": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": true,
+     "5": true
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "fixed fixed",
+     "5": "fixed fixed"
+    }
+   }
+  },
+  "Nav item 04/Icon container/State layer/Icon": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "INSTANCE",
+     "5": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 16,
+     "5": 16
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 4,
+     "5": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 24,
+     "5": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 24,
+     "5": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "fixed fixed",
+     "5": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": true,
+     "5": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "center center",
+     "5": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "0",
+     "5": "0"
+    }
+   },
+   "clip": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": true,
+     "5": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "stars_filled",
+     "5": "stars_filled"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "md.sys.color.on-secondary-container",
+     "5": "md.sys.color.on-secondary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": {
+      "mainComponent": "Icon (selected)"
+     },
+     "5": {
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   }
+  },
+  "Nav item 04/Icon container/State layer/Icon#2": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "INSTANCE",
+     "5": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 16,
+     "5": 16
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 4,
+     "5": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 24,
+     "5": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 24,
+     "5": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "fixed fixed",
+     "5": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": true,
+     "5": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "stars",
+     "5": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "md.sys.color.on-surface-variant",
+     "5": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": {
+      "mainComponent": "Icon"
+     },
+     "5": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Nav item 04/Label text": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "TEXT",
+     "5": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 0,
+     "5": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 42,
+     "5": 42
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 103,
+     "5": 82.4
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": 16,
+     "5": 16
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "fill hug",
+     "5": "fill hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "md.sys.color.on-surface-variant",
+     "5": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "Label",
+     "5": "Label"
+    }
+   },
+   "typography": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "md.sys.typescale.label-medium",
+     "5": "md.sys.typescale.label-medium"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "center",
+     "5": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": "height",
+     "5": "height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": {
+      "visible": "Show Label Text",
+      "characters": "Label text"
+     },
+     "5": {
+      "visible": "Show Label Text",
+      "characters": "Label text"
+     }
+    }
+   }
+  },
+  "Nav item 05": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 329.6
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 82.4
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 64
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "6 0 6 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 4
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "fill fill"
+    }
+   },
+   "component": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": {
+      "ref": "Building Blocks/Navigation bars/Vertical nav item",
+      "page": "Navigation",
+      "variant": {
+       "State": "Enabled",
+       "Badge": "None",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": {
+      "Icon": "stars",
+      "Show focus indicator": false,
+      "Icon (selected)": "stars_filled",
+      "Label text": "Label",
+      "Show Label Text": true,
+      "State": "Enabled",
+      "Badge": "None",
+      "Selected": "False"
+     }
+    }
+   }
+  },
+  "Nav item 05/Icon container": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 13.2
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 56
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 32
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "hug hug"
+    }
+   },
+   "clip": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 16
+    }
+   }
+  },
+  "Nav item 05/Icon container/State layer": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 56
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 32
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "4 0 4 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "layout.reverseZ": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": true
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "fixed fixed"
+    }
+   }
+  },
+  "Nav item 05/Icon container/State layer/Icon": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 16
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "center center"
+    }
+   },
+   "opacity": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "0"
+    }
+   },
+   "clip": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "stars_filled"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "md.sys.color.on-secondary-container"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": {
+      "mainComponent": "Icon (selected)"
+     }
+    }
+   }
+  },
+  "Nav item 05/Icon container/State layer/Icon#2": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 16
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 4
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": true
+    }
+   },
+   "icon": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "stars"
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "md.sys.color.on-surface-variant"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": {
+      "mainComponent": "Icon"
+     }
+    }
+   }
+  },
+  "Nav item 05/Label text": {
+   "type": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 42
+    }
+   },
+   "width": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 82.4
+    }
+   },
+   "height": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": 16
+    }
+   },
+   "sizing": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "fill hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "Label"
+    }
+   },
+   "typography": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "md.sys.typescale.label-medium"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": "height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Nav items"
+    ],
+    "values": {
+     "3": null,
+     "4": null,
+     "5": {
+      "visible": "Show Label Text",
+      "characters": "Label text"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "name": "Building Blocks/Period Selector - Horizontal",
+ "figma": {
+  "id": "59452:5637",
+  "key": "21ceb080d9b35d7d72646a244856fd38634fc6e5",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=59452-5637"
+ },
+ "description": "Period selector building block",
+ "props": {
+  "AM/PM": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "False",
+    "True"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "enabled",
+   "options": [
+    "enabled"
+   ]
+  }
+ },
+ "axes": [
+  "AM/PM",
+  "State"
+ ],
+ "defaultVariant": {
+  "AM/PM": "False",
+  "State": "enabled"
+ },
+ "variants": [
+  {
+   "id": "59452:5652",
+   "values": {
+    "AM/PM": "True",
+    "State": "enabled"
+   },
+   "size": [
+    216,
+    40
+   ]
+  },
+  {
+   "id": "59452:5673",
+   "values": {
+    "AM/PM": "False",
+    "State": "enabled"
+   },
+   "size": [
+    216,
+    40
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 216,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 16,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "rotation": 0,
+   "clip": true
+  },
+  "AM": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 100,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": 10,
+     "False": 0
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "rotation": 0,
+   "clip": true,
+   "shape": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": 52,
+     "False": 16
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.color.surface-container-lowest",
+     "False": "md.sys.color.primary-container"
+    }
+   },
+   "component": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": {
+      "ref": "Building Blocks/Period selector button",
+      "page": "Date & time pickers",
+      "variant": {
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     },
+     "False": {
+      "ref": "Building Blocks/Period selector button",
+      "page": "Date & time pickers",
+      "variant": {
+       "State": "Enabled",
+       "Selected": "True"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": {
+      "Label Text": "AM",
+      "State": "Enabled",
+      "Selected": "False"
+     },
+     "False": {
+      "Label Text": "AM",
+      "State": "Enabled",
+      "Selected": "True"
+     }
+    }
+   }
+  },
+  "AM/Container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 100,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 39 10 39",
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": 0,
+     "False": 10
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "AM/Container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 100,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "opacity": "0",
+   "clip": true,
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.color.on-surface-variant",
+     "False": "md.sys.color.on-primary-container"
+    }
+   }
+  },
+  "AM/Container/Label": {
+   "type": "TEXT",
+   "x": 39,
+   "y": 10,
+   "width": 22,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.color.on-surface-variant",
+     "False": "md.sys.color.on-primary-container"
+    }
+   },
+   "text": "AM",
+   "typography": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.typescale.label-large",
+     "False": "md.sys.typescale.label-large-emphasized"
+    }
+   },
+   "text.align": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label Text"
+   }
+  },
+  "PM": {
+   "type": "INSTANCE",
+   "x": 116,
+   "y": 0,
+   "width": 100,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": 0,
+     "False": 10
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "rotation": 0,
+   "clip": true,
+   "shape": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": 16,
+     "False": 52
+    }
+   },
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.color.primary-container",
+     "False": "md.sys.color.surface-container-lowest"
+    }
+   },
+   "component": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": {
+      "ref": "Building Blocks/Period selector button",
+      "page": "Date & time pickers",
+      "variant": {
+       "State": "Enabled",
+       "Selected": "True"
+      }
+     },
+     "False": {
+      "ref": "Building Blocks/Period selector button",
+      "page": "Date & time pickers",
+      "variant": {
+       "State": "Enabled",
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": {
+      "Label Text": "PM",
+      "State": "Enabled",
+      "Selected": "True"
+     },
+     "False": {
+      "Label Text": "PM",
+      "State": "Enabled",
+      "Selected": "False"
+     }
+    }
+   }
+  },
+  "PM/Container": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 100,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 39 10 39",
+   "layout.gap": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": 10,
+     "False": 0
+    }
+   },
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "PM/Container/State layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 100,
+   "height": 40,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "stretch stretch",
+   "opacity": "0",
+   "clip": true,
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.color.on-primary-container",
+     "False": "md.sys.color.on-surface-variant"
+    }
+   }
+  },
+  "PM/Container/Label": {
+   "type": "TEXT",
+   "x": 39,
+   "y": 10,
+   "width": 22,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.color.on-primary-container",
+     "False": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": "PM",
+   "typography": {
+    "by": [
+     "AM/PM"
+    ],
+    "values": {
+     "True": "md.sys.typescale.label-large-emphasized",
+     "False": "md.sys.typescale.label-large"
+    }
+   },
+   "text.align": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label Text"
+   }
+  }
+ }
+}

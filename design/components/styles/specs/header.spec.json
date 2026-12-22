@@ -1,0 +1,239 @@
+{
+ "name": ".Header",
+ "figma": {
+  "id": "52040:21485",
+  "key": "97f7adc61916b9f9df18ce1689980451a1092b66",
+  "type": "COMPONENT",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52040-21485"
+ },
+ "section": ".Header",
+ "props": {
+  "Definition": {
+   "type": "TEXT",
+   "default": "Use typography to present your design and content as clearly and efficiently as possible."
+  },
+  "Link": {
+   "type": "TEXT",
+   "default": "See design guideline"
+  },
+  "Component": {
+   "type": "TEXT",
+   "default": "Typography"
+  }
+ },
+ "axes": [],
+ "variants": [
+  {
+   "id": "52040:21485",
+   "size": [
+    1055,
+    411
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "hidden": true,
+   "width": 1055,
+   "height": 411,
+   "layout.direction": "column",
+   "layout.padding": "52 52 0 52",
+   "layout.gap": 60,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "layout.reverseZ": true,
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "md.sys.shape.corner.extra-large (28 28 0 0)",
+   "fill": "figma.add-ons.section-background"
+  },
+  "Logo": {
+   "type": "FRAME",
+   "x": 52,
+   "y": 52,
+   "width": 951,
+   "height": 40,
+   "sizing": "fill fixed"
+  },
+  "Logo/Logo": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "constraints": "min min",
+   "clip": true
+  },
+  "Logo/Logo/Vector": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "constraints": "max min",
+   "stroke": "md.sys.color.on-surface",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "path.stroke": [
+    "M39 20 C39 30.4934 30.4934 39 20 39 L20 41 C31.598 41 41 31.598 41 20 L39 20 Z M20 39 C9.50659 39 1 30.4934 1 20 L-1 20 C-1 31.598 8.40202 41 20 41 L20 39 Z M1 20 C1 9.50659 9.50659 1 20 1 L20 -1 C8.40202 -1 -1 8.40202 -1 20 L1 20 Z M20 1 C30.4934 1 39 9.50659 39 20 L41 20 C41 8.40202 31.598 -1 20 -1 L20 1 Z"
+   ]
+  },
+  "Logo/Logo/Vector#2": {
+   "type": "VECTOR",
+   "x": 6,
+   "y": 6,
+   "width": 28,
+   "height": 28,
+   "constraints": "max min",
+   "stroke": "md.sys.color.on-surface",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "path.stroke": [
+    "M0 0 L0 -1 L-1 -1 L-1 0 L0 0 Z M28 0 L29 0 L29 -1 L28 -1 L28 0 Z M28 28 L28 29 L29 29 L29 28 L28 28 Z M0 28 L-1 28 L-1 29 L0 29 L0 28 Z M0 1 L28 1 L28 -1 L0 -1 L0 1 Z M27 0 L27 28 L29 28 L29 0 L27 0 Z M28 27 L0 27 L0 29 L28 29 L28 27 Z M1 28 L1 0 L-1 0 L-1 28 L1 28 Z"
+   ]
+  },
+  "Logo/Logo/Vector#3": {
+   "type": "VECTOR",
+   "x": 6.07,
+   "y": 6.07,
+   "width": 27.86,
+   "height": 27.86,
+   "constraints": "max min",
+   "stroke": "md.sys.color.on-surface",
+   "stroke.width": 1,
+   "stroke.align": "inside",
+   "path.stroke": [
+    "M13.9286 27.8571 L13.0341 28.3044 L13.9286 30.0932 L14.823 28.3044 L13.9286 27.8571 Z M26.9627 -0.447214 L13.0341 27.4099 L14.823 28.3044 L28.7516 0.447214 L26.9627 -0.447214 Z M14.823 27.4099 L0.894427 -0.447214 L-0.894427 0.447214 L13.0341 28.3044 L14.823 27.4099 Z"
+   ]
+  },
+  "Title": {
+   "type": "FRAME",
+   "x": 52,
+   "y": 152,
+   "width": 951,
+   "height": 198,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 24,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Title/Component name": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 0,
+   "width": 415,
+   "height": 94,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Typography",
+   "typography": "Roboto/Regular 80/auto tracking 0",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Component"
+   }
+  },
+  "Title/Link": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 118,
+   "width": 220,
+   "height": 32,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "See design guideline",
+   "typography": "Roboto/Regular 24/32 tracking 0",
+   "text.align": "center",
+   "text.autosize": "width_and_height",
+   "text.decoration": "UNDERLINE",
+   "bindings": {
+    "characters": "Link"
+   }
+  },
+  "Title/Definition": {
+   "type": "TEXT",
+   "x": 0,
+   "y": 174,
+   "width": 951,
+   "height": 24,
+   "sizing": "fill hug",
+   "fill": "md.sys.color.on-surface",
+   "text": "Use typography to present your design and content as clearly and efficiently as possible.",
+   "typography": "Roboto/Regular 18/24 tracking 0%",
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Definition"
+   }
+  },
+  "Horizontal-Full-width": {
+   "type": "INSTANCE",
+   "x": 52,
+   "y": 410,
+   "width": 951,
+   "height": 1,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "min",
+   "layout.strokesInLayout": true,
+   "sizing": "fill hug",
+   "rotation": 0,
+   "component": {
+    "ref": "Horizontal/Full-width",
+    "page": "Dividers"
+   }
+  },
+  "Horizontal-Full-width/Divider": {
+   "type": "LINE",
+   "x": 0,
+   "y": 1,
+   "width": 951,
+   "height": 0,
+   "sizing": "fill fixed",
+   "rotation": 0,
+   "stroke": "md.sys.color.outline-variant",
+   "stroke.width": 1,
+   "stroke.align": "center",
+   "path.stroke": [
+    "M0 -0.5 L0 0 L951 0 L951 -0.5 L951 -1 L0 -1 L0 -0.5 Z"
+   ]
+  },
+  ".Shape": {
+   "type": "INSTANCE",
+   "x": 545,
+   "y": -148,
+   "width": 685.67,
+   "height": 694.74,
+   "sizing": "fixed fixed",
+   "absolute": true,
+   "constraints": "max max",
+   "opacity": "0.3",
+   "component": {
+    "ref": ".Shape",
+    "page": "Styles",
+    "variant": {
+     "Shape": "1"
+    }
+   },
+   "component.props": {
+    "Shape": "1"
+   }
+  },
+  ".Shape/Vector": {
+   "type": "VECTOR",
+   "x": 0,
+   "y": 0,
+   "width": 685.67,
+   "height": 694.74,
+   "constraints": "scale scale",
+   "fill": "md.sys.color.primary-container",
+   "path.fill": [
+    "M547.729 348.828 C578.317 317.487 614.391 290.79 637.831 253.314 C690.528 169.738 639.327 61.9527 557.538 28.7879 C441.836 -18.306 286.07 -5.206 164.217 50.5108 C65.1391 95.7807 -23.1338 218.158 5.45919 321.798 C37.8757 439.202 195.47 439.534 298.871 428.921 C347.412 423.946 427.373 411.012 453.639 458.438 C473.753 494.587 455.633 545.495 433.191 580.816 C401.439 630.894 409.918 689.761 475.249 694.073 C551.719 699.213 645.976 675.5 678.559 595.739 C692.856 560.75 686.04 521.948 653.956 502.878 C625.695 486.13 590.12 489.115 558.202 482.15 C500.517 469.548 491.541 417.147 527.282 371.877 C533.599 363.752 540.581 356.124 547.729 348.662 L547.729 348.828 Z"
+   ]
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "component": "List Item - Swipe",
+ "figmaId": "59106:13321",
+ "axes": [
+  "Swipe state"
+ ],
+ "parts": {
+  "root": {
+   "width": 280,
+   "height": 52,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 2
+  },
+  "List item": {
+   "width": 280,
+   "height": 52,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "minHeight": 48,
+   "shape": "md.sys.shape.corner.extra-small (4)",
+   "fill": "md.sys.color.surface"
+  },
+  "Reveal element": {
+   "width": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 28,
+     "Revealed": 148,
+     "Swipe Action": 140
+    }
+   },
+   "height": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 52,
+     "Revealed": 52,
+     "Swipe Action": 52
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": "0 0 0 0",
+     "Revealed": "0 0 0 0",
+     "Swipe Action": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Swipe state"
+    ],
+    "values": {
+     "Default": null,
+     "Initiate reveal": 2,
+     "Revealed": 2,
+     "Swipe Action": 2
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,4387 @@
+{
+ "name": "Keyboard picker (baseline)",
+ "figma": {
+  "id": "52949:28053",
+  "key": "34a4f11068f60def799696a6732b9ed8b1841673",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=52949-28053"
+ },
+ "section": "Baseline",
+ "description": "Time pickers help users select and set a specific time.\n\n🛠 Additional options\nTime picker input - You can edit the selection of the input by selecting the individual input and editing the variant properties.\n\nPeriod selector - You can change between AM or PM as well as states by selecting the selector and editing the variant properties.",
+ "docs": [
+  "https://m3.material.io/components/time-pickers/overview"
+ ],
+ "props": {
+  "Headline": {
+   "type": "TEXT",
+   "default": "Enter time"
+  },
+  "Format": {
+   "type": "VARIANT",
+   "default": "12 hour",
+   "options": [
+    "12 hour",
+    "24 hour"
+   ]
+  }
+ },
+ "axes": [
+  "Format"
+ ],
+ "defaultVariant": {
+  "Format": "12 hour"
+ },
+ "variants": [
+  {
+   "id": "52949:28069",
+   "values": {
+    "Format": "24 hour"
+   },
+   "size": [
+    264,
+    243
+   ]
+  },
+  {
+   "id": "52949:28054",
+   "values": {
+    "Format": "12 hour"
+   },
+   "size": [
+    328,
+    243
+   ]
+  }
+ ],
+ "motion": [],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 264,
+     "12 hour": 328
+    }
+   },
+   "height": 243,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 20,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fixed fixed",
+   "shape": 28,
+   "fill": "md.sys.color.surface-container-high"
+  },
+  "Header": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 264,
+     "12 hour": 328
+    }
+   },
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "24 24 0 24",
+   "layout.gap": 10,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "fill hug"
+  },
+  "Header/Title": {
+   "type": "TEXT",
+   "x": 24,
+   "y": 24,
+   "width": 60,
+   "height": 16,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.on-surface-variant",
+   "text": "Enter time",
+   "typography": "md.sys.typescale.label-medium",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Headline"
+   }
+  },
+  "Input Selection": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 60,
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 264,
+     "12 hour": 328
+    }
+   },
+   "height": 95,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fill"
+  },
+  "Input Selection/Input": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 328
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 95
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 24 0 24"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 12
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "min"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill fixed"
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 24
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 216
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 95
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "min"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill hug"
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Hour": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 96
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 95
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 7
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "min"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill hug"
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "ref": ".Building Blocks/Direct Input (keyboard) input (baseline)",
+      "page": "Date & time pickers",
+      "variant": {
+       "Selected": "True"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "Show focus indicator": false,
+      "Time selector label text": "20",
+      "Selected": "True"
+     }
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Hour/Input Field": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 96
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 72
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "9 16 9 16"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 1
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill fixed"
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 8
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.primary-container"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.primary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 2
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "inside"
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Hour/Input Field/Time text": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 21
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 10
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 51
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 52
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.on-primary-container"
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "20"
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.typescale.display-medium"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "width_and_height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "characters": "Time selector label text"
+     }
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Hour/Input Field/Cursor": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "RECTANGLE"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 73
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 15
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 2
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 42
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fixed fixed"
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.primary"
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Hour/Input Field/Focus indicator": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "INSTANCE"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": true
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": -2
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": -2
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 100
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 76
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "scale scale"
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 10
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.secondary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 3
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "outside"
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     }
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "visible": "Show focus indicator"
+     }
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Hour/time label": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 79
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 96
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 16
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "Hour"
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.typescale.body-small"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "height"
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Separator": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 96
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 24
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 72
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fixed fixed"
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.on-surface"
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": ":"
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "mixed 57/64 tracking 0"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Minute": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 120
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 96
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 95
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 7
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "min"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill hug"
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "ref": ".Building Blocks/Direct Input (keyboard) input (baseline)",
+      "page": "Date & time pickers",
+      "variant": {
+       "Selected": "False"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "Show focus indicator": false,
+      "Time selector label text": "00",
+      "Selected": "False"
+     }
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Minute/Input Field": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 96
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 72
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "9 16 9 16"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 1
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill fixed"
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 8
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.surface-container-highest"
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Minute/Input Field/Time text": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 22.5
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 10
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 51
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 52
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.on-surface"
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "00"
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.typescale.display-medium"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "width_and_height"
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "characters": "Time selector label text"
+     }
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Minute/Input Field/Focus indicator": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "INSTANCE"
+    }
+   },
+   "hidden": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": true
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": -2
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": -2
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 100
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 76
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fixed fixed"
+    }
+   },
+   "absolute": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": true
+    }
+   },
+   "constraints": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "scale scale"
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 10
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.secondary"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 3
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "outside"
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     }
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "visible": "Show focus indicator"
+     }
+    }
+   }
+  },
+  "Input Selection/Input/Hour & Minute Selector/Minute/time label": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 79
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 96
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 16
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "Minute"
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.typescale.body-small"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "height"
+    }
+   }
+  },
+  "Input Selection/Input/.Building Blocks-Period Selector (baseline)": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "INSTANCE"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 252
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 52
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 72
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "min"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "min"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fixed fixed"
+    }
+   },
+   "clip": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": true
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 8
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.surface-container-high"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.outline"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 1
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "inside"
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "ref": ".Building Blocks/Period Selector (baseline)",
+      "page": "Date & time pickers",
+      "variant": {
+       "AM/PM": "False",
+       "State": "Enabled"
+      }
+     }
+    }
+   },
+   "component.props": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": {
+      "Show focus indicator": false,
+      "AM/PM": "False",
+      "State": "Enabled"
+     }
+    }
+   }
+  },
+  "Input Selection/Input/.Building Blocks-Period Selector (baseline)/AM": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 52
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 36
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill fill"
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.tertiary-container"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.outline"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 0 1 0"
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   }
+  },
+  "Input Selection/Input/.Building Blocks-Period Selector (baseline)/AM/state-layer": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 52
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 36
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "8 10 8 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill fill"
+    }
+   }
+  },
+  "Input Selection/Input/.Building Blocks-Period Selector (baseline)/AM/state-layer/Label": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 13.5
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 25
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.on-tertiary-container"
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "AM"
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "mixed 16/24 tracking 0.15"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "width_and_height"
+    }
+   }
+  },
+  "Input Selection/Input/.Building Blocks-Period Selector (baseline)/PM": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 36
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 52
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 36
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "column"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "0 0 0 0"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 10
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill fill"
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.outline"
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "1 0 0 0"
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   }
+  },
+  "Input Selection/Input/.Building Blocks-Period Selector (baseline)/PM/state-layer": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "FRAME"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 52
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 36
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "row"
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "8 10 8 10"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 0
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "fill fill"
+    }
+   }
+  },
+  "Input Selection/Input/.Building Blocks-Period Selector (baseline)/PM/state-layer/Label": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "TEXT"
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 13.5
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 6
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 25
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": 24
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "hug hug"
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "md.sys.color.on-surface-variant"
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "PM"
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "mixed 16/24 tracking 0.15"
+    }
+   },
+   "text.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "center"
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": null,
+     "12 hour": "width_and_height"
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "FRAME",
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 264,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 95,
+     "12 hour": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "row",
+     "12 hour": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "0 24 0 24",
+     "12 hour": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "center",
+     "12 hour": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "min",
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fill hug",
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Hour": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "INSTANCE",
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 24,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 96,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 95,
+     "12 hour": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "column",
+     "12 hour": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "0 0 0 0",
+     "12 hour": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 7,
+     "12 hour": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "min",
+     "12 hour": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "min",
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fill hug",
+     "12 hour": null
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "ref": ".Building Blocks/Direct Input (keyboard) input (baseline)",
+      "page": "Date & time pickers",
+      "variant": {
+       "Selected": "True"
+      }
+     },
+     "12 hour": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "Show focus indicator": false,
+      "Time selector label text": "20",
+      "Selected": "True"
+     },
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Hour/Input Field": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "FRAME",
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 96,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 72,
+     "12 hour": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "row",
+     "12 hour": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "9 16 9 16",
+     "12 hour": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 1,
+     "12 hour": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "center",
+     "12 hour": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "center",
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fill fixed",
+     "12 hour": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 8,
+     "12 hour": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.primary-container",
+     "12 hour": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.primary",
+     "12 hour": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 2,
+     "12 hour": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "inside",
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Hour/Input Field/Time text": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "TEXT",
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 21,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 10,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 51,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 52,
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "hug hug",
+     "12 hour": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.on-primary-container",
+     "12 hour": null
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "20",
+     "12 hour": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.typescale.display-medium",
+     "12 hour": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "center",
+     "12 hour": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "center",
+     "12 hour": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "width_and_height",
+     "12 hour": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "characters": "Time selector label text"
+     },
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Hour/Input Field/Cursor": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "RECTANGLE",
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 73,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 15,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 2,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 42,
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fixed fixed",
+     "12 hour": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.primary",
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Hour/Input Field/Focus indicator": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "INSTANCE",
+     "12 hour": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": true,
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": -2,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": -2,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 100,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 76,
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fixed fixed",
+     "12 hour": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": true,
+     "12 hour": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "scale scale",
+     "12 hour": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 10,
+     "12 hour": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.secondary",
+     "12 hour": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 3,
+     "12 hour": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "outside",
+     "12 hour": null
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "12 hour": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "visible": "Show focus indicator"
+     },
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Hour/time label": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "TEXT",
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 79,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 96,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 16,
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fill hug",
+     "12 hour": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.on-surface-variant",
+     "12 hour": null
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "Hour",
+     "12 hour": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.typescale.body-small",
+     "12 hour": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "height",
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Separator": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "TEXT",
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 120,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 24,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 72,
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fixed fixed",
+     "12 hour": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.on-surface",
+     "12 hour": null
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": ":",
+     "12 hour": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "mixed 57/64 tracking 0",
+     "12 hour": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "center",
+     "12 hour": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "center",
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Minute": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "INSTANCE",
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 144,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 96,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 95,
+     "12 hour": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "column",
+     "12 hour": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "0 0 0 0",
+     "12 hour": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 7,
+     "12 hour": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "min",
+     "12 hour": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "min",
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fill hug",
+     "12 hour": null
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "ref": ".Building Blocks/Direct Input (keyboard) input (baseline)",
+      "page": "Date & time pickers",
+      "variant": {
+       "Selected": "False"
+      }
+     },
+     "12 hour": null
+    }
+   },
+   "component.props": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "Show focus indicator": false,
+      "Time selector label text": "00",
+      "Selected": "False"
+     },
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Minute/Input Field": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "FRAME",
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 96,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 72,
+     "12 hour": null
+    }
+   },
+   "layout.direction": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "row",
+     "12 hour": null
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "9 16 9 16",
+     "12 hour": null
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 1,
+     "12 hour": null
+    }
+   },
+   "layout.justify": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "center",
+     "12 hour": null
+    }
+   },
+   "layout.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "center",
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fill fixed",
+     "12 hour": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 8,
+     "12 hour": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.surface-container-highest",
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Minute/Input Field/Time text": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "TEXT",
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 22.5,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 10,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 51,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 52,
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "hug hug",
+     "12 hour": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.on-surface",
+     "12 hour": null
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "00",
+     "12 hour": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.typescale.display-medium",
+     "12 hour": null
+    }
+   },
+   "text.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "center",
+     "12 hour": null
+    }
+   },
+   "text.valign": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "center",
+     "12 hour": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "width_and_height",
+     "12 hour": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "characters": "Time selector label text"
+     },
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Minute/Input Field/Focus indicator": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "INSTANCE",
+     "12 hour": null
+    }
+   },
+   "hidden": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": true,
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": -2,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": -2,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 100,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 76,
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fixed fixed",
+     "12 hour": null
+    }
+   },
+   "absolute": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": true,
+     "12 hour": null
+    }
+   },
+   "constraints": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "scale scale",
+     "12 hour": null
+    }
+   },
+   "shape": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 10,
+     "12 hour": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.secondary",
+     "12 hour": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 3,
+     "12 hour": null
+    }
+   },
+   "stroke.align": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "outside",
+     "12 hour": null
+    }
+   },
+   "component": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "ref": "Focus indicator",
+      "page": "Utilities"
+     },
+     "12 hour": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": {
+      "visible": "Show focus indicator"
+     },
+     "12 hour": null
+    }
+   }
+  },
+  "Input Selection/Hour & Minute Selector/Minute/time label": {
+   "type": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "TEXT",
+     "12 hour": null
+    }
+   },
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 0,
+     "12 hour": null
+    }
+   },
+   "y": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 79,
+     "12 hour": null
+    }
+   },
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 96,
+     "12 hour": null
+    }
+   },
+   "height": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 16,
+     "12 hour": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "fill hug",
+     "12 hour": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.color.on-surface-variant",
+     "12 hour": null
+    }
+   },
+   "text": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "Minute",
+     "12 hour": null
+    }
+   },
+   "typography": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "md.sys.typescale.body-small",
+     "12 hour": null
+    }
+   },
+   "text.autosize": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": "height",
+     "12 hour": null
+    }
+   }
+  },
+  "Actions": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 175,
+   "width": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 264,
+     "12 hour": 328
+    }
+   },
+   "height": 68,
+   "layout.direction": "row",
+   "layout.padding": "0 24 20 12",
+   "layout.gap": "auto",
+   "layout.justify": "space_between",
+   "layout.align": "center",
+   "sizing": "fill hug"
+  },
+  "Actions/Icon button - standard": {
+   "type": "INSTANCE",
+   "x": 12,
+   "y": 0,
+   "width": 48,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "component": {
+    "ref": "Icon button - standard",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "Width": "Default",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Icon": "schedule",
+    "Type": "Round",
+    "Size": "Small",
+    "Width": "Default",
+    "State": "Enabled"
+   }
+  },
+  "Actions/Icon button - standard/Content": {
+   "type": "FRAME",
+   "x": 4,
+   "y": 4,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "column",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fixed hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Actions/Icon button - standard/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 40,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "fill fixed"
+  },
+  "Actions/Icon button - standard/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "x": 8,
+   "y": 8,
+   "width": 24,
+   "height": 24,
+   "sizing": "fixed fixed",
+   "icon": "schedule-2",
+   "icon.color": "md.sys.color.on-surface-variant",
+   "bindings": {
+    "mainComponent": "Icon"
+   }
+  },
+  "Actions/Actions": {
+   "type": "FRAME",
+   "x": {
+    "by": [
+     "Format"
+    ],
+    "values": {
+     "24 hour": 105,
+     "12 hour": 169
+    }
+   },
+   "y": 0,
+   "width": 135,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 8,
+   "layout.justify": "min",
+   "layout.align": "min",
+   "sizing": "hug hug"
+  },
+  "Actions/Actions/Secondary button": {
+   "type": "INSTANCE",
+   "x": 0,
+   "y": 0,
+   "width": 76,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "component": {
+    "ref": "Button - text",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show icon": false,
+    "Icon": "stars_filled",
+    "Label text": "Cancel",
+    "Type": "Round",
+    "Size": "Small",
+    "State": "Enabled"
+   }
+  },
+  "Actions/Actions/Secondary button/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4,
+   "width": 76,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Actions/Actions/Secondary button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 76,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Actions/Actions/Secondary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Actions/Actions/Secondary button/Content/State-layer/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 44,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "Cancel",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "Actions/Actions/Primary button": {
+   "type": "INSTANCE",
+   "x": 84,
+   "y": 0,
+   "width": 51,
+   "height": 48,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug fixed",
+   "component": {
+    "ref": "Button - text",
+    "page": "Buttons",
+    "variant": {
+     "Type": "Round",
+     "Size": "Small",
+     "State": "Enabled"
+    }
+   },
+   "component.props": {
+    "Show focus indicator": false,
+    "Show icon": false,
+    "Icon": "stars_filled",
+    "Label text": "OK",
+    "Type": "Round",
+    "Size": "Small",
+    "State": "Enabled"
+   }
+  },
+  "Actions/Actions/Primary button/Content": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 4,
+   "width": 51,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug",
+   "clip": true,
+   "shape": "full (100)"
+  },
+  "Actions/Actions/Primary button/Content/State-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 51,
+   "height": 40,
+   "layout.direction": "row",
+   "layout.padding": "10 16 10 16",
+   "layout.gap": 8,
+   "layout.justify": "center",
+   "layout.align": "center",
+   "sizing": "hug hug"
+  },
+  "Actions/Actions/Primary button/Content/State-layer/Icon": {
+   "type": "INSTANCE",
+   "hidden": true,
+   "x": 16,
+   "y": 10,
+   "width": 20,
+   "height": 20,
+   "sizing": "fixed fixed",
+   "clip": true,
+   "icon": "stars_filled",
+   "icon.color": "md.sys.color.primary",
+   "bindings": {
+    "visible": "Show icon",
+    "mainComponent": "Icon"
+   }
+  },
+  "Actions/Actions/Primary button/Content/State-layer/Label": {
+   "type": "TEXT",
+   "x": 16,
+   "y": 10,
+   "width": 19,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": "md.sys.color.primary",
+   "text": "OK",
+   "typography": "md.sys.typescale.label-large",
+   "text.valign": "center",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  }
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "component": "Building Blocks/Navigation bars/Horizontal nav item",
+ "figmaId": "58016:37099",
+ "axes": [
+  "State",
+  "Badge",
+  "Selected"
+ ],
+ "parts": {
+  "root": {
+   "width": 92,
+   "height": 64,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 4
+  },
+  "Icon container": {
+   "width": 92,
+   "height": 40,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": 20,
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.secondary-container",
+     "False": null
+    }
+   }
+  },
+  "Icon container/Focus indicator": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 96,
+     "Pressed": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 44,
+     "Pressed": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "full (100)",
+     "Pressed": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "md.sys.color.secondary",
+     "Pressed": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 3,
+     "Pressed": null
+    }
+   }
+  },
+  "Icon container/State layer": {
+   "width": 92,
+   "height": 40,
+   "layout.padding": "8 16 8 16",
+   "layout.gap": 4,
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": "md.sys.color.on-secondary-container@8%",
+     "Focused": "md.sys.color.on-secondary-container@10%",
+     "Pressed": "md.sys.color.on-secondary-container@10%"
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 20,
+     "Pressed": null
+    }
+   }
+  },
+  "Icon container/State layer/Icon": {
+   "width": 24,
+   "height": 24,
+   "opacity": "0",
+   "icon.color": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.on-surface-variant",
+     "False": "md.sys.color.on-secondary-container"
+    }
+   }
+  },
+  "Icon container/State layer/Icon#2": {
+   "width": 24,
+   "height": 24,
+   "icon.color": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.on-secondary-container",
+     "False": "md.sys.color.on-surface-variant"
+    }
+   }
+  },
+  "Icon container/State layer/Label text": {
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.on-secondary-container",
+     "False": "md.sys.color.on-surface-variant"
+    }
+   },
+   "typography": "md.sys.typescale.label-medium"
+  },
+  "Icon container/State layer/Badges": {
+   "width": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Small": 6,
+     "Large": 16
+    }
+   },
+   "height": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Small": 6,
+     "Large": 16
+    }
+   },
+   "layout.padding": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Small": "2 2 2 2",
+     "Large": "0 4 0 4"
+    }
+   },
+   "layout.gap": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Small": 0,
+     "Large": 0
+    }
+   },
+   "shape": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Small": "full (100)",
+     "Large": "full (100)"
+    }
+   },
+   "fill": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Small": "md.sys.color.error",
+     "Large": "md.sys.color.error"
+    }
+   },
+   "minWidth": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Small": null,
+     "Large": 16
+    }
+   },
+   "maxWidth": {
+    "by": [
+     "Badge"
+    ],
+    "values": {
+     "None": null,
+     "Small": null,
+     "Large": 34
+    }
+   }
+  }
+ }
+}

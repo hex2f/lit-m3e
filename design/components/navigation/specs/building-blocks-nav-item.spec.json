@@ -1,0 +1,517 @@
+{
+ "name": "Building Blocks / Nav item",
+ "figma": {
+  "id": "51593:5254",
+  "key": "af80f55a8a58a53d956c5aed504f948921bedb38",
+  "type": "COMPONENT_SET",
+  "url": "https://www.figma.com/design/qsVIyYi9XqexLZrm0JcGEG/?node-id=51593-5254"
+ },
+ "section": "Deprecated",
+ "description": "Navigation drawer building blocks",
+ "props": {
+  "Show badge label": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Label text": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Badge label text": {
+   "type": "TEXT",
+   "default": "100+"
+  },
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "stars"
+  },
+  "Selected": {
+   "type": "VARIANT",
+   "default": "False",
+   "options": [
+    "True",
+    "False"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Enabled",
+   "options": [
+    "Enabled",
+    "Hovered",
+    "Focused",
+    "Pressed"
+   ]
+  },
+  "Show icon": {
+   "type": "VARIANT",
+   "default": "True",
+   "options": [
+    "False",
+    "True"
+   ]
+  }
+ },
+ "axes": [
+  "Selected",
+  "State",
+  "Show icon"
+ ],
+ "defaultVariant": {
+  "Selected": "False",
+  "State": "Enabled",
+  "Show icon": "True"
+ },
+ "variants": [
+  {
+   "id": "51593:5267",
+   "values": {
+    "Selected": "False",
+    "State": "Enabled",
+    "Show icon": "True"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "51593:5285",
+   "values": {
+    "Selected": "False",
+    "State": "Hovered",
+    "Show icon": "True"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52034:21342",
+   "values": {
+    "Selected": "False",
+    "State": "Focused",
+    "Show icon": "True"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52034:21354",
+   "values": {
+    "Selected": "False",
+    "State": "Pressed",
+    "Show icon": "True"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "51593:5255",
+   "values": {
+    "Selected": "True",
+    "State": "Enabled",
+    "Show icon": "True"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52034:21366",
+   "values": {
+    "Selected": "True",
+    "State": "Hovered",
+    "Show icon": "True"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52034:21383",
+   "values": {
+    "Selected": "True",
+    "State": "Focused",
+    "Show icon": "True"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52034:21395",
+   "values": {
+    "Selected": "True",
+    "State": "Pressed",
+    "Show icon": "True"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52084:39545",
+   "values": {
+    "Selected": "False",
+    "State": "Enabled",
+    "Show icon": "False"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52084:39550",
+   "values": {
+    "Selected": "False",
+    "State": "Hovered",
+    "Show icon": "False"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52084:39555",
+   "values": {
+    "Selected": "False",
+    "State": "Focused",
+    "Show icon": "False"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52084:39560",
+   "values": {
+    "Selected": "False",
+    "State": "Pressed",
+    "Show icon": "False"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52084:39565",
+   "values": {
+    "Selected": "True",
+    "State": "Enabled",
+    "Show icon": "False"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52084:39570",
+   "values": {
+    "Selected": "True",
+    "State": "Hovered",
+    "Show icon": "False"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52084:39575",
+   "values": {
+    "Selected": "True",
+    "State": "Focused",
+    "Show icon": "False"
+   },
+   "size": [
+    274,
+    56
+   ]
+  },
+  {
+   "id": "52084:39580",
+   "values": {
+    "Selected": "True",
+    "State": "Pressed",
+    "Show icon": "False"
+   },
+   "size": [
+    274,
+    56
+   ]
+  }
+ ],
+ "motion": [
+  "on hover | State: Enabled → Hovered | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Enabled → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)",
+  "on press | State: Hovered → Pressed | 200ms | cubic-bezier(0.2, 0, 0, 1)"
+ ],
+ "parts": {
+  "root": {
+   "type": "COMPONENT",
+   "width": 274,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 12,
+   "layout.justify": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Enabled": "min",
+     "False | Hovered": "center",
+     "False | Focused": "center",
+     "False | Pressed": "center",
+     "True | Enabled": "min",
+     "True | Hovered": "min",
+     "True | Focused": "min",
+     "True | Pressed": "min"
+    }
+   },
+   "layout.align": "center",
+   "sizing": "fixed fixed",
+   "clip": true,
+   "shape": "full (100)",
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": null,
+     "True": "md.sys.color.secondary-container"
+    }
+   }
+  },
+  "state-layer": {
+   "type": "FRAME",
+   "x": 0,
+   "y": 0,
+   "width": 274,
+   "height": 56,
+   "layout.direction": "row",
+   "layout.padding": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "16 24 16 16",
+     "False": "16 24 16 24"
+    }
+   },
+   "layout.gap": 12,
+   "layout.justify": "min",
+   "layout.align": "center",
+   "sizing": "fill fill",
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "False | Enabled": null,
+     "False | Hovered": "md.sys.color.on-surface@8%",
+     "False | Focused": "md.sys.color.on-surface@10%",
+     "False | Pressed": "md.sys.color.on-surface@10%",
+     "True | Enabled": null,
+     "True | Hovered": "md.sys.color.on-secondary-container@8%",
+     "True | Focused": "md.sys.color.on-secondary-container@10%",
+     "True | Pressed": "md.sys.color.on-secondary-container@10%"
+    }
+   }
+  },
+  "state-layer/Icon": {
+   "type": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "INSTANCE",
+     "False": null
+    }
+   },
+   "x": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 16,
+     "False": null
+    }
+   },
+   "y": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 16,
+     "False": null
+    }
+   },
+   "width": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 24,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 24,
+     "False": null
+    }
+   },
+   "sizing": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "fixed fixed",
+     "False": null
+    }
+   },
+   "clip": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": true,
+     "False": null
+    }
+   },
+   "icon": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": "stars",
+     "False": null
+    }
+   },
+   "icon.color": {
+    "by": [
+     "Selected",
+     "Show icon"
+    ],
+    "values": {
+     "False | True": "md.sys.color.on-surface-variant",
+     "True | True": "md.sys.color.on-secondary-container",
+     "False | False": null,
+     "True | False": null
+    }
+   },
+   "bindings": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": {
+      "mainComponent": "Icon"
+     },
+     "False": null
+    }
+   }
+  },
+  "state-layer/Label": {
+   "type": "TEXT",
+   "x": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 52,
+     "False": 24
+    }
+   },
+   "y": 18,
+   "width": {
+    "by": [
+     "Show icon"
+    ],
+    "values": {
+     "True": 154,
+     "False": 182
+    }
+   },
+   "height": 20,
+   "sizing": "fill hug",
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": "md.sys.color.on-secondary-container"
+    }
+   },
+   "text": "Label",
+   "typography": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.typescale.label-large",
+     "True": "md.sys.typescale.label-large-emphasized"
+    }
+   },
+   "text.autosize": "height",
+   "bindings": {
+    "characters": "Label text"
+   }
+  },
+  "state-layer/Badge label text": {
+   "type": "TEXT",
+   "x": 218,
+   "y": 18,
+   "width": 32,
+   "height": 20,
+   "sizing": "hug hug",
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.color.on-surface-variant",
+     "True": "md.sys.color.on-secondary-container"
+    }
+   },
+   "text": "100+",
+   "typography": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "False": "md.sys.typescale.label-large",
+     "True": "md.sys.typescale.label-large-emphasized"
+    }
+   },
+   "text.align": "right",
+   "text.autosize": "width_and_height",
+   "bindings": {
+    "visible": "Show badge label",
+    "characters": "Badge label text"
+   }
+  }
+ }
+}

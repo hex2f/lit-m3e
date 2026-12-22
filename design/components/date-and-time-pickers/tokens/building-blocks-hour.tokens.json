@@ -1,0 +1,97 @@
+{
+ "component": "Building Blocks/Hour",
+ "figmaId": "59452:5434",
+ "axes": [
+  "Selected",
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0
+  },
+  "Hour line": {
+   "width": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 48,
+     "False": null
+    }
+   },
+   "height": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": 48,
+     "False": null
+    }
+   }
+  },
+  "container": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | focused": "full (100)",
+     "True | hovered": "full (100)",
+     "True | enabled": "full (100)",
+     "False | focused": "full (100)",
+     "False | hovered": "full (100)",
+     "False | enabled": null
+    }
+   },
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.primary",
+     "False": null
+    }
+   }
+  },
+  "container/state-layer": {
+   "width": 48,
+   "height": 48,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 10,
+   "fill": {
+    "by": [
+     "Selected",
+     "State"
+    ],
+    "values": {
+     "True | focused": "md.sys.color.on-primary@10%",
+     "True | hovered": "md.sys.color.on-primary@8%",
+     "True | enabled": null,
+     "False | focused": "md.sys.color.on-surface@10%",
+     "False | hovered": "md.sys.color.on-surface@8%",
+     "False | enabled": null
+    }
+   }
+  },
+  "container/state-layer/Hour": {
+   "fill": {
+    "by": [
+     "Selected"
+    ],
+    "values": {
+     "True": "md.sys.color.on-primary",
+     "False": "md.sys.color.on-surface"
+    }
+   },
+   "typography": "md.sys.typescale.body-large"
+  }
+ }
+}

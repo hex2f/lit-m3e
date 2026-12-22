@@ -1,0 +1,153 @@
+{
+ "component": ".Building Blocks/FAB Menu/Primary/FAB",
+ "figmaId": "57998:42971",
+ "axes": [
+  "State"
+ ],
+ "parts": {
+  "root": {
+   "width": 56,
+   "height": 56,
+   "layout.padding": "0 0 0 0",
+   "layout.gap": 0,
+   "shape": "md.sys.shape.corner.extra-large (28)",
+   "fill": "md.sys.color.primary",
+   "elevation": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": "md.sys.elevation.level3",
+     "Hovered": "md.sys.elevation.level4",
+     "Focused": "md.sys.elevation.level3",
+     "Pressed": "md.sys.elevation.level3"
+    }
+   }
+  },
+  "Focus indicator": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 60,
+     "Pressed": null
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 60,
+     "Pressed": null
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 30,
+     "Pressed": null
+    }
+   },
+   "stroke": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "md.sys.color.secondary",
+     "Pressed": null
+    }
+   },
+   "stroke.width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": 3,
+     "Pressed": null
+    }
+   }
+  },
+  "State-layer": {
+   "width": 56,
+   "height": 56,
+   "layout.padding": "16 16 16 16",
+   "layout.gap": 0,
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": "md.sys.color.on-primary@8%",
+     "Focused": "md.sys.color.on-primary@10%",
+     "Pressed": "md.sys.color.on-primary@8%"
+    }
+   },
+   "shape": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": "md.sys.shape.corner.extra-large (28)",
+     "Pressed": null
+    }
+   }
+  },
+  "State-layer/Icon": {
+   "width": 20,
+   "height": 20,
+   "icon.color": "md.sys.color.on-primary"
+  },
+  "State-layer/Ripple": {
+   "width": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 50
+    }
+   },
+   "height": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": 35
+    }
+   },
+   "fill": {
+    "by": [
+     "State"
+    ],
+    "values": {
+     "Enabled": null,
+     "Hovered": null,
+     "Focused": null,
+     "Pressed": "md.sys.color.on-primary@10%"
+    }
+   }
+  }
+ }
+}
