@@ -1,0 +1,59 @@
+.line {
+  align-items: baseline;
+}
+
+.line > .control {
+  block-size: 1lh;
+}
+
+/* What the list says instead of options. Set like one of them. */
+.note {
+  display: flex;
+  align-items: center;
+  min-block-size: 48px;
+  padding-inline: calc(var(--_menu-item-inset) + var(--_menu-item-padding));
+  color: var(--_menu-supporting);
+  typescale: token(menus.menu-item.label-text);
+}
+
+/* Chips */
+m3e-chip-set {
+  flex: 1;
+  align-items: center;
+  gap: 8px;
+}
+
+m3e-chip-set:not(.filled) {
+  /* The set has room for focus rings of chips around it. */
+  max-block-size: calc(1lh + 16px);
+}
+
+m3e-chip-set > .control {
+  flex: 1 0 64px;
+  inline-size: auto;
+  block-size: 1lh;
+}
+
+m3e-chip-set.filled > .control {
+  block-size: max(32px, 1lh);
+}
+
+.field:has(.filled) .line {
+  padding-block: 12px;
+}
+
+.labelled .field:has(.filled) .line {
+  padding-block: calc(token(text-fields.padding.vertical) + var(--_label-line) + 4px)
+    token(text-fields.padding.vertical);
+}
+
+m3e-circular-progress {
+  flex: none;
+  color: var(--_trailing);
+  animation: appear token(sys.motion.spring.fast.effects);
+}
+
+/* A chip with the focus has a ring of its own. */
+.keyboard.focused .field:has(m3e-chip:focus-within) {
+  outline: none;
+}

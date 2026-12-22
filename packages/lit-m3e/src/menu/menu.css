@@ -1,0 +1,356 @@
+/*
+ * Everything that starts with --_menu is meant for the groups and items inside, which inherit it
+ * through the slot. A submenu without a `color` keeps the one of the menu around it.
+ */
+:host {
+  --_gap: 0px;
+  --_menu-corner: var(--_menu-active-corner);
+}
+
+:host(:not([slot='submenu'])),
+:host([color]) {
+  --_menu-container: token(menus.standard.container.color);
+  --_menu-shadow: token(menus.container.elevation);
+  --_menu-label: token(menus.standard.menu-item.label-text.color);
+  --_menu-leading: token(menus.standard.menu-item.leading-icon.color);
+  --_menu-trailing: token(menus.standard.menu-item.trailing-icon.color);
+  --_menu-trailing-text: token(menus.standard.menu-item.trailing-supporting-text.color);
+  --_menu-supporting: token(menus.standard.menu-item.supporting-text.color);
+  --_menu-state-layer: token(menus.standard.menu-item.hovered.state-layer.color);
+  --_menu-section: token(menus.standard.section-label-text.color);
+  /* This token set has no divider. It uses the divider component. */
+  --_menu-divider: token(divider.color);
+  --_menu-disabled: token(menus.standard.menu-item.disabled.label-text.color);
+  --_menu-disabled-opacity: token(menus.standard.menu-item.disabled.label-text.opacity);
+  --_menu-selected-container: token(menus.standard.menu-item.selected.container.color);
+  --_menu-selected-disabled-container: token-mix(
+    menus.standard.menu-item.selected.disabled.container.color,
+    menus.standard.menu-item.selected.disabled.container.opacity
+  );
+  --_menu-selected-label: token(menus.standard.menu-item.selected.label-text.color);
+  --_menu-selected-leading: token(menus.standard.menu-item.selected.leading-icon.color);
+  --_menu-selected-trailing: token(menus.standard.menu-item.selected.trailing-icon.color);
+  --_menu-selected-trailing-text: token(
+    menus.standard.menu-item.selected.trailing-supporting-text.color
+  );
+  --_menu-selected-supporting: token(menus.standard.menu-item.selected.supporting-text.color);
+}
+
+/*
+ * The tokens turn vibrant icons into `tertiary` when hovered, focused or pressed. The colour table
+ * of the page and the design kit keep them as they are, and so does this.
+ */
+:host([color='vibrant']) {
+  --_menu-container: token(menus.vibrant.container.color);
+  --_menu-label: token(menus.vibrant.menu-item.label-text.color);
+  --_menu-leading: token(menus.vibrant.menu-item.leading-icon.color);
+  --_menu-trailing: token(menus.vibrant.menu-item.trailing-icon.color);
+  --_menu-trailing-text: token(menus.vibrant.menu-item.trailing-supporting-text.color);
+  --_menu-supporting: token(menus.vibrant.menu-item.supporting-text.color);
+  --_menu-state-layer: token(menus.vibrant.menu-item.hovered.state-layer.color);
+  --_menu-section: token(menus.vibrant.section-label-text.color);
+  --_menu-scrollbar: token(menus.vibrant.menu-item.label-text.color);
+  /* `outline-variant` disappears on the container. */
+  --_menu-divider: token-mix(menus.vibrant.menu-item.label-text.color, 0.38);
+  --_menu-disabled: token(menus.vibrant.menu-item.disabled.label-text.color);
+  --_menu-disabled-opacity: token(menus.vibrant.menu-item.disabled.label-text.opacity);
+  --_menu-selected-container: token(menus.vibrant.menu-item.selected.container.color);
+  /* No opacity for the container in this set. */
+  --_menu-selected-disabled-container: token(menus.vibrant.menu-item.selected.container.color);
+  --_menu-selected-label: token(menus.vibrant.menu-item.selected.label-text.color);
+  --_menu-selected-leading: token(menus.vibrant.menu-item.selected.leading-icon.color);
+  --_menu-selected-trailing: token(menus.vibrant.menu-item.selected.trailing-icon.color);
+  --_menu-selected-trailing-text: token(
+    menus.vibrant.menu-item.selected.trailing-supporting-text.color
+  );
+  --_menu-selected-supporting: token(menus.vibrant.menu-item.selected.supporting-text.color);
+}
+
+:host(:not([slot='submenu'])),
+:host([density]) {
+  --_menu-item-height: token(menus.menu-item.height);
+  --_menu-item-space: token(menus.menu-item.top-space);
+  --_menu-item-margin: 2px;
+}
+
+/* Density has no tokens. Measured in the picture: rows of 44, 40 and 36px. */
+:host([density='-1']) {
+  --_menu-item-height: 40px;
+  --_menu-item-space: 6px;
+}
+
+:host([density='-2']) {
+  --_menu-item-height: 40px;
+  --_menu-item-space: 4px;
+  --_menu-item-margin: 0px;
+}
+
+:host([density='-3']) {
+  --_menu-item-height: 36px;
+  --_menu-item-space: 2px;
+  --_menu-item-margin: 0px;
+}
+
+:host(:not([slot='submenu'])) {
+  --_menu-active-corner: token(menus.active.container.shape);
+  --_menu-inactive-corner: token(menus.inactive.container.shape);
+  --_menu-scrollbar: token(sys.color.outline);
+  --_menu-item-inset: 4px;
+  --_menu-item-padding: 12px;
+  /* 8px on the page, in its diagram and in the design kit, 12px in `menu-item.between-space`. */
+  --_menu-item-gap: 8px;
+  --_menu-item-icon: token(menus.menu-item.leading-icon.size);
+  --_menu-item-shape: token(menus.menu-item.shape);
+  --_menu-item-end: token(menus.menu-item.first-child.shape);
+  --_menu-item-selected-shape: token(menus.menu-item.selected.shape);
+  /* Outside of the item, as on the page. It ends at the edge of the container. */
+  --_menu-focus-offset: 1px;
+  --_menu-focus-width: token(menus.menu-item.focus.indicator.thickness);
+  --_menu-ring: none;
+  --_menu-group-corner: token(menus.group.shape);
+  --_menu-group-gap: token(menus.gap);
+  --_menu-padding: token(menus.group.padding);
+  --_menu-divider-space: 4px 3px;
+  --_menu-divider-inset: 12px;
+}
+
+/* Another menu of the chain has the attention. */
+:host(:state(inactive)) {
+  --_menu-corner: var(--_menu-inactive-corner);
+}
+
+.popup {
+  /* The element sets it to the height that is free on this side of the anchor. */
+  --_room: 100dvh;
+
+  max-block-size: min(100dvh - 16px, var(--m3e-menu-max-height, 100dvh), var(--_room));
+}
+
+.popup:popover-open {
+  display: flex;
+}
+
+.popup[data-placement] {
+  position-try-fallbacks:
+    flip-block,
+    flip-inline,
+    flip-block flip-inline;
+}
+
+:host([slot='submenu']) .popup[data-placement] {
+  position-try-fallbacks:
+    flip-inline,
+    flip-block,
+    flip-inline flip-block,
+    --m3e-menu-over;
+}
+
+/* No room on either side: below the item. */
+@position-try --m3e-menu-over {
+  position-area: self-block-end span-self-inline-start;
+  justify-self: self-end;
+}
+
+/* The menu of a field is as wide as the field, unless it may be wider. Six rows are visible. */
+:host([attached]) .popup {
+  min-inline-size: anchor-size(self-inline);
+  max-inline-size: max(
+    anchor-size(self-inline),
+    var(--m3e-menu-min-width, 112px),
+    var(--m3e-menu-max-width, 0px)
+  );
+  max-block-size: min(100dvh - 16px, var(--m3e-menu-max-height, 292px), var(--_room));
+  /* It can get lower than its room while people type. */
+  flex-direction: column;
+  pointer-events: none;
+}
+
+:host([attached]) .popup[data-up] {
+  justify-content: flex-end;
+}
+
+:host([attached]) {
+  --_menu-tight: 1;
+}
+
+.container {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-block-size: 0;
+  /* From the baseline menu. The page gives no width for the vertical one. */
+  min-inline-size: var(--m3e-menu-min-width, 112px);
+  max-inline-size: var(--m3e-menu-max-width, 280px);
+  color: var(--_menu-label);
+}
+
+:host([attached]) .container {
+  flex-grow: 0;
+  max-inline-size: none;
+  pointer-events: auto;
+}
+
+.container:not([data-grouped])::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: var(--_menu-corner);
+  background-color: var(--_menu-container);
+  box-shadow: var(--_menu-shadow);
+  transition: border-radius token(sys.motion.spring.fast.spatial);
+}
+
+.clip {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-block-size: 0;
+  border-radius: var(--_menu-corner);
+  transition: border-radius token(sys.motion.spring.fast.spatial);
+}
+
+.clip[data-scrolls] {
+  overflow: clip;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 0;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  /* The bar below replaces it. */
+  scrollbar-width: none;
+  outline: none;
+}
+
+.content::-webkit-scrollbar {
+  display: none;
+}
+
+.content:not([data-grouped]) {
+  padding-block: var(--_menu-padding);
+}
+
+/* Groups with a gap have containers of their own, with shadows that must not be cut off. */
+.content[data-grouped] {
+  gap: var(--_menu-group-gap);
+  overflow: visible;
+}
+
+::slotted(m3e-divider),
+::slotted(hr) {
+  flex: none;
+  margin-block: var(--_menu-divider-space) !important;
+  margin-inline: var(--_menu-divider-inset) !important;
+}
+
+::slotted(hr) {
+  block-size: 1px;
+  border: 0;
+  background-color: var(--_menu-divider);
+}
+
+::slotted(m3e-divider) {
+  --md-comp-divider-color: var(--_menu-divider);
+}
+
+/* Always visible while there is something to scroll. Sizes from the design kit. */
+.track {
+  position: absolute;
+  inset-block: 12px;
+  inset-inline-end: 0;
+  inline-size: 12px;
+  touch-action: none;
+}
+
+.thumb {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-end: 4px;
+  inline-size: 4px;
+  min-block-size: 24px;
+  border-radius: token(sys.shape.corner.full);
+  background-color: var(--_menu-scrollbar);
+}
+
+/* Where a context menu opens. */
+.point {
+  position: fixed;
+  inset: auto;
+  inline-size: 0;
+  block-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+/* The menu before M3 Expressive. */
+:host([baseline]) {
+  --_menu-active-corner: token(menu.container.shape);
+  --_menu-inactive-corner: token(menu.container.shape);
+  --_menu-container: token(menu.container.color);
+  --_menu-shadow: token(menu.container.elevation);
+  --_menu-label: token(menu.list-item.label-text.color);
+  --_menu-leading: token(menu.list-item.with-leading-icon.leading-icon.color);
+  --_menu-trailing: token(menu.list-item.with-trailing-icon.trailing-icon.color);
+  --_menu-trailing-text: token(menu.list-item.with-trailing-icon.trailing-icon.color);
+  --_menu-supporting: token(menu.list-item.with-leading-icon.leading-icon.color);
+  --_menu-state-layer: token(menu.list-item.hover.state-layer.color);
+  --_menu-section: token(menu.list-item.with-leading-icon.leading-icon.color);
+  /* `outline-variant` on the page. */
+  --_menu-divider: token(menu.divider.color);
+  --_menu-disabled: token(menu.list-item.disabled.label-text.color);
+  --_menu-disabled-opacity: token(menu.list-item.disabled.label-text.opacity);
+  /* `surface-container-highest` on the page. */
+  --_menu-selected-container: token(menu.list-item.selected.container.color);
+  --_menu-selected-disabled-container: token-mix(menu.list-item.disabled.label-text.color, 0.04);
+  --_menu-selected-label: token(menu.list-item.selected.label-text.color);
+  --_menu-selected-leading: token(menu.list-item.selected.with-leading-icon.leading-icon.color);
+  --_menu-selected-trailing: token(menu.list-item.selected.with-leading-icon.trailing-icon.color);
+  --_menu-selected-trailing-text: token(menu.list-item.selected.label-text.color);
+  --_menu-selected-supporting: token(menu.list-item.selected.label-text.color);
+
+  --_menu-item-height: token(menu.list-item.container.height);
+  --_menu-item-space: 8px;
+  --_menu-item-margin: 0px;
+  --_menu-item-inset: 0px;
+  --_menu-item-padding: 12px;
+  --_menu-item-gap: 12px;
+  --_menu-item-icon: token(menu.list-item.with-leading-icon.leading-icon.size);
+  --_menu-item-shape: 0px;
+  --_menu-item-end: 0px;
+  --_menu-item-selected-shape: 0px;
+  --_menu-focus-width: 0px;
+  --_menu-ring: block;
+  --_menu-padding: 8px;
+  --_menu-divider-space: 8px;
+  --_menu-divider-inset: 0px;
+}
+
+:host([baseline][density='-1']) {
+  --_menu-item-height: 44px;
+}
+
+:host([baseline][density='-2']) {
+  --_menu-item-height: 40px;
+}
+
+:host([baseline][density='-3']) {
+  --_menu-item-height: 36px;
+}
+
+@media (forced-colors: active) {
+  .container:not([data-grouped])::before {
+    border: 1px solid CanvasText;
+  }
+
+  .thumb {
+    background-color: CanvasText;
+  }
+}

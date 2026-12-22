@@ -1,0 +1,161 @@
+.line {
+  align-items: baseline;
+}
+
+/* The room between an affix and the value is up to its text, as with "$" and " kg". */
+input.control {
+  block-size: 1lh;
+}
+
+textarea.control {
+  display: block;
+  field-sizing: content;
+  box-sizing: content-box;
+  min-block-size: calc(var(--_rows, 1) * 1lh);
+  max-block-size: calc(var(--_max, infinity) * 1lh);
+  resize: none;
+  overflow-wrap: anywhere;
+  scrollbar-width: thin;
+}
+
+/* The icons stay where a field with one line has them while this one grows. */
+.field:has(textarea) {
+  --_text-line: token(sys.typescale.body-large.line-height);
+  --_first: calc(token(text-fields.with-input-text.padding.vertical) + var(--_text-line) / 2);
+
+  align-items: flex-start;
+}
+
+/* With the exception of a label that sits on the outline. */
+:host(:not([baseline][variant='outlined'])) .labelled .field:has(textarea) {
+  --_first: calc(
+    token(text-fields.padding.vertical) + (var(--_label-line) + var(--_text-line)) / 2
+  );
+}
+
+.field:has(textarea) > .end,
+.field:has(textarea) > :is(.leading, .trailing)::slotted(*) {
+  margin-block-start: calc(var(--_first) - 12px);
+}
+
+.field:has(textarea) > m3e-icon-button,
+.field:has(textarea) > :is(.leading, .trailing)::slotted(m3e-icon-button) {
+  margin-block-start: calc(var(--_first) - 20px);
+}
+
+/* Native decorations that the field replaces. */
+input::-webkit-search-decoration,
+input::-webkit-search-cancel-button,
+input::-webkit-inner-spin-button,
+input::-webkit-outer-spin-button {
+  display: none;
+}
+
+/* On its own, because other browsers drop a rule with a name that they do not know. */
+input::-ms-reveal {
+  display: none;
+}
+
+input {
+  appearance: none;
+}
+
+input[type='number'] {
+  appearance: textfield;
+}
+
+input::-webkit-date-and-time-value {
+  text-align: inherit;
+  margin: 0;
+}
+
+/* Native pickers: their icon has the size and the colour of the others. */
+input::-webkit-calendar-picker-indicator {
+  inline-size: 24px;
+  block-size: 24px;
+  margin: 0;
+  padding: 0;
+  background: var(--_trailing);
+  cursor: pointer;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z'/%3E%3C/svg%3E");
+}
+
+/*
+ * The icon is in the middle of the container, and not of the line below the label. The box covers
+ * the label as well, because it cuts off what is outside of it.
+ */
+.labelled
+  input:is([type='date'], [type='datetime-local'], [type='month'], [type='time'], [type='week']) {
+  box-sizing: content-box;
+  margin-block-start: calc(-1 * var(--_label-line));
+  padding-block-start: var(--_label-line);
+}
+
+.labelled input::-webkit-calendar-picker-indicator {
+  translate: 0 calc(var(--_label-line) / -2);
+}
+
+/* This label is outside of the container, and the line is in its middle. */
+:host([baseline][variant='outlined'])
+  .labelled
+  input:is([type='date'], [type='datetime-local'], [type='month'], [type='time'], [type='week']) {
+  margin-block-start: 0;
+  padding-block-start: 0;
+}
+
+:host([baseline][variant='outlined']) .labelled input::-webkit-calendar-picker-indicator {
+  translate: none;
+}
+
+input[type='time']::-webkit-calendar-picker-indicator {
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm1-13h-2v5.4l3.3 3.3 1.4-1.4-2.7-2.7z'/%3E%3C/svg%3E");
+}
+
+/* The inside of these fields is laid out from left to right in any language. */
+:host(:dir(rtl)) input::-webkit-datetime-edit {
+  text-align: right;
+}
+
+:host(:dir(rtl)) input::-webkit-calendar-picker-indicator {
+  order: -1;
+}
+
+@media (forced-colors: active) {
+  input::-webkit-calendar-picker-indicator {
+    background: CanvasText;
+    forced-color-adjust: none;
+  }
+}
+
+/* Addresses and numbers are written from left to right in any language. The placeholder is not. */
+:host(:dir(rtl)) input:is([type='email'], [type='tel'], [type='url']):not(:placeholder-shown) {
+  direction: ltr;
+  text-align: right;
+}
+
+/*
+ * What the browser has filled in keeps the colours of the field. The background cannot be set, but
+ * its change can take forever. The animations tell the element about it.
+ */
+.control:autofill {
+  -webkit-text-fill-color: var(--_text);
+  caret-color: var(--_caret);
+  transition: background-color 0s 999999s;
+  animation: autofilled 1ms;
+}
+
+.control:not(:autofill) {
+  animation: edited 1ms;
+}
+
+@keyframes autofilled {
+  from {
+    --_: 0;
+  }
+}
+
+@keyframes edited {
+  from {
+    --_: 0;
+  }
+}

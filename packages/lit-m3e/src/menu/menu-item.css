@@ -1,0 +1,281 @@
+/* The colours and measures that start with --_menu come from the menu around the item. */
+:host {
+  --_container: transparent;
+  --_label: var(--_menu-label);
+  --_leading: var(--_menu-leading);
+  --_trailing: var(--_menu-trailing);
+  --_trailing-text: var(--_menu-trailing-text);
+  --_supporting: var(--_menu-supporting);
+  --_start: var(--_menu-item-shape);
+  --_end: var(--_menu-item-shape);
+
+  display: flex;
+  flex: none;
+  margin: var(--_menu-item-margin) var(--_menu-item-inset);
+}
+
+/* The target reaches the edges of the container and meets the next item. */
+:host::before {
+  inset-block: calc(-1 * var(--_menu-item-margin));
+  inset-inline: calc(-1 * var(--_menu-item-inset));
+}
+
+:host(:nth-child(1 of :not([hidden], [slot], hr, m3e-divider))) {
+  --_start: var(--_menu-item-end);
+}
+
+:host(:nth-last-child(1 of :not([hidden], [slot], hr, m3e-divider))) {
+  --_end: var(--_menu-item-end);
+}
+
+:host([selected]) {
+  --_container: var(--_menu-selected-container);
+  --_label: var(--_menu-selected-label);
+  --_leading: var(--_menu-selected-leading);
+  --_trailing: var(--_menu-selected-trailing);
+  --_trailing-text: var(--_menu-selected-trailing-text);
+  --_supporting: var(--_menu-selected-supporting);
+  --_start: var(--_menu-item-selected-shape);
+  --_end: var(--_menu-item-selected-shape);
+}
+
+.surface {
+  --_state-layer: var(--_label);
+  --_focus-offset: var(--_menu-focus-offset);
+
+  display: flex;
+  align-items: center;
+  gap: var(--_menu-item-gap);
+  min-block-size: var(--_menu-item-height);
+  padding: var(--_menu-item-space) var(--_menu-item-padding);
+  border-radius: var(--_start) var(--_start) var(--_end) var(--_end);
+  background-color: var(--_container);
+  color: var(--_label);
+  typescale: token(menus.menu-item.label-text);
+  text-align: start;
+  transition:
+    background-color token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects);
+}
+
+:host(:not([selected])) .surface {
+  --_state-layer: var(--_menu-state-layer);
+}
+
+:host(:focus-visible) .surface {
+  outline-width: var(--_menu-focus-width);
+  outline-color: token(menus.menu-item.focus.indicator.color);
+}
+
+:host(:state(pointed)) .surface {
+  outline-width: 0;
+}
+
+:host(:state(pointed):not(:hover)) .surface::before {
+  opacity: 0;
+}
+
+/* The focus of a field is on one of its options. */
+:host(:state(active)) .surface::before {
+  opacity: token(sys.state.focus.state-layer-opacity);
+}
+
+:host(:state(active):state(keyboard)) .surface {
+  outline-width: var(--_menu-focus-width);
+  outline-color: token(menus.menu-item.focus.indicator.color);
+  outline-offset: var(--_menu-focus-offset);
+}
+
+/* Its submenu is open. */
+:host([aria-expanded='true']:not(:focus-visible)) .surface::before {
+  opacity: token(menus.standard.menu-item.active.state-layer.opacity);
+}
+
+/* The ring of the baseline menu lies inside and is round, although the item is not. */
+.ring {
+  position: absolute;
+  inset: 0;
+  display: none;
+  border: token(menu.focus.indicator.thickness) solid token(menu.focus.indicator.color);
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+:host(:focus-visible:not(:state(pointed))) .ring,
+:host(:state(active):state(keyboard)) .ring {
+  display: var(--_menu-ring);
+}
+
+.text {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.supporting {
+  display: block;
+  color: var(--_supporting);
+  typescale: token(menus.menu-item.supporting-text);
+}
+
+.trailing-text {
+  color: var(--_trailing-text);
+  typescale: token(menus.menu-item.trailing-supporting-text);
+  white-space: nowrap;
+}
+
+.leading,
+.trailing,
+.check {
+  --m3e-icon-size: var(--_menu-item-icon);
+}
+
+/* The check that takes the place of an icon. */
+.leading > .icon {
+  animation: appear token(sys.motion.spring.fast.effects);
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+
+.arrow {
+  display: flex;
+}
+
+/* On the host, because Safari does not match it in the fallback of a slot. */
+:host(:dir(rtl)) .arrow {
+  scale: -1 1;
+}
+
+.leading {
+  color: var(--_leading);
+}
+
+.trailing {
+  color: var(--_trailing);
+}
+
+.leading,
+.trailing,
+.trailing-text,
+.supporting {
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+:host([selected]) .leading {
+  --m3e-icon-fill: 1;
+}
+
+/* Without content they still take the room of an icon, to line up with the other items. */
+.leading::slotted(*) {
+  flex: none;
+  min-inline-size: var(--_menu-item-icon);
+}
+
+::slotted(svg),
+::slotted(img) {
+  inline-size: var(--_menu-item-icon);
+  block-size: var(--_menu-item-icon);
+}
+
+/*
+ * The check comes in from the edge of the item and pushes the label. It keeps its room while it is
+ * away, so that the menu does not change its width with the selection.
+ */
+:host {
+  --_away: calc(-1 * (var(--_menu-item-icon) + var(--_menu-item-gap)));
+}
+
+:host(:dir(rtl)) {
+  --_away: calc(var(--_menu-item-icon) + var(--_menu-item-gap));
+}
+
+.check {
+  display: flex;
+  flex: none;
+  color: var(--_leading);
+  opacity: 0;
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects);
+}
+
+:host(:not([selected])) .check.start,
+:host(:not([selected])) .check.start ~ .text {
+  translate: var(--_away);
+}
+
+/* In the list of a field the width is given, so the text of an unselected item can use the room. */
+:host(:not([selected])) .check.start ~ .text {
+  margin-inline-end: calc(
+    -1 * var(--_menu-tight, 0) * (var(--_menu-item-icon) + var(--_menu-item-gap))
+  );
+}
+
+:host(:not([selected])) .check.end {
+  translate: calc(-1 * var(--_away));
+}
+
+:host([selected]) .check {
+  opacity: 1;
+}
+
+/* Disabled. The item keeps the focus, so it is not `:disabled` for the browser. */
+:host([disabled]),
+:host([soft-disabled]) {
+  --_label: color-mix(
+    in srgb,
+    var(--_menu-disabled) calc(var(--_menu-disabled-opacity) * 100%),
+    transparent
+  );
+  --_leading: var(--_label);
+  --_trailing: var(--_label);
+  --_trailing-text: var(--_label);
+  --_supporting: var(--_label);
+
+  cursor: default;
+}
+
+:host([selected][disabled]),
+:host([selected][soft-disabled]) {
+  --_container: var(--_menu-selected-disabled-container);
+  --_label: color-mix(
+    in srgb,
+    var(--_menu-selected-label) calc(var(--_menu-disabled-opacity) * 100%),
+    transparent
+  );
+}
+
+:host([disabled]) .surface::after,
+:host([disabled]:not(:focus-visible, :state(active))) .surface::before {
+  display: none;
+}
+
+@media (forced-colors: active) {
+  :host([selected]) .surface {
+    forced-color-adjust: none;
+    background-color: Highlight;
+    color: HighlightText;
+  }
+
+  :host([selected]) :is(.leading, .trailing, .trailing-text, .supporting, .check) {
+    color: HighlightText;
+  }
+
+  :host(:is([disabled], [soft-disabled])) :is(.surface, .leading, .trailing, .supporting) {
+    color: GrayText;
+  }
+
+  :host(:hover) .surface,
+  :host(:state(active)) .surface,
+  :host([aria-expanded='true']) .surface {
+    outline: 1px solid Highlight;
+  }
+
+  :host([selected]:state(active)) .surface {
+    outline-color: CanvasText;
+  }
+}
