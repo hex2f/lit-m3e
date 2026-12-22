@@ -1,6 +1,6 @@
 import { html, type CSSResultGroup, type PropertyValues } from 'lit';
 import { property, query } from 'lit/decorators.js';
-import { define, flag, M3eElement, option } from '../core/element.js';
+import { define, M3eElement, option } from '../core/element.js';
 import { ScrollController } from '../core/scroll.js';
 import { SingleSelect } from '../core/single-select.js';
 import { StyleMotion } from '../core/style-motion.js';
@@ -12,6 +12,7 @@ export { M3eNavigationItem } from '../navigation-item/navigation-item.js';
 
 export type NavigationBarVariant = 'flexible' | 'baseline';
 export type NavigationBarOrientation = 'auto' | 'vertical' | 'horizontal';
+export type NavigationBarScrollBehavior = 'stay' | 'hide';
 
 /** Medium windows start here. */
 const MEDIUM = 600;
@@ -66,15 +67,24 @@ export class M3eNavigationBar extends M3eElement {
   @property(option) orientation: NavigationBarOrientation = 'auto';
 
   /**
-   * Scrolling down moves the bar out of the window, scrolling up brings it back. It also comes back
-   * when something in it takes the focus. Turn it off if you know that a screen reader is on.
+   * With `hide`, scrolling down moves the bar out of the window, and scrolling up brings it back.
+   * It also comes back when something in it takes the focus. Leave it at `stay` if you know that a
+   * screen reader is on.
    */
-  @property({ ...flag, attribute: 'hide-on-scroll' }) hideOnScroll = false;
+  @property({ ...option, attribute: 'scroll-behavior' })
+  scrollBehavior: NavigationBarScrollBehavior = 'stay';
+
+  /** `id` of the element that scrolls, if it is not around the bar but next to it. */
+  @property({ attribute: 'scroll-target' }) scrollTarget = '';
+
+  /** The element that scrolls. For frameworks, and for one in another shadow root. */
+  @property({ attribute: false }) scrollTargetElement: Element | null = null;
 
   @query('.items') private readonly container!: HTMLElement;
 
   protected readonly choice = new SingleSelect(this, { items: () => itemsIn(this) });
   protected readonly scroller = new ScrollController(this, {
+    target: () => this.scrollTargetElement ?? this.scrollTarget,
     onScroll: (top) => this.#scrolled(top),
   });
   readonly #slide = new StyleMotion(this, () => this, ['translate']);
@@ -107,7 +117,7 @@ export class M3eNavigationBar extends M3eElement {
 
   #scrolled(top: number) {
     const distance = top - this.#last;
-    if (!this.hideOnScroll || top <= 0) this.#away(false);
+    if (this.scrollBehavior !== 'hide' || top <= 0) this.#away(false);
     else if (Math.abs(distance) < SLACK) return;
     else this.#away(distance > 0);
     this.#last = top;
@@ -125,7 +135,8 @@ export class M3eNavigationBar extends M3eElement {
   protected override updated(changed: PropertyValues) {
     super.updated(changed);
     this.#arrange();
-    if (changed.has('hideOnScroll') && !this.hideOnScroll) this.#away(false);
+    if (changed.has('scrollTarget') || changed.has('scrollTargetElement')) this.scroller.follow();
+    if (this.scrollBehavior !== 'hide') this.#away(false);
   }
 
   /** Give the items the layout that fits the bar. They move there if it is another one. */

@@ -1,6 +1,8 @@
 :host {
   position: relative;
   display: block;
+  /* Browsers take `align` for the old attribute, which centres all text. */
+  text-align: start;
   background-color: token(primary-navigation-tab.container.color);
   /*
    * Tokens have surface-variant for the line. The page says outline-variant, and that is what all

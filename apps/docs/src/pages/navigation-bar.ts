@@ -110,7 +110,7 @@ export default page({
         <div class="stage" style="block-size: 480px; display: grid">
           <div style="overflow: auto; display: flex; flex-direction: column" tabindex="0">
             <div style="padding: 16px; flex: 1">${lines(30)}</div>
-            <m3e-navigation-bar value="home" hide-on-scroll aria-label="Main">
+            <m3e-navigation-bar value="home" scroll-behavior="hide" aria-label="Main">
               ${items(3)}
             </m3e-navigation-bar>
           </div>

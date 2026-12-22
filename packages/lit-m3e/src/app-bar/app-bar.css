@@ -6,6 +6,8 @@
   --_collapse: 0px;
 
   display: block;
+  /* Browsers take `align` for the old attribute, which centres all text. */
+  text-align: start;
   position: sticky;
   inset-block-start: calc(-1 * var(--_collapse));
   z-index: 1;

@@ -21,7 +21,7 @@
 }
 
 /* More of it below the edge, for when it swings past its place. A shadow adds nothing to scroll. */
-:host([hide-on-scroll]) .items {
+:host([scroll-behavior='hide']) .items {
   box-shadow: 0 16px token(nav-bar.container.color);
 }
 

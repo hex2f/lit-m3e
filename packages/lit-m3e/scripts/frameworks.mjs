@@ -148,7 +148,8 @@ ${elements
 function writeReact(byModule, out) {
   writeFileSync(
     join(out, 'wrap.js'),
-    `import { createElement } from 'react';
+    `'use client';
+import { createElement } from 'react';
 
 // React has own plans for \`onClose\` and \`onChange\`. In lower case they are plain listeners.
 export const wrap = (tag, name, events) => {
@@ -166,7 +167,7 @@ export const wrap = (tag, name, events) => {
   for (const [module, group] of byModule) {
     const file = module.split('/').at(-1).replace(/\.js$/, '');
     files.push(file);
-    let js = `import '../../${local(module)}';\nimport { wrap } from './wrap.js';\n\n`;
+    let js = `'use client';\nimport '../../${local(module)}';\nimport { wrap } from './wrap.js';\n\n`;
     let dts = `import type { CSSProperties, HTMLAttributes, ReactElement, ReactNode, Ref } from 'react';
 import type { ${group.map((e) => e.name).join(', ')} } from '../../${local(module)}';
 ${group.some((e) => e.events.some(isOverlayEvent)) ? "import type { OverlayEvent } from '../../core/overlay.js';\n" : ''}

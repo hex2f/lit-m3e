@@ -357,7 +357,7 @@ test('hides while the page scrolls down', async () => {
   const root = await fixture(html`
     <div style="height: 300px; width: 400px; overflow: auto">
       <div style="height: 2000px">Content</div>
-      <m3e-navigation-bar hide-on-scroll aria-label="Main">
+      <m3e-navigation-bar scroll-behavior="hide" aria-label="Main">
         ${NAMES.map((name) => html`<m3e-navigation-item>${icon}${name}</m3e-navigation-item>`)}
       </m3e-navigation-bar>
     </div>

@@ -8,6 +8,8 @@
   --_state-layer: token(search-bar.hover.state-layer.color);
 
   display: block;
+  /* Browsers take `align` for the old attribute, which centres all text. */
+  text-align: start;
   min-inline-size: min(360px, 100%);
   max-inline-size: 720px;
   outline: none;
