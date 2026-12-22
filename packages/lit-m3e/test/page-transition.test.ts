@@ -1,6 +1,9 @@
 import { html, LitElement } from 'lit';
 import { afterEach, expect, test } from 'vitest';
 import { pageTransition } from '../src/core/page-transition.js';
+import '../src/search-bar/search-bar.js';
+import type { M3eSearchView } from '../src/search-view/search-view.js';
+import '../src/search-view/search-view.js';
 import { rest } from './frames.js';
 import { fixture, wait } from './helpers.js';
 
@@ -166,4 +169,51 @@ test('page transitions in a row leave nothing behind', async () => {
   expect(one.style.getPropertyValue('view-transition-name')).toBe('');
   expect(two.style.getPropertyValue('view-transition-name')).toBe('own');
   expect(document.documentElement.style.length).toBe(0);
+});
+
+test('a page behind an overlay scrolls again when the transition is over', async () => {
+  // In WebKit the whole page crashes if that happens in the middle.
+  const el = await app();
+  const main = el.querySelector('main')!;
+  const view = document.createElement('m3e-search-view') as M3eSearchView;
+  view.innerHTML = '<m3e-search-bar slot="bar" label="Search"></m3e-search-bar><p>Result</p>';
+  el.prepend(view);
+  const event = (type: string) =>
+    new Promise((resolve) => view.addEventListener(type, resolve, { once: true }));
+  const opened = event('opened');
+  view.show();
+  await opened;
+  const { style } = document.documentElement;
+  expect(style.overflow).toBe('hidden');
+  const closed = event('closed');
+  view.hide();
+  await pageTransition(() => (main.innerHTML = '<div style="height:5000px">New</div>'), {
+    region: main,
+  });
+  const go = await started();
+  // Everything stands still. The view closes on its own time.
+  for (const animation of view.shadowRoot!.getAnimations()) animation.finish();
+  await closed;
+  await wait(100);
+  expect(style.overflow).toBe('hidden');
+  go();
+  await expect.poll(() => style.overflow).toBe('');
+  await over();
+  scrollTo(0, 300);
+  expect(scrollY).toBe(300);
+});
+
+test('a short screen can get its content while it comes in', async () => {
+  // Another one that takes the whole page down in WebKit.
+  const el = await fixture<HTMLElement>(html`<main>Old</main>`);
+  const { style, scrollHeight, clientHeight } = document.documentElement;
+  expect(scrollHeight).toBe(clientHeight);
+  await pageTransition(() => (el.textContent = 'Loading'), { region: el });
+  await expect.poll(() => pictures().length).toBeGreaterThan(0);
+  await wait(50);
+  el.innerHTML = '<div style="height:5000px">Loaded</div>';
+  await over();
+  await expect.poll(() => style.overflow).toBe('');
+  scrollTo(0, 300);
+  expect(scrollY).toBe(300);
 });

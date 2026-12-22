@@ -3,6 +3,7 @@
  * the old and new screen, so the content can be as heavy as it likes.
  */
 import { prefersReducedMotion } from './motion.js';
+import { keepTransition, lockScroll } from './scroll-lock.js';
 
 /**
  * - `forward`, `backward`: one level deeper or back. A short slide with a fade.
@@ -139,6 +140,14 @@ interface Run {
   /** Rules for elements in shadow roots. */
   rules: string;
   undo: (() => void)[];
+}
+
+/** WebKit crashes if a page that fits the window grows out of it while the pictures move. */
+function holdShortPage(run: Run) {
+  const { scrollHeight, clientHeight } = document.documentElement;
+  if (!('GestureEvent' in window) || scrollHeight > clientHeight) return;
+  lockScroll(true);
+  run.undo.push(() => lockScroll(false));
 }
 
 let running: Run | undefined;
@@ -308,7 +317,9 @@ export async function pageTransition(
       }
     }
     sheet!.replaceSync(run.rules + css() + still);
+    holdShortPage(run);
   });
+  keepTransition(run.transition);
   run.transition.finished.catch(() => {}).then(() => clean(run));
   run.transition.ready.catch(() => {}); // Skipped: the update still happened.
   await run.transition.updateCallbackDone;

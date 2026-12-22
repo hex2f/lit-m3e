@@ -12,6 +12,7 @@ import {
 import type { MotionHandle } from './motion.js';
 import type { Side } from './overlay-motion.js';
 import overlay from './overlay.css';
+import { lockScroll } from './scroll-lock.js';
 
 export * from './overlay-motion.js';
 
@@ -169,22 +170,6 @@ export function swallowClick() {
   addEventListener('pointerup', () => setTimeout(stop, 100), options);
   for (const type of ['pointercancel', 'pointerdown', 'keydown']) {
     addEventListener(type, stop, options);
-  }
-}
-
-let locks = 0;
-let unlocked: { overflow: string; gutter: string };
-
-/** Keep the page behind a modal from scrolling, without a jump when its scroll bar goes away. */
-function lockScroll(on: boolean) {
-  const { style, clientWidth } = document.documentElement;
-  if (on && locks++ === 0) {
-    unlocked = { overflow: style.overflow, gutter: style.scrollbarGutter };
-    if (clientWidth < innerWidth) style.scrollbarGutter = 'stable';
-    style.overflow = 'hidden';
-  } else if (!on && --locks === 0) {
-    style.overflow = unlocked.overflow;
-    style.scrollbarGutter = unlocked.gutter;
   }
 }
 
