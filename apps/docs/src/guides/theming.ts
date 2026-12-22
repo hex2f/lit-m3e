@@ -162,5 +162,30 @@ export default page({
         styles around it. The reference of each component lists what it has.
       </p>
     </section>
+
+    <section>
+      <h2>With Tailwind</h2>
+      <p>
+        The reset of Tailwind does not change the components. For your own elements next to them,
+        give the roles to Tailwind. With <code>inline</code>, they also follow an
+        <code>m3e-theme</code> further out.
+      </p>
+      ${codeBlock(
+        snippet(
+          'css',
+          `
+          @import 'tailwindcss';
+          @import 'lit-m3e/theme.css';
+
+          @theme inline {
+            --color-primary: var(--md-sys-color-primary); /* bg-primary */
+            --color-on-primary: var(--md-sys-color-on-primary); /* text-on-primary */
+            --color-surface-container: var(--md-sys-color-surface-container);
+            --radius-large: var(--md-sys-shape-corner-large); /* rounded-large */
+          }
+          `,
+        ),
+      )}
+    </section>
   `,
 });
