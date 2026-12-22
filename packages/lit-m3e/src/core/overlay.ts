@@ -519,6 +519,35 @@ export type Placement =
   | 'end-end'
   | 'corner';
 
+type Anchored = HTMLElement & { anchorElement: HTMLElement | null };
+
+/**
+ * Listens to the anchor of a popup from the root around it, so that the anchor can appear later, or
+ * be replaced by a framework.
+ */
+export class AnchorEvents {
+  readonly #popup: Anchored;
+  readonly #listeners: [type: string, listener: (event: Event) => void][];
+  #root: Node | null = null;
+
+  constructor(popup: Anchored, listeners: Record<string, (event: Event) => void>) {
+    this.#popup = popup;
+    this.#listeners = Object.entries(listeners);
+  }
+
+  /** Call it when the popup or the anchor may be in another place. */
+  update() {
+    const { isConnected, anchorElement } = this.#popup;
+    const root = isConnected ? (anchorElement ?? this.#popup).getRootNode() : null;
+    if (root === this.#root) return;
+    for (const [type, listener] of this.#listeners) {
+      this.#root?.removeEventListener(type, listener);
+      root?.addEventListener(type, listener);
+    }
+    this.#root = root;
+  }
+}
+
 /** Base class of popups next to an anchor: menus, rich tooltips, pickers. */
 export abstract class AnchoredElement extends OverlayElement {
   /** `id` of the element that it belongs to. A click there opens and closes it. */
@@ -554,9 +583,6 @@ export abstract class AnchoredElement extends OverlayElement {
   /** The side of the anchor on which it opened. */
   protected side: Side = 'bottom';
 
-  #root: Node | null = null;
-
-  // Listens on the root, so that the anchor can appear later, or be replaced by a framework.
   readonly #click = (event: Event) => {
     const { source } = this;
     if (!source || event.defaultPrevented || !event.composedPath().includes(source)) return;
@@ -566,27 +592,26 @@ export abstract class AnchoredElement extends OverlayElement {
     }
   };
 
-  #listen() {
-    const root = this.isConnected ? (this.anchorElement ?? this).getRootNode() : null;
-    if (root === this.#root) return;
-    this.#root?.removeEventListener('click', this.#click);
-    root?.addEventListener('click', this.#click);
-    this.#root = root;
+  /** What it listens to around its anchor. */
+  protected get anchorListeners(): Record<string, (event: Event) => void> {
+    return { click: this.#click };
   }
+
+  #anchorEvents?: AnchorEvents;
 
   override connectedCallback() {
     super.connectedCallback();
-    this.#listen();
+    (this.#anchorEvents ??= new AnchorEvents(this, this.anchorListeners)).update();
   }
 
   override disconnectedCallback() {
     super.disconnectedCallback();
-    this.#listen();
+    this.#anchorEvents?.update();
     this.#attend();
   }
 
   protected override updated(changed: PropertyValues) {
-    if (changed.has('anchorElement')) this.#listen();
+    if (changed.has('anchorElement')) this.#anchorEvents?.update();
     if (this.popup) this.popup.dataset.placement = this.placed;
     this.describeAnchor();
     super.updated(changed);

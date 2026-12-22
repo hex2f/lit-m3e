@@ -557,3 +557,21 @@ test('starts from the markup of a server, and corrects it', async () => {
   expect(halves()).toBe(0);
   expect(picker.value).toBe('14:30');
 });
+
+test('opens with an anchor from outside of its shadow root', async () => {
+  const root = await fixture(
+    html`<div>
+      <button>Time</button>
+      <div></div>
+    </div>`,
+  );
+  const [anchor, host] = root.children as unknown as [HTMLElement, HTMLElement];
+  const picker = document.createElement('m3e-time-picker') as M3eTimePicker;
+  picker.variant = 'modal';
+  host.attachShadow({ mode: 'open' }).append(picker);
+  picker.anchorElement = anchor;
+  await picker.updateComplete;
+  anchor.click();
+  expect(picker.open).toBe(true);
+  picker.hide();
+});

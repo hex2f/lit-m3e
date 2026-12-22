@@ -627,3 +627,26 @@ test('gets items later', async () => {
   expect(item.getAttribute('role')).toBe('menuitem');
   expect(item.hasAttribute('aria-checked')).toBe(false);
 });
+
+test('keys and the right mouse button open it from outside of its shadow root', async () => {
+  const root = await fixture(
+    html`<div>
+      <m3e-button>More</m3e-button>
+      <div></div>
+    </div>`,
+  );
+  const [anchor, host] = root.children as unknown as [HTMLElement, HTMLElement];
+  const menu = document.createElement('m3e-menu') as M3eMenu;
+  menu.innerHTML = '<m3e-menu-item>Copy</m3e-menu-item>';
+  host.attachShadow({ mode: 'open' }).append(menu);
+  menu.anchorElement = anchor;
+  await menu.updateComplete;
+  anchor.focus();
+  await userEvent.keyboard('{ArrowDown}');
+  expect(menu.open).toBe(true);
+  menu.open = false;
+  menu.context = true;
+  await menu.updateComplete;
+  await userEvent.click(anchor, { button: 'right' });
+  expect(menu.open).toBe(true);
+});

@@ -218,25 +218,24 @@ export class M3eMenu extends AnchoredElement {
     if (this.popupRole && this.source) this.source.ariaControlsElements = this.open ? [this] : null;
   }
 
-  #scope: Node | null = null;
+  protected override get anchorListeners() {
+    return {
+      ...super.anchorListeners,
+      keydown: this.#anchorKeydown,
+      contextmenu: this.#contextmenu,
+      pointerdown: this.#anchorDown,
+    };
+  }
 
   override connectedCallback() {
     // Before `super`, which opens it if it was open while it was away.
     if (this.slot === 'submenu' && this.placement === 'bottom-start') this.placement = 'end-start';
     this.#place();
     super.connectedCallback();
-    this.#scope = this.getRootNode();
-    this.#scope.addEventListener('keydown', this.#anchorKeydown);
-    this.#scope.addEventListener('contextmenu', this.#contextmenu);
-    this.#scope.addEventListener('pointerdown', this.#anchorDown);
   }
 
   override disconnectedCallback() {
     super.disconnectedCallback();
-    this.#scope?.removeEventListener('keydown', this.#anchorKeydown);
-    this.#scope?.removeEventListener('contextmenu', this.#contextmenu);
-    this.#scope?.removeEventListener('pointerdown', this.#anchorDown);
-    this.#scope = null;
     // It may only have gone to another place.
     if (!this.isConnected) this.#rest();
   }

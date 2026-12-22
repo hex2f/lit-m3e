@@ -12,6 +12,7 @@ import { FormControlElement } from './form-control.js';
 import { animate, isMoving, type MotionHandle } from './motion.js';
 import {
   AnchoredElement,
+  AnchorEvents,
   fold,
   OverlayEvent,
   unfold,
@@ -206,9 +207,6 @@ export abstract class PickerElement extends FormControlElement {
     return (this.getRootNode() as Document | ShadowRoot).getElementById?.(this.anchor) ?? null;
   }
 
-  #root: Node | null = null;
-
-  // On the root, so that the anchor can appear later, or be replaced by a framework.
   readonly #click = (event: Event) => {
     const { opener } = this;
     if (!opener || event.defaultPrevented || !event.composedPath().includes(opener)) return;
@@ -217,16 +215,21 @@ export abstract class PickerElement extends FormControlElement {
     else this.show();
   };
 
+  readonly #anchorEvents = new AnchorEvents(this, { click: this.#click });
+
   override connectedCallback() {
     super.connectedCallback();
-    this.#root = this.getRootNode();
-    this.#root.addEventListener('click', this.#click);
+    this.#anchorEvents.update();
   }
 
   override disconnectedCallback() {
     super.disconnectedCallback();
-    this.#root?.removeEventListener('click', this.#click);
-    this.#root = null;
+    this.#anchorEvents.update();
+  }
+
+  protected override updated(changed: PropertyValues) {
+    super.updated(changed);
+    if (changed.has('anchorElement')) this.#anchorEvents.update();
   }
 
   /** Close because of the user. Returns `false` if a listener refused. */
