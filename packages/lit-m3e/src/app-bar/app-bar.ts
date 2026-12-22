@@ -336,10 +336,8 @@ export class M3eAppBar extends M3eElement {
     const tall = this.#tall;
     // Spaces between the buttons end up in the default slot too, so its fallback would never show.
     const own = slots.has();
-    const titled = isServer || Boolean(this.headline) || own || logo;
-    const subtitled = isServer
-      ? Boolean(this.subtitle)
-      : Boolean(this.subtitle) || slots.has('subtitle');
+    const titled = !slots.known || Boolean(this.headline) || own || logo;
+    const subtitled = Boolean(this.subtitle) || slots.has('subtitle');
     const copied = tall && ['collapse', 'hide'].includes(this.scrollBehavior);
     const align = (tall && this.collapsedAlign) || this.align;
 
@@ -381,8 +379,8 @@ export class M3eAppBar extends M3eElement {
             row: true,
             search,
             centered: align === 'center' && !search,
-            'no-leading': !isServer && !slots.has('leading'),
-            'no-trailing': !isServer && !slots.has('trailing') && !slots.has('avatar'),
+            'no-leading': slots.known && !slots.has('leading'),
+            'no-trailing': slots.known && !slots.has('trailing') && !slots.has('avatar'),
           })}
         >
           <div class="leading"><slot name="leading"></slot></div>

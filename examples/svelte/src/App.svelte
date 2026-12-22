@@ -58,7 +58,7 @@
   <m3e-button-group
     slot="trailing"
     variant="connected"
-    select="single"
+    selection="single"
     required
     aria-label="View"
     inert={!!open}

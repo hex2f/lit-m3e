@@ -82,7 +82,7 @@ export default page({
           ${toggle('format_underlined', 'Underline')}
         </m3e-toolbar>
         <m3e-toolbar aria-label="Library">
-          <m3e-button-group select="single" required aria-label="Show">
+          <m3e-button-group selection="single" required aria-label="Show">
             <m3e-button variant="tonal" selected>Photos</m3e-button>
             <m3e-button variant="tonal">Memories</m3e-button>
             <m3e-button variant="tonal">Library</m3e-button>

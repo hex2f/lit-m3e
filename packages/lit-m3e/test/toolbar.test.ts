@@ -163,7 +163,7 @@ test('toggle buttons in a group look like those beside it', async () => {
     for (const selected of [false, true]) {
       const el = await make(
         html`<m3e-toolbar color=${color} aria-label="Style"
-          >${toggles(selected)}<m3e-button-group select="multiple" aria-label="Group"
+          >${toggles(selected)}<m3e-button-group selection="multiple" aria-label="Group"
             >${toggles(selected)}</m3e-button-group
           ></m3e-toolbar
         >`,
@@ -202,7 +202,7 @@ test('it is one tab stop, and the arrow keys go through all controls', async () 
         ${action('Undo')}
         <m3e-icon-button disabled aria-label="Redo">${picture}</m3e-icon-button>
         <m3e-divider vertical></m3e-divider>
-        <m3e-button-group select="single" aria-label="Align">
+        <m3e-button-group selection="single" aria-label="Align">
           <m3e-icon-button aria-label="Left" selected>${picture}</m3e-icon-button>
           <m3e-icon-button aria-label="Right">${picture}</m3e-icon-button>
         </m3e-button-group>

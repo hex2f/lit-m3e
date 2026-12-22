@@ -27,7 +27,7 @@ export default page({
     {
       title: 'Several choices',
       content: () => html`
-        <m3e-segmented-button select="multiple" aria-label="Price">
+        <m3e-segmented-button selection="multiple" aria-label="Price">
           <m3e-segment value="1" aria-label="Inexpensive" selected>$</m3e-segment>
           <m3e-segment value="2" aria-label="Moderate" selected>$$</m3e-segment>
           <m3e-segment value="3" aria-label="Expensive">$$$</m3e-segment>
@@ -91,7 +91,7 @@ export default page({
     {
       title: 'Disabled',
       content: () => html`
-        <m3e-segmented-button select="multiple" aria-label="Meals">
+        <m3e-segmented-button selection="multiple" aria-label="Meals">
           <m3e-segment value="brunch" selected>Brunch</m3e-segment>
           <m3e-segment value="lunch" selected disabled>Lunch</m3e-segment>
           <m3e-segment value="dinner" disabled>Dinner</m3e-segment>

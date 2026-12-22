@@ -46,7 +46,7 @@ export function NewTask({ open, from, onAdd, onClose }: Props) {
       >
         <TextField name="title" label="What" required autoFocus variant="outlined" />
         <DatePicker name="due" label="When" variant="auto" fieldVariant="outlined" clearable />
-        <ButtonGroup variant="connected" select="single" required aria-label="List">
+        <ButtonGroup variant="connected" selection="single" required aria-label="List">
           {Object.entries(LISTS).map(([name, { label }]) => (
             <Button
               key={name}

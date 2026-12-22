@@ -12,7 +12,7 @@ import styles from './button-group.css';
 import { ButtonSetElement, type SetItem } from './button-set.js';
 
 export type ButtonGroupVariant = 'standard' | 'connected';
-export type ButtonGroupSelect = 'none' | 'single' | 'multiple';
+export type ButtonGroupSelection = 'none' | 'single' | 'multiple';
 
 /** `pressed.item.width.multiplier`: a pressed button grows by 15%. */
 const GROWTH = 0.15;
@@ -36,7 +36,7 @@ const YIELD = 0.75;
  * when they are chosen in the menu, and they get the `click`.
  *
  * ```html
- * <m3e-button-group variant="connected" select="single" required aria-label="View">
+ * <m3e-button-group variant="connected" selection="single" required aria-label="View">
  *   <m3e-button value="day" selected>Day</m3e-button>
  *   <m3e-button value="week">Week</m3e-button>
  * </m3e-button-group>
@@ -60,7 +60,7 @@ export class M3eButtonGroup extends ButtonSetElement {
   @property({ reflect: true }) shape?: ButtonShape;
 
   /** Makes all buttons toggle buttons, of which one or any number can be selected. */
-  @property(option) select: ButtonGroupSelect = 'none';
+  @property(option) selection: ButtonGroupSelection = 'none';
 
   /**
    * Moves the last buttons of a standard group into a menu when they do not fit, and back when there
@@ -96,7 +96,7 @@ export class M3eButtonGroup extends ButtonSetElement {
   }
 
   protected override get itemRole() {
-    return this.select === 'single' ? 'radio' : null;
+    return this.selection === 'single' ? 'radio' : null;
   }
 
   override disconnectedCallback() {
@@ -145,11 +145,11 @@ export class M3eButtonGroup extends ButtonSetElement {
   }
 
   #renderMenu() {
-    const { select, hiddenItems: items } = this;
+    const { selection, hiddenItems: items } = this;
     if (!items.length) return nothing;
     // Without a choice of the group, a button can still be a toggle button on its own.
     const kind = (item: SetItem) =>
-      select === 'none' && item.hasAttribute('toggle') ? 'multiple' : select;
+      selection === 'none' && item.hasAttribute('toggle') ? 'multiple' : selection;
     const runs = items.reduce<SetItem[][]>((all, item) => {
       if (all.length && kind(all.at(-1)![0]!) === kind(item)) all.at(-1)!.push(item);
       else all.push([item]);
@@ -304,7 +304,7 @@ export class M3eButtonGroup extends ButtonSetElement {
 
   protected override updated(changed: PropertyValues) {
     super.updated(changed);
-    if (['size', 'shape', 'select'].some((name) => changed.has(name))) this.adoptAll();
+    if (['size', 'shape', 'selection'].some((name) => changed.has(name))) this.adoptAll();
     if (changed.has('variant')) this.#spread();
     if (!['overflow', 'variant', 'size'].some((name) => changed.has(name))) return;
     if (this.#overflows) {
@@ -326,16 +326,16 @@ export class M3eButtonGroup extends ButtonSetElement {
   readonly #toggled = new WeakSet<SetItem>();
 
   protected override adopt(item: SetItem) {
-    const { size, shape, select } = this;
+    const { size, shape, selection } = this;
     if (size) item.setAttribute('size', size);
     if (shape) item.setAttribute('shape', shape);
-    if (select === 'none') {
+    if (selection === 'none') {
       if (this.#toggled.delete(item)) item.removeAttribute('toggle');
     } else if (!item.hasAttribute('toggle')) {
       item.setAttribute('toggle', '');
       this.#toggled.add(item);
     }
-    if (select !== 'single' && item.getAttribute('role') === 'radio') {
+    if (selection !== 'single' && item.getAttribute('role') === 'radio') {
       item.setAttribute('role', 'button');
       item.requestUpdate?.(); // It says `aria-pressed` instead of `aria-checked` then.
     }

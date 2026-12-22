@@ -82,7 +82,7 @@ const previews: Record<string, () => TemplateResult> = {
     </div>
   `,
   'button-group': () => html`
-    <m3e-button-group variant="connected" select="single" size="m" aria-label="Transport">
+    <m3e-button-group variant="connected" selection="single" size="m" aria-label="Transport">
       <m3e-button variant="tonal">Walk</m3e-button>
       <m3e-button variant="tonal" selected>Ride</m3e-button>
       <m3e-button variant="tonal">Train</m3e-button>

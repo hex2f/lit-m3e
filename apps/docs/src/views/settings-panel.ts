@@ -44,7 +44,7 @@ function choice<K extends keyof Settings>(
       <h3 id="setting-${key}">${label}</h3>
       <m3e-button-group
         variant="connected"
-        select="single"
+        selection="single"
         required
         aria-labelledby="setting-${key}"
         @change=${(event: Event) => {

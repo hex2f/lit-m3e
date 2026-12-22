@@ -154,7 +154,7 @@ test('rapid presses do not jump and come to a clean end', async () => {
 
 test('the gaps stay the same while presses go over several buttons', async () => {
   const group = await fixture<M3eButtonGroup>(html`
-    <m3e-button-group size="m" select="multiple">
+    <m3e-button-group size="m" selection="multiple">
       <m3e-button>OK</m3e-button>
       <m3e-button>Add to playlist</m3e-button>
       <m3e-icon-button width="narrow" aria-label="Star">
@@ -205,8 +205,8 @@ test('a button that is removed while pressed leaves nothing behind', async () =>
   expect(surfaceOf(c!).getAttribute('style') ?? '').not.toMatch(/inline-size|inset|flex/);
 });
 
-const connected = (select = 'single') => html`
-  <m3e-button-group variant="connected" select=${select} aria-label="View" style="width: 400px">
+const connected = (selection = 'single') => html`
+  <m3e-button-group variant="connected" selection=${selection} aria-label="View" style="width: 400px">
     <m3e-button selected>Day</m3e-button><m3e-button>Week</m3e-button><m3e-button>Year</m3e-button>
   </m3e-button-group>
 `;
@@ -372,7 +372,7 @@ test('required: the last selected button stays on', async () => {
 test('is one tab stop, with arrow keys between the buttons', async () => {
   const wrapper = await fixture(html`
     <div>
-      ${html`<m3e-button-group select="multiple" aria-label="Style">
+      ${html`<m3e-button-group selection="multiple" aria-label="Style">
         <m3e-button disabled>None</m3e-button>
         <m3e-button>Bold</m3e-button>
         <m3e-button>Italic</m3e-button>
@@ -411,13 +411,13 @@ test('has the right roles', async () => {
   await expectAccessible(single);
   expect(page.getByRole('radiogroup', { name: 'View' }).elements()).toHaveLength(1);
   expect(page.getByRole('radio', { name: 'Day', checked: true }).elements()).toHaveLength(1);
-  single.select = 'multiple';
+  single.selection = 'multiple';
   await settled(single);
   await settled(single);
   expect(page.getByRole('toolbar', { name: 'View' }).elements()).toHaveLength(1);
   expect(page.getByRole('button', { name: 'Day', pressed: true }).elements()).toHaveLength(1);
   await expectAccessible(single);
-  single.select = 'none';
+  single.selection = 'none';
   await settled(single);
   expect(page.getByRole('radio').elements()).toHaveLength(0);
 });
@@ -426,7 +426,7 @@ test('a framework can replace all buttons', async () => {
   const wrapper = await fixture(html`<div></div>`);
   const view = (names: string[]) =>
     render(
-      html`<m3e-button-group variant="connected" select="single">
+      html`<m3e-button-group variant="connected" selection="single">
         ${names.map((name) => html`<m3e-button>${name}</m3e-button>`)}
       </m3e-button-group>`,
       wrapper,
@@ -444,9 +444,9 @@ test('a framework can replace all buttons', async () => {
   expect(wrapper.querySelectorAll('m3e-button[toggle][role="radio"]')).toHaveLength(2);
 });
 
-const call = (width: number, select = 'none') => html`
+const call = (width: number, selection = 'none') => html`
   <div style="display: flex; gap: 8px; width: ${width}px">
-    <m3e-button-group overflow size="m" select=${select} aria-label="Call">
+    <m3e-button-group overflow size="m" selection=${selection} aria-label="Call">
       ${['Camera', 'Mute', 'React', 'Captions', 'Chat'].map(
         (name) =>
           html`<m3e-icon-button aria-label=${name}>

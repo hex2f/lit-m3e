@@ -305,7 +305,7 @@ export default page({
           (motion) => html`
             <m3e-theme motion=${motion}>
               <div style="display:grid;gap:12px;justify-items:center">
-                <m3e-button-group select="single" size="m" aria-label=${motion}>
+                <m3e-button-group selection="single" size="m" aria-label=${motion}>
                   <m3e-button value="walk">Walk</m3e-button>
                   <m3e-button value="ride">Ride</m3e-button>
                   <m3e-button value="train">Train</m3e-button>

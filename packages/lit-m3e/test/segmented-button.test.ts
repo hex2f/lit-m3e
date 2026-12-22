@@ -11,8 +11,8 @@ const segments = (el: Element) => [...el.querySelectorAll<M3eSegment>('m3e-segme
 const values = (el: M3eSegmentedButton) =>
   el.selectedItems.map((item) => (item as M3eSegment).value);
 
-const view = (select: 'single' | 'multiple' = 'single', required = false) => html`
-  <m3e-segmented-button select=${select} ?required=${required} aria-label="View">
+const view = (selection: 'single' | 'multiple' = 'single', required = false) => html`
+  <m3e-segmented-button selection=${selection} ?required=${required} aria-label="View">
     <m3e-segment value="day" selected><span>Day</span></m3e-segment>
     <m3e-segment value="week"><span>Week</span></m3e-segment>
     <m3e-segment value="month"><span>Whole month</span></m3e-segment>
@@ -121,7 +121,7 @@ test('has the roles of radio buttons or checkboxes', async () => {
   expect(page.getByRole('radio', { name: 'Day', checked: true }).elements()).toHaveLength(1);
   expect(page.getByRole('radio', { checked: false }).elements()).toHaveLength(2);
   expect(el.getAttribute('aria-required')).toBe('true');
-  el.select = 'multiple';
+  el.selection = 'multiple';
   await settled(el);
   await expectAccessible(el);
   expect(page.getByRole('group', { name: 'View' }).elements()).toHaveLength(1);

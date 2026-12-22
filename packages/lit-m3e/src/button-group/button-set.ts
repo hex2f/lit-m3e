@@ -19,7 +19,7 @@ const NO_ITEM = '[hidden], [data-leaving], m3e-menu, m3e-tooltip, m3e-rich-toolt
  */
 export abstract class ButtonSetElement extends M3eElement {
   /** Whether one or any number of the buttons can be selected. */
-  abstract select: 'none' | 'single' | 'multiple';
+  abstract selection: 'none' | 'single' | 'multiple';
 
   /** Keeps the last selected button from being turned off. */
   @property(flag) required = false;
@@ -29,7 +29,7 @@ export abstract class ButtonSetElement extends M3eElement {
   /** Finds the tab stop, and moves the focus with the arrow keys. */
   protected readonly roving = new RovingController<SetItem>(this, {
     items: () => this.stops.filter((item) => !item.matches('[disabled], :disabled')),
-    orientation: () => (this.select === 'single' ? 'both' : 'horizontal'),
+    orientation: () => (this.selection === 'single' ? 'both' : 'horizontal'),
   });
 
   /** The buttons, in order. */
@@ -89,7 +89,7 @@ export abstract class ButtonSetElement extends M3eElement {
 
   protected override updated(changed: PropertyValues) {
     super.updated(changed);
-    const single = this.select === 'single';
+    const single = this.selection === 'single';
     this.setAria({
       role: single ? 'radiogroup' : this.groupRole,
       ariaRequired: single && this.required ? true : null,
@@ -133,7 +133,7 @@ export abstract class ButtonSetElement extends M3eElement {
 
   /** With a single choice, turn off all others. Returns them. */
   #only(item: SetItem): SetItem[] {
-    if (this.select !== 'single') return [];
+    if (this.selection !== 'single') return [];
     const others = this.items.filter((other) => other !== item && other.selected);
     for (const other of others) other.selected = false;
     return others;
@@ -145,7 +145,7 @@ export abstract class ButtonSetElement extends M3eElement {
   };
 
   readonly #click = (event: Event) => {
-    if (!this.required || this.select === 'none') return;
+    if (!this.required || this.selection === 'none') return;
     const item = this.#itemOf(event);
     // The button does nothing on a cancelled click.
     if (item?.selected && this.selectedItems.length === 1) event.preventDefault();

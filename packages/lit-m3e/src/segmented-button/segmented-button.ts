@@ -7,7 +7,7 @@ import styles from './segmented-button.css';
 export { M3eSegment } from './segment.js';
 import './segment.js';
 
-export type SegmentedButtonSelect = 'single' | 'multiple';
+export type SegmentedButtonSelection = 'single' | 'multiple';
 export type SegmentedButtonDensity = 0 | -1 | -2 | -3;
 
 /**
@@ -34,7 +34,7 @@ export class M3eSegmentedButton extends ButtonSetElement {
   static override styles: CSSResultGroup = styles;
 
   /** Whether one or any number of segments can be selected. */
-  @property(option) select: SegmentedButtonSelect = 'single';
+  @property(option) selection: SegmentedButtonSelection = 'single';
 
   /** Height, from `0` (40px) to `-3` (28px). */
   @property({ ...option, type: Number }) density: SegmentedButtonDensity = 0;
@@ -44,7 +44,7 @@ export class M3eSegmentedButton extends ButtonSetElement {
   }
 
   protected override get itemRole() {
-    return this.select === 'single' ? 'radio' : 'checkbox';
+    return this.selection === 'single' ? 'radio' : 'checkbox';
   }
 
   protected override adopt() {}
@@ -55,7 +55,7 @@ export class M3eSegmentedButton extends ButtonSetElement {
 
   protected override updated(changed: PropertyValues) {
     super.updated(changed);
-    if (changed.has('select')) this.adoptAll();
+    if (changed.has('selection')) this.adoptAll();
   }
 }
 

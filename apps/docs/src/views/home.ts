@@ -149,7 +149,7 @@ const invitation = html`
       </dl>
       <m3e-button-group
         variant="connected"
-        select="single"
+        selection="single"
         required
         size="m"
         aria-label="Your answer"

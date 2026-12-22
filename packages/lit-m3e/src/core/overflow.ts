@@ -22,12 +22,12 @@ export function fitting(widths: readonly number[], gap: number, more: number, ro
 
 const ICON = 'm3e-icon, svg, img';
 
-/** The name of a button, without the letters that make up its icon. */
+/** The name of a button, without its badge and the letters that make up its icon. */
 export function labelOf(button: Element): string {
   const label = button.getAttribute('aria-label');
   if (label) return label;
   const copy = button.cloneNode(true) as Element;
-  for (const icon of copy.querySelectorAll(ICON)) icon.remove();
+  for (const other of copy.querySelectorAll(`${ICON}, m3e-badge`)) other.remove();
   return copy.textContent?.replace(/\s+/g, ' ').trim() ?? '';
 }
 

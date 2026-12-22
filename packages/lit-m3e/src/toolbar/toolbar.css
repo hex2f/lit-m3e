@@ -251,7 +251,7 @@ slot {
 }
 
 /* In a button group they get their colours from the tokens. A connected one keeps its containers. */
-.items ::slotted(m3e-button-group[select]:not([select='none'], [variant='connected'])) {
+.items ::slotted(m3e-button-group[selection]:not([selection='none'], [variant='connected'])) {
   --md-comp-icon-button-tonal-container-color: transparent;
   --md-comp-icon-button-tonal-icon-color: var(--_icon-color);
   --md-comp-icon-button-tonal-selected-container-color: var(--_selected-container);

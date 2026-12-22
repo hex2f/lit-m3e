@@ -62,7 +62,7 @@ export default page({
       title: 'Standard with a choice',
       text: 'The selected button swaps its shape, and gives its neighbours a push on the way.',
       content: () => html`
-        <m3e-button-group select="single" aria-label="Way to travel">
+        <m3e-button-group selection="single" aria-label="Way to travel">
           ${trips.map(
             (trip, i) => html`
               <m3e-button variant="tonal" ?selected=${i === 1}>
@@ -114,7 +114,7 @@ export default page({
       content: () => html`
         <m3e-button-group
           variant="connected"
-          select="single"
+          selection="single"
           required
           aria-label="Calendar view"
           style="max-inline-size: 480px"
@@ -132,7 +132,7 @@ export default page({
       content: () => html`
         <m3e-button-group
           variant="connected"
-          select="multiple"
+          selection="multiple"
           aria-label="Text style"
           style="max-inline-size: 480px"
         >
@@ -148,7 +148,7 @@ export default page({
         </m3e-button-group>
         <m3e-button-group
           variant="connected"
-          select="multiple"
+          selection="multiple"
           aria-label="Food"
           style="max-inline-size: 480px"
         >
@@ -175,7 +175,7 @@ export default page({
           (size) => html`
             <m3e-button-group
               variant="connected"
-              select="single"
+              selection="single"
               size=${size}
               aria-label="Way to travel"
             >
@@ -197,7 +197,7 @@ export default page({
           (size) => html`
             <m3e-button-group
               variant="connected"
-              select="single"
+              selection="single"
               shape="square"
               size=${size}
               aria-label="Way to travel"
@@ -220,7 +220,7 @@ export default page({
           (variant) => html`
             <m3e-button-group
               variant="connected"
-              select="single"
+              selection="single"
               aria-label="Sort by"
               style="max-inline-size: 480px"
             >

@@ -14,6 +14,7 @@ import {
   type MotionHandle,
   type MotionOptions,
 } from '../core/motion.js';
+import { iconOf, labelOf } from '../core/overflow.js';
 import { RovingController } from '../core/roving.js';
 import { ScrollController } from '../core/scroll.js';
 import { SlotController } from '../core/slots.js';
@@ -819,8 +820,8 @@ function groupsOf(boxes: readonly HTMLElement[]): MenuPart[] {
   let open = false;
   for (const box of boxes) {
     if (box.matches('m3e-button-group')) {
-      const select = box.getAttribute('select');
-      const choice = select === 'single' || select === 'multiple' ? select : '';
+      const selection = box.getAttribute('selection');
+      const choice = selection === 'single' || selection === 'multiple' ? selection : '';
       parts.push({ actions: controlsIn(box), choice });
       open = false;
     } else if (!box.matches(ACTION)) open = false;
@@ -833,31 +834,6 @@ function groupsOf(boxes: readonly HTMLElement[]): MenuPart[] {
     }
   }
   return parts;
-}
-
-/** The name of a button, without the letters that make up its icon. */
-function labelOf(action: Element): string {
-  const label = action.getAttribute('aria-label');
-  if (label) return label;
-  const copy = action.cloneNode(true) as Element;
-  for (const icon of copy.querySelectorAll('m3e-icon, svg, m3e-badge')) icon.remove();
-  return copy.textContent?.replace(/\s+/g, ' ').trim() ?? '';
-}
-
-const icons = new WeakMap<Element, Element>();
-
-/** A copy of the icon of a button. */
-function iconOf(action: Element): Element | typeof nothing {
-  const icon = action.querySelector('m3e-icon:not([slot="selected"]), svg, img');
-  if (!icon) return nothing;
-  let copy = icons.get(icon);
-  if (!copy) {
-    copy = icon.cloneNode(true) as Element;
-    copy.setAttribute('slot', 'icon');
-    copy.removeAttribute('id');
-    icons.set(icon, copy);
-  }
-  return copy;
 }
 
 declare global {
