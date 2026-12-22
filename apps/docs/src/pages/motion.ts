@@ -50,6 +50,10 @@ const photoStyles = html`<style>
     color: var(--md-sys-color-on-surface-variant);
     font: var(--md-sys-typescale-body-medium);
   }
+  /* On their way, wide cards reach over the edge. The page gets no scroll bar from that. */
+  .demo:has(> .photos) {
+    overflow-x: clip;
+  }
   .photos {
     display: grid;
     gap: 8px;
@@ -212,18 +216,14 @@ const PHOTOS = [
   ['First snow', 'Finse'],
 ];
 
-/** The one that was opened last. On its way back it is above the others. */
+/** The one that was opened last. It has the focus again afterwards. */
 let shown = 0;
 
 const thumbnails = () => html`
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
     ${PHOTOS.map(
       ([title], i) => html`
-        <button
-          aria-label="Open ${title}"
-          style="z-index:${Number(i === shown)}"
-          @click=${(event: Event) => show(event, i)}
-        >
+        <button aria-label="Open ${title}" @click=${(event: Event) => show(event, i)}>
           <img data-layout-id="photo-${i}" src=${landscape(i)} alt="" />
         </button>
       `,

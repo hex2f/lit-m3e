@@ -104,7 +104,11 @@ const carry = (event: PointerEvent) => {
   const grid = event.currentTarget as HTMLElement;
   if (!card || event.button || (event.target as Element).closest('m3e-icon-button')) return;
   const { clientX, clientY, pointerId } = event;
-  const home = { x: card.offsetLeft, y: card.offsetTop };
+  // It may still be on its way from the last time.
+  const [dx = 0, dy = 0] = getComputedStyle(card)
+    .translate.split(' ')
+    .map((v) => parseFloat(v) || 0);
+  const home = { x: card.offsetLeft + dx, y: card.offsetTop + dy };
   const place = (move: PointerEvent) => {
     const x = move.clientX - clientX + home.x - card.offsetLeft;
     const y = move.clientY - clientY + home.y - card.offsetTop;
@@ -114,6 +118,7 @@ const carry = (event: PointerEvent) => {
     if (!card.dragged) {
       if (Math.hypot(moved.clientX - clientX, moved.clientY - clientY) < 6) return;
       card.dragged = true;
+      for (const settling of card.getAnimations()) settling.cancel();
       grid.setPointerCapture(pointerId);
     }
     const others = [...grid.querySelectorAll('m3e-card')];
@@ -125,8 +130,7 @@ const carry = (event: PointerEvent) => {
     });
     if (over && over !== card) {
       const forward = others.indexOf(over) > others.indexOf(card);
-      const items = 'm3e-card:not([dragged])';
-      void animateLayout(grid, () => over[forward ? 'after' : 'before'](card), { items });
+      over[forward ? 'after' : 'before'](card);
     }
     place(moved);
   };
@@ -448,7 +452,7 @@ export default page({
     },
     {
       title: 'Pick up and move',
-      text: 'The dragged card floats above the others, and they make room. The menu does the same with single taps and by keyboard.',
+      text: 'The dragged card floats above the others, and they make room with autoLayout(). The menu does the same with single taps and by keyboard.',
       hideCode: true,
       content: () => html`
         ${styles}

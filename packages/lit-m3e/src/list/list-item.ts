@@ -39,9 +39,15 @@ const INTERACTIVE = 'a[href], button, input, select, textarea, summary, [tabinde
 const TEXT_FIELD =
   'textarea, select, input:not([type="checkbox"], [type="radio"], [type="button"])';
 
+/** The name of an item in a tree. It would have the items inside in it otherwise. */
+const NAME = 'content trailing-text';
+
 const stop = (event: Event) => event.stopPropagation();
 
-/** From three lines of text on, or from this height, everything is aligned to the top. */
+/**
+ * From three lines of text on, or from this height, everything is aligned to the top. In pixels, for
+ * the default size of text.
+ */
 const THREE_LINES = 60;
 const TALL = 88;
 
@@ -50,7 +56,8 @@ let sizes: ResizeObserver | undefined;
 const itemOf = (part: Element) => (part.getRootNode() as ShadowRoot).host as M3eListItem;
 const observer = () =>
   (sizes ??= new ResizeObserver((entries) => {
-    for (const { target } of entries) itemOf(target)?.measure();
+    const scale = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16;
+    for (const { target } of entries) itemOf(target)?.measure(scale);
   }));
 
 /**
@@ -314,10 +321,11 @@ export class M3eListItem extends ControlElement {
   }
 
   /** The size of the text or of the item has changed. @internal */
-  measure() {
+  measure(scale: number) {
     this.setState(
       'top',
-      this.content.offsetHeight >= THREE_LINES || this.container.offsetHeight >= TALL,
+      this.content.offsetHeight >= THREE_LINES * scale ||
+        this.container.offsetHeight >= TALL * scale,
     );
   }
 
@@ -662,7 +670,7 @@ export class M3eListItem extends ControlElement {
     const content = html`<span class="leading" ?hidden=${!has.leading}
         ><slot name="leading"></slot
       ></span>
-      <span class="content">
+      <span class="content" id="content">
         <span class="overline" ?hidden=${!has.overline}
           ><slot name="overline">${this.overline}</slot></span
         >
@@ -671,7 +679,7 @@ export class M3eListItem extends ControlElement {
           ><slot name="supporting-text">${this.supportingText}</slot></span
         >
       </span>
-      <span class="trailing-text" ?hidden=${!has.text}
+      <span class="trailing-text" id="trailing-text" ?hidden=${!has.text}
         ><slot name="trailing-text">${this.trailingText}</slot></span
       >`;
 
@@ -710,6 +718,8 @@ export class M3eListItem extends ControlElement {
               class=${classes}
               part="action"
               role=${mode === 'expand' ? 'treeitem' : nothing}
+              aria-label=${mode === 'expand' ? label : nothing}
+              aria-labelledby=${mode === 'expand' && !this.ariaLabel ? NAME : nothing}
               aria-expanded=${mode === 'expand' ? this.open : nothing}
               aria-owns=${mode === 'expand' ? 'nested' : nothing}
               aria-disabled=${mode === 'expand' && this.isDisabled ? 'true' : nothing}
@@ -762,7 +772,7 @@ export class M3eListItem extends ControlElement {
         id="nested"
         class=${classMap({ nested: true, open: this.open && expandable })}
         role=${!expandable ? nothing : this.context?.tree ? 'group' : 'list'}
-        aria-label=${expandable ? this.label : nothing}
+        aria-label=${expandable && !this.context?.tree ? this.label : nothing}
         ?inert=${!this.open}
       >
         <div class="items" role=${expandable ? 'presentation' : nothing}>

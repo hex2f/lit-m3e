@@ -386,7 +386,7 @@ export default page({
     },
     {
       title: 'Reorder',
-      text: 'Drag an item by its handle. By keyboard: Space on the handle picks it up, or press Alt and an arrow key.',
+      text: 'Drag an item by its handle. By keyboard: Space on the handle picks it up, or press Alt and an arrow key. If the list comes from your data, cancel the reorder event and move the entry from event.from to event.to there.',
       content: () => html`
         <m3e-list reorderable aria-label="Tasks" style="inline-size:328px">
           ${TASKS.map((task) => html`<m3e-list-item>${task}</m3e-list-item>`)}
@@ -470,7 +470,7 @@ export default page({
       title: 'Colour from the image',
       text: 'An item with an image may take its container colour from it.',
       content: () => html`
-        <m3e-list variant="segmented" aria-label="Albums" style="inline-size:328px;color:#1d1b20">
+        <m3e-list variant="segmented" aria-label="Albums" style="inline-size:328px">
           <m3e-list-item
             supporting-text="Dusk recordings"
             style="--m3e-list-item-container-color:color-mix(in srgb, #7a4fb5 22%, var(--md-sys-color-surface))"

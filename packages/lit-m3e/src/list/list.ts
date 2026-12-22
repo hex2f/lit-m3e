@@ -47,6 +47,8 @@ const siblingsIn = (parent: Element) =>
  * the element. Cancel the event to do that in your own code, such as by a change of the data that
  * the list is rendered from.
  *
+ * @csspart drop-zone - Shows where a lifted item will land.
+ *
  * @see https://m3.material.io/components/lists/overview
  */
 @define('m3e-list')

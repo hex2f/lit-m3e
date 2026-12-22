@@ -116,8 +116,27 @@ function sight(element: Element): Point {
   return [x, y];
 }
 
-/** Scrollers that stay where they are, with the number of reasons for it. */
-const still = new Map<HTMLElement, number>();
+/** Styles that are only needed for a while, with the number of reasons for each. */
+const loans = new WeakMap<HTMLElement, Map<string, number>>();
+
+/** Set a style until the returned function is called, if the page has not set it itself. */
+function lend(element: HTMLElement, name: string, value: string, initial: string) {
+  const uses = loans.get(element) ?? new Map<string, number>();
+  loans.set(element, uses);
+  if (!uses.has(name)) {
+    if (getComputedStyle(element).getPropertyValue(name) !== initial) return () => {};
+    element.style.setProperty(name, value);
+  }
+  uses.set(name, (uses.get(name) ?? 0) + 1);
+  return () => {
+    const left = uses.get(name)! - 1;
+    if (left) uses.set(name, left);
+    else {
+      uses.delete(name);
+      element.style.removeProperty(name);
+    }
+  };
+}
 
 /**
  * Browsers scroll with an element that the layout moves away, so that people do not lose it. Firefox
@@ -125,26 +144,19 @@ const still = new Map<HTMLElement, number>();
  * longer. Returns a function that turns it off, for as long as the given motions last.
  */
 function holdScroll(element: Element) {
+  const isStill = (at: HTMLElement) => !!loans.get(at)?.has('overflow-anchor');
   const before: [HTMLElement, number, number][] = [];
   for (let at: Element | null = element; at; at = parentOf(at)) {
-    if (at instanceof HTMLElement && (at.scrollTop || at.scrollLeft || still.has(at)))
+    if (at instanceof HTMLElement && (at.scrollTop || at.scrollLeft || isStill(at)))
       before.push([at, at.scrollLeft, at.scrollTop]);
   }
   return (motions: MotionHandle[]) => {
     for (const [scroller, left, top] of before) {
       const moved = scroller.scrollLeft !== left || scroller.scrollTop !== top;
-      if (!moved && !still.has(scroller)) continue;
-      still.set(scroller, (still.get(scroller) ?? 0) + 1);
-      scroller.style.setProperty('overflow-anchor', 'none');
+      if (!moved && !isStill(scroller)) continue;
+      const release = lend(scroller, 'overflow-anchor', 'none', 'auto');
       if (moved) scroller.scrollTo({ left, top, behavior: 'instant' });
-      void Promise.all(motions.map(({ finished }) => finished)).then(() => {
-        const others = still.get(scroller)! - 1;
-        if (others) still.set(scroller, others);
-        else {
-          still.delete(scroller);
-          scroller.style.removeProperty('overflow-anchor');
-        }
-      });
+      void Promise.all(motions.map(({ finished }) => finished)).then(release);
     }
   };
 }
@@ -154,25 +166,25 @@ const raised = new WeakMap<HTMLElement, () => void>();
 
 /**
  * Put an element above its siblings for as long as `mover` is on its way: the element itself, or
- * something in it. The page has its own order in all other cases.
+ * something in it. It stays below what is above `area`, such as a bar at the edge of the page. The
+ * page has its own order in all other cases.
  */
-function raise(element: HTMLElement, mover = element) {
+function raise(element: HTMLElement, area: HTMLElement, mover = element) {
   const isMoved = () => isMoving(mover, 'translate') || isResizing(mover);
   if (raised.has(element) || !isMoved()) return;
-  const { position, zIndex } = getComputedStyle(element);
   let parent = parentOf(element);
   while (parent && getComputedStyle(parent).display === 'contents') parent = parentOf(parent);
-  // In the normal flow, `z-index` does nothing on its own.
-  const inFlow =
-    position === 'static' && !(parent && /flex|grid/.test(getComputedStyle(parent).display));
-  const level = `${(parseInt(zIndex) || 0) + 1}`;
+  const level = `${(parseInt(getComputedStyle(element).zIndex) || 0) + 1}`;
   // An animation, and not a style, so that a framework that writes styles does not end it.
   const lift = element.animate({ zIndex: [level, level] }, { duration: 1e6 });
-  if (inFlow) element.style.position = 'relative';
+  const releases = [lend(area, 'isolation', 'isolate', 'auto')];
+  // In the normal flow, `z-index` does nothing on its own.
+  if (!parent || !/flex|grid/.test(getComputedStyle(parent).display))
+    releases.push(lend(element, 'position', 'relative', 'static'));
   const lower = () => {
     raised.delete(element);
     lift.cancel();
-    if (inFlow) element.style.removeProperty('position');
+    for (const release of releases) release();
   };
   raised.set(element, lower);
   const watch = () => {
@@ -335,22 +347,24 @@ class LayoutScope {
     const spring = resolveSpring(container, options.spring ?? 'default-spatial');
 
     const present = new Set<Element>(items);
+    const taken = items.map((item) => isTaken(item, this));
 
     // What is on screen now, with velocities. Then stop it all, to see the new layout.
-    const moving = items.map((item) => {
-      const own = motionOf(item, true);
+    const moving = items.map((item, i) => {
+      const own = motionOf(item, !taken[i]);
       return this.handed.get(item) ?? own;
     });
     // In front of the others: what takes the place of something else, what comes from elsewhere,
     // and what moves alone.
     const heirs = [...this.handed.keys()];
-    const guests: HTMLElement[] = [];
-    const outermost = (item: HTMLElement) => {
+    const guests: [item: HTMLElement, origin: HTMLElement][] = [];
+    const isIn = (item: HTMLElement, set: Set<Element>) => {
       let at = item.parentElement;
-      while (at && at !== container && !present.has(at)) at = at.parentElement;
-      return !at || at === container;
+      while (at && at !== container && !set.has(at)) at = at.parentElement;
+      return !!at && at !== container;
     };
-    const mover = heirs.length ? undefined : moverOf(before.keys(), items.filter(outermost));
+    const outermost = items.filter((item) => !isIn(item, present));
+    const mover = heirs.length ? undefined : moverOf(before.keys(), outermost);
     this.handed.clear();
     const outer = container.getBoundingClientRect();
     const after = items.map((item) => this.place(item));
@@ -374,6 +388,7 @@ class LayoutScope {
     }
 
     const nested = new Map<Element, Point>();
+    const inner: { item: HTMLElement; next: Box; move: (along: Point) => Point }[] = [];
     this.boxes = new Map();
     this.width = container.clientWidth;
     for (const [item, box] of before) {
@@ -385,12 +400,13 @@ class LayoutScope {
 
     const hold = holdScroll(container);
     const motions: MotionHandle[] = [];
+    const fresh = new Set<Element>();
     items.forEach((item, i) => {
       const next = after[i]!;
       const { offset, width, height } = moving[i]!;
       let from = before.get(item);
       const owner = owners.get(item);
-      if (!from && owner && owner !== this) {
+      if (!from && owner && owner !== this && owner.container !== item.parentElement) {
         // It comes from another container: start from where it was over there.
         const box = owner.boxes.get(item) ?? owner.departed.get(item);
         const other = owner.container.getBoundingClientRect();
@@ -401,61 +417,95 @@ class LayoutScope {
         };
         owner.boxes.delete(item);
         owner.departed.delete(item);
-        if (from) guests.push(item);
+        if (from) guests.push([item, owner.container]);
       }
       this.boxes.set(item, next);
       owners.set(item, this);
-      if (isTaken(item, this)) return;
+      if (taken[i]) return;
       if (!from) {
-        if (this.passes(next)) this.enter(item);
+        // What is in another new one appears together with it.
+        if (this.passes(next) && !isIn(item, fresh)) this.enter(item);
+        fresh.add(item);
         return;
       }
       if (sticky[i]) return;
 
       // Items can contain each other. The outer one already takes the inner one along.
-      let carried: Point = [0, 0];
+      let carried: Point | undefined;
+      let resized = false;
       for (let p = item.parentElement; p && p !== container; p = p.parentElement) {
-        const own = nested.get(p);
-        if (own) {
-          carried = own;
-          break;
-        }
+        carried ??= nested.get(p);
+        resized ||= isResizing(p);
       }
       // Sizes change at the end of the line, so the start is what moves.
       const dx = from.x - next.x + (direction === 'rtl' ? from.width - next.width : 0);
       const dy = from.y - next.y;
       const rest = restOf(item);
       const shown = offset?.values ?? rests.get(item) ?? rest;
-      const x = seen(dx, 0) - carried[0] + (shown[0] ?? 0);
-      const y = seen(dy, 1) - carried[1] + (shown[1] ?? 0);
-      const total: Point = [x + carried[0] - rest[0], y + carried[1] - rest[1]];
+      const x = seen(dx, 0) + (shown[0] ?? 0);
+      const y = seen(dy, 1) + (shown[1] ?? 0);
+      // What people hold stays in their hand, whatever happens to its place.
+      const held = shown === rest && rest.some(Boolean);
+      const total: Point = held ? (carried ?? [0, 0]) : [x - rest[0], y - rest[1]];
       if (!this.passes({ ...from, x: next.x + total[0], y: next.y + total[1] }, next)) return;
       nested.set(item, total);
-      if (offset || !near(x, rest[0]) || !near(y, rest[1])) {
-        const { velocities } = offset ?? {};
-        const to = `${rest[0]}px ${rest[1]}px`;
-        motions.push(
-          startMotion(item, [{ property: 'translate', from: [x, y], velocities, to }], { spring }),
-        );
-      }
+      const move = (along: Point): Point => {
+        const start: Point = [x - along[0], y - along[1]];
+        if (offset || !near(start[0], rest[0]) || !near(start[1], rest[1])) {
+          const { velocities } = offset ?? {};
+          const to = `${rest[0]}px ${rest[1]}px`;
+          motions.push(
+            startMotion(item, [{ property: 'translate', from: start, velocities, to }], { spring }),
+          );
+        }
+        return [start[0] - rest[0], start[1] - rest[1]];
+      };
+      if (resized && !held) inner.push({ item, next, move });
+      else if (!held) move(carried ?? [0, 0]);
+
       if (options.resize === false) return;
       const w = width?.values[0] ?? from.width;
       const h = height?.values[0] ?? from.height;
-      resize(item, 'width', w, next.width, width?.velocities[0], spring);
-      resize(item, 'height', h, next.height, height?.velocities[0], spring);
+      // A width that swings below its target would break lines for a moment. The height follows it
+      // in what keeps its proportions: a circle would be an oval on its way.
+      const calm = { ...spring, damping: Math.max(1, spring.damping) };
+      const narrower = w > next.width;
+      const largest = Math.max(w, h, next.width, next.height);
+      const similar = Math.abs(w * next.height - h * next.width) <= 1.5 * largest;
+      const [across, down] = [narrower ? calm : spring, narrower && similar ? calm : spring];
+      resize(item, 'width', w, next.width, width?.velocities[0], across);
+      resize(item, 'height', h, next.height, height?.velocities[0], down);
+    });
+
+    // In something that has its old size again, content can be in another place than at the end,
+    // such as in the middle of it.
+    const starts = inner.map(({ item }) => this.place(item));
+    const moved = new Map<Element, Point>();
+    inner.forEach(({ item, next, move }, i) => {
+      const { x, y, width } = starts[i]!;
+      const along: Point = [
+        x - next.x + (direction === 'rtl' ? width - next.width : 0),
+        y - next.y,
+      ];
+      for (let p = item.parentElement; p && p !== container; p = p.parentElement) {
+        const [mx, my] = moved.get(p) ?? [0, 0];
+        along[0] += mx;
+        along[1] += my;
+      }
+      moved.set(item, move(along));
     });
 
     if (motions.length) hold(motions);
-    for (const item of [mover, ...heirs, ...guests]) {
-      if (!item) continue;
-      raise(item);
-      // The containers of `autoLayout` keep the order of what is in them to themselves.
-      const end = guests.includes(item) ? container.parentElement : container;
-      for (let at = item.parentElement; at && at !== end; at = at.parentElement) {
-        if (active.has(at)) raise(at, item);
-      }
+    for (const item of [mover, ...heirs]) if (item) raise(item, container);
+    for (const [item, origin] of guests) {
+      let around: HTMLElement = container;
+      while (!around.contains(origin) && around.parentElement) around = around.parentElement;
+      raise(item, container);
+      // Its new container has levels of its own, and can be behind the old one.
+      if (around !== container) raise(container, around, item);
     }
     this.settle?.();
+    this.report(items, after);
 
     // While a scope around this one animates the size of the container, it cannot see that the
     // content has changed.
@@ -465,6 +515,18 @@ class LayoutScope {
       if (isResizing(at)) around.play();
       break;
     }
+  }
+
+  /** `autoLayout` leaves elements to a single change, and has to know where they are after it. */
+  report(items: HTMLElement[], boxes: Box[]) {
+    const others = new Set<LayoutScope>();
+    items.forEach((item, i) => {
+      const other = item.parentElement && active.get(item.parentElement);
+      if (!other || other === this || other.pending) return;
+      other.boxes.set(item, boxes[i]!);
+      others.add(other);
+    });
+    for (const other of others) other.record();
   }
 
   /** Direction in which the children follow each other. */
@@ -651,8 +713,6 @@ function resize(
   spring: Spring,
 ) {
   if (near(from, to) && !velocity) return;
-  // A width that swings below its target would break lines for a moment.
-  if (side === 'width' && from > to) spring = { ...spring, damping: Math.max(1, spring.damping) };
   const style = getComputedStyle(item);
   const margin = parseFloat(style.getPropertyValue(EDGE[side])) || 0;
   // `box-sizing: content-box` counts without padding and border.
@@ -719,17 +779,11 @@ export function autoLayout(container: HTMLElement | null, options: LayoutOptions
   if (!container) return () => {}; // The type of refs in React allows for it.
   const scope = new LayoutScope(container, () => elementsIn(container), options);
   active.set(container, scope);
-  const style = getComputedStyle(container);
-  const styled: string[] = [];
   // Leaving elements are positioned in the container, behind the others.
-  if (style.position === 'static') {
-    container.style.position = 'relative';
-    styled.push('position');
-  }
-  if (style.isolation === 'auto') {
-    container.style.isolation = 'isolate';
-    styled.push('isolation');
-  }
+  const releases = [
+    lend(container, 'position', 'relative', 'static'),
+    lend(container, 'isolation', 'isolate', 'auto'),
+  ];
 
   let roots = new Set<Node>();
   const onScroll = () => scope.look();
@@ -826,7 +880,7 @@ export function autoLayout(container: HTMLElement | null, options: LayoutOptions
     listen(false);
     if (active.get(container) === scope) active.delete(container);
     for (const child of elementsIn(container)) ghosts.get(child)?.finish(true);
-    for (const name of styled) container.style.removeProperty(name);
+    for (const release of releases) release();
   };
 }
 

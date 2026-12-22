@@ -1,5 +1,7 @@
 :host {
   --_size: token(list.list-item.leading-avatar.size);
+  /* Of the letters, as a part of the size. */
+  --_letter: calc(16 / 40);
 
   display: inline-flex;
   flex: none;
@@ -17,6 +19,11 @@
   background-color: token(list.list-item.leading-avatar.color);
   color: token(list.list-item.leading-avatar-label.color);
   typescale: token(list.list-item.leading-avatar-label);
+}
+
+/* Letters are a picture here: they grow with the container and not with the text around it. */
+.content {
+  font-size: calc(var(--m3e-avatar-size, var(--_size)) * var(--_letter));
 }
 
 :host(:not(:state(shaped))) .surface {
@@ -78,9 +85,10 @@ img.loading,
   scale: 1;
 }
 
-/* Sizes. The letter grows with the container. */
+/* Sizes, with the type styles that fit them. */
 :host([size='xs']) {
   --_size: token(chips.avatar.size);
+  --_letter: calc(11 / 24);
 }
 
 :host([size='xs']) .surface {
@@ -89,6 +97,7 @@ img.loading,
 
 :host([size='s']) {
   --_size: token(app-bar.avatar.size);
+  --_letter: calc(14 / 32);
 }
 
 :host([size='s']) .surface {
@@ -98,6 +107,7 @@ img.loading,
 /* The two large sizes are those of the examples and of the 3D avatars in the kit. */
 :host([size='l']) {
   --_size: 96px;
+  --_letter: calc(36 / 96);
 }
 
 :host([size='l']) .surface {
@@ -106,6 +116,7 @@ img.loading,
 
 :host([size='xl']) {
   --_size: 120px;
+  --_letter: calc(45 / 120);
 }
 
 :host([size='xl']) .surface {

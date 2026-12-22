@@ -28,8 +28,9 @@ export type CardVariant = 'elevated' | 'filled' | 'outlined';
  * </m3e-card>
  * ```
  *
- * To let it grow into a page or a dialog use `expandFrom()`, and to let its neighbours make room
- * `autoLayout()`, both from `lit-m3e/motion`.
+ * From `lit-m3e/motion`: `animateLayout()` with the same `data-layout-id` on both lets the card, its
+ * picture and its text become those of a page. `expandFrom()` opens a dialog from it, and
+ * `autoLayout()` on the container lets the other cards make room.
  *
  * @slot - The content.
  * @slot swipe-action - One `m3e-icon-button` that people uncover by swiping the card to the side. A

@@ -643,6 +643,100 @@ test('containers in containers do not jump', async () => {
   for (const stop of stops) stop();
 });
 
+for (const dir of ['ltr', 'rtl'] as const) {
+  test(`content of what is resized starts where it was, ${dir}`, async () => {
+    const el = await fixture(html`
+      <div dir=${dir} style="display:grid;gap:8px;width:400px">
+        ${[0, 1].map(
+          () => html`
+            <div class="outer" style="display:flex">
+              <div class="part" style="display:flex">
+                <div class="part" style="width:40px;height:30px"></div>
+              </div>
+              <div class="part" style="width:70px;height:20px"></div>
+            </div>
+          `,
+        )}
+      </div>
+    `);
+    const all = [...el.querySelectorAll<HTMLElement>('.outer, .part')];
+    const outer = [...el.children] as HTMLElement[];
+    const rects = () => all.map((item) => item.getBoundingClientRect());
+    const same = (before: DOMRect[], tolerance: number) =>
+      rects().forEach((rect, i) => {
+        for (const side of ['left', 'top', 'right', 'bottom'] as const) {
+          const text = `${i} ${side}: ${before[i]![side]} to ${rect[side]}`;
+          expect(Math.abs(rect[side] - before[i]![side]), text).toBeLessThan(tolerance);
+        }
+      });
+    const tall = () => {
+      el.style.gridTemplateColumns = '1fr 1fr';
+      for (const item of outer)
+        item.style.cssText = 'display:flex;height:160px;align-items:start;justify-content:start';
+    };
+    const flat = () => {
+      el.style.gridTemplateColumns = '';
+      for (const item of outer)
+        item.style.cssText = 'display:flex;height:50px;align-items:center;justify-content:center';
+    };
+    tall();
+    for (const change of [flat, tall, flat]) {
+      const before = rects();
+      await animateLayout(el, change, { items: '.outer, .part' });
+      hold(el, 0);
+      same(before, 0.6);
+      release(el);
+      if (change === tall)
+        hold(el, 60); // The next one interrupts it.
+      else {
+        await rest(el);
+        const after = rects();
+        change();
+        same(after, 0.1);
+      }
+    }
+  });
+}
+
+test('a square stays a square while its size changes', async () => {
+  const el = await fixture(html`
+    <div style="display:flex;width:400px;height:300px;align-items:start">
+      <div style="width:200px;aspect-ratio:1"><div style="height:100%"></div></div>
+    </div>
+  `);
+  const square = el.firstElementChild as HTMLElement;
+  const inner = square.firstElementChild!;
+  const sizes: number[] = [];
+  const sample = (times: number[]) => {
+    for (const ms of times) {
+      hold(el, ms);
+      const { width, height } = square.getBoundingClientRect();
+      expect(Math.abs(width - height), `${width} x ${height} at ${ms}`).toBeLessThan(0.6);
+      expect(Math.abs(inner.getBoundingClientRect().height - height)).toBeLessThan(0.6);
+      sizes.push(width);
+    }
+    release(el);
+  };
+  const to = (width: number) => animateLayout(el, () => (square.style.width = `${width}px`));
+  const whole = Array.from({ length: 22 }, (_, i) => i * 20);
+  await to(48);
+  sample(whole);
+  await rest(el);
+  expect(Math.min(...sizes)).toBeGreaterThan(47.4);
+  expect(sizes.some((size) => size > 80 && size < 150)).toBe(true);
+  await to(200);
+  sample(whole);
+  // Turning around on the way, in both directions.
+  await to(48);
+  sample([0, 20, 40, 60, 80]);
+  await to(200);
+  sample([0, 20, 40, 60, 80]);
+  await to(48);
+  sample(whole);
+  await rest(el);
+  expect(square.getBoundingClientRect().width).toBe(48);
+});
+
 test('lines do not break while a width gets smaller', async () => {
   const el = await fixture(html`
     <div style="display:grid;grid-template-columns:400px;justify-items:start">
@@ -770,6 +864,55 @@ test('an element that is dragged keeps its distance to its place', async () => {
   expect(el.children[1]).toBe(a);
 });
 
+test('a single change does not end the motions of autoLayout', async () => {
+  const { el, a, b, c } = await list({ spring: SLOW });
+  const start = top(a);
+  const height = (item: Element) => item.getBoundingClientRect().height;
+  const options = { items: '#a, #b, #c', spring: SLOW };
+  const first = () => {
+    b.after(a);
+    (c as HTMLElement).style.height = '80px';
+  };
+  void animateLayout(el, first, options);
+  await painted();
+  await painted();
+  hold(el, 100);
+  const before = [top(b), height(c)] as const;
+  expect(before[0] - start).toBeGreaterThan(5);
+  expect(before[1]).toBeLessThan(75);
+  // The next one, while the others are on their way.
+  await animateLayout(el, () => a.before(c), options);
+  hold(el, 0);
+  expect(Math.abs(top(b) - before[0])).toBeLessThan(2);
+  expect(Math.abs(height(c) - before[1])).toBeLessThan(2);
+  // Nothing goes back to a place or a size from the time in between.
+  for (const animation of el.getAnimations({ subtree: true })) animation.finish();
+  await painted();
+  await painted();
+  hold(el, 0);
+  expect(top(b)).toBeCloseTo(start, 0);
+  expect(height(c)).toBeCloseTo(80, 0);
+});
+
+test('an element that is dragged stays in the hand while it changes its place', async () => {
+  const { el, a, b } = await list();
+  const start = top(a);
+  const other = top(b) - start;
+  const held = a as HTMLElement;
+  held.style.translate = '0px 40px';
+  // The others make room, and the page corrects the distance for the pointer.
+  b.after(a);
+  held.style.translate = `0px ${40 - other}px`;
+  await painted();
+  hold(el, 0);
+  expect(top(a) - start).toBeCloseTo(40, 0);
+  expect(top(b) - start).toBeCloseTo(other, 0);
+  release(el);
+  await rest(el);
+  expect(top(a) - start).toBeCloseTo(40, 0);
+  expect(top(b)).toBeCloseTo(start, 0);
+});
+
 /** Cards that cover each other when one moves over the others. */
 const cards = (count: number, style = '') =>
   Array.from({ length: count }, (_, i) => {
@@ -795,7 +938,14 @@ for (const [name, outer, inner] of [
   ['with levels of their own', 'display:grid;gap:8px', 'position:relative;z-index:3'],
 ] as const) {
   test(`what takes the place of another is above its siblings ${name}`, async () => {
-    const el = await fixture(html`<div style="width:300px;min-height:400px;${outer}"></div>`);
+    const page = await fixture(html`
+      <div style="position:relative">
+        <div style="width:300px;min-height:400px;${outer}"></div>
+        <div style="position:absolute;inset:70px 0 auto;height:20px"></div>
+      </div>
+    `);
+    const [el, bar] = [...page.children] as [HTMLElement, HTMLElement];
+    const style = el.style.cssText;
     const all = cards(4, inner);
     all.forEach((card) => (card.dataset.layoutId = card.id));
     const [detail] = cards(1, 'height:300px');
@@ -805,6 +955,9 @@ for (const [name, outer, inner] of [
     await animateLayout(el, () => el.replaceChildren(...all), { items: '[data-layout-id]' });
     hold(el, 20);
     expect(onTop(all[1]!, all[2]!)).toBe(all[1]);
+    // What is above all of them, such as a bar, stays there. With levels of its own, the page
+    // has decided about that itself.
+    if (!inner) expect(onTop(all[1]!, bar)).toBe(bar);
     // Turning around, and back again.
     await animateLayout(el, () => el.replaceChildren(detail!), { items: '[data-layout-id]' });
     await animateLayout(el, () => el.replaceChildren(...all), { items: '[data-layout-id]' });
@@ -814,8 +967,45 @@ for (const [name, outer, inner] of [
     await rest(el);
     expect(all.map((card) => card.getAttribute('style'))).toEqual(styles);
     expect(getComputedStyle(all[1]!).zIndex).toBe(inner ? '3' : 'auto');
+    expect(el.style.cssText).toBe(style);
   });
 }
+
+test('a view that comes with a container of its own does the same', async () => {
+  const el = await fixture(html`<div style="width:300px;min-height:400px"></div>`);
+  const [detail] = cards(1, 'height:300px');
+  detail!.dataset.layoutId = 'card0';
+  el.append(detail!);
+  const all = cards(3);
+  const grid = document.createElement('div');
+  grid.style.cssText = 'display:grid;gap:8px';
+  for (const card of all) {
+    card.dataset.layoutId = card.id;
+    const picture = document.createElement('div');
+    picture.dataset.layoutId = `${card.id}-picture`;
+    card.append(picture);
+  }
+  grid.append(...all);
+  let stop = () => {};
+  const change = async () => {
+    el.replaceChildren(grid);
+    stop = autoLayout(grid);
+    await Promise.resolve();
+    // Elements with a shadow root get their size later.
+    for (const card of all) card.style.height = '80px';
+  };
+  await animateLayout(el, change, { items: '[data-layout-id]' });
+  hold(el, 20);
+  expect(all.map((card) => getComputedStyle(card).zIndex)).toEqual(['1', 'auto', 'auto']);
+  expect(onTop(all[0]!, all[1]!)).toBe(all[0]);
+  expect(all[1]!.offsetHeight).toBe(80);
+  // The others appear, each of them as a whole.
+  expect(+getComputedStyle(all[1]!).opacity).toBeLessThan(0.9);
+  expect(getComputedStyle(all[1]!.firstElementChild!).opacity).toBe('1');
+  release(el);
+  await rest(el);
+  stop();
+});
 
 test('one element that moves alone is above the others', async () => {
   const el = await fixture(html`<div style="display:grid;gap:8px;width:200px"></div>`);
@@ -846,7 +1036,7 @@ test('one element that moves alone is above the others', async () => {
   ]) {
     change();
     await Promise.resolve();
-    expect(all.map((card) => getComputedStyle(card).zIndex)).toEqual(Array(5).fill('auto'));
+    for (const card of el.children) expect(getComputedStyle(card).zIndex).toBe('auto');
   }
   await rest(el);
   stop();
@@ -862,17 +1052,16 @@ test('an element that comes from another container is above both', async () => {
   const [left_, right] = [...el.children] as HTMLElement[];
   const [a, b, c, d] = cards(4);
   left_!.append(a!, b!);
-  right!.append(c!, d!);
+  right!.append(d!, c!);
   const stops = [autoLayout(left_!), autoLayout(right!)];
-  const before = left_!.getAttribute('style');
-  left_!.append(d!); // It starts below the first card on the right, and that comes later.
-  c!.style.height = '140px';
+  const before = [left_!.style.cssText, el.style.cssText];
+  left_!.append(d!); // It crosses the other card, which moves up and is in the later column.
   await Promise.resolve();
-  hold(el, 0);
+  hold(el, 80);
   expect(onTop(d!, c!)).toBe(d);
   release(el);
   await rest(el);
-  expect(left_!.getAttribute('style')).toBe(before);
+  expect([left_!.style.cssText, el.style.cssText]).toEqual(before);
   expect(getComputedStyle(left_!).zIndex).toBe('auto');
   for (const stop of stops) stop();
 });

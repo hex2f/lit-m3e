@@ -147,7 +147,7 @@ export class M3eAvatar extends M3eElement {
               class=${this.image}
               src=${this.src ?? nothing}
               srcset=${this.srcset ?? nothing}
-              sizes=${this.srcset ? 'auto' : nothing}
+              sizes=${this.srcset ? 'auto, 120px' : nothing}
               loading="lazy"
               alt=""
               draggable="false"

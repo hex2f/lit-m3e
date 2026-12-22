@@ -29,8 +29,13 @@ test('has the sizes of the kit, and any other', async () => {
     await el.updateComplete;
     expect([el.offsetWidth, el.offsetHeight]).toEqual([px, px]);
   }
-  el.style.setProperty('--m3e-avatar-size', '56px');
-  expect(el.offsetWidth).toBe(56);
+  el.size = 'm';
+  await el.updateComplete;
+  const letters = () => parseFloat(getComputedStyle(content(el)).fontSize);
+  expect(letters()).toBeCloseTo(16, 1);
+  el.style.setProperty('--m3e-avatar-size', '80px');
+  expect(el.offsetWidth).toBe(80);
+  expect(letters()).toBeCloseTo(32, 1);
 });
 
 test('shows initials, else a person', async () => {

@@ -1,6 +1,6 @@
 import { html, render } from 'lit';
 import { page, userEvent } from 'vitest/browser';
-import { afterEach, beforeEach, expect, test, vi } from 'vitest';
+import { afterEach, beforeEach, expect, onTestFinished, test, vi } from 'vitest';
 import '../src/checkbox/checkbox.js';
 import '../src/divider/divider.js';
 import '../src/icon-button/icon-button.js';
@@ -142,6 +142,20 @@ test('has the sizes of the measurements', async () => {
   expect(middle(list.querySelector('m3e-checkbox')!)).toBeCloseTo(40, 0);
   expect(middle(list.querySelector('m3e-icon-button')!)).toBeCloseTo(40, 0);
   await expectAccessible(list);
+});
+
+test('counts lines and not pixels, for people with large text', async () => {
+  document.documentElement.style.fontSize = '32px';
+  onTestFinished(() => void document.documentElement.style.removeProperty('font-size'));
+  const list = await fixture<M3eList>(html`
+    <m3e-list style="width:600px">
+      <m3e-list-item supporting-text="2 km">Beach</m3e-list-item>
+      <m3e-list-item overline="Near" supporting-text="2 km">Beach</m3e-list-item>
+    </m3e-list>
+  `);
+  const [two, three] = list.items;
+  await vi.waitFor(() => expect(three!.matches(':state(top)')).toBe(true));
+  expect(two!.matches(':state(top)')).toBe(false);
 });
 
 test('items without an action are plain list items', async () => {
@@ -502,7 +516,7 @@ test('a selection with items inside is a tree', async () => {
   const list = container.querySelector('m3e-list')!;
   const [home, kitchen, garden, cabin] = list.items;
   expect(page.getByRole('tree').elements()).toEqual([list]);
-  const header = page.getByRole('treeitem', { name: 'Home' }).element();
+  const header = page.getByRole('treeitem', { name: 'Home', exact: true }).element();
   expect(header.getAttribute('aria-expanded')).toBe('false');
   expect(header.hasAttribute('aria-selected')).toBe(false);
   await userEvent.tab();
