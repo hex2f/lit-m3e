@@ -16,7 +16,7 @@ async function size(names, external) {
         name: 'entry',
         resolveId: (id) => (id === 'entry' ? id : null),
         load: (id) =>
-          id === 'entry' ? names.map((n) => `import './dist/${n}.js';`).join('\n') : null,
+          id === 'entry' ? names.map((n) => `export * from './dist/${n}.js';`).join('\n') : null,
       },
     ],
   });
