@@ -37,9 +37,21 @@ The Figma reference in [`../components`](../components) says what a component lo
 
 ## The full copy
 
-`full/` holds Google's own text and media, about 3 GB: 207 Markdown files, 3,403 images and GIFs, and 601 videos. It stays out of git because of its size and because it is not ours to publish. "Look at" links in the guidance point into it, so they work only after you create it:
+`full/` is Google's own text and media, about 3 GB: 207 Markdown files, 3,403 images and GIFs, and 601 videos with filmstrips. It stays out of git because of its size and because it is not ours to publish. "Look at" links in the guidance point into it. Everything else works without it.
+
+It is stored once per computer, in `~/m3-site-copy` (or the path in `M3_SITE_COPY`), and `full` is a link to that folder. Conductor makes the link when it creates a workspace and removes it before archiving one, see `.conductor/settings.toml`. In any other checkout, run:
 
 ```sh
+node design/_tools/m3-site/link.mjs
+```
+
+**Changes in `full/` change the shared copy for every workspace.**
+
+To create the copy on a new computer, make the folder first, then link and download:
+
+```sh
+mkdir ~/m3-site-copy
+node design/_tools/m3-site/link.mjs
 npm i --prefix .context/tool turndown @joplin/turndown-plugin-gfm playwright-core
 node design/_tools/m3-site/sync.mjs .context/m3/raw .context/tool/node_modules --media
 node design/_tools/m3-site/filmstrips.mjs .context/tool/node_modules
