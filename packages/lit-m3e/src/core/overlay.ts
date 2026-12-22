@@ -268,10 +268,12 @@ export abstract class OverlayElement extends M3eElement {
     if (this.modal) focusFirstIn(popup, { preventScroll: true });
   }
 
+  /** Open it. The same as `open = true`. */
   show() {
     this.open = true;
   }
 
+  /** Close it. The same as `open = false`. A listener for `close` cannot keep it open. */
   hide(reason: CloseReason = 'api') {
     if (!this.open) return;
     this.#reason = reason;

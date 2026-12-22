@@ -143,8 +143,8 @@
   content: '';
   position: absolute;
   inset-inline: 0;
-  block-size: token(dialog.with-divider.divider.height);
-  background-color: token(dialog.with-divider.divider.color);
+  border-block-start: token(dialog.with-divider.divider.height) solid
+    token(dialog.with-divider.divider.color);
   opacity: 0;
 }
 

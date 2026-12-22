@@ -274,6 +274,8 @@ export abstract class TooltipElement extends AnchoredElement {
 
   override disconnectedCallback() {
     super.disconnectedCallback();
+    // It may only have gone to another place, and is still open there.
+    if (this.isConnected) return;
     tooltips.delete(this);
     if (!tooltips.size) listen(false);
     if (hovered === this) hovered = null;

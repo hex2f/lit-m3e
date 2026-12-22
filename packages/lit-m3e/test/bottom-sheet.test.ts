@@ -57,6 +57,7 @@ function finger(target: Element) {
       return events;
     },
     up: () => send('touchend'),
+    cancel: () => send('touchcancel'),
   };
 }
 
@@ -233,6 +234,19 @@ test('a flick carries on, up to the next height or away', async () => {
   expect(el.open).toBe(false);
   await still(400);
   expect(events.slice(-2)).toEqual(['close:swipe', 'closed:swipe']);
+});
+
+test('a touch that the system takes over is not a flick', async () => {
+  const el = await fixture<M3eBottomSheet>(sheet());
+  el.show();
+  await still(700);
+  const touch = finger(el.firstElementChild!);
+  touch.down(500);
+  await touch.move(620, 4);
+  touch.cancel();
+  expect(el.open).toBe(true);
+  await still(700);
+  expect(top(el)).toBe(400);
 });
 
 test('a persistent one resists and comes back', async () => {

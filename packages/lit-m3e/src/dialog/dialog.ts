@@ -314,18 +314,17 @@ export class M3eDialog extends OverlayElement {
     return open ? edge : together(appear, dim!);
   }
 
-  /** A full-screen dialog fades in while its content comes from below. */
+  /** A full-screen dialog fades in while its content comes from below, and goes the same way. */
   #slide(
     open: boolean,
     fade: (element: Element, delay: number, spring: MotionOptions['spring']) => MotionHandle,
   ) {
     const { surface, head, body, foot } = this;
-    const quick = open ? 'default-effects' : 'fast-effects';
-    const back = fade(surface, 0, quick);
-    fade(head, 0, quick);
-    fade(foot, 0, quick);
+    const back = fade(surface, 0, 'default-effects');
+    fade(head, 0, open ? 'default-effects' : 'fast-effects');
+    fade(foot, 0, open ? 'default-effects' : 'fast-effects');
     if (prefersReducedMotion()) {
-      fade(body, 0, quick);
+      fade(body, 0, 'default-effects');
       return back;
     }
     const below = `0px ${body.offsetHeight}px`;
@@ -333,9 +332,9 @@ export class M3eDialog extends OverlayElement {
     const move = animate(
       body,
       { translate: [start, open ? '0px 0px' : below] },
-      { spring: open ? 'default-spatial' : 'fast-spatial' },
+      { spring: 'default-spatial' },
     );
-    return open ? move : back;
+    return open ? move : together(back, move);
   }
 
   protected override render() {

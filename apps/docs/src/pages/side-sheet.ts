@@ -146,7 +146,7 @@ export default page({
           <m3e-side-sheet id="info" open data-view="info" @back=${openAlbum}>
             <h2 slot="headline">Info</h2>
             <div data-of="info">
-              <p style="margin-block-start:0">Taken on 14 August at 21:04, near Loftahammar.</p>
+              <p style="margin-block:0 16px">Taken on 14 August at 21:04, near Loftahammar.</p>
               <m3e-button variant="tonal" @click=${openAlbum}>Album: Favourite sights</m3e-button>
             </div>
             <div data-of="album" hidden>378 pictures, shared with Ines and Oli.</div>

@@ -36,7 +36,8 @@
   pointer-events: none;
   transition:
     opacity token(sys.motion.spring.fast.effects),
-    visibility token(sys.motion.spring.fast.effects);
+    visibility token(sys.motion.spring.fast.effects),
+    mask-size token(sys.motion.spring.fast.spatial);
 }
 
 /*
@@ -95,6 +96,31 @@
   visibility: hidden;
   opacity: 0;
   scale: 0;
+}
+
+/* The dot comes as a ring that closes, and goes the same way back. From the official film. */
+.badge:not(.large) {
+  mask:
+    radial-gradient(closest-side, #000 90%, transparent) center / 0% 0% no-repeat exclude,
+    linear-gradient(#000 0 0);
+}
+
+:host([invisible]) .badge:not(.large) {
+  scale: 1.9;
+  mask-size:
+    92% 92%,
+    auto;
+  transition-delay: 80ms, 80ms, 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .badge {
+    transition-property: opacity, visibility;
+  }
+
+  :host([invisible]) .badge:not(.large) {
+    transition-delay: 0s;
+  }
 }
 
 /*

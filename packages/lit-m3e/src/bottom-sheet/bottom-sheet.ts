@@ -252,7 +252,7 @@ export class M3eBottomSheet extends OverlayElement {
         this.#raw = this.#dragStart + dy;
         this.#follow();
       },
-      onEnd: ({ vy }) => this.#drop(vy),
+      onEnd: ({ vy }, cancelled) => this.#drop(cancelled ? 0 : vy),
     });
     sheet.addEventListener('touchstart', this.#touchStart, { passive: true });
     sheet.addEventListener('touchmove', this.#touchMove, { passive: false });
@@ -716,7 +716,7 @@ export class M3eBottomSheet extends OverlayElement {
     const first = touch.samples[0]!;
     const last = touch.samples.at(-1)!;
     const seconds = (last.t - first.t) / 1000;
-    const stopped = seconds <= 0 || event.timeStamp - last.t > 80;
+    const stopped = event.type === 'touchcancel' || seconds <= 0 || event.timeStamp - last.t > 80;
     const vy = stopped ? 0 : (last.y - first.y) / seconds;
     if (!touch.grip && this.#raw <= 0 && body.scrollTop > 0) {
       this.#drop(0);

@@ -405,3 +405,33 @@ test('in a dialog Escape closes the tooltip first', async () => {
   await wait(50);
   expect(dialog.open).toBe(false);
 });
+
+test('there is still only one after the open one has gone to another place in the page', async () => {
+  const { root, tips } = await setup(pair());
+  const [first, second] = tips as [M3eTooltip, M3eTooltip];
+  first.show();
+  await still();
+  const place = document.createElement('div');
+  root.append(place);
+  place.append(first);
+  await still();
+  expect(isShown(first)).toBe(true);
+  second.show();
+  await still();
+  expect([first.open, second.open]).toEqual([false, true]);
+});
+
+test('a word that is too long wraps', async () => {
+  const { tips } = await setup(html`
+    <m3e-icon-button id="a" aria-label="x" style=${at(300, 200)}>x</m3e-icon-button>
+    <m3e-rich-tooltip anchor="a">
+      <span slot="subhead">Datenschutzgrundverordnungskonformitätsbescheinigung</span>
+      Text
+    </m3e-rich-tooltip>
+  `);
+  const tip = tips[0]!;
+  tip.show();
+  await still();
+  const word = tip.querySelector('span')!.getBoundingClientRect();
+  expect(word.right).toBeLessThanOrEqual(box(tip).right - 15);
+});

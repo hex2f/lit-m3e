@@ -96,6 +96,20 @@ test('hides without its icon', async () => {
   expect(place(el)).toEqual([12, -2, 16, 16]);
 });
 
+test('a dot comes as a ring that closes, and goes the same way back', async () => {
+  const el = await fixture<M3eBadge>(html`<m3e-badge>${icon}</m3e-badge>`);
+  const size = () => part(el).getBoundingClientRect().width;
+  el.invisible = true;
+  await expect.poll(size, { interval: 10 }).toBeGreaterThan(8);
+  await still(500);
+  expect(getComputedStyle(part(el)).visibility).toBe('hidden');
+  el.invisible = false;
+  await el.updateComplete;
+  expect(size()).toBeGreaterThan(8);
+  await still(500);
+  expect(place(el)).toEqual([18, 0, 6, 6]);
+});
+
 test('goes over the edge of an icon button, and describes it', async () => {
   const el = await fixture(
     html`<m3e-icon-button aria-label="Inbox">

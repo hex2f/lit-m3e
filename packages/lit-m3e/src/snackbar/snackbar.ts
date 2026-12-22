@@ -28,7 +28,7 @@ import styles from './snackbar.css';
 export type { CloseReason, OverlayEvent } from '../core/overlay.js';
 
 /** Between the end of one snackbar and the start of the next. From the official film. */
-const PAUSE = 200;
+const PAUSE = 300;
 /** The text appears when there is room for it. */
 const TEXT_DELAY = 60;
 /** An action wider than this goes below a text of two lines. */

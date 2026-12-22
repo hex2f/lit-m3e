@@ -12,6 +12,8 @@ const part = (el: M3eSnackbar, selector: string) =>
   el.shadowRoot!.querySelector<HTMLElement>(selector)!;
 const box = (el: M3eSnackbar, selector = '.container') =>
   part(el, selector).getBoundingClientRect();
+/** Longer than the pause between two of them. */
+const PAUSE = 400;
 const all = () => [...document.querySelectorAll('m3e-snackbar')];
 
 const log = (el: HTMLElement) => {
@@ -26,8 +28,7 @@ afterEach(async () => {
   // The time stands still for one that opens below the pointer.
   await userEvent.unhover(document.body);
   await page.viewport(1000, 800);
-  // The pause before the next one.
-  await still(250);
+  await still(PAUSE);
 });
 
 test('has the measurements of the specs', async () => {
@@ -112,7 +113,7 @@ test('with an action it stays, and says what happened', async () => {
   await userEvent.click(page.getByRole('button', { name: 'Undo' }));
   expect(undone).toBe(1);
   expect(await closed).toBe('action');
-  await still(250);
+  await still(PAUSE);
 
   const second = snackbar('Moved to the bin', { action: 'Undo' });
   await still(300);
@@ -147,10 +148,9 @@ test(
     expect(await third.closed).toBe('dismissed');
     await first.closed;
     expect(texts()).toEqual([]);
-    await still(250);
-    expect(texts()).toEqual(['Second']);
+    await expect.poll(texts).toEqual(['Second']);
     await second.closed;
-    await still(250);
+    await still(PAUSE);
     expect(texts()).toEqual([]);
 
     const old = snackbar('1 of 3 sent');
@@ -163,7 +163,7 @@ test(
     expect(texts()).toEqual(['2 of 3 sent']);
     now.element.remove();
     expect(await now.closed).toBe('dismissed');
-    await still(250);
+    await still(PAUSE);
     // One that is removed does not block the others.
     const last = snackbar('All sent', { duration: 100 });
     expect(texts()).toEqual(['All sent']);
