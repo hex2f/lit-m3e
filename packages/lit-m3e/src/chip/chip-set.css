@@ -1,0 +1,48 @@
+:host {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-wrap: wrap;
+  /* The height moves on its own when the layout changes. */
+  align-content: flex-start;
+  align-items: flex-start;
+  gap: 16px 8px;
+  /* A long label is cut off, and does not make the grid or the line around the set wider. */
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+
+/* Room for focus rings and shadows, which a scroll container would cut off. */
+:host([layout='scroll']),
+:host(:state(changing)) {
+  margin: -8px;
+  padding: 8px;
+  max-inline-size: calc(100% + 16px);
+  overflow: clip;
+}
+
+:host([layout='scroll']) {
+  flex-wrap: nowrap;
+  overflow: auto clip;
+  overscroll-behavior-x: contain;
+  scroll-padding-inline: 8px;
+  scrollbar-width: none;
+}
+
+:host([layout='scroll']) ::slotted(*) {
+  flex: none;
+}
+
+/* A field for more input chips fills the rest of the line. */
+::slotted(input) {
+  flex: 1;
+  min-inline-size: 88px;
+  min-block-size: 32px;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  color: token(sys.color.on-surface);
+  caret-color: token(sys.color.primary);
+  typescale: token(sys.typescale.body-large);
+}

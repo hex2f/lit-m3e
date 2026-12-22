@@ -1,0 +1,416 @@
+:host {
+  --_shape: token(chips.unselected.container.shape);
+  --_pressed-shape: token(chips.pressed.container.shape);
+  --_padding: token(chips.filter.padding.leading);
+  --_gap: token(chips.gap.horizontal);
+  --_container: transparent;
+  --_outline: token(chips.unselected.outline.color);
+  --_label: token(chips.unselected.label-text.color);
+  --_leading-icon: token(chips.unselected.leading-icon.color);
+  --_trailing-icon: token(chips.unselected.trailing-icon.color);
+  --_state-layer: token(chips.unselected.state-layer.color);
+  --_elevation: token(chips.container.elevation);
+  --_hover-elevation: token(chips.hovered.container.elevation);
+  --_disabled: token-mix(
+    chips.selected.disabled.container.color,
+    chips.selected.disabled.container.opacity
+  );
+
+  max-inline-size: 100%;
+}
+
+:host([variant='input']) {
+  --_padding: token(chips.input.padding.leading);
+}
+
+/* Both actions have room for a target. */
+:host(:state(split)) {
+  min-inline-size: 88px;
+}
+
+/* The chip as it is on screen. While the layout is ahead, it has another width than the element. */
+.box {
+  position: relative;
+  flex: none;
+  display: flex;
+  inline-size: 100%;
+}
+
+.surface {
+  display: flex;
+  align-items: center;
+  flex: auto;
+  min-inline-size: 0;
+  /* Higher with large text. */
+  min-block-size: token(chips.container.height);
+  border-radius: var(--_shape);
+  background-color: var(--_container);
+  color: var(--_label);
+  box-shadow: var(--_elevation);
+  typescale: token(chips.label-text.type);
+  white-space: nowrap;
+  transition:
+    background-color token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects),
+    box-shadow token(sys.motion.spring.default.effects);
+}
+
+button.surface {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-align: start;
+  cursor: inherit;
+}
+
+.outline {
+  position: absolute;
+  inset: 0;
+  border: token(chips.unselected.outline.width) solid var(--_outline);
+  border-radius: inherit;
+  pointer-events: none;
+  transition: border-color token(sys.motion.spring.fast.effects);
+}
+
+/* The space before the label, with or without an icon. Only its width changes. */
+.lead,
+.trail {
+  position: relative;
+  flex: none;
+  align-self: stretch;
+  block-size: auto;
+  inline-size: var(--_padding);
+}
+
+.lead.icon {
+  inline-size: calc(
+    token(chips.with-leading-icon.padding.leading) + token(chips.leading-icon.size) + var(--_gap)
+  );
+}
+
+.lead.avatar {
+  inline-size: calc(
+    token(chips.with-avatar.padding.leading) + token(chips.avatar.size) + var(--_gap)
+  );
+}
+
+.trail.icon {
+  inline-size: calc(
+    var(--_gap) + token(chips.trailing-icon.size) + token(chips.with-trailing-icon.padding.trailing)
+  );
+}
+
+.label {
+  flex: 1;
+  min-inline-size: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.label.whole {
+  overflow: visible;
+}
+
+slot[name='icon'],
+.lead > .check {
+  position: absolute;
+  inset-block-start: calc(50% - token(chips.leading-icon.size) / 2);
+  inset-inline-start: token(chips.with-leading-icon.padding.leading);
+  display: grid;
+  place-items: center;
+  inline-size: token(chips.leading-icon.size);
+  block-size: token(chips.leading-icon.size);
+}
+
+slot[name='avatar'] {
+  position: absolute;
+  inset-block-start: calc(50% - token(chips.avatar.size) / 2);
+  inset-inline-start: token(chips.with-avatar.padding.leading);
+  display: grid;
+  inline-size: token(chips.avatar.size);
+  block-size: token(chips.avatar.size);
+  overflow: clip;
+  border-radius: 50%;
+}
+
+slot[name='icon'],
+slot[name='trailing-icon'] {
+  --m3e-icon-size: token(chips.leading-icon.size);
+}
+
+slot[name='icon'] {
+  color: var(--_leading-icon);
+}
+
+slot[name='avatar'],
+slot[name='icon'] {
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects);
+}
+
+::slotted(svg),
+::slotted(img) {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+::slotted([slot='avatar']) {
+  --m3e-avatar-size: token(chips.avatar.size);
+
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+/* The check mark takes the place of the icon or the avatar. */
+.lead > .check {
+  opacity: 0;
+  color: var(--_leading-icon);
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+.lead.checked > .check {
+  opacity: 1;
+}
+
+.lead.checked > slot {
+  opacity: 0;
+}
+
+.check svg {
+  inline-size: 100%;
+  block-size: 100%;
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.0153;
+  stroke-dasharray: 100;
+}
+
+.lead.avatar > .check {
+  inset-block-start: calc(50% - token(chips.avatar.size) / 2);
+  inset-inline-start: token(chips.with-avatar.padding.leading);
+  inline-size: token(chips.avatar.size);
+  block-size: token(chips.avatar.size);
+  padding: 2px;
+  border-radius: 50%;
+  background: token(sys.color.on-secondary-container);
+  color: token(sys.color.on-secondary);
+}
+
+/* The icon after the label. With an own action it is a button on top of the surface. */
+.trail > .glyph {
+  position: absolute;
+  inset-block-start: calc(50% - token(chips.trailing-icon.size) / 2);
+  inset-inline-end: token(chips.with-trailing-icon.padding.trailing);
+}
+
+.glyph {
+  display: grid;
+  place-items: center;
+  inline-size: token(chips.trailing-icon.size);
+  block-size: token(chips.trailing-icon.size);
+  color: var(--_trailing-icon);
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+.glyph.arrow.open {
+  rotate: 180deg;
+}
+
+/* 48px wide: the last 40px of the chip, and the gap to the next one. */
+.second {
+  position: absolute;
+  inset-block-start: calc((100% - 48px) / 2);
+  inset-inline-end: -8px;
+  inline-size: 48px;
+  block-size: 48px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+}
+
+.second > .part {
+  --_state-layer: var(--_trailing-icon);
+
+  position: absolute;
+  inset-block-start: calc(50% - 12px);
+  inset-inline-end: calc(8px + token(chips.with-trailing-icon.padding.trailing) - 3px);
+  display: grid;
+  place-items: center;
+  inline-size: 24px;
+  block-size: 24px;
+  border-radius: 50%;
+}
+
+/* The ring stays in the chip, as the last 3px of the circle. */
+.second:focus-visible > .part {
+  outline-offset: calc(-1 * token(chips.focused.indicator.thickness));
+}
+
+/* Variants */
+:host([elevated]) {
+  --_container: token(chips.filter.elevated.unselected.container.color);
+  --_outline: transparent;
+  --_elevation: token(chips.filter.elevated.container.elevation);
+  --_hover-elevation: token(chips.filter.elevated.hovered.container.elevation);
+}
+
+:host([selected]) {
+  --_shape: token(chips.selected.container.shape);
+  --_container: token(chips.selected.container.color);
+  --_outline: transparent;
+  --_label: token(chips.selected.label-text.color);
+  --_leading-icon: token(chips.selected.leading-icon.color);
+  --_trailing-icon: token(chips.selected.trailing-icon.color);
+  --_state-layer: token(chips.selected.state-layer.color);
+}
+
+:host(:state(avatar)) {
+  --_shape: token(chips.input.with-avatar.unselected.container.shape);
+}
+
+/* The look before M3 Expressive. Assist and suggestion chips have no other. */
+:host(:is([baseline], [variant='assist'], [variant='suggestion'])) {
+  --_shape: token(filter-chip.container.shape);
+  --_pressed-shape: token(filter-chip.container.shape);
+  --_gap: 8px;
+  --_disabled: token-mix(
+    filter-chip.flat.disabled.selected.container.color,
+    filter-chip.flat.disabled.selected.container.opacity
+  );
+}
+
+:host([baseline]:state(avatar)) {
+  --_shape: token(input-chip.with-avatar.avatar.shape);
+  --_pressed-shape: token(input-chip.with-avatar.avatar.shape);
+}
+
+:host([baseline]:not([variant='input'], [selected])) {
+  --_leading-icon: token(filter-chip.with-leading-icon.unselected.leading-icon.color);
+}
+
+:host([variant='assist']) {
+  --_label: token(assist-chip.label-text.color);
+  --_leading-icon: token(assist-chip.with-icon.icon.color);
+  --_state-layer: token(assist-chip.hover.state-layer.color);
+}
+
+:host([variant='suggestion']) {
+  --_leading-icon: token(suggestion-chip.with-leading-icon.leading-icon.color);
+}
+
+/* Flat ones stay flat. */
+:host(:is([variant='assist'], [variant='suggestion']):not([elevated])) {
+  --_hover-elevation: token(assist-chip.flat.container.elevation);
+}
+
+/* States */
+:host(:state(pressed)) {
+  --_shape: var(--_pressed-shape) !important;
+}
+
+@media (hover: hover) {
+  :host(:hover:not(:state(pressed))) {
+    --_elevation: var(--_hover-elevation);
+  }
+
+  /* The second action has its own state layer. */
+  :host(:hover) .box:has(.second:hover) > .surface::before {
+    opacity: 0;
+  }
+}
+
+.box:has(.second:focus-visible) > .surface::before {
+  opacity: token(sys.state.focus.state-layer-opacity);
+}
+
+:host(:state(dragged)) {
+  z-index: 1;
+  --_elevation: token(chips.dragged.container.elevation) !important;
+}
+
+:host(:disabled),
+:host([soft-disabled]) {
+  --_label: token-mix(
+    chips.disabled.label-text.color,
+    chips.disabled.label-text.opacity
+  ) !important;
+  --_leading-icon: token-mix(
+    chips.disabled.leading-icon.color,
+    chips.disabled.leading-icon.opacity
+  ) !important;
+  --_trailing-icon: token-mix(
+    chips.disabled.trailing-icon.color,
+    chips.disabled.trailing-icon.opacity
+  ) !important;
+  --_outline: var(--_disabled) !important;
+  --_elevation: token(chips.container.elevation) !important;
+}
+
+:host(:disabled[selected]),
+:host(:disabled[elevated]),
+:host([soft-disabled][selected]),
+:host([soft-disabled][elevated]) {
+  --_outline: transparent !important;
+  --_container: var(--_disabled) !important;
+}
+
+:host(:disabled) slot[name='avatar'],
+:host([soft-disabled]) slot[name='avatar'],
+:host(:disabled) .lead.avatar.checked > .check,
+:host([soft-disabled]) .lead.avatar.checked > .check {
+  opacity: token(chips.disabled.avatar.opacity);
+}
+
+:host(:disabled) .lead.checked > slot,
+:host([soft-disabled]) .lead.checked > slot {
+  opacity: 0;
+}
+
+@media (forced-colors: active) {
+  .outline {
+    border-color: ButtonBorder;
+  }
+
+  :host([selected]) .surface {
+    forced-color-adjust: none;
+    background-color: Highlight;
+    color: HighlightText;
+    --_leading-icon: HighlightText;
+    --_trailing-icon: HighlightText;
+  }
+
+  :host([selected]) .glyph {
+    forced-color-adjust: none;
+    color: HighlightText;
+  }
+
+  :host(:disabled),
+  :host([soft-disabled]) {
+    --_label: GrayText !important;
+    --_leading-icon: GrayText !important;
+    --_trailing-icon: GrayText !important;
+  }
+
+  :host(:disabled) .outline,
+  :host([soft-disabled]) .outline {
+    border-color: GrayText;
+  }
+
+  :host(:disabled[selected]) .surface,
+  :host([soft-disabled][selected]) .surface {
+    background-color: GrayText;
+    color: Canvas;
+    --_leading-icon: Canvas !important;
+  }
+
+  :host(:disabled[selected]) .glyph,
+  :host([soft-disabled][selected]) .glyph {
+    color: Canvas;
+  }
+}

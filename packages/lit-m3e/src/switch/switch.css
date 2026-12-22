@@ -1,0 +1,260 @@
+:host {
+  /* Sideways movement belongs to the handle, vertical scrolling to the page. */
+  touch-action: pan-y;
+}
+
+.root {
+  --_track: token(switch.unselected.track.color);
+  --_outline: token(switch.unselected.track.outline.color);
+  --_handle: token(switch.unselected.handle.color);
+  --_icon: token(switch.unselected.icon.color);
+  --_state-layer: token(switch.unselected.hover.state-layer.color);
+  --_size: token(switch.unselected.handle.width);
+  --_x: 0px;
+
+  position: relative;
+  display: block;
+  inline-size: token(switch.track.width);
+  block-size: token(switch.track.height);
+}
+
+.root.with-icon {
+  --_size: token(switch.with-icon.handle.width);
+}
+
+.root.on {
+  --_track: token(switch.selected.track.color);
+  --_outline: transparent;
+  --_handle: token(switch.selected.handle.color);
+  /* The token says primary. The colour list of the page, its pictures and the kit do not. */
+  --_icon: var(--md-comp-switch-selected-icon-color, token(sys.color.on-primary-container));
+  --_state-layer: token(switch.selected.hover.state-layer.color);
+  --_size: token(switch.selected.handle.width);
+  /* The handle is in the middle of the round end of the track, at both ends. */
+  --_x: calc(token(switch.track.width) - token(switch.track.height));
+}
+
+/* Asked of the host, as in the script and in `core/base.css`. */
+:host(:dir(rtl)) .root.on {
+  --_x: calc(token(switch.track.height) - token(switch.track.width));
+}
+
+/* The parts lie on top of each other: track, state layer, handle. */
+.track,
+.stage {
+  position: absolute;
+  inset: 0;
+  border-radius: token(sys.shape.corner.full);
+}
+
+.track {
+  box-sizing: border-box;
+  border: token(switch.track.outline.width) solid var(--_outline);
+  background: var(--_track) border-box;
+  transition:
+    background-color token(sys.motion.spring.fast.effects),
+    border-color token(sys.motion.spring.fast.effects);
+}
+
+/* The handle never leaves the track, however hard it is thrown. */
+.stage {
+  overflow: clip;
+  outline: 0 solid token(switch.focus.indicator.color);
+  outline-offset: 0;
+}
+
+/* The state layer is larger than the track. */
+.surface {
+  position: absolute;
+  inset-block-start: calc((token(switch.track.height) - token(switch.state-layer.size)) / 2);
+  inset-inline-start: calc((token(switch.track.height) - token(switch.state-layer.size)) / 2);
+  inline-size: token(switch.state-layer.size);
+  block-size: token(switch.state-layer.size);
+  border-radius: 50%;
+  translate: var(--_x);
+}
+
+/* As large as the pressed handle. The visible circle is cut out of it, so that icons keep their size. */
+.handle {
+  position: absolute;
+  inset-block-start: calc((token(switch.track.height) - token(switch.pressed.handle.height)) / 2);
+  inset-inline-start: calc((token(switch.track.height) - token(switch.pressed.handle.width)) / 2);
+  display: grid;
+  place-items: center;
+  inline-size: token(switch.pressed.handle.width);
+  block-size: token(switch.pressed.handle.height);
+  translate: var(--_x);
+}
+
+/* Wider than the handle, which stretches on its way. The rounding makes it a circle at rest. */
+.knob {
+  grid-area: 1 / 1;
+  place-self: stretch;
+  margin-inline: calc((token(switch.pressed.handle.width) - token(switch.track.width)) / 2);
+  background: var(--_handle);
+  clip-path: inset(
+    calc((token(switch.pressed.handle.height) - var(--_size)) / 2)
+      calc((token(switch.track.width) - var(--_size)) / 2) round token(switch.track.width)
+  );
+  transition: background-color token(sys.motion.spring.fast.effects);
+}
+
+.mark {
+  --m3e-icon-size: token(switch.selected.icon.size);
+
+  grid-area: 1 / 1;
+  display: grid;
+  place-items: center;
+  inline-size: token(switch.selected.icon.size);
+  block-size: token(switch.selected.icon.size);
+  color: var(--_icon);
+  opacity: 0;
+  scale: 0;
+  rotate: -90deg;
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects);
+}
+
+.mark.off {
+  rotate: 90deg;
+}
+
+.mark.shown {
+  opacity: 1;
+  scale: 1;
+  rotate: 0deg;
+}
+
+.mark svg,
+::slotted(svg),
+::slotted(img) {
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+/* The built-in check mark keeps its stroke, and draws both arms from the corner. */
+.mark.drawn {
+  scale: 1;
+}
+
+.check {
+  inline-size: 100%;
+  block-size: 100%;
+  background: currentColor;
+  clip-path: polygon(
+    6.37px 12px,
+    5.8px 11.43px,
+    5.94px 9.67px,
+    6.37px 10.1px,
+    7.29px 9.18px,
+    7.43px 10.94px
+  );
+}
+
+.shown .check {
+  clip-path: polygon(
+    6.37px 12px,
+    2.57px 8.2px,
+    3.52px 7.25px,
+    6.37px 10.1px,
+    12.48px 3.98px,
+    13.43px 4.93px
+  );
+}
+
+/* States */
+:host(:state(pressed)) .root {
+  --_size: token(switch.pressed.handle.width);
+}
+
+:host(:focus-visible) .root,
+:host(:state(pressed)) .root {
+  --_handle: token(switch.unselected.focus.handle.color);
+}
+
+:host(:focus-visible) .root.on,
+:host(:state(pressed)) .root.on {
+  --_handle: token(switch.selected.focus.handle.color);
+}
+
+@media (hover: hover) {
+  :host(:hover) .root {
+    --_handle: token(switch.unselected.hover.handle.color);
+  }
+
+  :host(:hover) .root.on {
+    --_handle: token(switch.selected.hover.handle.color);
+  }
+}
+
+/* The focus ring goes around the track, not around the state layer. */
+:host(:focus-visible) .surface {
+  outline-width: 0;
+}
+
+:host(:focus-visible) .stage {
+  outline-width: token(switch.focus.indicator.thickness);
+  outline-offset: token(switch.focus.indicator.offset);
+  transition: outline-offset token(sys.motion.spring.fast.spatial);
+}
+
+:host(:disabled) .root {
+  --_track: token-mix(switch.disabled.unselected.track.color, switch.disabled.track.opacity);
+  --_outline: token-mix(
+    switch.disabled.unselected.track.outline.color,
+    switch.disabled.track.opacity
+  );
+  --_handle: token-mix(
+    switch.disabled.unselected.handle.color,
+    switch.disabled.unselected.handle.opacity
+  );
+  --_icon: token-mix(
+    switch.disabled.unselected.icon.color,
+    switch.disabled.unselected.icon.opacity
+  );
+}
+
+:host(:disabled) .root.on {
+  --_track: token-mix(switch.disabled.selected.track.color, switch.disabled.track.opacity);
+  --_outline: transparent;
+  --_handle: token(switch.disabled.selected.handle.color);
+  --_icon: token-mix(switch.disabled.selected.icon.color, switch.disabled.selected.icon.opacity);
+}
+
+@media (forced-colors: active) {
+  .root.root {
+    --_track: ButtonFace;
+    --_outline: ButtonText;
+    --_handle: ButtonText;
+    --_icon: ButtonFace;
+  }
+
+  .root.root.on {
+    --_track: Highlight;
+    --_outline: Highlight;
+    --_handle: HighlightText;
+    --_icon: Highlight;
+  }
+
+  :host(:disabled) .root.root {
+    --_track: ButtonFace;
+    --_outline: GrayText;
+    --_handle: GrayText;
+    --_icon: ButtonFace;
+  }
+
+  :host(:disabled) .root.root.on {
+    --_track: GrayText;
+    --_handle: ButtonFace;
+    --_icon: GrayText;
+  }
+
+  .root {
+    forced-color-adjust: none;
+  }
+
+  .stage {
+    outline-color: Highlight;
+  }
+}
