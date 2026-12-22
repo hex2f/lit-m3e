@@ -8,6 +8,18 @@ const browsers = (process.env.BROWSERS ?? 'chromium,firefox,webkit').split(',') 
 
 export default defineConfig({
   plugins: [m3eCss()],
+  // Runs at the same time need a cache each.
+  cacheDir: process.env.VITEST_CACHE ?? 'node_modules/.vitest',
+  optimizeDeps: {
+    include: [
+      'axe-core',
+      'lit',
+      'lit/decorators.js',
+      ...['class-map', 'guard', 'if-defined', 'live', 'ref', 'repeat', 'style-map', 'when'].map(
+        (name) => `lit/directives/${name}.js`,
+      ),
+    ],
+  },
   test: {
     include: ['test/**/*.test.ts'],
     browser: {

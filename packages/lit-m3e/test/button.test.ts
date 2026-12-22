@@ -1,8 +1,8 @@
 import { html } from 'lit';
-import { userEvent } from 'vitest/browser';
+import { page, userEvent } from 'vitest/browser';
 import { expect, test, vi } from 'vitest';
 import '../src/button/button.js';
-import { fixture } from './helpers.js';
+import { expectAccessible, fixture } from './helpers.js';
 
 test('renders with token values', async () => {
   const el = await fixture(html`<m3e-button>Save</m3e-button>`);
@@ -95,4 +95,18 @@ test('is a real link with href', async () => {
   expect(a.getAttribute('href')).toBe('#there');
   el.focus();
   expect(el.shadowRoot!.activeElement).toBe(a);
+});
+
+test('is accessible in all variants', async () => {
+  const el = await fixture(
+    html`<div>
+      <m3e-button>Save</m3e-button><m3e-button variant="tonal" toggle selected>Save</m3e-button>
+      <m3e-button variant="elevated">Save</m3e-button
+      ><m3e-button variant="text" disabled>Save</m3e-button>
+      <m3e-button variant="outlined" href="#x">Save</m3e-button>
+    </div>`,
+  );
+  await expectAccessible(el);
+  expect(page.getByRole('button', { name: 'Save', pressed: true }).elements()).toHaveLength(1);
+  expect(page.getByRole('link', { name: 'Save' }).elements()).toHaveLength(1);
 });
