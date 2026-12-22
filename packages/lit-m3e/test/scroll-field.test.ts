@@ -222,33 +222,36 @@ test('scrolls one value for each notch of a mouse wheel', async () => {
   expect(turn(-3), 'the page scrolls on').toBe(false);
 });
 
-// A busy machine can take the speed away from the last moves.
-test('follows a mouse that drags and goes on with its speed', { retry: 2 }, async () => {
+test('follows a mouse that drags and goes on with its speed', async () => {
   const { field, events } = await setup(plain);
   const scroller = part(field, '.scroller');
   const { left, top, width, height } = box(field);
   const x = left + width / 2;
   let y = top + height / 2;
-  const fire = (type: string, target: EventTarget = scroller) =>
-    target.dispatchEvent(
-      new PointerEvent(type, {
-        clientX: x,
-        clientY: y,
-        pointerId: 1,
-        pointerType: 'mouse',
-        isPrimary: true,
-        button: type === 'pointermove' ? -1 : 0,
-        buttons: type === 'pointerup' ? 0 : 1,
-        bubbles: true,
-        composed: true,
-        cancelable: true,
-      }),
-    );
+  let time = performance.now();
+  const fire = (type: string) => {
+    const event = new PointerEvent(type, {
+      clientX: x,
+      clientY: y,
+      pointerId: 1,
+      pointerType: 'mouse',
+      isPrimary: true,
+      button: type === 'pointermove' ? -1 : 0,
+      buttons: type === 'pointerup' ? 0 : 1,
+      bubbles: true,
+      composed: true,
+      cancelable: true,
+    });
+    // The speed of the mouse is that of 60 frames per second, however busy the machine is.
+    Object.defineProperty(event, 'timeStamp', { value: time });
+    scroller.dispatchEvent(event);
+  };
   const before = scroller.scrollTop;
   fire('pointerdown');
   for (let i = 0; i < 8; i++) {
     await frame();
     y -= 10;
+    time += 16;
     fire('pointermove');
   }
   expect(scroller.scrollTop - before).toBeGreaterThan(50);

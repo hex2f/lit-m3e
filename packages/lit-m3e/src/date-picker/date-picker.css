@@ -188,6 +188,11 @@ m3e-calendar {
   min-block-size: 0;
 }
 
+/* It has got a height while the dialog changes its size. */
+.range m3e-calendar[style*='height'] {
+  flex: none;
+}
+
 .full m3e-calendar {
   inline-size: 100%;
 }

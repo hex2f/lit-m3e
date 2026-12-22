@@ -945,7 +945,13 @@ export class M3eTimePicker extends PickerElement {
     const pm = this.draft >= 720;
     // A time outside of the limits can be in the half that is off. Tab then goes to the other one.
     const stop = this.#hasPeriod(pm) ? pm : !pm;
-    return html`<div class="periods" role="radiogroup" @keydown=${this.#periodKey}>
+    const names = [this.#periodName(false), this.#periodName(true)];
+    return html`<div
+      class="periods"
+      role="radiogroup"
+      aria-label=${names.join(' ')}
+      @keydown=${this.#periodKey}
+    >
       ${[false, true].map(
         (value) =>
           html`<button
@@ -957,7 +963,7 @@ export class M3eTimePicker extends PickerElement {
             ?disabled=${this.isDisabled || !this.#hasPeriod(value)}
             @click=${() => this.#setPeriod(value)}
           >
-            <span class="part">${this.#periodName(value)}</span>
+            <span class="part">${names[Number(value)]}</span>
           </button>`,
       )}
     </div>`;

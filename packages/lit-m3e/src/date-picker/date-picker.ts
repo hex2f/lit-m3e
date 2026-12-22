@@ -542,7 +542,11 @@ export class M3eDatePicker extends PickerElement {
   /** The dialog springs to its new size, while one part of it fades out and the other one in. */
   #beginSwitch(dialog: HTMLElement, from: DatePickerMode) {
     const old = dialog.querySelector<HTMLElement>(`[data-mode="${from}"]`);
-    const { offsetWidth: width = 0, offsetHeight: height = 0 } = old ?? {};
+    // It keeps its size, or else the months would lose how far they are scrolled.
+    if (old) {
+      const { offsetWidth, offsetHeight } = old;
+      Object.assign(old.style, { width: `${offsetWidth}px`, height: `${offsetHeight}px` });
+    }
     const sizes = [
       beginTransition(dialog, ['width', 'height']),
       beginTransition(this.header!, ['height', 'min-height']),
@@ -551,7 +555,20 @@ export class M3eDatePicker extends PickerElement {
     const headline = this.header!.querySelector('.headline')!;
     const before = [headline.textContent, dialog.classList.contains('full')].join();
     this.#settle = () => {
-      for (const size of sizes) size({ spring: 'default-spatial' });
+      const part = (mode: DatePickerMode) =>
+        dialog.querySelector<HTMLElement>(`[data-mode="${mode}"]`);
+      const next = part(this.mode);
+      const last = part(from);
+      // The months have their final height from the start, so that they do not scroll meanwhile.
+      const months = this.range && this.mode === 'calendar' ? next : null;
+      if (months && !months.style.height && !isMoving(dialog, 'height'))
+        months.style.height = `${months.offsetHeight}px`;
+      if (next) next.style.width = '';
+      if (next && !months) next.style.height = '';
+      const [resized] = sizes.map((size) => size({ spring: 'default-spatial' }));
+      resized!.finished.then((ended) => {
+        if (ended && months && this.leaving !== 'calendar') months.style.height = '';
+      });
       // The texts stay as they are, unless they change or move to another place.
       const same = before === [headline.textContent, this.#full].join();
       for (const text of this.header!.querySelectorAll(
@@ -559,13 +576,7 @@ export class M3eDatePicker extends PickerElement {
       )) {
         animate(text, { opacity: [0, 1] }, { spring: 'default-effects' });
       }
-      const part = (mode: DatePickerMode) =>
-        dialog.querySelector<HTMLElement>(`[data-mode="${mode}"]`);
-      const next = part(this.mode);
-      const last = part(from);
-      if (last) Object.assign(last.style, { width: `${width}px`, height: `${height}px` });
       if (next) {
-        next.style.width = next.style.height = '';
         const start = isMoving(next, 'opacity') ? null : 0;
         animate(next, { opacity: [start, 1] }, { spring: 'default-effects', essential: true });
       }
@@ -656,11 +667,11 @@ export class M3eDatePicker extends PickerElement {
     const text =
       this.typed.page ??
       this.#text(this.open && !this.#modal ? this.draft : parseSelection(this.value, this.range));
-    const { start } = parseSelection(this.value, this.range);
-    const button =
-      start === null
-        ? strings.chooseDate
-        : `${strings.chooseDate}, ${formatDay(this.#language, start, { dateStyle: 'full' })}`;
+    const { start, end } = parseSelection(this.value, this.range);
+    const chosen = [start, this.range ? end : null]
+      .filter((day) => day !== null)
+      .map((day) => formatDay(this.#language, day, { dateStyle: 'full' }));
+    const button = [strings.chooseDate, chosen.join(' – ')].filter(Boolean).join(', ');
     return html`<m3e-text-field
       class="field"
       autocomplete="off"

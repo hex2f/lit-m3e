@@ -286,6 +286,11 @@ slot[name='actions'] {
   border-end-end-radius: 20px;
 }
 
+/* A little below the next part. Between cells of 52.3px there would be a thin line. */
+.cell.band:not(.to, :last-child)::before {
+  inset-inline-end: -0.5px;
+}
+
 /* From one week to the next it runs through to the edge of the container. */
 .cell:first-child:not(.from)::before {
   inset-inline-start: calc(-1 * var(--_side));

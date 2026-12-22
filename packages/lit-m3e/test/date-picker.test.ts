@@ -557,6 +557,9 @@ type Field = HTMLElement & { value: string; error: boolean };
 const field = (picker: Element) => part(picker, '.field') as Field;
 const control = (picker: Element) => part(field(picker), 'input');
 const icon = (picker: Element) => part(picker, '.field m3e-icon-button');
+/** What the header says, without the line breaks of the template. */
+const headline = (picker: Element) =>
+  part(picker, '.headline').textContent.trim().replace(/\s+/g, ' ');
 const calendarOf = (picker: Element) => part(picker, 'm3e-calendar') as M3eCalendar;
 const button = (picker: Element, name: string) =>
   [...picker.shadowRoot!.querySelectorAll('m3e-button')].find(
@@ -781,6 +784,20 @@ describe('date picker', () => {
     }
   });
 
+  test('keeps the buttons at the bottom while the height changes', async () => {
+    const { picker } = await open({ value: '2026-08-17' });
+    const container = part(part(picker, 'm3e-picker-popup'), '.container');
+    const actions = part(picker, '.actions');
+    const before = box(container).height;
+    const gaps = new Set<number>();
+    arrow(calendarOf(picker), 'Next month').click();
+    await until(() => {
+      gaps.add(Math.round(box(container).bottom - box(actions).bottom));
+      return Math.abs(box(container).height - before + 48) < 0.1;
+    });
+    expect([...gaps]).toEqual([0]);
+  });
+
   test('says what is wrong with a typed date', async () => {
     const { root, picker, events } = await setup(html`
       <m3e-date-picker label="Day" value="2026-08-17" min="2026-08-01"></m3e-date-picker>
@@ -830,7 +847,7 @@ describe('date picker', () => {
     const header = part(picker, '.header');
     expect([box(dialog).width, box(dialog).height]).toEqual([360, 524]);
     expect([box(header).width, box(header).height]).toEqual([360, 120]);
-    expect(part(picker, '.headline').textContent).toBe('Thu, Sep 17');
+    expect(headline(picker)).toBe('Thu, Sep 17');
     await userEvent.keyboard('{ArrowRight}{Enter}');
     await until(() => !picker.open);
     expect(events).toEqual(['input:2026-09-18', 'change:2026-09-18']);
@@ -888,11 +905,11 @@ describe('date picker', () => {
     });
     const dialog = part(picker, '.dialog');
     expect([box(dialog).width, box(dialog).height]).toEqual([360, 696]);
-    expect(part(picker, '.headline').textContent).toBe('Aug 17 – Aug 23');
+    expect(headline(picker)).toBe('Aug 17 – Aug 23');
     await expectAccessible(root);
     await userEvent.click(date(calendarOf(picker), '2026-08-12'));
     await settled();
-    expect(part(picker, '.headline').textContent).toBe('Aug 12 – End');
+    expect(headline(picker)).toBe('Aug 12 – End');
     button(picker, 'OK').click();
     expect(picker.open, 'half a range is not enough').toBe(true);
     await userEvent.click(date(calendarOf(picker), '2026-08-14'));
@@ -921,24 +938,53 @@ describe('date picker', () => {
 
   test('fills a small window for a range', async () => {
     await page.viewport(360, 700);
-    const { root, picker, events } = await open({
+    const { root, picker } = await open({
       variant: 'auto',
       range: true,
       value: '2026-12-28/2027-01-03',
     });
     const { left, top, width, height } = box(part(picker, '.dialog'));
     expect([left, top, width, height]).toEqual([0, 0, 360, 700]);
-    expect(part(picker, '.headline').textContent).toBe('Dec 28, 2026 – Jan 3, 2027');
+    expect(headline(picker)).toBe('Dec 28, 2026 – Jan 3, 2027');
+    expect(icon(picker).ariaLabel).toBe(
+      'Choose date, Monday, December 28, 2026 – Sunday, January 3, 2027',
+    );
     await expectAccessible(root);
-    await userEvent.click(page.getByRole('button', { name: 'Switch to text input' }));
+    await userEvent.click(button(picker, 'Save'));
+    expect(picker.open).toBe(false);
+  });
+
+  test('leaves the full window for text fields, and the months keep their place', async () => {
+    await page.viewport(360, 700);
+    const { picker, events } = await open({
+      variant: 'auto',
+      range: true,
+      value: '2026-08-17/2026-08-23',
+    });
+    const august = () => {
+      const { shadowRoot } = calendarOf(picker);
+      const month = shadowRoot!.querySelector(`[data-month="${2026 * 12 + 7}"]`)!;
+      return Math.round(box(month).top - box(shadowRoot!.querySelector('.scroller')!).top);
+    };
+    expect(august()).toBe(0);
+    part(picker, '.switch').click();
+    await settled();
+    expect(august(), 'while it fades').toBe(0);
     await atRest(picker);
+    const { left, top, width } = box(part(picker, '.dialog'));
+    expect([left, top, width]).toEqual([16, 16, 328]);
+    expect(headline(picker)).toBe('Aug 17 – Aug 23');
+    part(picker, '.switch').click();
+    await atRest(picker);
+    expect(box(part(picker, '.dialog'))).toMatchObject({ top: 0, width: 360, height: 700 });
+    expect(august(), 'and back').toBe(0);
+    part(picker, '.switch').click();
+    await atRest(picker);
+    events.length = 0;
     dialogField(picker, 'end').focus();
     await type('1/5/2027');
-    await userEvent.click(button(picker, 'Save'));
-    expect(events.slice(1)).toEqual([
-      'input:2026-12-28/2027-01-05',
-      'change:2026-12-28/2027-01-05',
-    ]);
+    await userEvent.click(button(picker, 'OK'));
+    expect(events).toEqual(['input:2026-08-17/2027-01-05', 'change:2026-08-17/2027-01-05']);
   });
 
   test('changes its size without jumps, also when interrupted', async () => {
