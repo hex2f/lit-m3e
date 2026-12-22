@@ -3,6 +3,7 @@
 //
 //   node apps/docs/scripts/shot.mjs button                          all demos of the page
 //   node apps/docs/scripts/shot.mjs button --demo 3 --theme dark    one demo
+//   node apps/docs/scripts/shot.mjs /components/button               the page of the docs around them
 //
 // Filmstrip of a motion, 10× slowed down so that each frame is exact (Chromium only):
 //
@@ -42,6 +43,7 @@ const server = await createServer({
 await server.listen();
 const { port } = server.httpServer.address();
 
+// Git Bash turns a leading slash into a Windows path.
 const query = new URLSearchParams({ bare: name });
 for (const key of ['demo', 'theme', 'dir', 'palette', 'contrast', 'motion', 'lang']) {
   if (options[key]) query.set(key, options[key]);
@@ -56,11 +58,18 @@ const page = await browser.newPage({
 });
 page.on(
   'console',
-  (m) => ['error', 'warning'].includes(m.type()) && !m.text().includes('dev mode') && console.log(`[${m.type()}]`, m.text()),
+  (m) =>
+    ['error', 'warning'].includes(m.type()) &&
+    !m.text().includes('dev mode') &&
+    console.log(`[${m.type()}]`, m.text()),
 );
 page.on('pageerror', (e) => console.log('[error]', e.stack ?? e.message));
 
-const out = resolve(docs, '../../.context', `${options.out ?? `shot-${name}`}.png`);
+const out = resolve(
+  docs,
+  '../../.context',
+  `${options.out ?? `shot-${name.replaceAll('/', '-')}`}.png`,
+);
 mkdirSync(dirname(out), { recursive: true });
 
 async function act(actions, slow = 1) {
@@ -101,7 +110,7 @@ async function act(actions, slow = 1) {
 }
 
 try {
-  await page.goto(`http://localhost:${port}/?${query}`);
+  await page.goto(`http://localhost:${port}${name.startsWith('/') ? name : `/?${query}`}`);
   await page.waitForSelector('html[data-ready]', { timeout: 30000 });
   await page.waitForTimeout(150);
   const clip = async () => {

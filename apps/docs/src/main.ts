@@ -13,5 +13,3 @@ if (params.has('motion')) root.dataset.motion = params.get('motion')!;
 
 if (params.has('bare')) await import('./bare.js');
 else await import('./site.js');
-
-export {};

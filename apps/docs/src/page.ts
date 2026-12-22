@@ -1,5 +1,11 @@
 import { html, type TemplateResult } from 'lit';
 
+/** Code, and the same as highlighted HTML. */
+export interface Code {
+  text: string;
+  html: string;
+}
+
 export interface Demo {
   title: string;
   /** What to look at, or when to use it. Markdown is not supported. */
@@ -10,6 +16,8 @@ export interface Demo {
   layout?: 'row' | 'column';
   /** Do not show the code, for demos that are not about it. */
   hideCode?: boolean;
+  /** The source of `content`. Filled in by the build. */
+  source?: Code;
 }
 
 export interface Page {
@@ -31,26 +39,41 @@ export interface Page {
   demos: Demo[];
 }
 
+/** A text with live examples in between. */
+export interface Guide {
+  title: string;
+  summary: string;
+  /** Place in the list. */
+  order: number;
+  body: () => TemplateResult;
+}
+
 /** Define a page. For the types only. */
-export const page = (definition: Page) => definition;
+export function page(definition: Page): Page;
+export function page(definition: Guide): Guide;
+export function page(definition: Page | Guide) {
+  return definition;
+}
+
+/** Highlighted code. The build replaces each call with its result, so it has to be plain text. */
+export function snippet(
+  _lang: 'html' | 'css' | 'ts' | 'tsx' | 'svelte' | 'vue' | 'sh' | 'angular-ts',
+  _text: string,
+): Code {
+  throw new Error('The docs plugin is missing');
+}
 
 const pages = import.meta.glob<{ default: Page }>('./pages/*.ts');
-
-export const pageNames = Object.keys(pages).map((path) => /([\w-]+)\.ts$/.exec(path)![1]!);
+const guides = import.meta.glob<{ default: Guide }>('./guides/*.ts');
 
 export async function loadPage(name: string): Promise<Page | null> {
   const load = pages[`./pages/${name}.ts`];
   return load ? (await load()).default : null;
 }
 
-/** The source of a template, as someone would write it. */
-export function codeOf({ strings }: TemplateResult): string {
-  const lines = strings
-    .join('…')
-    .replace(/^\n+|\s+$/g, '')
-    .split('\n');
-  const indent = Math.min(...lines.filter((l) => l.trim()).map((l) => /^ */.exec(l)![0].length));
-  return lines.map((line) => line.slice(indent)).join('\n');
+export async function loadGuide(name: string): Promise<Guide | null> {
+  const load = guides[`./guides/${name}.ts`];
+  return load ? (await load()).default : null;
 }
 
 export const demoTemplate = (demo: Demo, bare = false) =>

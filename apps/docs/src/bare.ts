@@ -23,4 +23,3 @@ root();
 function root() {
   document.documentElement.dataset.ready = '';
 }
-export {};
