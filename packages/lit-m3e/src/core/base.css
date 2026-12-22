@@ -1,0 +1,15 @@
+/* Shared by every element. */
+:host {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:host([hidden]) {
+  display: none !important;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}

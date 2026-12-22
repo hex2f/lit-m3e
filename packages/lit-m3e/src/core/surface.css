@@ -1,0 +1,75 @@
+/*
+ * The interactive surface: container, state layer, ripple and focus ring.
+ *
+ *   ::before  state layer (hover, focus, drag)
+ *   ::after   ripple, animated by PressController
+ *
+ * Both sit between the container colour and the content, as in the state layer spec.
+ * A component sets the colour with --_state-layer. It defaults to the content colour.
+ */
+.surface {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  outline: 0 solid token(sys.color.secondary);
+  outline-offset: 0;
+}
+
+.surface::before,
+.surface::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  background: var(--_state-layer, currentColor);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.surface::before {
+  inset: 0;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+.surface::after {
+  /* PressController sets the diameter, and moves and scales the circle. */
+  inset-block-start: calc(50% - var(--_ripple, 0px) / 2);
+  left: calc(50% - var(--_ripple, 0px) / 2);
+  inline-size: var(--_ripple, 0);
+  block-size: var(--_ripple, 0);
+  border-radius: 50%;
+}
+
+@media (hover: hover) {
+  :host(:hover) .surface::before {
+    opacity: token(sys.state.hover.state-layer-opacity);
+  }
+}
+
+:host(:focus-visible) .surface::before,
+.surface:focus-visible::before {
+  opacity: token(sys.state.focus.state-layer-opacity);
+}
+
+:host(:state(dragged)) .surface::before {
+  opacity: token(sys.state.dragged.state-layer-opacity);
+}
+
+:host(:focus-visible) .surface,
+.surface:focus-visible {
+  outline-width: token(sys.state.focus-indicator.thickness);
+  outline-offset: var(--_focus-offset, token(sys.state.focus-indicator.outer-offset));
+  transition: outline-offset token(sys.motion.spring.fast.spatial);
+}
+
+:host(:disabled) .surface::before,
+:host(:disabled) .surface::after,
+:host([soft-disabled]) .surface::before,
+:host([soft-disabled]) .surface::after {
+  display: none;
+}
+
+@media (forced-colors: active) {
+  .surface {
+    outline-color: Highlight;
+  }
+}

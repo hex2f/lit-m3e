@@ -1,0 +1,245 @@
+:host {
+  --_height: token(button.small.container.height);
+  --_padding: token(button.small.leading-space);
+  --_gap: token(button.small.icon-label-space);
+  --_icon-size: token(button.small.icon.size);
+  --_round: token(button.small.container.shape.round);
+  --_square: token(button.small.container.shape.square);
+  --_pressed: token(button.small.pressed.container.shape);
+  --_selected-round: token(button.small.selected.container.shape.round);
+  --_selected-square: token(button.small.selected.container.shape.square);
+  --_outline-width: token(button.small.outlined.outline.width);
+
+  --_shape: var(--_round);
+  --_container: token(button.filled.container.color);
+  --_content: token(button.filled.label-text.color);
+  --_icon: token(button.filled.icon.color);
+  --_elevation: token(button.filled.container.elevation);
+  --_hover-elevation: token(button.filled.hovered.container.elevation);
+  --_outline: transparent;
+}
+
+.surface {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--_gap);
+  min-block-size: var(--_height);
+  padding-inline: var(--_padding);
+  border-radius: var(--_shape);
+  background-color: var(--_container);
+  color: var(--_content);
+  box-shadow: var(--_elevation);
+  typescale: token(button.small.label-text);
+  text-align: center;
+  white-space: nowrap;
+  transition:
+    background-color token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects),
+    box-shadow token(sys.motion.spring.default.effects);
+}
+
+::slotted([slot='icon']),
+::slotted([slot='selected-icon']) {
+  --m3e-icon-size: var(--_icon-size);
+  flex: none;
+  inline-size: var(--_icon-size);
+  block-size: var(--_icon-size);
+  color: var(--_icon);
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+/* Sizes */
+:host([size='xs']) {
+  --_height: token(button.xsmall.container.height);
+  --_padding: token(button.xsmall.leading-space);
+  --_gap: token(button.xsmall.icon-label-space);
+  --_icon-size: token(button.xsmall.icon.size);
+  --_round: token(button.xsmall.container.shape.round);
+  --_square: token(button.xsmall.container.shape.square);
+  --_pressed: token(button.xsmall.pressed.container.shape);
+  --_selected-round: token(button.xsmall.selected.container.shape.round);
+  --_selected-square: token(button.xsmall.selected.container.shape.square);
+  --_outline-width: token(button.xsmall.outlined.outline.width);
+}
+
+:host([size='xs']) .surface {
+  typescale: token(button.xsmall.label-text);
+}
+
+:host([size='m']) {
+  --_height: token(button.medium.container.height);
+  --_padding: token(button.medium.leading-space);
+  --_gap: token(button.medium.icon-label-space);
+  --_icon-size: token(button.medium.icon.size);
+  --_round: token(button.medium.container.shape.round);
+  --_square: token(button.medium.container.shape.square);
+  --_pressed: token(button.medium.pressed.container.shape);
+  --_selected-round: token(button.medium.selected.container.shape.round);
+  --_selected-square: token(button.medium.selected.container.shape.square);
+  --_outline-width: token(button.medium.outlined.outline.width);
+}
+
+:host([size='m']) .surface {
+  typescale: token(button.medium.label-text);
+}
+
+:host([size='l']) {
+  --_height: token(button.large.container.height);
+  --_padding: token(button.large.leading-space);
+  --_gap: token(button.large.icon-label-space);
+  --_icon-size: token(button.large.icon.size);
+  --_round: token(button.large.container.shape.round);
+  --_square: token(button.large.container.shape.square);
+  --_pressed: token(button.large.pressed.container.shape);
+  --_selected-round: token(button.large.selected.container.shape.round);
+  --_selected-square: token(button.large.selected.container.shape.square);
+  --_outline-width: token(button.large.outlined.outline.width);
+}
+
+:host([size='l']) .surface {
+  typescale: token(button.large.label-text);
+}
+
+:host([size='xl']) {
+  --_height: token(button.xlarge.container.height);
+  --_padding: token(button.xlarge.leading-space);
+  --_gap: token(button.xlarge.icon-label-space);
+  --_icon-size: token(button.xlarge.icon.size);
+  --_round: token(button.xlarge.container.shape.round);
+  --_square: token(button.xlarge.container.shape.square);
+  --_pressed: token(button.xlarge.pressed.container.shape);
+  --_selected-round: token(button.xlarge.selected.container.shape.round);
+  --_selected-square: token(button.xlarge.selected.container.shape.square);
+  --_outline-width: token(button.xlarge.outlined.outline.width);
+}
+
+:host([size='xl']) .surface {
+  typescale: token(button.xlarge.label-text);
+}
+
+/* Colour styles. Filled is the default, set above. */
+:host([toggle]) {
+  --_container: token(button.filled.unselected.container.color);
+  --_content: token(button.filled.unselected.label-text.color);
+  --_icon: token(button.filled.unselected.icon.color);
+}
+
+:host([toggle][selected]) {
+  --_container: token(button.filled.selected.container.color);
+  --_content: token(button.filled.selected.label-text.color);
+  --_icon: token(button.filled.selected.icon.color);
+}
+
+:host([variant='tonal']) {
+  --_container: token(button.tonal.container.color);
+  --_content: token(button.tonal.label-text.color);
+  --_icon: token(button.tonal.icon.color);
+  --_elevation: token(button.tonal.container.elevation);
+  --_hover-elevation: token(button.tonal.hovered.container.elevation);
+}
+
+:host([variant='tonal'][toggle][selected]) {
+  --_container: token(button.tonal.selected.container.color);
+  --_content: token(button.tonal.selected.label-text.color);
+  --_icon: token(button.tonal.selected.icon.color);
+}
+
+:host([variant='elevated']) {
+  --_container: token(button.elevated.container.color);
+  --_content: token(button.elevated.label-text.color);
+  --_icon: token(button.elevated.icon.color);
+  --_elevation: token(button.elevated.container.elevation);
+  --_hover-elevation: token(button.elevated.hovered.container.elevation);
+}
+
+:host([variant='elevated'][toggle][selected]) {
+  --_container: token(button.elevated.selected.container.color);
+  --_content: token(button.elevated.selected.label-text.color);
+  --_icon: token(button.elevated.selected.icon.color);
+}
+
+:host([variant='outlined']) {
+  --_container: transparent;
+  --_content: token(button.outlined.label-text.color);
+  --_icon: token(button.outlined.icon.color);
+  --_elevation: none;
+  --_hover-elevation: none;
+  --_outline: token(button.outlined.outline.color);
+}
+
+:host([variant='outlined'][toggle][selected]) {
+  --_container: token(button.outlined.selected.container.color);
+  --_content: token(button.outlined.selected.label-text.color);
+  --_icon: token(button.outlined.selected.icon.color);
+  --_outline: transparent;
+}
+
+:host([variant='text']) {
+  --_container: transparent;
+  --_content: token(button.text.label-text.color);
+  --_icon: token(button.text.icon.color);
+  --_elevation: none;
+  --_hover-elevation: none;
+}
+
+/* The outline lies inside the container, on top of the state layer, and takes no space. */
+:host([variant='outlined']) .surface {
+  box-shadow: inset 0 0 0 var(--_outline-width) var(--_outline);
+}
+
+/* Shape. The pressed shape wins over all others. */
+:host([shape='square']) {
+  --_shape: var(--_square);
+}
+
+:host([toggle][selected]) {
+  --_shape: var(--_selected-round);
+}
+
+:host([toggle][selected][shape='square']) {
+  --_shape: var(--_selected-square);
+}
+
+:host(:state(pressed)) {
+  --_shape: var(--_pressed) !important;
+}
+
+/* States */
+@media (hover: hover) {
+  :host(:hover:not(:state(pressed))) {
+    --_elevation: var(--_hover-elevation);
+  }
+}
+
+:host(:disabled),
+:host([soft-disabled]) {
+  --_container: token-mix(
+    button.disabled.container.color,
+    button.disabled.container.opacity
+  ) !important;
+  --_content: token-mix(
+    button.disabled.label-text.color,
+    button.disabled.label-text.opacity
+  ) !important;
+  --_icon: token-mix(button.disabled.icon.color, button.disabled.icon.opacity) !important;
+  --_elevation: token(button.disabled.container.elevation) !important;
+}
+
+@media (forced-colors: active) {
+  .surface {
+    border: 1px solid ButtonBorder;
+  }
+
+  :host([toggle][selected]) .surface {
+    forced-color-adjust: none;
+    background-color: Highlight;
+    color: HighlightText;
+  }
+
+  :host(:disabled) .surface,
+  :host([soft-disabled]) .surface {
+    border-color: GrayText;
+    color: GrayText;
+  }
+}
