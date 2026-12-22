@@ -1,0 +1,217 @@
+:host {
+  --_size: token(extended-fab.small.container.height);
+  --_shape: token(extended-fab.small.container.shape);
+  --_icon-size: token(extended-fab.small.icon.size);
+  --_start: token(extended-fab.small.leading-space);
+  --_end: token(extended-fab.small.trailing-space);
+  --_gap: token(extended-fab.small.icon-label-space);
+
+  --_container: token(fab.primary-container.container.color);
+  --_content: token(fab.primary-container.icon.color);
+  --_elevation: token(fab.primary-container.container.elevation);
+  --_hover-elevation: token(fab.primary-container.hovered.container.elevation);
+
+  /* While it leaves it can still be seen, but not used. */
+  transition: visibility token(sys.motion.spring.fast.effects);
+}
+
+.surface {
+  display: flex;
+  flex: none;
+  inline-size: var(--_size);
+  block-size: var(--_size);
+  border-radius: var(--_shape);
+  background-color: var(--_container);
+  color: var(--_content);
+  box-shadow: var(--_elevation);
+  transform-origin: var(--m3e-fab-origin, right bottom);
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    background-color token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects),
+    box-shadow token(sys.motion.spring.default.effects);
+}
+
+:host(:dir(rtl)) .surface {
+  transform-origin: var(--m3e-fab-origin, left bottom);
+}
+
+/* The extended FAB. Its content hangs on the trailing edge, also while the width swings. */
+.surface:has(.wide) {
+  justify-content: flex-end;
+  inline-size: auto;
+}
+
+/* It is always as wide as in the extended FAB. Without a label the end is cut off. */
+.content {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: var(--_gap);
+  padding-inline: calc((var(--_size) - var(--_icon-size)) / 2) var(--_end);
+  white-space: nowrap;
+  typescale: token(extended-fab.small.label-text);
+}
+
+/* The smallest width is from the guidelines. */
+.content.wide {
+  min-inline-size: 80px;
+  padding-inline-start: var(--_start);
+}
+
+/* Only an icon. It is in the centre at any size, also while the size changes. */
+.content.bare {
+  flex: 1;
+  padding: 0;
+}
+
+.label {
+  opacity: 0;
+}
+
+.wide .label {
+  opacity: 1;
+}
+
+/* Icons are styled through their slot, so that they keep their own transitions. */
+slot[name='icon'] {
+  --m3e-icon-size: var(--_icon-size);
+  --m3e-icon-fill: 1;
+}
+
+::slotted(svg),
+::slotted(img) {
+  flex: none;
+  inline-size: var(--_icon-size);
+  block-size: var(--_icon-size);
+}
+
+/* Sizes */
+:host([size='m']) {
+  --_size: token(extended-fab.medium.container.height);
+  --_shape: token(extended-fab.medium.container.shape);
+  --_icon-size: token(extended-fab.medium.icon.size);
+  --_start: token(extended-fab.medium.leading-space);
+  --_end: token(extended-fab.medium.trailing-space);
+  --_gap: token(extended-fab.medium.icon-label-space);
+}
+
+:host([size='m']) .content {
+  typescale: token(extended-fab.medium.label-text);
+}
+
+:host([size='l']) {
+  --_size: token(extended-fab.large.container.height);
+  --_shape: token(extended-fab.large.container.shape);
+  --_icon-size: token(extended-fab.large.icon.size);
+  --_start: token(extended-fab.large.leading-space);
+  --_end: token(extended-fab.large.trailing-space);
+  --_gap: token(extended-fab.large.icon-label-space);
+}
+
+:host([size='l']) .content {
+  typescale: token(extended-fab.large.label-text);
+}
+
+/* Colour styles */
+:host([variant='secondary-container']) {
+  --_container: token(fab.secondary-container.container.color);
+  --_content: token(fab.secondary-container.icon.color);
+}
+
+:host([variant='tertiary-container']) {
+  --_container: token(fab.tertiary-container.container.color);
+  --_content: token(fab.tertiary-container.icon.color);
+}
+
+:host([variant='primary']) {
+  --_container: token(fab.primary.container.color);
+  --_content: token(fab.primary.icon.color);
+}
+
+:host([variant='secondary']) {
+  --_container: token(fab.secondary.container.color);
+  --_content: token(fab.secondary.icon.color);
+}
+
+:host([variant='tertiary']) {
+  --_container: token(fab.tertiary.container.color);
+  --_content: token(fab.tertiary.icon.color);
+}
+
+:host([lowered]) {
+  --_elevation: token(fab.primary.lowered.container.elevation);
+  --_hover-elevation: token(fab.primary.lowered.hover.container.elevation);
+}
+
+@media (hover: hover) {
+  :host(:hover:not(:state(pressed))) .surface {
+    box-shadow: var(--_hover-elevation);
+  }
+}
+
+/*
+ * Off the screen: small, nearly a circle, in its corner. The icon shrinks less than the container.
+ * The values are measured in the films of the guidelines.
+ */
+:host([exited]) {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+:host([exited]) .surface {
+  scale: 0.4;
+  border-radius: calc(var(--_shape) * 2);
+  opacity: 0;
+}
+
+:host([exited]) .content {
+  scale: 1.5;
+}
+
+/* The extended FAB gets narrower instead. */
+:host([exited]) .surface:has(.wide) {
+  scale: none;
+  border-radius: var(--_shape);
+}
+
+:host([exited]) .content.wide {
+  scale: none;
+}
+
+/* It only fades, and would jump to the small size first. */
+@media (prefers-reduced-motion: reduce) {
+  :host([exited]) .surface {
+    scale: none;
+    border-radius: var(--_shape);
+  }
+
+  :host([exited]) .content {
+    scale: none;
+  }
+}
+
+/* The guidelines have no disabled FAB. If it is disabled anyway, it looks like a disabled button. */
+:host(:disabled) .surface,
+:host([soft-disabled]) .surface {
+  --_container: token-mix(sys.color.on-surface, 0.1);
+  --_content: token-mix(sys.color.on-surface, 0.38);
+  box-shadow: none;
+}
+
+@media (forced-colors: active) {
+  .surface {
+    border: 1px solid ButtonBorder;
+  }
+
+  .content {
+    margin-inline-end: -1px;
+  }
+
+  :host(:disabled) .surface,
+  :host([soft-disabled]) .surface {
+    border-color: GrayText;
+    color: GrayText;
+  }
+}
