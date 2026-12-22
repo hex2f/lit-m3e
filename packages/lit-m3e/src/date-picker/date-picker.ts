@@ -44,7 +44,7 @@ export { M3eCalendar, type CalendarLayout, type CalendarView } from './calendar.
 
 export type DatePickerVariant = 'docked' | 'modal' | 'auto';
 export type DatePickerMode = 'calendar' | 'input';
-export type DatePickerFullScreen = 'auto' | 'always' | 'never';
+export type DatePickerFullscreen = 'auto' | 'always' | 'never';
 
 /** The text fields: the one on the page, and the ones in the dialog. */
 type Field = 'page' | 'start' | 'end';
@@ -108,7 +108,7 @@ export class M3eDatePicker extends PickerElement {
    * Let the dialog fill the window. `auto` does it for the calendar of a range in compact windows,
    * and not for the text fields.
    */
-  @property({ ...option, attribute: 'full-screen' }) fullScreen: DatePickerFullScreen = 'auto';
+  @property(option) fullscreen: DatePickerFullscreen = 'auto';
 
   /** First date that can be chosen. */
   @property({ useDefault: true }) min = '';
@@ -129,10 +129,10 @@ export class M3eDatePicker extends PickerElement {
   @property({ attribute: 'dialog-label' }) dialogLabel = '';
 
   /** Label of the first text field in the dialog. */
-  @property({ attribute: 'start-label' }) startLabel = '';
+  @property({ attribute: 'label-start' }) labelStart = '';
 
   /** Label of the second text field in the dialog, for a range. */
-  @property({ attribute: 'end-label' }) endLabel = '';
+  @property({ attribute: 'label-end' }) labelEnd = '';
 
   /** Text below the field. Default: the format, such as MM/DD/YYYY. */
   @property({ attribute: 'supporting-text' }) supportingText = '';
@@ -377,7 +377,7 @@ export class M3eDatePicker extends PickerElement {
 
   get #full() {
     if (!this.#modal) return false;
-    if (this.fullScreen !== 'auto') return this.fullScreen === 'always';
+    if (this.fullscreen !== 'auto') return this.fullscreen === 'always';
     return this.range && this.compact && this.mode === 'calendar';
   }
 
@@ -868,8 +868,8 @@ export class M3eDatePicker extends PickerElement {
       class="inputs ${this.leaving === 'input' ? 'leaving' : ''}"
       ?inert=${this.leaving === 'input'}
     >
-      ${field('start', start, this.startLabel || (this.range ? strings.startDate : strings.date))}
-      ${this.range ? field('end', end, this.endLabel || strings.endDate) : nothing}
+      ${field('start', start, this.labelStart || (this.range ? strings.startDate : strings.date))}
+      ${this.range ? field('end', end, this.labelEnd || strings.endDate) : nothing}
     </div>`;
   }
 }

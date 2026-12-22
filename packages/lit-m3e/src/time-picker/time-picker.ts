@@ -26,8 +26,8 @@ import '../scroll-field/scroll-field.js';
 import type { M3eScrollField } from '../scroll-field/scroll-field.js';
 import styles from './time-picker.css';
 
-export type TimePickerVariant = 'scroll' | 'input' | 'dial';
-export type TimePickerPresentation = 'inline' | 'docked' | 'modal';
+export type TimePickerMode = 'scroll' | 'input' | 'dial';
+export type TimePickerVariant = 'inline' | 'docked' | 'modal';
 export type TimePickerOrientation = 'auto' | 'vertical' | 'horizontal';
 export type TimePickerHourCycle = 'auto' | 'h12' | 'h23';
 
@@ -73,7 +73,7 @@ const mod = (a: number, n: number) => ((a % n) + n) % n;
  * Lets people choose an hour and a minute: by scrolling, by typing or on a dial. A button switches
  * to typing and back.
  *
- * Best on the page itself, with the content around it in view. With `presentation` it opens in a
+ * Best on the page itself, with the content around it in view. With another `variant` it opens in a
  * popup or a dialog instead, from its `anchor` or with `show()`. The value then changes with OK.
  *
  * On the dial the arrow keys go through the numbers, and with Shift through single minutes.
@@ -82,7 +82,7 @@ const mod = (a: number, n: number) => ((a % n) + n) % n;
  * @fires change - A time was chosen. In a dialog it can be cancelled, which keeps it open.
  * @fires tick - Another number passes while the user scrolls or turns the hand. For a sound, or for
  * `navigator.vibrate()`.
- * @fires variantchange - The user switched between typing and the other variant.
+ * @fires modechange - The user switched between typing and the other mode.
  * @fires open - The dialog opens.
  * @fires opened - The dialog is open.
  * @fires close - The dialog closes. Cancel it to keep it open, if the user closes it.
@@ -100,14 +100,14 @@ export class M3eTimePicker extends PickerElement {
   @property({ useDefault: true }) value = '';
 
   /** How the time is chosen. The dial needs a lot of room and belongs into a dialog. */
-  @property(option) variant: TimePickerVariant = 'scroll';
+  @property(option) mode: TimePickerMode = 'scroll';
 
   /**
    * - `inline`: on the page
    * - `docked`: in a popup next to the anchor
    * - `modal`: in a dialog
    */
-  @property(option) presentation: TimePickerPresentation = 'inline';
+  @property(option) variant: TimePickerVariant = 'inline';
 
   /** 12 hours with AM and PM, or 24 hours. Default: what the language uses. */
   @property({ ...option, attribute: 'hour-cycle' }) hourCycle: TimePickerHourCycle = 'auto';
@@ -146,7 +146,7 @@ export class M3eTimePicker extends PickerElement {
   /** The value that the user has just picked. Another one comes from a script. */
   #picked: string | null = null;
   /** What the toggle returns to from typing. */
-  #home: Exclude<TimePickerVariant, 'input'> | null = null;
+  #home: Exclude<TimePickerMode, 'input'> | null = null;
   #layout = '';
   /** The last update gave what a server renders. */
   #wasServed = false;
@@ -189,7 +189,7 @@ export class M3eTimePicker extends PickerElement {
   }
 
   protected override validate() {
-    if (this.presentation === 'inline' && this.#badInput()) {
+    if (this.variant === 'inline' && this.#badInput()) {
       return { flags: { badInput: true }, message: this.#badInput()! };
     }
     const time = parseTime(this.value);
@@ -293,7 +293,7 @@ export class M3eTimePicker extends PickerElement {
     this.draft = time;
     this.#touched = true;
     this.problem = '';
-    if (this.presentation !== 'inline') return;
+    if (this.variant !== 'inline') return;
     const value = formatTime(time);
     this.#picked = this.value = value;
     if (changed) this.emit('input');
@@ -303,7 +303,7 @@ export class M3eTimePicker extends PickerElement {
   #committed = '';
 
   #commit() {
-    if (this.presentation !== 'inline' || this.value === this.#committed) return;
+    if (this.variant !== 'inline' || this.value === this.#committed) return;
     this.#committed = this.value;
     this.emit('change');
   }
@@ -367,7 +367,7 @@ export class M3eTimePicker extends PickerElement {
   }
 
   readonly #fieldBlur = () => {
-    if (this.variant === 'input') this.#checkTyped();
+    if (this.mode === 'input') this.#checkTyped();
   };
 
   readonly #filled = (event: Event) => {
@@ -384,7 +384,7 @@ export class M3eTimePicker extends PickerElement {
     } else if (this.#twelve && /^[ap]$/i.test(key)) {
       event.preventDefault();
       this.#setPeriod(key.toLowerCase() === 'p');
-    } else if (key === 'Enter' && this.presentation !== 'inline' && this.variant === 'input') {
+    } else if (key === 'Enter' && this.variant !== 'inline' && this.mode === 'input') {
       event.preventDefault();
       this.#confirm();
     }
@@ -407,22 +407,22 @@ export class M3eTimePicker extends PickerElement {
   readonly #toggle = () => {
     const before = this.#shown;
     if (before === 'input') {
-      this.variant = this.#home ?? (this.presentation === 'inline' ? 'scroll' : 'dial');
+      this.mode = this.#home ?? (this.variant === 'inline' ? 'scroll' : 'dial');
       // What was typed wrong is gone.
       this.problem = '';
       this.active = 'hour';
     } else {
-      this.variant = 'input';
+      this.mode = 'input';
       this.#focusNext = 'hour';
     }
-    this.emit('variantchange');
+    this.emit('modechange');
   };
 
   // Dial ------------------------------------------------------------------------------------------
 
   /** What is really shown: the dial needs room. */
-  get #shown(): TimePickerVariant {
-    return this.variant === 'dial' && this.room === 'none' ? 'scroll' : this.variant;
+  get #shown(): TimePickerMode {
+    return this.mode === 'dial' && this.room === 'none' ? 'scroll' : this.mode;
   }
 
   /** The number that the hand points to. */
@@ -632,7 +632,7 @@ export class M3eTimePicker extends PickerElement {
     const horizontal = width >= 572 + 16 && height >= 376 + 16;
     const wide = width > height;
     this.room =
-      this.presentation === 'inline'
+      this.variant === 'inline'
         ? 'vertical'
         : horizontal && (wide || !vertical)
           ? 'horizontal'
@@ -685,8 +685,8 @@ export class M3eTimePicker extends PickerElement {
       this.#focused = null;
       this.#place(false);
     }
-    if (this.variant !== 'input') this.#home = this.variant;
-    if (changed.has('presentation') && this.hasUpdated && !isServer) this.#measure();
+    if (this.mode !== 'input') this.#home = this.mode;
+    if (changed.has('variant') && this.hasUpdated && !isServer) this.#measure();
 
     const now = this.#layoutKey();
     if (this.#layout !== now) {
@@ -698,15 +698,15 @@ export class M3eTimePicker extends PickerElement {
       } else this.dialLeaves = false;
     }
     this.setAria({
-      role: this.presentation === 'inline' ? 'group' : null,
-      ariaLabel: this.presentation === 'inline' ? this.label || strings.selectTime : null,
+      role: this.variant === 'inline' ? 'group' : null,
+      ariaLabel: this.variant === 'inline' ? this.label || strings.selectTime : null,
     });
   }
 
   /** Everything that decides about the size of the container. */
   #layoutKey() {
-    const { presentation } = this;
-    return [this.#shown, this.#horizontal, presentation, this.#twelve, !this.problem].join(' ');
+    const { variant } = this;
+    return [this.#shown, this.#horizontal, variant, this.#twelve, !this.problem].join(' ');
   }
 
   /**
@@ -789,7 +789,7 @@ export class M3eTimePicker extends PickerElement {
     if (this.#settle) {
       this.#settle();
       this.#settle = null;
-      if (dial && this.#shown === 'dial' && all.has('variant')) {
+      if (dial && this.#shown === 'dial' && all.has('mode')) {
         const from = isMoving(dial, 'opacity') ? null : 0;
         animate(dial, { opacity: [from, 1] }, { spring: 'default-effects', essential: true });
       } else if (this.dialLeaves && dial) {
@@ -821,9 +821,9 @@ export class M3eTimePicker extends PickerElement {
   // Rendering -------------------------------------------------------------------------------------
 
   protected override render() {
-    if (this.presentation === 'inline') return this.#renderPicker();
+    if (this.variant === 'inline') return this.#renderPicker();
     return this.renderPopup(this.#renderPicker(), {
-      blocking: this.presentation === 'modal',
+      blocking: this.variant === 'modal',
       label: this.label || strings.selectTime,
       anchor: this.opener,
       initialFocus: () => this.hourField,
@@ -832,7 +832,7 @@ export class M3eTimePicker extends PickerElement {
 
   #renderPicker() {
     const shown = this.#shown;
-    const inline = this.presentation === 'inline';
+    const inline = this.variant === 'inline';
     const classes = [
       'picker',
       inline ? 'inline' : 'contained',
@@ -880,11 +880,11 @@ export class M3eTimePicker extends PickerElement {
   }
 
   #renderToggle() {
-    const { variant } = this;
-    const back = this.#home ?? (this.presentation === 'inline' ? 'scroll' : 'dial');
+    const { mode } = this;
+    const back = this.#home ?? (this.variant === 'inline' ? 'scroll' : 'dial');
     const dial = back === 'dial' && this.room !== 'none';
     const [icon, label] =
-      variant !== 'input'
+      mode !== 'input'
         ? [keyboardIcon, strings.toggleInput]
         : dial
           ? [scheduleIcon, strings.toggleDial]

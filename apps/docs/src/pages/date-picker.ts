@@ -46,8 +46,8 @@ export default page({
           range
           label="Trip"
           dialog-label="Depart – return dates"
-          start-label="Depart"
-          end-label="Return"
+          label-start="Depart"
+          label-end="Return"
           value="2026-08-17/2026-08-23"
         ></m3e-date-picker>
         <m3e-date-picker range label="Vacation"></m3e-date-picker>

@@ -20,7 +20,7 @@
 }
 
 /* Only the dialog or popup is there to see, and that is on the top layer. */
-:host(:is([presentation='docked'], [presentation='modal'])) {
+:host(:is([variant='docked'], [variant='modal'])) {
   display: contents;
 }
 

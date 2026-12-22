@@ -1,9 +1,8 @@
 :host {
   --_width: token(date-picker.modal.container.width);
 
-  display: inline-block;
-  /* The field of the design kit. Forms set their own width. */
-  inline-size: 312px;
+  display: inline-flex;
+  min-inline-size: 0;
   max-inline-size: 100%;
   vertical-align: top;
 }
@@ -14,7 +13,11 @@
 }
 
 .field {
+  flex: 1;
   inline-size: 100%;
+  /* The width of the design kit. It is not a fixed one, so it fills the columns of a form. */
+  contain: inline-size;
+  contain-intrinsic-inline-size: 312px;
 }
 
 m3e-picker-popup {

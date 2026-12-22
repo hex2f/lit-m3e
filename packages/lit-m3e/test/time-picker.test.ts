@@ -29,7 +29,7 @@ async function setup(template: TemplateResult) {
   await frame();
   await frame();
   const events: string[] = [];
-  for (const type of ['input', 'change', 'variantchange'])
+  for (const type of ['input', 'change', 'modechange'])
     picker.addEventListener(type, () => events.push(`${type}:${picker.value}`));
   return { root, picker, events };
 }
@@ -38,7 +38,7 @@ async function setup(template: TemplateResult) {
 async function dialog(attributes: Partial<M3eTimePicker>) {
   const result = await setup(html`
     <button id="open">Open</button>
-    <m3e-time-picker anchor="open" presentation="modal" hour-cycle="h12"></m3e-time-picker>
+    <m3e-time-picker anchor="open" variant="modal" hour-cycle="h12"></m3e-time-picker>
   `);
   Object.assign(result.picker, attributes);
   await settled(result.root);
@@ -49,7 +49,7 @@ async function dialog(attributes: Partial<M3eTimePicker>) {
 }
 
 const dial = (attributes: Partial<M3eTimePicker> = {}) =>
-  dialog({ variant: 'dial', value: '07:20', ...attributes });
+  dialog({ mode: 'dial', value: '07:20', ...attributes });
 
 /** A mouse on the dial, at an angle and a distance from the middle. */
 function pointer(picker: Element, type: string, degrees: number, distance = 100) {
@@ -104,9 +104,9 @@ test('has the measures of the specification', async () => {
   await show({ hourCycle: 'h12' });
   await poll(() => place('[data-unit="hour"]')).toEqual([24, 64, 100, 120]);
   await poll(() => place('.period .part')).toEqual([24, 200, 100, 40]);
-  await show({ variant: 'input' });
+  await show({ mode: 'input' });
   await poll(size).toEqual([304, 200]);
-  await show({ variant: 'scroll' });
+  await show({ mode: 'scroll' });
   await poll(size).toEqual([304, 200]);
   await poll(() => place('.period .part')).toEqual([236, 12, 56, 56]);
   await show({ hourCycle: 'h23' });
@@ -124,7 +124,7 @@ test('is accessible as a dial', async () => {
 
 test('is accessible with text inputs', async () => {
   const { root, picker } = await dial();
-  picker.variant = 'input';
+  picker.mode = 'input';
   await atRest(picker);
   await expectAccessible(root);
   await expect.element(page.getByRole('textbox', { name: 'Minute' })).toBeVisible();
@@ -132,7 +132,7 @@ test('is accessible with text inputs', async () => {
 });
 
 test('is accessible with scroll fields', async () => {
-  const { root } = await dialog({ variant: 'scroll', value: '07:20', hourCycle: 'h23' });
+  const { root } = await dialog({ mode: 'scroll', value: '07:20', hourCycle: 'h23' });
   await expectAccessible(root);
   await expect.element(page.getByRole('spinbutton', { name: 'Hour' })).toBeVisible();
   expect(page.getByRole('radio').elements()).toHaveLength(0);
@@ -170,7 +170,7 @@ test('switches between morning and afternoon', async () => {
 
 test('goes from field to field while someone types', async () => {
   const { picker, events } = await setup(html`
-    <m3e-time-picker variant="input" hour-cycle="h12" value="07:07"></m3e-time-picker>
+    <m3e-time-picker mode="input" hour-cycle="h12" value="07:07"></m3e-time-picker>
   `);
   picker.focus();
   await userEvent.keyboard('9');
@@ -190,7 +190,7 @@ test('goes from field to field while someone types', async () => {
 
 test('says what is wrong with a typed time', async () => {
   const { root, picker } = await setup(html`
-    <m3e-time-picker variant="input" hour-cycle="h12" value="07:07" min="06:00"></m3e-time-picker>
+    <m3e-time-picker mode="input" hour-cycle="h12" value="07:07" min="06:00"></m3e-time-picker>
   `);
   picker.focus();
   await userEvent.keyboard('13{Tab}');
@@ -430,7 +430,7 @@ test('has all minutes of a step that does not divide the hour', async () => {
 });
 
 test('takes the time that it shows, also if the value is between two steps', async () => {
-  const { picker, events } = await dialog({ variant: 'scroll', value: '10:07', step: 15 });
+  const { picker, events } = await dialog({ mode: 'scroll', value: '10:07', step: 15 });
   expect(part(picker, '[data-unit="minute"]').ariaValueNow).toBe('0');
   await userEvent.click(button(picker, 'OK'));
   expect(events).toEqual(['input:10:00', 'change:10:00']);
@@ -469,7 +469,7 @@ test('switches to typing and back without jumps', async () => {
     await wait(80);
   }
   expect(await speed).toBeLessThan(4500);
-  expect(picker.variant).toBe('input');
+  expect(picker.mode).toBe('input');
   expect(events).toHaveLength(3);
   await until(() => box(surface).height === 200);
   await until(() => !part(picker, '.face'));
@@ -487,7 +487,7 @@ test('chooses the layout that fits into the window', async () => {
   await until(() => shown().includes('horizontal'));
   await page.viewport(400, 300);
   await until(() => shown().includes('scroll'));
-  expect(picker.variant).toBe('dial');
+  expect(picker.mode).toBe('dial');
   await until(() => part(picker, '.face') === null);
 });
 
@@ -513,7 +513,7 @@ test('takes part in forms', async () => {
 });
 
 test('opens next to its button', async () => {
-  const { picker } = await dialog({ presentation: 'docked', value: '10:00' });
+  const { picker } = await dialog({ variant: 'docked', value: '10:00' });
   const anchor = document.querySelector('#open')!;
   expect(anchor.getAttribute('aria-expanded')).toBe('true');
   const { top } = box(part(picker, '.picker'));

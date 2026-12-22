@@ -45,8 +45,8 @@ export default page({
         </m3e-button>
         <m3e-time-picker
           anchor="wake-up"
-          presentation="modal"
-          variant="dial"
+          variant="modal"
+          mode="dial"
           hour-cycle="h12"
           label="Wake up"
           value="07:00"
@@ -62,8 +62,8 @@ export default page({
         <m3e-button id="departure" variant="tonal">Departure</m3e-button>
         <m3e-time-picker
           anchor="departure"
-          presentation="modal"
-          variant="dial"
+          variant="modal"
+          mode="dial"
           lang="de"
           label="Abfahrt"
           value="20:15"
@@ -78,7 +78,7 @@ export default page({
         <m3e-button id="reminder" variant="outlined">Reminder</m3e-button>
         <m3e-time-picker
           anchor="reminder"
-          presentation="modal"
+          variant="modal"
           hour-cycle="h12"
           label="Reminder"
           value="18:30"
@@ -86,8 +86,8 @@ export default page({
         <m3e-button id="deadline" variant="outlined">Deadline</m3e-button>
         <m3e-time-picker
           anchor="deadline"
-          presentation="modal"
-          variant="input"
+          variant="modal"
+          mode="input"
           hour-cycle="h23"
           label="Deadline"
           value="23:59"
@@ -101,7 +101,7 @@ export default page({
         <m3e-button id="quiet" variant="text">Quiet from 10:00 PM</m3e-button>
         <m3e-time-picker
           anchor="quiet"
-          presentation="docked"
+          variant="docked"
           hour-cycle="h12"
           label="Quiet from"
           value="22:00"
@@ -123,8 +123,8 @@ export default page({
         <m3e-button id="visit" variant="outlined">Visit</m3e-button>
         <m3e-time-picker
           anchor="visit"
-          presentation="modal"
-          variant="dial"
+          variant="modal"
+          mode="dial"
           hour-cycle="h23"
           label="Visit"
           min="08:30"
