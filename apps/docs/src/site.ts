@@ -161,7 +161,11 @@ const missing = (): Route => ({
 
 async function load(to: string): Promise<Route> {
   if (!to) {
-    const { homeView } = await import('./views/home.js');
+    const [{ homeView }, { wallReady }] = await Promise.all([
+      import('./views/home.js'),
+      import('./wall/wall.js'),
+    ]);
+    await wallReady();
     return { title: '', show: () => (content = homeView()) };
   }
   if (to === 'components') {

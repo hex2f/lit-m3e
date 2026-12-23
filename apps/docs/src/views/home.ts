@@ -1,283 +1,41 @@
 import { html, LitElement } from 'lit';
 import { state } from 'lit/decorators.js';
 import { repeat } from 'lit/directives/repeat.js';
-import 'lit-m3e/avatar';
 import 'lit-m3e/button';
-import 'lit-m3e/button-group';
-import 'lit-m3e/chip';
-import 'lit-m3e/fab';
 import 'lit-m3e/icon';
-import 'lit-m3e/icon-button';
-import type { M3eIconButton } from 'lit-m3e/icon-button';
-import 'lit-m3e/list';
-import 'lit-m3e/loading-indicator';
 import { animate, animateLayout } from 'lit-m3e/motion';
-import 'lit-m3e/progress';
 import 'lit-m3e/shape';
 import type { M3eShape, ShapeName } from 'lit-m3e/shape';
-import 'lit-m3e/slider';
-import type { M3eSlider } from 'lit-m3e/slider';
-import 'lit-m3e/switch';
 import 'lit-m3e/tabs';
-import 'lit-m3e/theme';
-import 'lit-m3e/toolbar';
-import { landscape, portrait } from '../art.js';
+import { picture } from '../pictures.js';
 import { snippet } from '../page.js';
 import { href } from '../router.js';
+import '../wall/wall.js';
 import { codeBlock } from './code.js';
 import './home.css';
 
-/* The wall: small screens, each with colours of its own. */
-
-const SONGS = [
-  ['Slow tide', 'Harbour Lights', 1, '8-leaf-clover'],
-  ['Ember season', 'Red Alder', 6, 'soft-burst'],
-  ['Violet hour', 'Nightjar', 4, 'flower'],
-] as const;
-
-class DocsPlayer extends LitElement {
-  @state() private song = 0;
-  @state() private playing = false;
-  @state() private position = 0.35;
-  #timer = 0;
-
-  protected override createRenderRoot() {
-    return this;
-  }
-
-  override disconnectedCallback() {
-    super.disconnectedCallback();
-    clearInterval(this.#timer);
-  }
-
-  #skip = (step: number) => () => {
-    this.song = (this.song + step + SONGS.length) % SONGS.length;
-    this.position = 0;
-  };
-
-  #play = (event: Event) => {
-    this.playing = (event.currentTarget as M3eIconButton).selected;
-    clearInterval(this.#timer);
-    if (!this.playing) return;
-    this.#timer = window.setInterval(() => (this.position = (this.position + 0.005) % 1), 500);
-  };
-
-  protected override render() {
-    const [title, artist, seed, shape] = SONGS[this.song]!;
-    const cover = landscape(seed, 480, 480);
-    return html`
-      <m3e-theme source="image" variant="vibrant" scheme="dark" crossfade>
-        <div class="tile player">
-          <m3e-shape name=${shape} ?spin=${this.playing}>
-            <img src=${cover} alt="" />
-          </m3e-shape>
-          <strong>${title}</strong>
-          <span>${artist}</span>
-          <m3e-linear-progress
-            ?wavy=${this.playing}
-            value=${this.position}
-            label="Played"
-          ></m3e-linear-progress>
-          <m3e-button-group aria-label="Playback" size="l">
-            <m3e-icon-button
-              variant="tonal"
-              width="narrow"
-              aria-label="Previous"
-              @click=${this.#skip(-1)}
-            >
-              <m3e-icon>skip_previous</m3e-icon>
-            </m3e-icon-button>
-            <m3e-icon-button toggle width="wide" aria-label="Play" @change=${this.#play}>
-              <m3e-icon filled>play_arrow</m3e-icon>
-              <m3e-icon slot="selected-icon">pause</m3e-icon>
-            </m3e-icon-button>
-            <m3e-icon-button
-              variant="tonal"
-              width="narrow"
-              aria-label="Next"
-              @click=${this.#skip(1)}
-            >
-              <m3e-icon>skip_next</m3e-icon>
-            </m3e-icon-button>
-          </m3e-button-group>
-        </div>
-      </m3e-theme>
-    `;
-  }
-}
-customElements.define('docs-player', DocsPlayer);
-
-const alarm = (hours: string, minutes: string, half: string, on: boolean) => html`
-  <label class="alarm" ?data-on=${on}>
-    <span class="digits"
-      >${hours}<span>${minutes}<small>${half}</small></span></span
-    >
-    <m3e-switch
-      ?checked=${on}
-      aria-label="${hours}:${minutes} ${half}"
-      @change=${(event: Event) => {
-        const element = event.currentTarget as HTMLElement & { checked: boolean };
-        element.closest('.alarm')!.toggleAttribute('data-on', element.checked);
-      }}
-    ></m3e-switch>
-  </label>
-`;
-
-const alarms = html`
-  <m3e-theme source="#6442d6" scheme="dark">
-    <div class="tile alarms">
-      <strong class="tile-title">Feeding times</strong>
-      <div>${alarm('07', '30', 'AM', true)} ${alarm('12', '30', 'PM', false)}</div>
-    </div>
-  </m3e-theme>
-`;
-
-const invitation = html`
-  <m3e-theme source="#b3261e" variant="expressive" scheme="light">
-    <div class="tile invitation">
-      <img src=${landscape(6)} alt="" />
-      <strong class="tile-title">Music night out</strong>
-      <dl>
-        <div>
-          <dt>Where</dt>
-          <dd>Echo Bridge</dd>
-        </div>
-        <div>
-          <dt>When</dt>
-          <dd>10:30 pm</dd>
-        </div>
-      </dl>
-      <m3e-button-group
-        variant="connected"
-        selection="single"
-        required
-        size="m"
-        aria-label="Your answer"
-      >
-        <m3e-button variant="tonal" selected
-          ><m3e-icon slot="icon">check_circle</m3e-icon>Going</m3e-button
-        >
-        <m3e-button variant="tonal">Maybe</m3e-button>
-        <m3e-button variant="tonal">No</m3e-button>
-      </m3e-button-group>
-    </div>
-  </m3e-theme>
-`;
-
-const people = html`
-  <m3e-theme source="#0b57d0" scheme="light">
-    <div class="tile people">
-      <strong class="tile-title">Aura wave</strong>
-      <m3e-list variant="segmented" aria-label="Messages">
-        ${[
-          ['Andrea', 'They’ve just announced more seats', 3],
-          ['Camila', 'Yesss I’ve been waiting all month', 1],
-          ['Mark', 'Seattle, Washington', 5],
-        ].map(
-          ([name, text, seed]) => html`
-            <m3e-list-item interactive supporting-text=${text as string}>
-              <m3e-avatar slot="leading" src=${portrait(seed as number)} alt=""></m3e-avatar>${name}
-            </m3e-list-item>
-          `,
-        )}
-      </m3e-list>
-    </div>
-  </m3e-theme>
-`;
-
-const climate = html`
-  <m3e-theme source="#c25e00" variant="vibrant" scheme="light">
-    <div class="tile climate">
-      <strong class="tile-title">Living room</strong>
-      <output class="digits">21°</output>
-      <m3e-slider
-        size="xl"
-        min="14"
-        max="28"
-        value="21"
-        aria-label="Temperature"
-        @input=${(event: Event) => {
-          const slider = event.currentTarget as M3eSlider;
-          slider.parentElement!.querySelector('output')!.textContent = `${slider.value}°`;
-        }}
-      >
-        <m3e-icon slot="icon">thermostat</m3e-icon>
-      </m3e-slider>
-    </div>
-  </m3e-theme>
-`;
-
-const format = (icon: string, label: string, on = false) => html`
-  <m3e-icon-button variant="standard" toggle ?selected=${on} aria-label=${label}>
-    <m3e-icon>${icon}</m3e-icon>
-  </m3e-icon-button>
-`;
-
-const editor = html`
-  <m3e-theme source="#146c2e" variant="fruit-salad" scheme="light">
-    <div class="tile editor">
-      <strong class="tile-title">Make it lush</strong>
-      <p>Water the monstera on Sundays, and the fern whenever it looks at you like that.</p>
-      <m3e-toolbar color="vibrant" aria-label="Text style">
-        ${format('format_bold', 'Bold', true)} ${format('format_italic', 'Italic')}
-        ${format('format_underlined', 'Underline')}
-        <m3e-fab slot="fab" size="s" variant="tertiary" aria-label="Edit">
-          <m3e-icon slot="icon">edit</m3e-icon>
-        </m3e-fab>
-      </m3e-toolbar>
-    </div>
-  </m3e-theme>
-`;
-
-const timer = html`
-  <m3e-theme source="#c2185b" variant="vibrant" scheme="light">
-    <div class="tile timer">
-      <m3e-circular-progress wavy value="0.62" label="Time left"></m3e-circular-progress>
-      <span class="digits">12:40</span>
-      <m3e-button size="m">Pause</m3e-button>
-    </div>
-  </m3e-theme>
-`;
-
-const recipe = html`
-  <m3e-theme source="#006a6a" scheme="dark">
-    <div class="tile">
-      <strong class="tile-title">What is for dinner?</strong>
-      <m3e-chip-set selection="multiple" aria-label="Filter">
-        <m3e-chip selected>Quick</m3e-chip>
-        <m3e-chip>Vegan</m3e-chip>
-        <m3e-chip selected>For two</m3e-chip>
-        <m3e-chip>Spicy</m3e-chip>
-        <m3e-chip>Soup</m3e-chip>
-      </m3e-chip-set>
-    </div>
-  </m3e-theme>
-`;
-
-const loading = html`
-  <m3e-theme source="#7a7a00" variant="vibrant" scheme="light">
-    <div class="tile loading">
-      <m3e-loading-indicator label="Finding a way"></m3e-loading-indicator>
-      <strong class="tile-title">Finding a way…</strong>
-    </div>
-  </m3e-theme>
-`;
-
 /* What the library does that others do not. */
 
-const PLANTS = ['Monstera', 'Pothos', 'Snake plant', 'Fern', 'ZZ plant', 'Fig'];
+const THINGS = [
+  ['Pilea', 'plant-1'],
+  ['Armchair', 'room-1'],
+  ['Snake plant', 'plant-2'],
+  ['Reading lamp', 'room-2'],
+  ['Cactus', 'plant-3'],
+  ['Side table', 'room-3'],
+] as const;
 
 /** A list that becomes a grid, with one line of code. */
 class DocsLayoutDemo extends LitElement {
   @state() private grid = false;
-  @state() private items = PLANTS.map((name, i) => ({ name, i }));
+  @state() private items = THINGS.map(([name, file], i) => ({ name, file, i }));
 
   protected override createRenderRoot() {
     return this;
   }
 
   #change(change: () => void) {
-    const box = this.querySelector<HTMLElement>('.plants')!;
+    const box = this.querySelector<HTMLElement>('.things')!;
     animateLayout(
       box,
       async () => {
@@ -303,13 +61,19 @@ class DocsLayoutDemo extends LitElement {
           ${this.grid ? 'List' : 'Grid'}
         </m3e-button>
       </div>
-      <div class="plants" ?data-grid=${this.grid}>
+      <div class="things" ?data-grid=${this.grid}>
         ${repeat(
           this.items,
           ({ i }) => i,
-          ({ name, i }) => html`
-            <div class="plant" data-layout-id="plant-${i}">
-              <img data-layout-id="picture-${i}" src=${landscape(i + 1, 320, 320)} alt="" />
+          ({ name, file, i }) => html`
+            <div class="thing" data-layout-id="thing-${i}">
+              <img
+                data-layout-id="picture-${i}"
+                src=${picture(file)}
+                width="420"
+                height="420"
+                alt=""
+              />
               <span data-layout-id="name-${i}">${name}</span>
             </div>
           `,
@@ -443,8 +207,8 @@ const AUTO_LAYOUT = snippet(
 export const homeView = () => html`
   <article class="home-page">
     <section class="hero">
-      <div class="hero-text">
-        <h1 tabindex="-1">Material 3 Expressive for every framework</h1>
+      <h1 tabindex="-1">Material 3 Expressive for every framework</h1>
+      <div>
         <p>
           The whole design system as web components, built with Lit. True to the specification down
           to the token, on springs that people can catch in the middle.
@@ -454,11 +218,8 @@ export const homeView = () => html`
           <m3e-button size="m" variant="outlined" href=${href('components')}>Components</m3e-button>
         </div>
       </div>
-      <div class="wall">
-        <div><docs-player></docs-player>${editor}${loading}</div>
-        <div>${invitation}${climate}${recipe}</div>
-        <div>${alarms}${people}${timer}</div>
-      </div>
+      <a class="skip" href="#layout">Skip the apps</a>
+      <docs-wall></docs-wall>
     </section>
 
     <section class="feature" aria-labelledby="layout">

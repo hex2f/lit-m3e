@@ -15,32 +15,34 @@
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  overflow: clip;
-  block-size: clamp(560px, calc(100dvb - 88px), 820px);
-  border-radius: 40px;
-  background: var(--md-sys-color-primary-container);
-  color: var(--md-sys-color-on-primary-container);
-}
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: end;
+  gap: 32px 48px;
+  padding-block-start: 20px;
 
-.hero-text {
-  display: grid;
-  align-content: center;
-  gap: 24px;
-  padding: 48px;
-
-  & h1 {
-    font: 800 clamp(40px, 4.4vw, 72px) / 1.04 var(--display);
+  & > h1 {
+    padding-inline-start: 16px;
+    font: 800 clamp(40px, 5vw, 72px) / 1.02 var(--display);
     font-stretch: 125%;
     letter-spacing: -0.03em;
     text-wrap: balance;
   }
 
-  & p {
-    max-inline-size: 44ch;
+  & > div {
+    display: grid;
+    gap: 24px;
+  }
+
+  & > div > p {
+    max-inline-size: 48ch;
+    color: var(--md-sys-color-on-surface-variant);
     font-size: 18px;
     line-height: 28px;
     text-wrap: pretty;
+  }
+
+  & > docs-wall {
+    grid-column: 1 / -1;
   }
 }
 
@@ -48,208 +50,6 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-}
-
-/* Small screens in columns that drift apart while the page scrolls. */
-.wall {
-  display: grid;
-  grid-template-columns: repeat(3, 300px);
-  gap: 20px;
-
-  & > div {
-    display: grid;
-    gap: 20px;
-    align-content: start;
-    margin-block-start: -40px;
-
-    &:nth-child(2) {
-      --drift: 90px;
-      margin-block-start: -110px;
-    }
-
-    &:nth-child(3) {
-      margin-block-start: -20px;
-    }
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .wall > div {
-    animation: drift linear both;
-    animation-timeline: scroll(root);
-    animation-range: 0 900px;
-  }
-}
-
-@keyframes drift {
-  to {
-    translate: 0 var(--drift, -90px);
-  }
-}
-
-.tile {
-  display: grid;
-  gap: 16px;
-  box-sizing: border-box;
-  inline-size: 300px;
-  padding: 24px 22px;
-  border-radius: 36px;
-  background: var(--md-sys-color-surface-container);
-  color: var(--md-sys-color-on-surface);
-
-  & .tile-title {
-    font: var(--md-sys-typescale-emphasized-title-large);
-  }
-}
-
-.digits {
-  font: 700 88px / 0.86 var(--display);
-  font-stretch: 25%;
-  letter-spacing: -0.02em;
-}
-
-.player {
-  justify-items: center;
-  background: var(--md-sys-color-primary-container);
-  color: var(--md-sys-color-on-primary-container);
-  text-align: center;
-
-  & > m3e-shape {
-    inline-size: 212px;
-  }
-
-  & strong {
-    font: 800 32px / 1 var(--display);
-    font-stretch: 130%;
-  }
-
-  & > span {
-    margin-block-start: -12px;
-    font: var(--md-sys-typescale-title-medium);
-  }
-
-  & m3e-linear-progress {
-    inline-size: 100%;
-  }
-}
-
-.alarms > div {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
-}
-
-.alarm {
-  display: grid;
-  gap: 20px;
-  justify-items: center;
-  padding: 20px 8px 16px;
-  border-radius: 24px;
-  background: var(--md-sys-color-surface-container-highest);
-  color: var(--md-sys-color-on-surface-variant);
-  cursor: pointer;
-  transition: 200ms linear;
-  transition-property: background-color, color;
-
-  &[data-on] {
-    background: var(--md-sys-color-primary-container);
-    color: var(--md-sys-color-on-primary-container);
-  }
-
-  & .digits {
-    display: flex;
-    gap: 6px;
-
-    & > span {
-      display: grid;
-      font-size: 56px;
-    }
-  }
-
-  & small {
-    font: var(--md-sys-typescale-emphasized-title-small);
-    font-stretch: 100%;
-    letter-spacing: 0;
-    text-align: center;
-  }
-}
-
-.invitation {
-  padding-block-start: 0;
-  overflow: clip;
-
-  & > img {
-    inline-size: calc(100% + 44px);
-    block-size: 220px;
-    margin-inline: -22px;
-    object-fit: cover;
-    border-end-start-radius: 28px;
-    border-end-end-radius: 28px;
-  }
-
-  & dl {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    font: var(--md-sys-typescale-body-medium);
-  }
-
-  & dd {
-    font: var(--md-sys-typescale-emphasized-title-medium);
-  }
-
-  & m3e-button-group {
-    inline-size: 100%;
-  }
-}
-
-.climate {
-  background: var(--md-sys-color-tertiary-container);
-  color: var(--md-sys-color-on-tertiary-container);
-
-  & .digits {
-    font-size: 140px;
-  }
-}
-
-.people {
-  background: var(--md-sys-color-surface-container-high);
-}
-
-.editor > p {
-  font: var(--md-sys-typescale-headline-small);
-}
-
-.timer {
-  justify-items: center;
-  background: var(--md-sys-color-secondary-container);
-  color: var(--md-sys-color-on-secondary-container);
-
-  & > * {
-    grid-column: 1;
-  }
-
-  & m3e-circular-progress {
-    grid-row: 1;
-    inline-size: 220px;
-    block-size: 220px;
-  }
-
-  & .digits {
-    grid-row: 1;
-    align-self: center;
-  }
-}
-
-.loading {
-  justify-items: center;
-  padding-block: 40px;
-  background: var(--md-sys-color-primary-container);
-  color: var(--md-sys-color-on-primary-container);
-
-  & m3e-loading-indicator {
-    inline-size: 120px;
-    block-size: 120px;
-  }
 }
 
 .feature {
@@ -300,16 +100,31 @@
   background: var(--md-sys-color-surface-container);
 }
 
+/* As high as the grid can get, and the list fills it. The page under it stays where it is. */
+docs-layout-demo.panel {
+  min-block-size: 600px;
+}
+
 .demo-controls {
   display: flex;
   justify-content: center;
   gap: 8px;
   margin-block-end: 24px;
+
+  /* The other label is shorter. */
+  & > m3e-button:last-child {
+    min-inline-size: 104px;
+  }
 }
 
-.plants {
+.things {
   display: grid;
   gap: 4px;
+
+  &:not([data-grid]) {
+    grid-auto-rows: 1fr;
+    block-size: 488px;
+  }
 
   &[data-grid] {
     grid-template-columns: repeat(3, 1fr);
@@ -317,7 +132,7 @@
   }
 }
 
-.plant {
+.thing {
   display: grid;
   grid-template-columns: 56px 1fr;
   align-items: center;
@@ -333,6 +148,7 @@
 
   & img {
     inline-size: 56px;
+    block-size: auto;
     aspect-ratio: 1;
     border-radius: 14px;
     object-fit: cover;
@@ -340,11 +156,11 @@
 
   [data-grid] > & {
     grid-template-columns: 1fr;
+    align-content: start;
     gap: 8px;
 
     & img {
       inline-size: 100%;
-      aspect-ratio: 4 / 3;
     }
 
     & span {
@@ -443,25 +259,14 @@
 
   .hero {
     grid-template-columns: minmax(0, 1fr);
-    block-size: auto;
-    border-radius: 32px;
-  }
+    gap: 20px;
 
-  .hero-text {
-    padding: 40px 24px 32px;
-  }
-
-  .wall {
-    block-size: 560px;
-    margin-inline-start: 24px;
-
-    & > div:nth-child(n) {
-      margin-block-start: 0;
+    & > :not(docs-wall) {
+      padding-inline: 12px;
     }
 
-    & > div:nth-child(2) {
-      margin-block-start: -60px;
-      --drift: -30px;
+    & > div {
+      margin-block-end: 12px;
     }
   }
 
