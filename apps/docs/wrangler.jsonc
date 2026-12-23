@@ -1,0 +1,13 @@
+// The docs on Cloudflare: only files, no code. Deploy with `bun run deploy`.
+{
+  "name": "lit-m3e-docs",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "dist",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page",
+  },
+  "routes": [{ "pattern": "m3e.leah.dog", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+}

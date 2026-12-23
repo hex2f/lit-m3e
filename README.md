@@ -24,7 +24,7 @@
 </m3e-button>
 ```
 
-How to use the package is in [packages/lit-m3e](packages/lit-m3e/README.md), and in full in the docs.
+How to use the package is in [packages/lit-m3e](packages/lit-m3e/README.md), and in full in [the docs](https://m3e.leah.dog).
 
 ## In this repository
 
@@ -58,5 +58,8 @@ Tests need the browsers once: `cd packages/lit-m3e && bunx playwright install`.
 To add or change a component, read [CONTRIBUTING.md](packages/lit-m3e/CONTRIBUTING.md) first.
 
 ---
+
+[MIT](LICENSE), except for what is in `design`, and the parts in
+[THIRD-PARTY-LICENSES.txt](packages/lit-m3e/THIRD-PARTY-LICENSES.txt).
 
 Not made or endorsed by Google. The design system, its icons and its shapes are Google’s work.

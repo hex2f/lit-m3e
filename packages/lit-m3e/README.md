@@ -87,4 +87,6 @@ Current versions of Chrome, Edge, Firefox and Safari. There are no polyfills.
 
 ---
 
+MIT. Parts of it are Google’s work under the Apache License 2.0: see `THIRD-PARTY-LICENSES.txt`.
+
 Not made or endorsed by Google.
