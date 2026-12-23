@@ -9,6 +9,7 @@ import 'lit-m3e/shape';
 import 'lit-m3e/tooltip';
 import index from 'virtual:pages';
 import './previews.css';
+import { fontsReady } from './fonts.js';
 import './site.css';
 import { loadGuide, loadPage } from './page.js';
 import { href, start, type Route } from './router.js';
@@ -190,6 +191,8 @@ async function load(to: string): Promise<Route> {
 }
 
 onSettings(update);
+
+await fontsReady('16px Roboto', "800 16px 'Roboto Flex'", "16px 'Material Symbols Rounded'");
 
 await start({
   region: () => document.querySelector('main')!,
