@@ -3,7 +3,8 @@ import { page, userEvent } from 'vitest/browser';
 import { expect, test, vi } from 'vitest';
 import '../src/segmented-button/segmented-button.js';
 import type { M3eSegment, M3eSegmentedButton } from '../src/segmented-button/segmented-button.js';
-import { expectAccessible, fixture, record, settled, wait } from './helpers.js';
+import { expectAccessible, fixture, settled, wait } from './helpers.js';
+import { recordSmooth } from './overlay-helpers.js';
 
 const surface = (el: Element) => el.shadowRoot!.querySelector<HTMLElement>('.surface')!;
 const boxOf = (el: Element) => surface(el).getBoundingClientRect();
@@ -54,9 +55,7 @@ test('the check mark makes room for itself without changing the width', async ()
   const { width } = boxOf(month);
   expect(center()).toBeCloseTo(0, 0);
   await userEvent.click(month);
-  const places = await record(center, 500);
-  for (let i = 1; i < places.length; i++)
-    expect(Math.abs(places[i]! - places[i - 1]!)).toBeLessThan(10);
+  await recordSmooth(center, 500, 10);
   // Half of the check mark and the gap.
   expect(center()).toBeCloseTo(13, 0);
   expect(boxOf(month).width).toBeCloseTo(width, 1);

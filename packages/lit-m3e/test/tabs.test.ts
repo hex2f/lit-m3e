@@ -334,10 +334,14 @@ test('interrupted panels keep together, whichever comes next', async () => {
         expect(Math.abs(left(el) - x)).toBeLessThan(250);
       }
     }
-    const places = [...panels.children]
-      .filter((el) => !(el as HTMLElement).hidden)
-      .map(left)
-      .toSorted((a, b) => a - b);
+    const read = () =>
+      [...panels.children]
+        .filter((el) => !(el as HTMLElement).hidden)
+        .map(left)
+        .toSorted((a, b) => a - b);
+    // WebKit can go on to a later time between two panels. Twice the same is one moment.
+    let places = read();
+    for (let next = read(); String(next) !== String(places); next = read()) places = next;
     for (let k = 1; k < places.length; k++) expect(places[k]! - places[k - 1]!).toBeCloseTo(400, 0);
     await wait(60);
   }
