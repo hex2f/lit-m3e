@@ -109,9 +109,10 @@ export class M3eCheckbox extends SelectionControlElement {
   }
 
   protected override render() {
-    return html`<span class="surface" part="surface">
-      <span class="box" part="box"><span class="mark" data-rest="opening"></span></span>
-    </span>`;
+    return html`<span class="reach"></span
+      ><span class="surface" part="surface">
+        <span class="box" part="box"><span class="mark" data-rest="opening"></span></span>
+      </span>`;
   }
 }
 

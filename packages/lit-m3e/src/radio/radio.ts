@@ -192,9 +192,10 @@ export class M3eRadio extends SelectionControlElement implements RadioMember {
   }
 
   protected override render() {
-    return html`<span class="surface" part="surface">
-      <span class="ring" part="ring"><span class="dot"></span></span>
-    </span>`;
+    return html`<span class="reach"></span
+      ><span class="surface" part="surface">
+        <span class="ring" part="ring"><span class="dot"></span></span>
+      </span>`;
   }
 }
 

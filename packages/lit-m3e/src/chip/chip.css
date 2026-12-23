@@ -220,6 +220,15 @@ slot[name='icon'] {
   rotate: 180deg;
 }
 
+/* The end of the chip. Its button sticks out, and nothing gets a scroll bar for that. */
+.aside {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  inline-size: 0;
+  contain: layout;
+}
+
 /* 48px wide: the last 40px of the chip, and the gap to the next one. */
 .second {
   position: absolute;

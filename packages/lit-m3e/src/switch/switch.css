@@ -14,6 +14,8 @@
 
   position: relative;
   display: block;
+  /* The state layer is higher than the track, and nothing to scroll to. */
+  contain: layout;
   inline-size: token(switch.track.width);
   block-size: token(switch.track.height);
 }

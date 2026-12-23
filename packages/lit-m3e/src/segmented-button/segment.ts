@@ -53,13 +53,13 @@ export class M3eSegment extends ActionElement {
     const label = !this.#slots.known || this.#slots.has();
     const single = !label || !this.#slots.has('icon');
     // The room for the check mark is always there, so the width stays the same.
-    return this.renderSurface(html`
-      <span class="content ${single ? 'single' : ''}">
-        ${checkIcon}
-        <slot name="icon"></slot>
-        <span class="label" ?hidden=${!label}><slot></slot></span>
-      </span>
-    `);
+    return html`<span class="reach"></span>${this.renderSurface(html`
+        <span class="content ${single ? 'single' : ''}">
+          ${checkIcon}
+          <slot name="icon"></slot>
+          <span class="label" ?hidden=${!label}><slot></slot></span>
+        </span>
+      `)}`;
   }
 }
 

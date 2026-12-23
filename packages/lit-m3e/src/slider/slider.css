@@ -90,6 +90,8 @@
 /* Its size is the unit of all lengths. */
 .slider {
   position: relative;
+  /* What sticks out, such as the target, is nothing to scroll to. */
+  contain: layout;
   container-type: size;
   inline-size: 100%;
   block-size: 100%;

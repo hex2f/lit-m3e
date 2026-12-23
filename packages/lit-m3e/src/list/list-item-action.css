@@ -10,11 +10,6 @@
   min-inline-size: 0;
 }
 
-/* The item is at least as high, and its neighbours are close. */
-:host::before {
-  content: none;
-}
-
 .surface {
   container-type: inline-size;
   display: grid;

@@ -1,6 +1,8 @@
 :host {
   position: relative;
   isolation: isolate;
+  /* What sticks out of it on its way is nothing to scroll to. */
+  contain: layout;
   display: flex;
   flex-wrap: wrap;
   /* The height moves on its own when the layout changes. */

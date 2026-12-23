@@ -1,4 +1,6 @@
 :host {
+  /* What sticks out of it on its way is nothing to scroll to. */
+  contain: layout;
   /* For the items. */
   --_list-container: transparent;
   --_list-outer: initial;

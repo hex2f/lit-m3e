@@ -365,36 +365,37 @@ export class M3eChip extends ActionElement {
     const icon = this.#slots.has('icon') || checked;
     const second = this.removable || this.#splits;
     const plain = !second && (this.dropdown || this.#slots.has('trailing-icon'));
-    return html`<span class="box">
-      ${this.renderSurface(html`
-        <span
-          class=${classMap({
-            lead: true,
-            avatar,
-            icon: icon && !avatar,
-            checked,
-          })}
-        >
-          <slot name="avatar"></slot>
-          <slot name="icon"></slot>
-          ${
-            mark
-              ? html`<span class="check" aria-hidden="true">
-                  <svg viewBox="0 0 24 24">
-                    <path pathLength="100" d="M4.5625 11.5875 L9.55 16.575 L19.4375 6.6875" />
-                  </svg>
-                </span>`
-              : nothing
-          }
-        </span>
-        <span class="label" id="label"><slot></slot></span>
-        <span class=${classMap({ trail: true, icon: second || plain })}>
-          ${plain ? this.#glyph() : nothing}
-        </span>
-        <span class="outline"></span>
-      `)}
-      ${second ? this.#renderSecond() : nothing}
-    </span>`;
+    return html`<span class="reach"></span
+      ><span class="box">
+        ${this.renderSurface(html`
+          <span
+            class=${classMap({
+              lead: true,
+              avatar,
+              icon: icon && !avatar,
+              checked,
+            })}
+          >
+            <slot name="avatar"></slot>
+            <slot name="icon"></slot>
+            ${
+              mark
+                ? html`<span class="check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path pathLength="100" d="M4.5625 11.5875 L9.55 16.575 L19.4375 6.6875" />
+                    </svg>
+                  </span>`
+                : nothing
+            }
+          </span>
+          <span class="label" id="label"><slot></slot></span>
+          <span class=${classMap({ trail: true, icon: second || plain })}>
+            ${plain ? this.#glyph() : nothing}
+          </span>
+          <span class="outline"></span>
+        `)}
+        ${second ? html`<span class="aside">${this.#renderSecond()}</span>` : nothing}
+      </span>`;
   }
 
   #glyph() {

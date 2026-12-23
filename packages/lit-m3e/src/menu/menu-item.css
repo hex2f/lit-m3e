@@ -16,6 +16,8 @@
 
 /* The target reaches the edges of the container and meets the next item. */
 :host::before {
+  content: '';
+  position: absolute;
   inset-block: calc(-1 * var(--_menu-item-margin));
   inset-inline: calc(-1 * var(--_menu-item-inset));
 }

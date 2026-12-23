@@ -7,6 +7,8 @@
   --_side: 12px;
 
   display: flow-root;
+  /* The room below the last row, see below, is nothing to scroll to. */
+  contain: layout;
   inline-size: token(date-picker.modal.container.width);
   max-inline-size: 100%;
   color: token(sys.color.on-surface);

@@ -232,29 +232,30 @@ export class M3eSwitch extends SelectionControlElement {
     const { on } = this;
     const both = this.icons === 'both';
     const drawn = !this.#slots.has('selected-icon');
-    return html`<span class=${classMap({ root: true, on, 'with-icon': both })}>
-      <span class="track" part="track"></span>
-      <span class="surface"></span>
-      <span class="stage">
-        <span class="handle" part="handle">
-          <span class="knob"></span>
-          ${
-            both
-              ? html`<span class=${classMap({ mark: true, off: true, shown: !on })}>
-                  <slot name="unselected-icon">${closeIcon}</slot>
-                </span>`
-              : nothing
-          }
-          ${
-            this.icons === 'none'
-              ? nothing
-              : html`<span class=${classMap({ mark: true, on: true, shown: on, drawn })}>
-                  <slot name="selected-icon"><span class="check"></span></slot>
-                </span>`
-          }
+    return html`<span class="reach"></span
+      ><span class=${classMap({ root: true, on, 'with-icon': both })}>
+        <span class="track" part="track"></span>
+        <span class="surface"></span>
+        <span class="stage">
+          <span class="handle" part="handle">
+            <span class="knob"></span>
+            ${
+              both
+                ? html`<span class=${classMap({ mark: true, off: true, shown: !on })}>
+                    <slot name="unselected-icon">${closeIcon}</slot>
+                  </span>`
+                : nothing
+            }
+            ${
+              this.icons === 'none'
+                ? nothing
+                : html`<span class=${classMap({ mark: true, on: true, shown: on, drawn })}>
+                    <slot name="selected-icon"><span class="check"></span></slot>
+                  </span>`
+            }
+          </span>
         </span>
-      </span>
-    </span>`;
+      </span>`;
   }
 }
 

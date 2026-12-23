@@ -45,11 +45,11 @@ export class M3eButton extends ToggleButtonElement {
 
   protected override render() {
     const selected = this.toggle && this.selected;
-    return this.renderSurface(html`
-      <slot name="icon" ?hidden=${selected && this.#slots.has('selected-icon')}></slot>
-      <slot name="selected-icon" ?hidden=${!selected}></slot>
-      <slot></slot>
-    `);
+    return html`<span class="reach"></span>${this.renderSurface(html`
+        <slot name="icon" ?hidden=${selected && this.#slots.has('selected-icon')}></slot>
+        <slot name="selected-icon" ?hidden=${!selected}></slot>
+        <slot></slot>
+      `)}`;
   }
 }
 

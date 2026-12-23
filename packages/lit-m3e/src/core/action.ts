@@ -236,7 +236,8 @@ export abstract class ActionElement extends ControlElement {
       return;
     }
     if (event.defaultPrevented) return;
-    if (this.delegates && event.composedPath()[0] === this) {
+    const [at] = event.composedPath();
+    if (this.delegates && (at === this || (at as Element).className === 'reach')) {
       // The press hit the touch target around the link. Repeat it on the link, with its modifiers.
       event.preventDefault();
       event.stopImmediatePropagation();

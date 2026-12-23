@@ -127,6 +127,8 @@ m3e-scroll-field,
 .period {
   position: relative;
   display: block;
+  /* Nothing scrolls to what the target adds. */
+  contain: layout;
   inline-size: var(--_width);
   block-size: var(--_period-height);
   margin: 0;

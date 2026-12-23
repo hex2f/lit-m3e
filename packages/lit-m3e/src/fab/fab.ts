@@ -227,12 +227,12 @@ export class M3eFab extends ActionElement {
   protected override render() {
     const labelled = !this.#slots.known || this.#slots.has();
     // The label stays in place while it is hidden, as the name of the button.
-    return this.renderSurface(html`
-      <span class="content ${this.#wide ? 'wide' : labelled ? '' : 'bare'}">
-        <slot name="icon"></slot>
-        <span class="label" ?hidden=${!labelled}><slot></slot></span>
-      </span>
-    `);
+    return html`<span class="reach"></span>${this.renderSurface(html`
+        <span class="content ${this.#wide ? 'wide' : labelled ? '' : 'bare'}">
+          <slot name="icon"></slot>
+          <span class="label" ?hidden=${!labelled}><slot></slot></span>
+        </span>
+      `)}`;
   }
 }
 

@@ -10,8 +10,17 @@
   touch-action: manipulation;
 }
 
-/* Smaller controls still get a 48px target. It does not take part in layout. */
-:host::before {
+/*
+ * Smaller controls still get a 48px target. It does not take part in layout, and nothing around it
+ * gets a scroll bar for it, which it would as a pseudo-element of the host.
+ */
+.reach {
+  position: absolute;
+  inset: 0;
+  contain: layout;
+}
+
+.reach::before {
   content: '';
   position: absolute;
   inset: min(0px, (100% - 48px) / 2);
