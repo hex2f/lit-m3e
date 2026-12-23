@@ -155,6 +155,12 @@ export default page({
           `,
         ),
       )}
+      <p>
+        Browsers move things a little ahead of the layout. If something moves while its neighbour
+        changes its size, and the edge between them should stand still, set
+        <code>sync: true</code>. The two then stay together in Chromium and WebKit, on a busy page
+        too. If one element does both, that happens by itself.
+      </p>
     </section>
 
     <section aria-labelledby="in-css">

@@ -235,9 +235,11 @@ export class M3eSideSheet extends OverlayElement {
     // It comes out of the edge as the content gives way. The close button is in its place first.
     const turns = isMoving(this, 'inline-size');
     this.#fadeContent(true, turns);
-    animate(closer, {
-      translate: [turns ? null : `${-way * this.#outwards}px 0px`, '0px 0px'],
-    });
+    animate(
+      closer,
+      { translate: [turns ? null : `${-way * this.#outwards}px 0px`, '0px 0px'] },
+      { sync: true },
+    );
     return animate(this, {
       inlineSize: [turns ? null : 0, way],
       marginInlineStart: [turns ? null : this.#gap, 0],
@@ -264,9 +266,11 @@ export class M3eSideSheet extends OverlayElement {
     }
     const now = currentMotion(this, 'inline-size');
     this.#fadeContent(false, !!now);
-    animate(closer, {
-      translate: [now ? null : '0px 0px', `${-way * this.#outwards}px 0px`],
-    });
+    animate(
+      closer,
+      { translate: [now ? null : '0px 0px', `${-way * this.#outwards}px 0px`] },
+      { sync: true },
+    );
     animate(this, {
       inlineSize: [now ? null : way, 0],
       marginInlineStart: [now ? null : 0, this.#gap],
@@ -290,14 +294,18 @@ export class M3eSideSheet extends OverlayElement {
     if (!over) {
       const hidden = (now?.values[0] ?? 0) - way;
       const speed = now?.velocities[0] ?? 0;
-      startMotion(sheet, [
-        {
-          property: 'translate',
-          from: [hidden * this.#outwards, 0],
-          velocities: [speed * this.#outwards, 0],
-          to: '0px 0px',
-        },
-      ]);
+      startMotion(
+        sheet,
+        [
+          {
+            property: 'translate',
+            from: [hidden * this.#outwards, 0],
+            velocities: [speed * this.#outwards, 0],
+            to: '0px 0px',
+          },
+        ],
+        { sync: true },
+      );
       // They only cancel each other out if they start in the same frame.
       const { currentTime } = document.timeline;
       for (const animation of [...this.getAnimations(), ...sheet.getAnimations()])

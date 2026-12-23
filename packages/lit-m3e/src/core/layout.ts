@@ -895,12 +895,14 @@ class LayoutScope {
     }
     const effects = looks.size ? resolveSpring(area, 'slow-effects') : spring;
     for (const look of looks.values()) look.run(spring, effects);
+    // What moves next to something that changes its size has to keep the distance.
+    const sync = steps.some(({ sizes, late }) => sizes.length > 0 || late);
     const move = ({ item, next: { shift }, start, velocities }: Step, along: Point): Point => {
       const from: Point = [start[0] - along[0], start[1] - along[1]];
       if (velocities || !near(from[0], shift[0]) || !near(from[1], shift[1])) {
         const to = `${shift[0]}px ${shift[1]}px`;
         const leg = { property: 'translate', from, to, ...(velocities && { velocities }) };
-        motions.push(startMotion(item, [leg], { spring }));
+        motions.push(startMotion(item, [leg], { spring, sync }));
       }
       return [from[0] - shift[0], from[1] - shift[1]];
     };
@@ -1723,7 +1725,7 @@ export function expandFrom(
   const move = startMotion(
     element,
     [{ property: 'translate', from: away, ...goOn(going?.move), to: `${rest[0]}px ${rest[1]}px` }],
-    { spring: own },
+    { spring: own, sync: true },
   );
   return {
     finished: Promise.all([open.finished, move.finished]).then((all) => all.every(Boolean)),

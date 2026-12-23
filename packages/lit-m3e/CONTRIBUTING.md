@@ -105,7 +105,8 @@ animation, and nothing is left behind.
 - `StyleMotion`: morphs CSS properties on every update, and keeps the _velocity_ when interrupted.
   Use it for shape, size and position of anything people press repeatedly.
 - `animate()` / `transition()` / `startMotion()` in `core/motion.ts` for the rest. Never call
-  `element.animate()` with an own easing if a spring can do it.
+  `element.animate()` with an own easing if a spring can do it. Set `sync: true` on a `translate` that
+  has to match a size, a margin or a clip of another element, or the edge between them trembles.
 - `autoLayout()` / `animateLayout()` for children that move because the layout changes,
   `expandFrom()` / `collapseInto()` for a container transform.
 - Follow the filmstrips: what moves first, what fades, what overshoots.

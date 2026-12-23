@@ -145,7 +145,7 @@ export class SwipeController {
           to: `${to * direction}px 0px`,
         },
       ],
-      { spring },
+      { spring, sync: true },
     );
     const ended = await motion.finished;
     if (this.#moving !== id) return false;

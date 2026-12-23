@@ -233,7 +233,8 @@ const path = (el: Element, property: 'translate' | 'clipPath') =>
   el
     .getAnimations()
     .map((animation) => (animation.effect as KeyframeEffect).getKeyframes())
-    .find(([first]) => property in first!)!
+    // One in step with a size has another one below it that stands still.
+    .findLast(([first]) => property in first!)!
     .map((keyframe) =>
       String(keyframe[property])
         .match(/-?[\d.]+/g)!

@@ -102,17 +102,21 @@ export class ItemMorph {
         to: '0px 0px 0px 0px',
       },
     ]);
-    startMotion(this.#glyph, [
-      {
-        property: 'translate',
-        from: [
-          (glyph.left + glyph.right - after.glyph.left - after.glyph.right) / 2,
-          glyph.top - after.glyph.top,
-        ],
-        velocities: this.#offset?.velocities,
-        to: '0px 0px',
-      },
-    ]);
+    startMotion(
+      this.#glyph,
+      [
+        {
+          property: 'translate',
+          from: [
+            (glyph.left + glyph.right - after.glyph.left - after.glyph.right) / 2,
+            glyph.top - after.glyph.top,
+          ],
+          velocities: this.#offset?.velocities,
+          to: '0px 0px',
+        },
+      ],
+      { sync: true },
+    );
     this.#swapLabel(label, link, after.shape.width > shape.width);
   }
 

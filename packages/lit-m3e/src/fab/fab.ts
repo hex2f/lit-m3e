@@ -166,7 +166,7 @@ export class M3eFab extends ActionElement {
     animate(
       content,
       { translate: [turns ? null : x(before), x(after)] },
-      { spring: 'fast-spatial', delay: atStart ? 0 : delay },
+      { spring: 'fast-spatial', delay: atStart ? 0 : delay, sync: true },
     );
     this.#hang(atStart ? 'flex-start' : 'flex-end', motion);
     if (from === null) {
@@ -197,7 +197,7 @@ export class M3eFab extends ActionElement {
       x += (now - last) * (getComputedStyle(this).direction === 'rtl' ? -1 : 1);
     this.#atStart = true;
     const to = this.#wide && !this.exited ? width : surface.offsetHeight;
-    animate(content, { translate: [`${x}px`, '0px'] }, { spring: 'fast-spatial' });
+    animate(content, { translate: [`${x}px`, '0px'] }, { spring: 'fast-spatial', sync: true });
     this.#hang(
       'flex-start',
       animate(surface, { 'inline-size': [turns ? null : last, to] }, { spring: 'fast-spatial' }),

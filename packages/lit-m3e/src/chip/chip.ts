@@ -319,7 +319,7 @@ export class M3eChip extends ActionElement {
           to: '0px 0px',
         },
       ],
-      { spring },
+      { spring, sync: true },
     );
   }
 

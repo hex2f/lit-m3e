@@ -224,14 +224,18 @@ export abstract class NavigationPanel extends OverlayElement {
         { spring: 'default-effects', essential: true },
       );
     }
-    return startMotion(element, [
-      {
-        property: 'translate',
-        from: [start + x, 0],
-        velocities: [(now?.velocities[0] ?? 0) + velocity, 0],
-        to: `${on ? 0 : out}px 0px`,
-      },
-    ]);
+    return startMotion(
+      element,
+      [
+        {
+          property: 'translate',
+          from: [start + x, 0],
+          velocities: [(now?.velocities[0] ?? 0) + velocity, 0],
+          to: `${on ? 0 : out}px 0px`,
+        },
+      ],
+      { sync: this.inline },
+    );
   }
 
   #open = false;

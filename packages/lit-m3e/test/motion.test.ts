@@ -82,3 +82,54 @@ test('a motion says where it is, how fast it is, and where it ends', async () =>
   expect(velocities[0]).toBeLessThan(0);
   expect(targets).toEqual([10, 0]);
 });
+
+/** How the browser is told to move an element: `add` keeps it on the thread of the layout. */
+const ways = (el: Element) =>
+  el
+    .getAnimations()
+    .map(({ effect }) => effect as KeyframeEffect)
+    .filter((effect) => 'translate' in effect.getKeyframes()[0]!)
+    .map(({ composite }) => composite);
+
+const LEFT = { translate: ['-80px 0px', '10px 0px'] } as const;
+
+test('a translate keeps in step with a size of the same element, and when it is asked to', async () => {
+  const el = await make('translate:10px');
+  animate(el, LEFT);
+  expect(ways(el)).toEqual(['replace']);
+  animate(el, { ...LEFT, width: [0, 80] });
+  expect(ways(el)).toEqual(['replace', 'add']);
+  animate(el, LEFT, { sync: true });
+  expect(ways(el)).toEqual(['replace', 'add']);
+  animate(el, LEFT);
+  expect(ways(el)).toEqual(['replace']);
+  el.getAnimations().forEach((animation) => animation.cancel());
+});
+
+test('in step, it moves as it does on its own, and leaves nothing behind', async () => {
+  const one = await make('translate:10px');
+  const two = await make('translate:10px');
+  const x = (el: Element) => parseFloat(getComputedStyle(el).translate);
+  animate(one, LEFT);
+  const { finished } = animate(two, LEFT, { sync: true });
+  for (const ms of [0, 40, 90, 160]) {
+    hold(one, ms);
+    hold(two, ms);
+    expect(x(two), `${ms}ms`).toBeCloseTo(x(one), 1);
+  }
+  // It turns around where it is.
+  const at = x(two);
+  animate(two, { translate: [null, '10px 0px'] }, { sync: true });
+  hold(two, 0);
+  expect(x(two)).toBeCloseTo(at, 1);
+  expect(await finished).toBe(false);
+  release(two);
+  // At its end it waits there, and not at the start, until the browser says that it is over.
+  const [, motion] = two.getAnimations();
+  motion!.finish();
+  expect(x(two)).toBeCloseTo(10, 1);
+  await motion!.finished;
+  await Promise.resolve();
+  expect(two.getAnimations()).toEqual([]);
+  expect(x(two)).toBe(10);
+});

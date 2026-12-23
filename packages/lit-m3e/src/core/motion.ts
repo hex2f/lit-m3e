@@ -9,7 +9,8 @@
  * 3. Springs come from the `--md-sys-motion-spring-*` tokens at the element, so a change of scheme
  *    applies to any part of the page. Spatial motion is skipped when reduced motion is on.
  *
- * `transform`, `translate`, `scale`, `rotate` and `opacity` run on the compositor.
+ * `transform`, `translate`, `scale`, `rotate` and `opacity` run on the compositor. A `translate`
+ * that has to match a size does not: see `sync`.
  */
 import {
   motionSchemes,
@@ -42,6 +43,13 @@ export interface MotionOptions {
    * that moves with an effects spring.
    */
   essential?: boolean;
+  /**
+   * Keep a `translate` in step with sizes and margins that change at the same time. Browsers move
+   * things on a thread of their own, a little ahead of the layout, and more so on a busy page. An
+   * edge that should stand still trembles then. It is always on for a `translate` that is animated
+   * together with a size of the same element. Firefox does not let itself be told.
+   */
+  sync?: boolean;
 }
 
 export interface MotionHandle {
@@ -170,6 +178,8 @@ function endsOf(property: string, from: string | number, to: string | number): [
 
 interface Track {
   animation: Animation;
+  /** What holds the place for a `translate` that is in step with the layout. */
+  holder?: Animation | undefined;
   form: string;
   parts: { target: number; at: Solution }[];
   delay: number;
@@ -197,6 +207,19 @@ function sample(track: Track): { values: number[]; velocities: number[]; targets
 }
 
 const done: MotionHandle = { finished: Promise.resolve(true), cancel() {} };
+
+const GEOMETRY = /width|height|-size$|^margin|^padding|^inset|^clip-path$|^flex/;
+
+/**
+ * Move an element on the thread of the layout. Browsers leave a `translate` there that is added to
+ * another one, which holds the place of the one in CSS here. Firefox moves it ahead all the same.
+ */
+function moveInStep(element: Element, keyframes: Keyframe[], timing: KeyframeAnimationOptions) {
+  const holder = element.animate({ translate: ['0px 0px', '0px 0px'] }, { duration: 1e6 });
+  // It stays at its end until both are taken away.
+  const animation = element.animate(keyframes, { ...timing, fill: 'both', composite: 'add' });
+  return { holder, animation };
+}
 
 /** Where a property starts, for one spring per number in its value. */
 interface Leg {
@@ -301,7 +324,7 @@ function run(
   element: Element,
   tracks: Map<string, Track>,
   legs: Leg[],
-  { spring: token = 'default-spatial', delay = 0, pseudoElement }: MotionOptions,
+  { spring: token = 'default-spatial', delay = 0, pseudoElement, sync }: MotionOptions,
 ): MotionHandle {
   // Different parts, such as `auto` against a length, cannot be animated. CSS has the end state.
   legs = legs.filter(({ from, to }) => from.length > 0 && from.length === to.numbers.length);
@@ -309,6 +332,7 @@ function run(
   const spring = resolveSpring(element, token);
   const animations: Animation[] = [];
   const outcomes: Promise<boolean>[] = [];
+  const isInStep = !pseudoElement && (sync || legs.some(({ property }) => GEOMETRY.test(property)));
 
   for (const { property, from, velocities, to } of legs) {
     const parts: Track['parts'] = [];
@@ -355,24 +379,35 @@ function run(
       }
     }
 
-    const animation = element.animate(keyframes, {
+    const timing: KeyframeAnimationOptions = {
       duration,
       easing,
       delay,
       fill: 'backwards',
       ...(pseudoElement && { pseudoElement }),
-    });
+    };
+    const form = formOf(to);
+    const { animation, holder }: Pick<Track, 'animation' | 'holder'> =
+      isInStep && property === 'translate' && form === ',px ,px'
+        ? moveInStep(element, keyframes, timing)
+        : { animation: element.animate(keyframes, timing) };
     const key = trackKey(property, pseudoElement);
-    const track: Track = { animation, form: formOf(to), parts, delay };
+    const track: Track = { animation, holder, form, parts, delay };
     tracks.set(key, track);
     animations.push(animation);
+    if (holder) animations.push(holder);
     outcomes.push(
       animation.finished.then(
         () => {
+          if (holder) animation.cancel();
+          holder?.cancel();
           if (tracks.get(key) === track) tracks.delete(key);
           return true;
         },
-        () => false,
+        () => {
+          holder?.cancel();
+          return false;
+        },
       ),
     );
   }
@@ -391,6 +426,7 @@ function take(tracks: Map<string, Track>, key: string) {
   const now = sample(track);
   tracks.delete(key);
   track.animation.cancel();
+  track.holder?.cancel();
   return now;
 }
 

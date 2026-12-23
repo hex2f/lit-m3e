@@ -427,7 +427,8 @@ export class M3eToolbar extends M3eElement {
     const { more } = this;
     if (!more || !way || !slides || !this.overflow.length || prefersReducedMotion()) return;
     const now = currentMotion(more, 'translate')?.values[this.#isVertical ? 1 : 0] ?? 0;
-    animate(more, { translate: [this.#along(this.#sign(now) + way), '0px 0px'] }, calm);
+    const from = this.#along(this.#sign(now) + way);
+    animate(more, { translate: [from, '0px 0px'] }, { ...calm, sync: true });
   }
 
   #hide(overflow: readonly HTMLElement[]) {
@@ -550,7 +551,8 @@ export class M3eToolbar extends M3eElement {
       for (const element of [surface, clip, items]) stopMotion(element);
       return;
     }
-    animate(items, { translate: [this.#along(shift), this.#along(next.shift)] }, calm);
+    const drifts = [this.#along(shift), this.#along(next.shift)] as const;
+    animate(items, { translate: drifts }, { ...calm, sync: true });
     this.#settle([
       animate(clip, { 'clip-path': [cutOf(start, end), cut] }, calm),
       animate(surface, { [names[0]]: [start, next.start], [names[1]]: [end, next.end] }, calm),

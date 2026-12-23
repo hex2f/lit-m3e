@@ -167,7 +167,7 @@ export class SwipeController {
     this.#place(to);
     // The corners stay round until the item is back.
     this.#item.morph('swiped', true);
-    const options = { spring };
+    const options = { spring, sync: true };
     const motion = startMotion(
       container,
       [

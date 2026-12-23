@@ -288,7 +288,7 @@ export class M3eSearchView extends OverlayElement {
     const width = this.#place();
     const { rest, dx, dy } = this.#way();
 
-    const spatial = { spring: 'fast-spatial' } as const;
+    const spatial = { spring: 'fast-spatial', sync: true } as const;
     const bar = together(
       move(field, 'translate', `${dx}px ${dy}px`, '0px 0px', spatial),
       move(field, 'width', `${rest.width}px`, `${width}px`, spatial),
@@ -334,7 +334,7 @@ export class M3eSearchView extends OverlayElement {
 
     // Bar and container are one in the divided style. A swing would show both of their outlines.
     const spring = this.variant === 'divided' ? 'default-effects' : 'fast-spatial';
-    const spatial = { spring, essential: false } as const;
+    const spatial = { spring, essential: false, sync: true } as const;
     const bar = together(
       move(field, 'translate', '0px 0px', `${dx}px ${dy}px`, spatial),
       move(field, 'width', `${width}px`, `${rest.width}px`, spatial),
