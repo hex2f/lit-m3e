@@ -223,11 +223,11 @@ export default page({
       text: 'Only on images and other busy backgrounds.',
       content: () => html`
         <div
-          style='flex:1;padding:24px;border-radius:16px;background:center/cover url("${landscape(
+          style="flex:1;padding:24px;border-radius:16px;background:center/cover url('${landscape(
             1,
             960,
             240,
-          )}")'
+          )}')"
         >
           <m3e-chip-set aria-label="Places">
             <m3e-chip elevated>Restaurants</m3e-chip>
