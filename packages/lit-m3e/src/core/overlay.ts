@@ -12,7 +12,7 @@ import {
 import type { MotionHandle } from './motion.js';
 import type { Side } from './overlay-motion.js';
 import overlay from './overlay.css';
-import { lockScroll } from './scroll-lock.js';
+import { followScrim, hasStrip, lockScroll } from './scroll-lock.js';
 
 export * from './overlay-motion.js';
 
@@ -346,10 +346,12 @@ export abstract class OverlayElement extends M3eElement {
   }
 
   #present(popup: HTMLElement, mode: Mode) {
-    if (this.#mode) this.#retract(popup);
+    // While it leaves, the page is free, unless that would bring back a scroll bar in the bright.
+    const locks = this.#active ? this.locksScroll && mode !== 'inline' : this.#locked && hasStrip();
+    if (this.#mode) this.#retract(popup, locks);
     this.#mode = mode;
-    this.#locked = this.#active && this.locksScroll && mode !== 'inline';
-    if (this.#locked) lockScroll(true);
+    if (locks && !this.#locked) lockScroll(true, popup);
+    this.#locked = locks;
     if (mode === 'inline') {
       (popup as HTMLDialogElement).open = true;
     } else if (mode === 'modal') {
@@ -363,10 +365,12 @@ export abstract class OverlayElement extends M3eElement {
     }
   }
 
-  #retract(popup: HTMLElement | null) {
+  #retract(popup: HTMLElement | null, staysLocked = false) {
     this.#mode = null;
-    if (this.#locked) lockScroll(false);
-    this.#locked = false;
+    if (this.#locked && !staysLocked) {
+      lockScroll(false, popup ?? undefined);
+      this.#locked = false;
+    }
     if (popup?.matches(':popover-open')) popup.hidePopover();
     if (!(popup instanceof HTMLDialogElement)) return;
     popup.popover = null;
@@ -422,6 +426,7 @@ export abstract class OverlayElement extends M3eElement {
     this.#join();
     this.dispatchEvent(new OverlayEvent('open'));
     const motion = still ? undefined : this.enter(popup);
+    followScrim();
     this.focusInside(popup);
     Promise.resolve(motion?.finished).then(() => {
       if (run === this.#run) this.dispatchEvent(new OverlayEvent('opened'));
@@ -445,6 +450,7 @@ export abstract class OverlayElement extends M3eElement {
     if (!stays && inside && (modal || reason !== 'outside')) this.#giveBack();
     popup.inert = true;
     const motion = this.exit(popup);
+    followScrim();
     Promise.resolve(motion?.finished).then(() => {
       // It may have been opened again, or removed.
       if (run !== this.#run) return;
