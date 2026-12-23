@@ -386,8 +386,19 @@ pre {
 
     & > code {
       display: block;
-      inline-size: max-content;
       padding-block: 8px 20px;
+    }
+
+    /* Long lines go on below, without a scroll bar. Narrow windows would break almost all lines. */
+    @media (width >= 600px) {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    @media (width < 600px) {
+      & > code {
+        inline-size: max-content;
+      }
     }
   }
 }
