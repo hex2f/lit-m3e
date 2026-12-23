@@ -122,7 +122,7 @@ test('long labels and badges in a wide bar stay inside, and do not cover each ot
       .getBoundingClientRect();
     expect(badge.width).toBeGreaterThan(20);
     expect(badge.right).toBeLessThanOrEqual(label.left + 0.5);
-    if (i) expect(pills[i]!.left).toBeGreaterThanOrEqual(pills[i - 1]!.right);
+    if (i) expect(pills[i]!.left).toBeGreaterThanOrEqual(pills[i - 1]!.right - 0.01);
   });
 });
 

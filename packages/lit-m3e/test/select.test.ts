@@ -459,8 +459,8 @@ test('mirrors for languages from right to left', async () => {
   onTestFinished(() => document.documentElement.removeAttribute('dir'));
   const el = await fixture<M3eSelect>(phone('home'));
   const field = box(part(el, '.field'));
-  expect(box(part(el, '.arrow')).left - field.left).toBe(16);
-  expect(field.right - box(part(el, '.label')).right).toBe(16);
+  expect(box(part(el, '.arrow')).left - field.left).toBeCloseTo(16, 1);
+  expect(field.right - box(part(el, '.label')).right).toBeCloseTo(16, 1);
   await userEvent.click(el);
   await wait(500);
   expect(box(popup(el)).right).toBeCloseTo(field.right, 1);

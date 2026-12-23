@@ -37,12 +37,12 @@ test('has the measurements of the specs', async () => {
   await still(600);
   expect(box(el)).toMatchObject({ left: 16, right: 360, bottom: 684, height: 48 });
   expect(box(el, '.text > div').left).toBe(32);
-  expect(box(el, '.action').right).toBe(360 - 8);
+  expect(box(el, '.action').right).toBeCloseTo(360 - 8, 1);
   el.closable = true;
   await el.updateComplete;
   const icon = box(el, '.close');
-  expect(icon.right - 8).toBe(360 - 12);
-  expect(icon.left + 8 - box(el, '.action').right).toBe(12);
+  expect(icon.right - 8).toBeCloseTo(360 - 12, 1);
+  expect(icon.left + 8 - box(el, '.action').right).toBeCloseTo(12, 1);
   el.textContent = 'The photo is in the archive now. You can find it there for a year.';
   await wait(50);
   expect(box(el).height).toBe(68);

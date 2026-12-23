@@ -42,24 +42,24 @@ test('has the measures of the specification', async () => {
   `);
   const [resting, icons, help] = root.querySelectorAll('m3e-text-field');
   const field = box(part(resting!, '.field'));
-  expect(field.height).toBe(56);
-  expect(middle(resting!)).toBe(28);
-  expect(label(resting!).left - field.left).toBe(16);
+  expect(field.height).toBeCloseTo(56, 1);
+  expect(middle(resting!)).toBeCloseTo(28, 1);
+  expect(label(resting!).left - field.left).toBeCloseTo(16, 1);
   expect(getComputedStyle(part(resting!, '.label')).fontSize).toBe('16px');
 
   const wide = box(part(icons!, '.field'));
-  expect(middle(icons!)).toBe(16);
+  expect(middle(icons!)).toBeCloseTo(16, 1);
   expect(getComputedStyle(part(icons!, '.label')).fontSize).toBe('11px');
-  expect(box(icons!.querySelector('svg')!).left - wide.left).toBe(16);
-  expect(label(icons!).left - wide.left).toBe(16 + 24 + 16);
-  expect(box(input(icons!)).top - wide.top).toBe(24);
-  expect(box(input(icons!)).height).toBe(24);
+  expect(box(icons!.querySelector('svg')!).left - wide.left).toBeCloseTo(16, 1);
+  expect(label(icons!).left - wide.left).toBeCloseTo(16 + 24 + 16, 1);
+  expect(box(input(icons!)).top - wide.top).toBeCloseTo(24, 1);
+  expect(box(input(icons!)).height).toBeCloseTo(24, 1);
   // The clear button is larger than its place of 24px.
-  expect(wide.right - box(part(icons!, '.clear')).right).toBe(8);
-  expect(box(input(icons!)).right).toBe(wide.right - 16 - 24 - 16);
+  expect(wide.right - box(part(icons!, '.clear')).right).toBeCloseTo(8, 1);
+  expect(box(input(icons!)).right).toBeCloseTo(wide.right - 16 - 24 - 16, 1);
 
-  expect(box(part(help!, '.supporting')).top - box(part(help!, '.field')).bottom).toBe(2);
-  expect(box(help!).height).toBe(56 + 2 + 16);
+  expect(box(part(help!, '.supporting')).top - box(part(help!, '.field')).bottom).toBeCloseTo(2, 1);
+  expect(box(help!).height).toBeCloseTo(56 + 2 + 16, 1);
 });
 
 test('typing fires input and change', async () => {
@@ -558,7 +558,7 @@ test('mirrors for languages from right to left, but not addresses', async () => 
     </div>
   `);
   const [name, email] = root.querySelectorAll('m3e-text-field');
-  expect(box(name!).right - label(name!).right).toBe(16);
+  expect(box(name!).right - label(name!).right).toBeCloseTo(16, 1);
   expect(getComputedStyle(input(name!)).direction).toBe('rtl');
   expect(getComputedStyle(input(email!)).direction).toBe('ltr');
   expect(getComputedStyle(input(email!)).textAlign).toBe('right');

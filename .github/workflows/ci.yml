@@ -30,6 +30,9 @@ jobs:
       - run: bun run format:check
       - run: bun run build
       - run: bun run typecheck
+      # The pages rendered on the server are opened in all three browsers.
+      - run: bunx playwright install --with-deps
+        working-directory: packages/lit-m3e
       - run: bun run --filter lit-m3e test:ssr
 
   test:
