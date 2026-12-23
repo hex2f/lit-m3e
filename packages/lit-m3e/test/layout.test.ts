@@ -1152,3 +1152,28 @@ test('stopping in the middle cleans up', async () => {
   await Promise.resolve();
   expect(b.getAnimations()).toHaveLength(0);
 });
+
+// The bubbles of a chat, say, grow from their corner. The next one comes while they still do.
+test.for([
+  ['100% 100%', 'none'],
+  ['0 0', 'none'],
+  ['0 100%', '20deg'],
+] as const)(
+  'an item that grows from %s and is turned by %s stays in its column',
+  async ([origin, rotate]) => {
+    const { el } = await list({ enter: 'scale', spring: SLOW });
+    await rest(el);
+    const item = make('d');
+    item.style.transformOrigin = origin;
+    item.style.rotate = rotate;
+    el.append(item);
+    do await painted();
+    while (parseFloat(getComputedStyle(item).scale) < 0.9);
+    el.prepend(make('e'));
+    await painted();
+    // It makes room for the new one, but does not move sideways.
+    const { values } = currentMotion(item, 'translate')!;
+    expect(Math.abs(values[1]!)).toBeGreaterThan(5);
+    expect(Math.abs(values[0]!)).toBeLessThan(0.5);
+  },
+);

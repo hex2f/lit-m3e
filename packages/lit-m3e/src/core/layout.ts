@@ -108,6 +108,15 @@ function inPixels(translate: string, width: number, height: number): Point {
   return [lengthOf(parts[0], width), lengthOf(parts[1], height)];
 }
 
+/** How an element is scaled and turned: nothing if that is not in the plane of the page. */
+function matrixOf({ rotate, scale, transform }: CSSStyleDeclaration) {
+  const angle = rotate === 'none' ? 0 : /^[-\d.e]+deg$/.test(rotate) ? parseFloat(rotate) : NaN;
+  const [across = 1, down = across] = scale === 'none' ? [] : scale.split(' ').map(Number);
+  const matrix = new DOMMatrix().rotate(angle || 0).scale(across, down);
+  matrix.multiplySelf(new DOMMatrix(transform));
+  return !isNaN(angle) && matrix.is2D ? matrix : undefined;
+}
+
 /** Whether people drag an element: then its own style says how far it is from its place. */
 const isDragged = ({ style }: HTMLElement) =>
   style.translate.split(' ').some((part) => part.endsWith('px') && parseFloat(part));
@@ -232,13 +241,21 @@ class Ruler {
     if (turned) {
       // SVG elements have no such sizes.
       const { offsetWidth = width, offsetHeight = height } = element as Partial<HTMLElement>;
-      if (Math.abs(width - offsetWidth) >= 1) {
-        x += (width - offsetWidth) / 2;
-        width = offsetWidth;
-      }
-      if (Math.abs(height - offsetHeight) >= 1) {
-        y += (height - offsetHeight) / 2;
-        height = offsetHeight;
+      const { a = 0, b = 0, c = 0, d = 0 } = matrixOf(style) ?? {};
+      // Those are whole pixels, so they are only used where the scale does not tell the size.
+      const isUpright = Math.abs(b) + Math.abs(c) < 1e-4 && Math.abs(a * d) > 1e-4;
+      const own = isUpright
+        ? [width / Math.abs(a), height / Math.abs(d)]
+        : [offsetWidth, offsetHeight];
+      x += (width - own[0]!) / 2;
+      y += (height - own[1]!) / 2;
+      [width, height] = own as Point;
+      if (a || b || c || d) {
+        // The middle only stays where it is if that is what it is scaled and turned around.
+        const [left = 0, top = 0] = style.transformOrigin.split(' ').map(parseFloat);
+        const [right, down] = [width / 2 - left, height / 2 - top];
+        x -= a * right + c * down - right;
+        y -= b * right + d * down - down;
       }
     }
     const shown = inPixels(style.translate, width, height);
