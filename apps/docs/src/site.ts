@@ -205,7 +205,7 @@ await start({
         followInPane();
         // On the way back, the picture shrinks into its card.
         if (to === 'components' && from.startsWith('components/')) {
-          return linkPreview(from.slice(11));
+          return linkPreview(from.slice(11), 'closes');
         }
       },
     };

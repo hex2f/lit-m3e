@@ -71,16 +71,20 @@ const unlink = () => {
   clearTimeout(timer);
   if (linked) linked.style.viewTransitionName = '';
   linked = null;
+  delete document.documentElement.dataset.preview;
 };
 
 /** The picture of a card and the one at the top of its page are the same one. */
-export async function linkPreview(name: string) {
+export async function linkPreview(name: string, way: 'opens' | 'closes') {
   const card = document.querySelector<DocsPreview>(`docs-preview[name='${name}']`);
   await card?.updateComplete;
   // Two with the same name would stop the transition.
   unlink();
   linked = card?.querySelector<HTMLElement>('.preview') ?? null;
-  if (linked) linked.style.viewTransitionName = 'preview';
+  if (linked) {
+    linked.style.viewTransitionName = 'preview';
+    document.documentElement.dataset.preview = way;
+  }
   timer = window.setTimeout(unlink, 1500);
 }
 
@@ -105,7 +109,7 @@ export const componentsView = (entries: Entry[]) => html`
                 <m3e-card
                   variant="filled"
                   href=${href(`components/${name}`)}
-                  @click=${() => linkPreview(name)}
+                  @click=${() => linkPreview(name, 'opens')}
                 >
                   <docs-preview name=${name} inert></docs-preview>
                   <div class="card-text">

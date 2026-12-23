@@ -250,7 +250,48 @@ body > m3e-navigation-bar {
   }
 }
 
-/* It flies between a card and the page. Without a card it comes and goes with the rest of the page. */
+/*
+ * It flies between a card and the page. The two have other proportions, so their pictures follow the
+ * height only and stay in the middle: what is in them is always as large in one as in the other.
+ */
+::view-transition-image-pair(preview) {
+  overflow: clip;
+  border-radius: 28px;
+}
+
+::view-transition-old(preview),
+::view-transition-new(preview) {
+  inset-inline: 50% auto;
+  inline-size: auto;
+  block-size: 100%;
+  translate: -50%;
+  /* The rest of the width, and what the corners of the picture leave free. */
+  background: var(--md-sys-color-surface-container-high);
+  box-shadow: 0 0 0 100vmax var(--md-sys-color-surface-container-high);
+}
+
+/* In step with the size, which has the duration and easing of the browser. */
+:root[data-preview='opens']::view-transition-image-pair(preview) {
+  animation: preview-opens 250ms ease both;
+}
+
+:root[data-preview='closes']::view-transition-image-pair(preview) {
+  animation: preview-closes 250ms ease both;
+}
+
+@keyframes preview-opens {
+  from {
+    border-radius: 20px;
+  }
+}
+
+@keyframes preview-closes {
+  to {
+    border-radius: 20px;
+  }
+}
+
+/* Without a card it comes and goes with the rest of the page. */
 ::view-transition-old(preview):only-child {
   animation: preview-out 90ms cubic-bezier(0.3, 0, 1, 1) both;
 }
@@ -272,7 +313,8 @@ body > m3e-navigation-bar {
 }
 
 .page-header > .preview > div {
-  zoom: 1.2;
+  /* As much larger than in a card as the box is higher, so that the two match while it flies. */
+  zoom: calc(0.85 * 280 / 208);
 }
 
 .example {
