@@ -27,7 +27,8 @@ export default defineConfig({
       enabled: true,
       headless: true,
       screenshotFailures: false,
-      provider: playwright(),
+      // They take up room for most people with a mouse, and must not come and go in a motion.
+      provider: playwright({ launchOptions: { ignoreDefaultArgs: ['--hide-scrollbars'] } }),
       viewport: { width: 1000, height: 800 },
       instances: browsers.map((browser) => ({ browser })),
     },

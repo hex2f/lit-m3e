@@ -56,6 +56,14 @@ in another file of the folder, export it from the main file.
   shadow root.
 - Fully round corners are `token(sys.shape.corner.full)` (9999px). Never mix it with small radii on
   one box, CSS then shrinks all of them. Use half of the height for shapes with unequal corners.
+- No scroll bar may come or go because of a motion, a touch target or a state layer. They take up
+  room for most people with a mouse, even if your own system hides them.
+  - What sticks out without being content goes in a box with `contain: layout`, like `.reach` in
+    `action.css`. Not on a box with text: it loses its baseline. Add the element to
+    `test/scroll-box.test.ts`.
+  - A box around something that swings has `overflow: clip`. It gets `auto` in a state, once its
+    content is really too long.
+  - Such a state changes sizes that are observed. Use `SizeObserver` and its `change()`.
 - Support `@media (forced-colors: active)`: borders where only colour separates, `Highlight` for
   selected, `GrayText` for disabled.
 - Colours and opacity transition with `effects` springs. Position, size, shape and rotation with

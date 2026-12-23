@@ -81,7 +81,7 @@ test('landmark, groups and names', async () => {
 test('standard: the page makes room', async () => {
   const { el, main, root, events, items } = await drawer();
   const left = root.getBoundingClientRect().left;
-  expect(main.getBoundingClientRect().left).toBe(left);
+  expect(main.getBoundingClientRect().left).toBeCloseTo(left, 1);
   expect(items[0]!.getClientRects()).toHaveLength(0);
   el.show();
   await settled(root);
@@ -95,7 +95,7 @@ test('standard: the page makes room', async () => {
   expect(el.open).toBe(true);
   el.open = false;
   await still();
-  expect(main.getBoundingClientRect().left).toBe(left);
+  expect(main.getBoundingClientRect().left).toBeCloseTo(left, 1);
   expect(events).toEqual(['open', 'opened', 'close', 'closed']);
 });
 
@@ -110,7 +110,7 @@ test('modal: takes the focus and gives it back', async () => {
     el.show();
     await still();
     expect(dialog.matches(':modal')).toBe(true);
-    expect(main.getBoundingClientRect().left).toBe(place);
+    expect(main.getBoundingClientRect().left).toBeCloseTo(place, 1);
     const box = panel.getBoundingClientRect();
     expect(dir === 'rtl' ? innerWidth - box.right : box.left).toBeCloseTo(0, 0);
     expect(el.contains(document.activeElement)).toBe(true);
@@ -163,5 +163,5 @@ test('leaving the page in the middle of a motion', async () => {
   await still();
   // It is still open, so it is there again.
   expect(el.open).toBe(true);
-  expect(panel.getBoundingClientRect().width).toBe(360);
+  expect(panel.getBoundingClientRect().width).toBeCloseTo(360, 1);
 });

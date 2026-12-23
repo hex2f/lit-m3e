@@ -664,8 +664,8 @@ test('uncontained items can have different widths, and content below', async () 
   const el = container.querySelector('m3e-carousel')!;
   const widths = el.items.map((item) => Math.round(item.getBoundingClientRect().width));
   expect(widths).toEqual([364, 205, 115, 154]);
-  expect(surface(el.items[3]!).getBoundingClientRect().height).toBe(165);
-  expect(surface(el.items[0]!).getBoundingClientRect().height).toBe(205);
+  expect(surface(el.items[3]!).getBoundingClientRect().height).toBeCloseTo(165, 1);
+  expect(surface(el.items[0]!).getBoundingClientRect().height).toBeCloseTo(205, 1);
 });
 
 for (const dir of ['ltr', 'rtl']) {

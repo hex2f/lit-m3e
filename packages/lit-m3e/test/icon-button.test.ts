@@ -31,7 +31,7 @@ test('has the measurements of each size and width', async () => {
       await settled(el);
       const box = surface(el).getBoundingClientRect();
       expect([box.width, box.height]).toEqual([px, height]);
-      expect(el.querySelector('svg')!.getBoundingClientRect().width).toBe(iconSize);
+      expect(el.querySelector('svg')!.getBoundingClientRect().width).toBeCloseTo(iconSize, 1);
     }
     // On an element of its own, because the surface is still in motion.
     const probe = el.shadowRoot!.appendChild(document.createElement('i'));

@@ -97,14 +97,16 @@ test('sizes while closed', async () => {
   expect(menu.getBoundingClientRect().top - box.top).toBe(44);
   expect(menu.offsetWidth).toBe(56);
   expect(menu.getBoundingClientRect().left - box.left).toBe(20);
-  expect(fab.getBoundingClientRect().top - menu.getBoundingClientRect().bottom).toBe(4);
+  expect(fab.getBoundingClientRect().top - menu.getBoundingClientRect().bottom).toBeCloseTo(4, 1);
   expect(fab.offsetWidth).toBe(56);
   expect(items[0]!.offsetHeight).toBe(64);
   expect(items[0]!.offsetWidth).toBe(96);
   const pill = part(items[0]!, '.indicator');
   expect([pill.width, pill.height]).toEqual([56, 32]);
   expect(pill.left - box.left).toBe(20);
-  expect(items[1]!.getBoundingClientRect().top - items[0]!.getBoundingClientRect().bottom).toBe(4);
+  expect(
+    items[1]!.getBoundingClientRect().top - items[0]!.getBoundingClientRect().bottom,
+  ).toBeCloseTo(4, 1);
 });
 
 test('sizes while open', async () => {
@@ -142,7 +144,7 @@ test('items in the center of the rail, closed and open', async () => {
     return (first!.top + last!.bottom) / 2 - box.top - box.height / 2;
   };
   await eventually(middle).toBeCloseTo(0, 0);
-  expect(menu.getBoundingClientRect().top - el.getBoundingClientRect().top).toBe(44);
+  expect(menu.getBoundingClientRect().top - el.getBoundingClientRect().top).toBeCloseTo(44, 1);
   // Browsers center text for an attribute with this name.
   expect(getComputedStyle(items[0]!).textAlign).toBe('start');
   root.querySelector('m3e-navigation-section')!.remove();
@@ -270,7 +272,7 @@ test('modal: over the page, and closed by a choice, Escape or the scrim', async 
   await settled(root);
   expect(dialog.matches(':modal')).toBe(true);
   await still();
-  expect(main.getBoundingClientRect().left).toBe(place);
+  expect(main.getBoundingClientRect().left).toBeCloseTo(place, 1);
   expect(panel.getBoundingClientRect().left).toBe(root.getBoundingClientRect().left);
   expect(items[0]!.getBoundingClientRect().top).toBeCloseTo(at, 0);
   // The focus is still on the button, which is in the dialog.

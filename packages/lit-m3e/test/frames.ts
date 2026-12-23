@@ -41,6 +41,17 @@ export const shown = <T>(read: () => T) =>
     }),
   );
 
+/** Read places of the same moment. WebKit can go on to a later time between two of them. */
+export function steady<T>(read: () => T): T {
+  let places = read();
+  for (let i = 0; i < 50; i++) {
+    const again = read();
+    if (String(again) === String(places)) break;
+    places = again;
+  }
+  return places;
+}
+
 /** Stop the clock of all motions, at a time after their start and before their end. */
 export function hold(el: Element, ms: number) {
   for (const animation of el.getAnimations({ subtree: true })) {

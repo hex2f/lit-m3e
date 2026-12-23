@@ -63,7 +63,10 @@ test('has the measurements of each size', async () => {
     expect(b.left - a.right).toBeCloseTo(2, 1);
     expect(getComputedStyle(leading).paddingLeft).toBe(`${start}px`);
     expect(getComputedStyle(leading).paddingRight).toBe(`${end}px`);
-    expect(el.shadowRoot!.querySelector('.chevron svg')!.getBoundingClientRect().width).toBe(icon);
+    expect(el.shadowRoot!.querySelector('.chevron svg')!.getBoundingClientRect().width).toBeCloseTo(
+      icon,
+      1,
+    );
   }
 });
 

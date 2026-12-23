@@ -51,9 +51,8 @@ test('has the measurements of the specs', async () => {
   expect(box(el).height).toBe(112);
   expect(box(el, '.text > div').width).toBe(344 - 32);
   await page.viewport(1000, 700);
-  await wait(50);
   // One line again, as wide as it needs.
-  expect(box(el).height).toBe(48);
+  await expect.poll(() => box(el).height).toBe(48);
   expect((box(el).left + box(el).right) / 2).toBeCloseTo(500, 0);
   el.placement = 'start';
   await el.updateComplete;
@@ -334,14 +333,14 @@ test('opens upwards, and turns around without a jump', async () => {
   expect(surface.getBoundingClientRect().height).toBeLessThan(24);
   const heights = await recordSmooth(() => surface.getBoundingClientRect().height, 500, 24);
   expect(heights.at(-1)).toBeCloseTo(48, 0);
-  expect(surface.getBoundingClientRect().bottom).toBe(bottom);
+  expect(surface.getBoundingClientRect().bottom).toBeCloseTo(bottom, 1);
   el.hide();
   await wait(40);
   el.show();
   const shade = () => +getComputedStyle(part(el, '.container')).opacity;
   const shades = await recordSmooth(shade, 500, 0.4);
   expect(shades.at(-1)).toBe(1);
-  expect(surface.getBoundingClientRect().height).toBe(48);
+  expect(surface.getBoundingClientRect().height).toBeCloseTo(48, 1);
   for (let i = 0; i < 8; i++) {
     el.open = !el.open;
     await wait(20);

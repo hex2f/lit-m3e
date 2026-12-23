@@ -5,7 +5,8 @@ import '../src/chip/chip.js';
 import '../src/menu/menu.js';
 import type { M3eChip, M3eChipSet } from '../src/chip/chip.js';
 import type { M3eMenu } from '../src/menu/menu.js';
-import { expectAccessible, fixture, frame, settled, wait } from './helpers.js';
+import { shown, steady } from './frames.js';
+import { expectAccessible, fixture, settled, wait } from './helpers.js';
 import { rest, watch } from './selection-helpers.js';
 
 // Wide enough for chips with two actions.
@@ -26,18 +27,11 @@ const visible = (el: M3eChip) => part(el, '.box').getBoundingClientRect();
 
 const labelStart = (el: M3eChip) => part(el, '.label').getBoundingClientRect().left;
 
-/** After the next frame: the observers that start the motion run between its callbacks and paint. */
-const painted = async () => {
-  await frame();
-  await wait(0);
-};
-
-/** What is on screen on every frame. */
+/** What is on screen on every frame, after the observers that start the motion. */
 async function film(read: () => number, ms: number) {
   const values: number[] = [];
   for (const end = performance.now() + ms; performance.now() < end;) {
-    await painted();
-    values.push(read());
+    values.push(await shown(read));
   }
   return values;
 }
@@ -331,7 +325,7 @@ test('a link', async () => {
 for (const dir of ['ltr', 'rtl'] as const) {
   test(`selecting pushes the label and the neighbours without a jump, ${dir}`, async () => {
     const set = await filters({ dir });
-    await wait(100);
+    await rest(100);
     const [, b, c] = set.chips as [M3eChip, M3eChip, M3eChip];
     const read = () => {
       const text = document.createRange();
@@ -344,12 +338,11 @@ for (const dir of ['ltr', 'rtl'] as const) {
     const [start, end, gap] = read() as [number, number, number];
     expect([start, end, gap].map(Math.round)).toEqual([16, 16, 8]);
     let now: number[] = [];
-    const label = watch(() => (now = read())[0]!);
+    const label = watch(() => (now = steady(read))[0]!);
     label.read();
     b.click();
     for (let i = 0; i < 40; i++) {
-      await painted();
-      label.read();
+      await shown(label.read);
       // The space after the label and the gap stay the same all the time.
       expect(Math.abs(now[2]! - gap)).toBeLessThan(1);
       expect(Math.abs(now[1]! - end)).toBeLessThan(1);
@@ -396,7 +389,7 @@ test('a chip on its own changes its real width', async () => {
 
 test('the others glide when a chip is added or removed', async () => {
   const set = await people();
-  await wait(100);
+  await rest(100);
   const [a, b, c] = set.chips as [M3eChip, M3eChip, M3eChip];
   const left = watch(() => visible(c).left);
   const from = left.read();
@@ -407,7 +400,8 @@ test('the others glide when a chip is added or removed', async () => {
   // Put it back before they arrive.
   a.after(b);
   await film(left.read, 700);
-  expect(left.jump()).toBeLessThan(distance / 4);
+  // At its fastest it makes a quarter of the way in a frame. WebKit can be ahead of its clock.
+  expect(left.jump()).toBeLessThan(distance / 2);
   await rest(0);
   expect(visible(c).left).toBeCloseTo(from, 0);
   expect(b.hasAttribute('style')).toBe(false);

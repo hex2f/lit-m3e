@@ -1,3 +1,4 @@
+import { steady } from './frames.js';
 import { frame, wait } from './helpers.js';
 
 /** Whether an animation runs in the document, also inside of shadow roots. */
@@ -36,18 +37,20 @@ export function steps<T>(el: Element, read: () => T, ms: number): T[] {
  * further than a fast one, so a step counts per 1/60 s.
  */
 export function watch(read: () => number) {
-  const samples: [time: number, value: number][] = [];
+  const samples: (readonly [value: number, ...times: number[]])[] = [];
   return {
     read() {
-      const value = read();
-      samples.push([Number(document.timeline.currentTime), value]);
+      const value = steady(read);
+      // Moves on the compositor go on during a frame that takes long, all others do not.
+      samples.push([value, Number(document.timeline.currentTime), performance.now()]);
       return value;
     },
     /** The largest step so far. */
     jump() {
-      const sizes = samples.slice(1).map(([time, value], i) => {
-        const [before, from] = samples[i]!;
-        return Math.abs(value - from) / Math.max(1, ((time - before) * 60) / 1000);
+      const sizes = samples.slice(1).map(([value, ...times], i) => {
+        const [from, ...before] = samples[i]!;
+        const frames = times.map((time, clock) => ((time - before[clock]!) * 60) / 1000);
+        return Math.abs(value - from) / Math.max(1, ...frames);
       });
       return Math.max(0, ...sizes);
     },

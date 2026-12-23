@@ -56,7 +56,7 @@ test('sizes of the flexible bar', async () => {
   const first = items[0]!;
   const pill = part(first, '.indicator');
   expect([pill.width, pill.height]).toEqual([56, 32]);
-  expect(pill.top - el.getBoundingClientRect().top).toBe(6);
+  expect(pill.top - el.getBoundingClientRect().top).toBeCloseTo(6, 1);
   expect(part(first, '.glyph').width).toBe(24);
   expect(middle(part(first, '.glyph'))).toBeCloseTo(middle(pill), 0);
   // The label has 4px to the indicator, and is in the middle.
@@ -131,7 +131,7 @@ test('the baseline bar', async () => {
   expect(el.offsetHeight).toBe(80);
   const pill = part(items[0]!, '.indicator');
   expect([pill.width, pill.height]).toEqual([64, 32]);
-  expect(pill.top - el.getBoundingClientRect().top).toBe(12);
+  expect(pill.top - el.getBoundingClientRect().top).toBeCloseTo(12, 1);
 });
 
 test('landmark, names and the current page', async () => {

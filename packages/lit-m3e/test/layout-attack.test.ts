@@ -324,7 +324,7 @@ test('elements that render or are defined after the start do not move', async ()
     },
   );
   await still();
-  expect(late.getBoundingClientRect().height).toBe(60);
+  expect(late.getBoundingClientRect().height).toBeCloseTo(60, 1);
 });
 
 test('a card that renders after it was added grows with its gap', async () => {

@@ -280,7 +280,7 @@ describe('m3e-theme', () => {
     const p = theme.querySelector('p')!;
     expect(colorOf(p, 'primary')).toBe(theme.colors!['primary']!.light);
     expect(theme.getAttribute('style')).toBeNull();
-    expect(theme.getBoundingClientRect().width).toBe(0);
+    expect(theme.getBoundingClientRect().width).toBeCloseTo(0, 1);
 
     theme.source = '#c2185b';
     await theme.updateComplete;

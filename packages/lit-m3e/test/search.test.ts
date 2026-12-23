@@ -212,6 +212,9 @@ const list = html`<m3e-list aria-label="Recent">
   ${words.map((word) => html`<m3e-list-item interactive value=${word}>${word}</m3e-list-item>`)}
 </m3e-list>`;
 
+/** What the scroll bar of the page leaves of the window. Its place stays free while it is locked. */
+const roomy = () => document.documentElement.offsetWidth;
+
 async function setup(options: Options = {}) {
   const { small = false, attributes = {}, results = list, value = '', dir = 'ltr' } = options;
   await page.viewport(small ? 412 : 1000, small ? 700 : 800);
@@ -281,8 +284,9 @@ test('a click opens it docked on a large window, with the same field and focus',
 test('it covers a small window, with a margin of 12px around the bar', async () => {
   const { view, bar, open } = await setup({ small: true });
   await open();
-  expect(box(part(view, '.panel')).toJSON()).toMatchObject({ x: 0, y: 0, width: 412, height: 700 });
-  expect(box(bar)).toMatchObject({ left: 12, width: 388, top: 8 });
+  const width = roomy();
+  expect(box(part(view, '.panel')).toJSON()).toMatchObject({ x: 0, y: 0, width, height: 700 });
+  expect(box(bar)).toMatchObject({ left: 12, width: width - 24, top: 8 });
   // 2px between the bar and the results.
   expect(box(view.querySelector('m3e-list')!).top - box(bar).bottom).toBe(2);
   await expectAccessible(view);
@@ -305,7 +309,7 @@ test('the divided style is one container with a line', async () => {
 test('the divided style has a header of 72px over a whole window', async () => {
   const { view, bar, open } = await setup({ small: true, attributes: { variant: 'divided' } });
   await open();
-  expect(box(bar)).toMatchObject({ left: 0, width: 412 });
+  expect(box(bar)).toMatchObject({ left: 0, width: roomy() });
   expect(box(part(view, '.divider')).top).toBe(72);
   expect(box(view.querySelector('m3e-list')!).top).toBe(73);
 });
@@ -315,7 +319,7 @@ test('it changes its layout with the window while it is open', async () => {
   await open();
   await page.viewport(412, 700);
   await expect.poll(() => bar.expanded).toBe('full-screen');
-  await expect.poll(() => box(bar).width).toBeCloseTo(388, 0);
+  await expect.poll(() => box(bar).width).toBeCloseTo(roomy() - 24, 0);
   await page.viewport(1000, 800);
   await expect.poll(() => bar.expanded).toBe('docked');
   await expect.poll(() => box(bar).width).toBeCloseTo(424, 0);

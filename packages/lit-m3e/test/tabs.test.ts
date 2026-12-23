@@ -5,6 +5,7 @@ import '../src/icon/icon.js';
 import '../src/tabs/tabs.js';
 import type { M3eTab, M3eTabPanels, M3eTabs } from '../src/tabs/tabs.js';
 import { eventually, film, still } from './film.js';
+import { steady } from './frames.js';
 import { expectAccessible, fixture, frame, settled, wait } from './helpers.js';
 
 beforeEach(() => {
@@ -339,9 +340,7 @@ test('interrupted panels keep together, whichever comes next', async () => {
         .filter((el) => !(el as HTMLElement).hidden)
         .map(left)
         .toSorted((a, b) => a - b);
-    // WebKit can go on to a later time between two panels. Twice the same is one moment.
-    let places = read();
-    for (let next = read(); String(next) !== String(places); next = read()) places = next;
+    const places = steady(read);
     for (let k = 1; k < places.length; k++) expect(places[k]! - places[k - 1]!).toBeCloseTo(400, 0);
     await wait(60);
   }
