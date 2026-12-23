@@ -1,0 +1,103 @@
+/** All pictures: a scene of scenes.glsl, seen from somewhere, in colours of its own. */
+
+const person = (kind, ...tint) => ({
+  scene: 'person',
+  size: [192, 192],
+  eye: [0, 0.16, 5.2],
+  target: [0, 0.07, 0],
+  lens: [18.5],
+  exposure: 1.15,
+  kind,
+  tint,
+  samples: 1600,
+  step: 0.8,
+});
+
+const silk = (kind, ...tint) => ({
+  scene: 'silk',
+  size: [640, 480],
+  eye: [0, 0, 6],
+  target: [0, 0, 0],
+  lens: [25],
+  kind,
+  tint,
+  samples: 1200,
+  step: 0.8,
+});
+
+const plant = (kind, ...tint) => ({
+  scene: 'plant',
+  size: [480, 560],
+  eye: [0, 1.5, 6.5],
+  target: [0, 0.62, 0],
+  lens: [24, 0.03, 6.5],
+  kind,
+  tint,
+  exposure: 1.2,
+  samples: 1500,
+  step: 0.7,
+});
+
+const room = (kind, target, ...tint) => ({
+  scene: 'room',
+  size: [420, 420],
+  eye: [0, 1.7, 6.4],
+  target,
+  lens: [18],
+  kind,
+  tint,
+  exposure: 1.3,
+  samples: 1500,
+  step: 0.8,
+});
+
+export const pictures = {
+  'person-1': person(0, '#8d5a3c', '#1a1210', '#f3b13c', '#b9a3ff', '#f4f1ff'),
+  'person-2': person(1, '#f0bd98', '#7a2e12', '#2f6d5b', '#ffd2c2', '#ffffff'),
+  'person-3': person(2, '#6b4028', '#150d0b', '#ff6f59', '#8fd8ff', '#ffffff'),
+  'person-4': person(3, '#e2a983', '#2a2226', '#4d5fd1', '#ffe08a', '#25130b'),
+  'person-5': person(4, '#c98d62', '#3a2116', '#f7f3ea', '#a8e0b8', '#e8452c'),
+  'person-6': person(5, '#f4ccb0', '#0f0f16', '#ff8fb8', '#c9d6f2', '#ffffff'),
+  'cover-1': silk(0, '#e9e2ff', '#5a3bff', '#18b7ff', '#ff62d6', '#120a4a'),
+  'cover-2': silk(1, '#fff0dd', '#ff5a1f', '#ffb000', '#ff2e63', '#3a0508'),
+  'cover-3': silk(2, '#e6fff2', '#00b37a', '#b8f500', '#00a3ff', '#02231f'),
+  'plant-1': plant(0, '#e8552d', '#2f8f4e', '#a5d65a', '#ffd9c4', '#ffffff'),
+  'plant-2': plant(1, '#f6efe2', '#1f6b45', '#d7e28a', '#b9dcc8', '#ffffff'),
+  'plant-3': plant(2, '#5b6ee1', '#3f9a5f', '#b8dd86', '#f6c9dc', '#ff5d8f'),
+  stage: {
+    scene: 'stage',
+    size: [640, 480],
+    eye: [0.1, 0.1, 6.2],
+    target: [-0.12, 0.25, 0],
+    lens: [22],
+    tint: ['#e6dcff', '#8b5cff', '#ff7ad9', '#1c1038'],
+    exposure: 1.3,
+    samples: 2000,
+    step: 0.7,
+  },
+  arches: {
+    scene: 'arches',
+    size: [640, 640],
+    eye: [0.6, 0.55, 7],
+    target: [0.05, 0.16, 0],
+    lens: [27],
+    tint: ['#f2b59b', '#e9d3c0', '#e4572e', '#8fb8de', '#5d8aa8'],
+    exposure: 1.1,
+    samples: 2000,
+    step: 0.8,
+  },
+  'room-1': room(0, [0, 0.72, 0], '#5468d4', '#6b3f22', '#ffb648', '#ffffff'),
+  'room-2': room(1, [0, 0.82, 0], '#ffb35c', '#26222e', '#ff6f59', '#ffffff'),
+  'room-3': room(2, [0, 0.92, 0], '#efe6da', '#a5653a', '#ff6f59', '#ffffff'),
+  record: {
+    scene: 'record',
+    size: [640, 480],
+    eye: [-1.6, 3.4, 4.2],
+    target: [0.14, -0.05, 0.05],
+    lens: [30, 0.05, 5.1],
+    tint: ['#2a2036', '#ff2f8e', '#3f6bff', '#ffd34d', '#1a0d30'],
+    exposure: 2.2,
+    samples: 2000,
+    step: 0.8,
+  },
+};
