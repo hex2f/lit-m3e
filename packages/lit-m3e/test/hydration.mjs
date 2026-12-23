@@ -119,6 +119,11 @@ const content = () => {
   return [...document.querySelector('main').childNodes].map(show).filter(Boolean).join('\n');
 };
 
+/** What is measured in one frame shows in the next. A busy machine takes its time for them. */
+const frames = async () => {
+  for (let i = 0; i < 3; i++) await new Promise((resolve) => requestAnimationFrame(resolve));
+};
+
 let server;
 let base;
 const pages = new Map();
@@ -182,6 +187,7 @@ for (const engine of (process.env.BROWSERS ?? 'chromium,firefox,webkit').split('
             // Until nothing changes any more.
             for (let i = 0; i < 20; i++) {
               await tab.waitForTimeout(150);
+              await tab.evaluate(frames);
               const now = await tab.evaluate(content);
               if (now === last) break;
               last = now;
