@@ -2,6 +2,7 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
 
-# The names of these change with what is in them.
+# The names of these change with what is in them. Not longer than a day, as it also counts for a
+# file that is missing, which can come back with an older version.
 /assets/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=86400

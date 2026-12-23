@@ -47,14 +47,17 @@ export async function start({ load, region }: Router) {
     const { destination, navigationType } = event;
     positions.set(navigation.currentEntry!.key, scrollY);
     if (!event.canIntercept || event.hashChange || event.downloadRequest !== null) return;
-    if (event.formData || !destination.url.startsWith(location.origin + base)) return;
+    if (event.formData || navigationType === 'reload') return;
+    if (!destination.url.startsWith(location.origin + base)) return;
     const path = pathOf(destination.url);
     event.intercept({
       scroll: 'manual',
       focusReset: 'manual',
       async handler() {
-        const route = await load(path);
+        const route = await load(path).catch(() => null);
         if (event.signal.aborted) return;
+        // A new version of the docs has other files. The address is right already.
+        if (!route) return location.reload();
         const pattern = patternOf(current, path);
         current = path;
         await pageTransition(
