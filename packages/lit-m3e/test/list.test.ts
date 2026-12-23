@@ -570,7 +570,7 @@ test('moves an item by its handle', async () => {
   await dragBy(handle(ferns!), 6, 115, { release: false });
   expect(ferns!.matches(':state(dragged)')).toBe(true);
   expect(top(ferns!) - start).toBeCloseTo(115, 0);
-  await wait(400);
+  await rest();
   // The others made room. The list itself has not changed.
   expect(top(ferry!)).toBeCloseTo(start, 0);
   expect(top(plumber!)).toBeCloseTo(start + 54, 0);
@@ -933,19 +933,17 @@ test('a full swipe runs the main action', async () => {
   const list = await fixture<M3eList>(mail(archive));
   const [first, second] = list.items as [M3eListItem, M3eListItem];
   await dragBy(action(first), -260, 0, { release: false });
-  await wait(400);
+  await rest();
   const [star, , main] = first.swipeActions.map((el) => el.offsetWidth);
   expect(star).toBe(8);
   expect(main).toBeGreaterThan(200);
   pointer(action(first), 'pointerup', 0, 0);
-  await wait(700);
-  expect(archive).toHaveBeenCalledTimes(1);
+  await expect.poll(() => archive).toHaveBeenCalledTimes(1);
   expect(list.items).toEqual([second]);
   // An action that keeps the item: it comes back.
   archive.mockImplementation(() => {});
   await dragBy(action(second), -260, 0);
-  await wait(700);
-  expect(archive).toHaveBeenCalledTimes(2);
+  await expect.poll(() => archive).toHaveBeenCalledTimes(2);
   await rest();
   expect(second.revealed).toBe(false);
   expect(containerOf(second).style.translate).toBe('');
