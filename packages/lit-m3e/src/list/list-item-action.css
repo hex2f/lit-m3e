@@ -1,0 +1,43 @@
+:host {
+  /* The item sets these for its main action. */
+  --_container: var(
+    --_list-action-container,
+    token(list.reveal.list-item.icon-button.container.color)
+  );
+  --_content: var(--_list-action-content, token(list.reveal.list-item.icon-button.icon.color));
+  --_focus-offset: token(sys.state.focus-indicator.inner-offset);
+  --m3e-icon-size: 24px;
+  min-inline-size: 0;
+}
+
+.surface {
+  container-type: inline-size;
+  display: grid;
+  place-content: center;
+  border-radius: token(list.reveal.list-item.icon-button.container.shape);
+  background: var(--_container);
+  color: var(--_content);
+}
+
+.content {
+  display: flex;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+/* While the button is only a sliver, a cut icon would be noise. */
+@container (inline-size < 28px) {
+  .content {
+    opacity: 0;
+  }
+}
+
+::slotted(svg) {
+  inline-size: 24px;
+  block-size: 24px;
+}
+
+@media (forced-colors: active) {
+  .surface {
+    border: 1px solid;
+  }
+}

@@ -1,0 +1,99 @@
+:host {
+  --_icon: token(radio-button.unselected.icon.color);
+  --_state-layer: token(radio-button.unselected.hover.state-layer.color);
+  --_pressed-layer: token(radio-button.unselected.pressed.state-layer.color);
+  /* The ring goes closely around the icon, inside of the state layer. */
+  --_focus-offset: calc(
+    (token(radio-button.icon.size) - token(radio-button.state-layer.size)) / 2 +
+      token(sys.state.focus-indicator.outer-offset)
+  );
+}
+
+.surface {
+  display: grid;
+  place-content: center;
+  inline-size: token(radio-button.state-layer.size);
+  block-size: token(radio-button.state-layer.size);
+  border-radius: 50%;
+  outline-offset: calc(var(--_focus-offset) - token(sys.state.focus-indicator.thickness));
+}
+
+.surface::after {
+  background: var(--_pressed-layer);
+}
+
+.ring {
+  box-sizing: border-box;
+  display: grid;
+  place-content: center;
+  inline-size: token(radio-button.icon.size);
+  block-size: token(radio-button.icon.size);
+  border: 2px solid var(--_icon);
+  border-radius: 50%;
+  transition: border-color token(sys.motion.spring.fast.effects);
+}
+
+/* Half as wide as the ring, as in the icon. It grows, but goes away at once. */
+.dot {
+  inline-size: calc(token(radio-button.icon.size) / 2);
+  block-size: calc(token(radio-button.icon.size) / 2);
+  border-radius: 50%;
+  background: var(--_icon);
+  scale: 0;
+}
+
+:host([checked]) .dot {
+  scale: 1;
+}
+
+:host(:focus-visible),
+:host(:state(pressed)) {
+  --_icon: token(radio-button.unselected.focus.icon.color);
+}
+
+@media (hover: hover) {
+  :host(:hover) {
+    --_icon: token(radio-button.unselected.hover.icon.color);
+  }
+}
+
+:host([checked]) {
+  --_icon: token(radio-button.selected.icon.color);
+  --_state-layer: token(radio-button.selected.hover.state-layer.color);
+}
+
+:host(:state(pressed-on)) {
+  --_pressed-layer: token(radio-button.selected.pressed.state-layer.color);
+}
+
+:host(:is(:disabled, :state(disabled))) {
+  --_icon: token-mix(
+    radio-button.disabled.unselected.icon.color,
+    radio-button.disabled.unselected.icon.opacity
+  );
+  cursor: default;
+}
+
+:host(:state(disabled)) .surface::before,
+:host(:state(disabled)) .surface::after {
+  display: none;
+}
+
+@media (forced-colors: active) {
+  :host {
+    --_icon: ButtonText !important;
+  }
+
+  :host([checked]) {
+    --_icon: Highlight !important;
+  }
+
+  :host(:is(:disabled, :state(disabled))) {
+    --_icon: GrayText !important;
+  }
+
+  .ring,
+  .dot {
+    forced-color-adjust: none;
+  }
+}

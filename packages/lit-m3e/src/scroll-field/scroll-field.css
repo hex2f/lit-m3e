@@ -1,0 +1,288 @@
+/*
+ * The list scrolls in even steps. The active value is higher than the others, so everything above
+ * it is moved up by half of the difference, and everything below it down.
+ */
+:host {
+  --_min-width: token(scroll-field.container-2-digits.min-width);
+  --_padding: 16px;
+  /*
+   * The height does not depend on the size of the text, and with much larger text the values would
+   * be cut off. They are large already, so they grow only by a third.
+   */
+  --_size: min(token(sys.typescale.display-large.size), 76px);
+  --_large: min(token(sys.typescale.emphasized.display-large.line-height), 85px);
+  --_line: min(token(sys.typescale.display-medium.line-height), 69px);
+  /* Line height of the inactive values, and the space between two lines in the design kit. */
+  --_pitch: calc(var(--_line) + var(--m3e-scroll-field-gap, -6px));
+  --_shift: calc((var(--_large) - var(--_line)) / 2);
+  /* All values are set in the large size, so that the change is only a transform. */
+  --_small: calc(45 / 57);
+  --_color: token(scroll-field.item.selected.color);
+  --_container: token(scroll-field.container.color);
+  --_outline: transparent;
+
+  position: relative;
+  display: inline-grid;
+  min-inline-size: var(--_min-width);
+  block-size: token(scroll-field.container.height);
+  min-block-size: token(scroll-field.container.min-height);
+  vertical-align: middle;
+  outline: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: default;
+}
+
+:host([size='m']) {
+  --_min-width: token(scroll-field.container-3-digits.min-width);
+}
+
+:host([size='l']) {
+  --_min-width: token(scroll-field.container-4-digits.min-width);
+  --_padding: 24px;
+}
+
+.sizer,
+.field {
+  grid-area: 1 / 1;
+}
+
+.sizer {
+  block-size: 0;
+  overflow: hidden;
+  padding-inline: var(--_padding);
+  visibility: hidden;
+  typescale: token(scroll-field.item.selected.label-text.type);
+  font-size: var(--_size);
+  white-space: nowrap;
+}
+
+.field {
+  position: relative;
+  isolation: isolate;
+  container-type: size;
+  overflow: clip;
+  border-radius: token(scroll-field.container.shape);
+  background-color: var(--_container);
+  outline: 0 solid token(scroll-field.focused.indicator.color);
+  transition: background-color token(sys.motion.spring.fast.effects);
+}
+
+/* State layer, and the outline on top of everything. */
+.field::before,
+.field::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.field::before {
+  z-index: -1;
+  background-color: token(scroll-field.state-layer.color);
+  opacity: 0;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+.field::after {
+  box-shadow: inset 0 0 0 token(scroll-field.active.container.outline.width) var(--_outline);
+  transition: box-shadow token(sys.motion.spring.fast.effects);
+}
+
+@media (hover: hover) {
+  :host(:hover) .field::before {
+    opacity: token(scroll-field.hovered.state-layer.opacity);
+  }
+}
+
+:host(:is(:focus-visible, :state(ring))) .field::before {
+  opacity: token(scroll-field.focused.state-layer.opacity);
+}
+
+:host(:is(:focus-visible, :state(ring))) .field {
+  outline-width: token(scroll-field.focused.indicator.thickness);
+  outline-offset: token(scroll-field.focused.indicator.outline.outer-offset);
+}
+
+/* Whole pixels, because browsers cut off fractions, which adds up over a long list. */
+@supports (width: round(1px, 1px)) {
+  .scroller {
+    --_pitch: round(var(--_line) + var(--m3e-scroll-field-gap, -6px), 1px);
+  }
+}
+
+/* List */
+.scroller {
+  position: absolute;
+  inset: 0;
+  overflow: hidden scroll;
+  overscroll-behavior: contain;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none;
+  outline: none;
+}
+
+.scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.scroller.free {
+  scroll-snap-type: none;
+}
+
+.scroller.dragged {
+  cursor: grabbing;
+}
+
+.track {
+  position: relative;
+  block-size: calc((var(--_count) - 1) * var(--_pitch) + 100cqb);
+}
+
+.item {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: calc((100cqb - var(--_pitch)) / 2 + var(--_i) * var(--_pitch));
+  display: grid;
+  /* The lines are higher than the steps between them. */
+  place-content: center;
+  block-size: var(--_pitch);
+  scroll-snap-align: center;
+}
+
+.label {
+  translate: 0 calc(-1 * var(--_shift));
+  scale: var(--_small);
+  color: token(scroll-field.item.unselected.color);
+  typescale: token(scroll-field.item.selected.label-text.type);
+  font-size: var(--_size);
+  font-weight: token(sys.typescale.display-medium.weight);
+  line-height: var(--_large);
+  letter-spacing: 0;
+  white-space: nowrap;
+  transition:
+    translate token(scroll-field.selection.transition),
+    scale token(scroll-field.selection.transition),
+    font-weight token(scroll-field.selection.transition),
+    color token(sys.motion.spring.fast.effects),
+    opacity token(sys.motion.spring.fast.effects);
+}
+
+.active .label {
+  translate: 0 0;
+  scale: 1;
+  color: var(--_color);
+  font-weight: token(sys.typescale.emphasized.display-large.weight);
+  /* Without the opacity: it takes the place of the text input at once. */
+  transition-property: translate, scale, font-weight, color;
+}
+
+.active ~ .item .label {
+  translate: 0 var(--_shift);
+}
+
+:host(:state(new)) .field::after {
+  transition: none;
+}
+
+/* Typing. The input lies exactly on top of the active value and takes its place. */
+input {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  color: var(--_color);
+  caret-color: token(scroll-field.active.caret.color);
+  typescale: token(scroll-field.item.selected.label-text.type);
+  font-size: var(--_size);
+  letter-spacing: 0;
+  text-align: center;
+  appearance: none;
+}
+
+input::selection {
+  background-color: token(sys.color.primary-container);
+  color: token(sys.color.on-primary-container);
+}
+
+:host(:state(typing)) .scroller {
+  overflow: hidden;
+  pointer-events: none;
+}
+
+:host(:state(typing)) .label {
+  opacity: 0;
+}
+
+:host(:state(typing)) .active .label {
+  transition: none;
+}
+
+:host(:state(typing):focus-within) {
+  --_outline: token(scroll-field.active.container.outline.color);
+  --_color: token(scroll-field.active.item.selected.color);
+}
+
+/* Read from the picture on the time picker page, there are no tokens for it. */
+:host(:state(error)) {
+  --_container: token(sys.color.error-container);
+  --_outline: token(sys.color.error) !important;
+  --_color: token(sys.color.on-error-container) !important;
+}
+
+:host(:state(error)) input {
+  caret-color: token(sys.color.error);
+}
+
+:host(:disabled) {
+  --_container: token-mix(scroll-field.container.color, scroll-field.container.disabled.opacity);
+}
+
+:host(:disabled) .field::before {
+  display: none;
+}
+
+:host(:disabled) .scroller,
+:host(:disabled) input {
+  opacity: token(scroll-field.item.disabled.opacity);
+}
+
+:host(:disabled) .scroller {
+  overflow: hidden;
+}
+
+:host(:disabled:state(typing)) {
+  --_outline: token-mix(
+    scroll-field.active.container.disabled.outline.color,
+    scroll-field.active.container.disabled.outline.opacity
+  );
+}
+
+/* A thin outline around every field, a thicker one while typing. */
+@media (forced-colors: active) {
+  .field {
+    border: 1px solid CanvasText;
+    outline-color: Highlight;
+  }
+
+  .field::after {
+    border: 0 solid Highlight;
+  }
+
+  :host(:state(typing):focus-within) .field::after {
+    border-width: 2px;
+  }
+
+  :host(:disabled) .field {
+    border-color: GrayText;
+  }
+
+  :host(:disabled) :is(.label, input) {
+    color: GrayText;
+  }
+}

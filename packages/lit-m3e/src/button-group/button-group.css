@@ -1,0 +1,158 @@
+:host {
+  display: inline-flex;
+  max-inline-size: 100%;
+  vertical-align: middle;
+}
+
+/* Fills the space it is in, and its buttons share the width. */
+:host([variant='connected']) {
+  display: flex;
+}
+
+/*
+ * With a menu for what does not fit. `.all` has the width that the group wants: of the buttons it
+ * shows, or of all of them while it finds out how much room there is.
+ */
+:host([overflow]:not([variant='connected'])) {
+  display: inline-grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-inline-size: 0;
+}
+
+.row,
+.all {
+  grid-area: 1 / 1;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--_gap);
+}
+
+.row > * {
+  flex: none;
+}
+
+.more.off {
+  position: absolute;
+  visibility: hidden;
+}
+
+/* While it is still loading, its items would show as text. */
+m3e-menu:not(:defined) {
+  display: none;
+}
+
+::slotted([data-overflow]) {
+  display: none !important;
+}
+
+slot,
+.row {
+  --_gap: token(button-group.standard.small.between-space);
+  --_inner: token(button-group.connected.small.inner-corner.corner-size);
+  --_inner-pressed: token(button-group.connected.small.pressed.inner-corner.corner-size);
+
+  display: flex;
+  flex: 1;
+  align-items: center;
+  min-inline-size: 0;
+  gap: var(--_gap);
+}
+
+/* 4px in the text, the diagram and the Figma kit. Only the token says 8px. */
+.xs {
+  --_gap: token(button-group.standard.xsmall.between-space);
+  --_inner: token(sys.shape.corner-value.extra-small);
+  --_inner-pressed: token(button-group.connected.xsmall.pressed.inner-corner.corner-size);
+}
+
+.m {
+  --_gap: token(button-group.standard.medium.between-space);
+  --_inner: token(button-group.connected.medium.inner-corner.corner-size);
+  --_inner-pressed: token(button-group.connected.medium.pressed.inner-corner.corner-size);
+}
+
+.l {
+  --_gap: token(button-group.standard.large.between-space);
+  --_inner: token(button-group.connected.large.inner-corner.corner-size);
+  --_inner-pressed: token(button-group.connected.large.pressed.inner-corner.corner-size);
+}
+
+.xl {
+  --_gap: token(button-group.standard.xlarge.between-space);
+  --_inner: token(button-group.connected.xlarge.inner-corner.corner-size);
+  --_inner-pressed: token(button-group.connected.xlarge.pressed.inner-corner.corner-size);
+}
+
+:host([variant='connected']) slot {
+  gap: token(button-group.connected.small.between-space);
+}
+
+/* The focus ring is wider than the gap. */
+::slotted(:focus-within) {
+  z-index: 1;
+}
+
+/*
+ * The buttons of a connected group. These values replace the ones of the button itself: the shape,
+ * and the shape while pressed, each made of a start and an end side.
+ */
+:host([variant='connected']) ::slotted(*) {
+  --_full: calc(var(--_height) / 2);
+  --_outer: var(--_full);
+  --_outer-pressed: var(--_full);
+  --_side: var(--_inner);
+  --_start: var(--_side);
+  --_end: var(--_side);
+  --_start-pressed: var(--_inner-pressed);
+  --_end-pressed: var(--_inner-pressed);
+  --_shape: var(--_start) var(--_end) var(--_end) var(--_start);
+  --_pressed: var(--_start-pressed) var(--_end-pressed) var(--_end-pressed) var(--_start-pressed);
+
+  /*
+   * They share the width from the minimum width on, and wider content still makes a button wider.
+   * The surface has the minimum too, because WebKit leaves the basis out of the width that the
+   * group asks for.
+   */
+  --_min-surface: 48px;
+  flex: 1 0 var(--_min-surface);
+}
+
+:host([variant='connected']:dir(rtl)) ::slotted(*) {
+  --_shape: var(--_end) var(--_start) var(--_start) var(--_end);
+  --_pressed: var(--_end-pressed) var(--_start-pressed) var(--_start-pressed) var(--_end-pressed);
+}
+
+:host([variant='connected']) ::slotted([shape='square']) {
+  --_outer: var(--_inner);
+  --_outer-pressed: var(--_inner);
+}
+
+/* The selected inner corner is 50%, which is fully round, also at the ends of a square group. */
+:host([variant='connected']) ::slotted([selected]) {
+  --_outer: var(--_full);
+  --_side: var(--_full);
+}
+
+:host([variant='connected'])
+  ::slotted(
+    :nth-child(1 of :not([hidden], [data-leaving], m3e-menu, m3e-tooltip, m3e-rich-tooltip))
+  ) {
+  --_start: var(--_outer);
+  --_start-pressed: var(--_outer-pressed);
+}
+
+:host([variant='connected'])
+  ::slotted(
+    :nth-last-child(1 of :not([hidden], [data-leaving], m3e-menu, m3e-tooltip, m3e-rich-tooltip))
+  ) {
+  --_end: var(--_outer);
+  --_end-pressed: var(--_outer-pressed);
+}
+
+/* An icon button gets no wider than its own wide version. */
+:host([variant='connected']) ::slotted(m3e-icon-button) {
+  max-inline-size: max(48px, var(--_icon-size) + 2 * var(--_wide));
+}

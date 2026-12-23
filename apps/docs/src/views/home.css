@@ -1,0 +1,291 @@
+.home-page {
+  flex: 1;
+  box-sizing: border-box;
+  min-inline-size: 0;
+  max-inline-size: 1440px;
+  padding: 8px 24px 48px;
+
+  & h2 {
+    font: 700 clamp(32px, 4vw, 45px) / 1.15 var(--display);
+    font-stretch: 112%;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: end;
+  gap: 32px 48px;
+  padding-block-start: 20px;
+
+  & > h1 {
+    padding-inline-start: 16px;
+    font: 800 clamp(40px, 5vw, 72px) / 1.02 var(--display);
+    font-stretch: 125%;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  & > div {
+    display: grid;
+    gap: 24px;
+  }
+
+  & > div > p {
+    max-inline-size: 48ch;
+    color: var(--md-sys-color-on-surface-variant);
+    font-size: 18px;
+    line-height: 28px;
+    text-wrap: pretty;
+  }
+
+  & > docs-wall {
+    grid-column: 1 / -1;
+  }
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: 24px 64px;
+  max-inline-size: 1180px;
+  margin: 120px auto 0;
+
+  & > div:first-child {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+    gap: 20px;
+
+    & > p {
+      color: var(--md-sys-color-on-surface-variant);
+      font-size: 18px;
+      line-height: 28px;
+      text-wrap: pretty;
+    }
+
+    & > .code {
+      inline-size: 100%;
+    }
+
+    & > m3e-button {
+      margin-inline-start: -16px;
+    }
+  }
+
+  &.reverse {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+
+    & > .panel {
+      order: -1;
+    }
+  }
+}
+
+.panel {
+  box-sizing: border-box;
+  display: block;
+  min-block-size: 440px;
+  padding: 24px;
+  border-radius: 40px;
+  background: var(--md-sys-color-surface-container);
+}
+
+/* As high as the grid can get, and the list fills it. The page under it stays where it is. */
+docs-layout-demo.panel {
+  min-block-size: 600px;
+}
+
+.demo-controls {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-block-end: 24px;
+
+  /* The other label is shorter. */
+  & > m3e-button:last-child {
+    min-inline-size: 104px;
+  }
+}
+
+.things {
+  display: grid;
+  gap: 4px;
+
+  &:not([data-grid]) {
+    grid-auto-rows: 1fr;
+    block-size: 488px;
+  }
+
+  &[data-grid] {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+}
+
+.thing {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  align-items: center;
+  gap: 16px;
+  padding: 8px;
+  border-radius: 20px;
+  background: var(--md-sys-color-surface-container-lowest);
+  font: var(--md-sys-typescale-title-medium);
+
+  & span {
+    justify-self: start;
+  }
+
+  & img {
+    inline-size: 56px;
+    block-size: auto;
+    aspect-ratio: 1;
+    border-radius: 14px;
+    object-fit: cover;
+  }
+
+  [data-grid] > & {
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: 8px;
+
+    & img {
+      inline-size: 100%;
+    }
+
+    & span {
+      margin: 0 6px 4px;
+    }
+  }
+}
+
+.field {
+  position: relative;
+  overflow: clip;
+  touch-action: manipulation;
+  cursor: crosshair;
+
+  & > m3e-shape {
+    position: absolute;
+    inset: 0;
+    inline-size: 56px;
+    margin: auto;
+    z-index: 3;
+    --m3e-shape-color: var(--md-sys-color-on-primary-container);
+
+    &:nth-child(2) {
+      inline-size: 120px;
+      z-index: 2;
+      --m3e-shape-color: var(--md-sys-color-primary);
+    }
+
+    &:nth-child(3) {
+      inline-size: 220px;
+      z-index: 1;
+      --m3e-shape-color: var(--md-sys-color-primary-container);
+    }
+  }
+}
+
+.shapes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  place-items: center;
+  gap: 24px;
+
+  & button {
+    --m3e-shape-color: var(--md-sys-color-secondary);
+    inline-size: min(100%, 160px);
+    aspect-ratio: 1;
+    padding: 0;
+    border: 0;
+    border-radius: 32px;
+    background: none;
+    cursor: pointer;
+
+    & > m3e-shape {
+      inline-size: 100%;
+    }
+
+    &:nth-child(4n + 1) {
+      --m3e-shape-color: var(--md-sys-color-primary);
+    }
+
+    &:nth-child(4n + 2) {
+      --m3e-shape-color: var(--md-sys-color-tertiary-container);
+    }
+
+    &:nth-child(4n + 3) {
+      --m3e-shape-color: var(--md-sys-color-primary-container);
+    }
+  }
+}
+
+.frameworks {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  max-inline-size: 820px;
+  margin: 120px auto 0;
+
+  & > p {
+    color: var(--md-sys-color-on-surface-variant);
+    font-size: 18px;
+    line-height: 28px;
+  }
+}
+
+.home-page footer {
+  max-inline-size: 1180px;
+  margin: 120px auto 0;
+  color: var(--md-sys-color-on-surface-variant);
+  font: var(--md-sys-typescale-body-medium);
+}
+
+@media (width < 840px) {
+  .home-page {
+    padding-inline: 12px;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+
+    & > :not(docs-wall) {
+      padding-inline: 12px;
+    }
+
+    & > div {
+      margin-block-end: 12px;
+    }
+  }
+
+  .feature > div:first-child > m3e-button {
+    margin-inline-start: -12px;
+  }
+
+  .feature,
+  .feature.reverse {
+    grid-template-columns: minmax(0, 1fr);
+    margin-block-start: 80px;
+
+    & > .panel {
+      order: 0;
+    }
+  }
+
+  .panel {
+    padding: 16px;
+    border-radius: 28px;
+  }
+}

@@ -1,0 +1,81 @@
+:host {
+  position: relative;
+  display: block;
+  /* Browsers take `align` for the old attribute, which centres all text. */
+  text-align: start;
+  background-color: token(primary-navigation-tab.container.color);
+  /*
+   * Tokens have surface-variant for the line. The page says outline-variant, and that is what all
+   * pictures and the kit show.
+   */
+  border-block-end: token(primary-navigation-tab.divider.height) solid
+    token(sys.color.outline-variant) !important;
+}
+
+.row {
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+}
+
+/* All are as wide as the widest. */
+:host([align='center']:not([scrollable])) .row,
+:host([align='start']:not([scrollable])) .row {
+  inline-size: fit-content;
+  max-inline-size: 100%;
+}
+
+:host([align='center']:not([scrollable])) .row {
+  margin-inline: auto;
+}
+
+:host([scrollable]) .scroller {
+  overflow: auto hidden;
+  overscroll-behavior-x: contain;
+  scroll-behavior: smooth;
+  /* The focus also shows that there is more. */
+  scroll-padding-inline: 52px;
+  scrollbar-width: none;
+}
+
+:host([scrollable]) .row {
+  inline-size: max-content;
+  min-inline-size: 100%;
+  grid-auto-columns: max-content;
+  /* The first tab is not at the edge, so that it is clear that there is more. */
+  padding-inline-start: 52px;
+}
+
+.indicator {
+  position: absolute;
+  inset-block-end: 0;
+  block-size: token(primary-navigation-tab.active-indicator.height);
+  border-radius: token(primary-navigation-tab.active-indicator.shape);
+  background-color: token(primary-navigation-tab.active-indicator.color);
+  pointer-events: none;
+}
+
+.none {
+  display: none;
+}
+
+:host([variant='secondary']) .indicator {
+  block-size: token(secondary-navigation-tab.active-indicator.height);
+  border-radius: 0;
+  background-color: token(secondary-navigation-tab.active-indicator.color);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :host([scrollable]) .scroller {
+    scroll-behavior: auto;
+  }
+}
+
+@media (forced-colors: active) {
+  :host .indicator,
+  :host([variant='secondary']) .indicator {
+    forced-color-adjust: none;
+    background-color: Highlight;
+  }
+}

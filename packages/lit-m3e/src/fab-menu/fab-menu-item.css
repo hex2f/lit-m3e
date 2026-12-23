@@ -1,0 +1,90 @@
+:host {
+  /* The menu around it says which of the three colour sets applies. */
+  --_container: var(
+    --_fab-menu-item-container,
+    token(fab-menu.primary-container.list-item.container.color)
+  );
+  --_content: var(
+    --_fab-menu-item-content,
+    token(fab-menu.primary-container.list-item.label-text.color)
+  );
+
+  flex: none;
+}
+
+/* The content hangs on the trailing edge. While the item is still narrow, the start is cut off. */
+.surface {
+  display: flex;
+  justify-content: var(--_fab-menu-item-side, flex-end);
+  min-block-size: token(fab-menu.menu-item.container.height);
+  border-radius: calc(token(fab-menu.menu-item.container.height) / 2);
+  background-color: var(--_container);
+  color: var(--_content);
+  box-shadow: token(fab-menu.menu-item.container.elevation);
+  transition: box-shadow token(sys.motion.spring.default.effects);
+}
+
+/* A label that is wider than the room beside the FAB goes on in a second line. */
+.content {
+  display: flex;
+  box-sizing: border-box;
+  flex: none;
+  align-items: center;
+  gap: token(fab-menu.menu-item.icon-label-space);
+  inline-size: max-content;
+  max-inline-size: min(var(--_fab-menu-item-room, 100vw), 100vw - 32px);
+  padding-block: 4px;
+  padding-inline: token(fab-menu.menu-item.leading-space) token(fab-menu.menu-item.trailing-space);
+  overflow-wrap: anywhere;
+  typescale: token(fab-menu.menu-item.label-text);
+}
+
+/* Icons are styled through their slot, so that they keep their own transitions. */
+slot[name='icon'] {
+  --m3e-icon-size: token(fab-menu.menu-item.icon.size);
+  --m3e-icon-fill: 1;
+}
+
+::slotted(svg),
+::slotted(img) {
+  flex: none;
+  inline-size: token(fab-menu.menu-item.icon.size);
+  block-size: token(fab-menu.menu-item.icon.size);
+}
+
+/* The three sets have the same elevation. */
+@media (hover: hover) {
+  :host(:hover) .surface {
+    box-shadow: token(fab-menu.primary-container.list-item.hovered.container.elevation);
+  }
+}
+
+:host(:focus-visible) .surface,
+.surface:focus-visible {
+  box-shadow: token(fab-menu.primary-container.list-item.focused.container.elevation);
+}
+
+:host(:state(pressed)) .surface {
+  box-shadow: token(fab-menu.primary-container.list-item.pressed.container.elevation);
+}
+
+/* The guidelines have no disabled item. This is the look of other disabled controls. */
+:host(:disabled) .surface,
+:host([soft-disabled]) .surface {
+  --_content: token-mix(sys.color.on-surface, 0.38);
+  background:
+    linear-gradient(token-mix(sys.color.on-surface, 0.1) 0 0), token(sys.color.surface-container);
+  box-shadow: none;
+}
+
+@media (forced-colors: active) {
+  .surface {
+    border: 1px solid ButtonBorder;
+  }
+
+  :host(:disabled) .surface,
+  :host([soft-disabled]) .surface {
+    border-color: GrayText;
+    color: GrayText;
+  }
+}

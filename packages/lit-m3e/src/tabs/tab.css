@@ -1,0 +1,183 @@
+/*
+ * `m3e-tabs` writes the layout into the `layout` attribute, as words:
+ *
+ *   secondary  the second level of tabs
+ *   inline     the icon is beside the label, not above it
+ *   scroll     the tab is as wide as its content
+ */
+:host {
+  --_height: calc(token(primary-navigation-tab.container.height) - 1px);
+  --_color: token(primary-navigation-tab.with-label-text.inactive.label-text.color);
+  --_state-layer: token(primary-navigation-tab.inactive.hover.state-layer.color);
+  --_indicator-height: token(primary-navigation-tab.active-indicator.height);
+
+  display: flex;
+  min-inline-size: 0;
+}
+
+.surface {
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  grid-template-columns: minmax(0, max-content);
+  min-block-size: var(--_height);
+  /* A pixel at the top puts the content on whole pixels, as if the divider was a part of the tab. */
+  padding: 1px 16px 0;
+  color: var(--_color);
+  text-align: center;
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.glyph {
+  position: relative;
+  flex: none;
+  display: grid;
+  inline-size: token(primary-navigation-tab.with-icon.icon.size);
+  block-size: token(primary-navigation-tab.with-icon.icon.size);
+}
+
+slot[name] {
+  --m3e-icon-size: token(primary-navigation-tab.with-icon.icon.size);
+}
+
+::slotted(svg),
+::slotted(img) {
+  inline-size: token(primary-navigation-tab.with-icon.icon.size);
+  block-size: token(primary-navigation-tab.with-icon.icon.size);
+}
+
+.plain .glyph,
+.bare .label,
+.bare .end {
+  display: none;
+}
+
+/* A second line may be used, and is cut off after that. */
+.label {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  min-inline-size: 0;
+  hyphens: auto;
+  overflow-wrap: break-word;
+  typescale: token(primary-navigation-tab.with-label-text.label-text);
+}
+
+.end {
+  margin-inline-start: -4px;
+}
+
+/* What screen readers say for the badge, after the label. */
+.spoken {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:host([layout~='scroll']) {
+  min-inline-size: 90px;
+}
+
+:host([layout~='scroll']) .label {
+  white-space: nowrap;
+}
+
+/* Icon above the label. */
+:host(:not([layout~='inline'])) .content:not(.plain, .bare) {
+  flex-direction: column;
+  gap: 2px;
+  padding-block: 9px 7px; /* 63px, with the pixel above and the line of text. */
+}
+
+:host(:not([layout~='inline'])) .content:not(.plain, .bare) .end,
+:host([layout~='inline']) .content:not(.bare) .glyph m3e-badge {
+  display: none;
+}
+
+/* Colours */
+@media (hover: hover) {
+  :host(:hover) {
+    --_color: token(primary-navigation-tab.with-label-text.inactive.hover.label-text.color);
+  }
+}
+
+:host(:focus-visible),
+:host(:state(pressed)),
+.surface:focus-visible {
+  --_color: token(primary-navigation-tab.with-label-text.inactive.pressed.label-text.color);
+}
+
+:host([selected]) {
+  --_color: token(primary-navigation-tab.with-label-text.active.label-text.color);
+  --_state-layer: token(primary-navigation-tab.active.hover.state-layer.color);
+}
+
+:host([selected]) .surface {
+  --_color: inherit;
+}
+
+:host([layout~='secondary']) {
+  --_height: calc(token(secondary-navigation-tab.container.height) - 1px);
+  --_indicator-height: token(secondary-navigation-tab.active-indicator.height);
+  --_state-layer: token(secondary-navigation-tab.hover.state-layer.color);
+}
+
+:host([layout~='secondary'][selected]) {
+  --_color: token(secondary-navigation-tab.active.label-text.color);
+}
+
+:host(:disabled),
+:host([soft-disabled]) {
+  --_color: token-mix(sys.color.on-surface, 0.38);
+}
+
+/* The focus ring is inside of the tab, and stops above the indicator. */
+:host(:focus-visible) .surface,
+.surface:focus-visible {
+  outline-width: 0;
+}
+
+.ring {
+  position: absolute;
+  inset: 0;
+  border: token(sys.state.focus-indicator.thickness) solid
+    token(primary-navigation-tab.focus.indicator.color);
+  border-radius: 15px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+:host([selected]) .ring {
+  inset-block-end: calc(var(--_indicator-height) + 1px);
+}
+
+:host(:focus-visible) .ring,
+.surface:focus-visible .ring {
+  opacity: 1;
+}
+
+@media (forced-colors: active) {
+  :host([selected]) {
+    --_color: Highlight;
+  }
+
+  .ring {
+    border-color: Highlight;
+  }
+
+  :host(:disabled),
+  :host([soft-disabled]) {
+    --_color: GrayText;
+  }
+}

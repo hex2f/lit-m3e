@@ -1,0 +1,39 @@
+/* Host of an action: button, chip, tab, list item and so on. */
+:host {
+  position: relative;
+  display: inline-flex;
+  vertical-align: middle;
+  outline: none;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+/*
+ * Smaller controls still get a 48px target. It does not take part in layout, and nothing around it
+ * gets a scroll bar for it, which it would as a pseudo-element of the host.
+ */
+.reach {
+  position: absolute;
+  inset: 0;
+  contain: layout;
+}
+
+.reach::before {
+  content: '';
+  position: absolute;
+  inset: min(0px, (100% - 48px) / 2);
+}
+
+:host(:disabled),
+:host([soft-disabled]) {
+  cursor: default;
+}
+
+.surface {
+  flex: 1;
+  min-inline-size: var(--_min-surface, 0);
+  color: inherit;
+  text-decoration: none;
+}

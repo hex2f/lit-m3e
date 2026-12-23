@@ -1,0 +1,432 @@
+/*
+ * Everything is laid out once, for a horizontal slider from left to right. RTL mirrors the body and
+ * vertical sliders turn it, and what has to stay upright turns back.
+ *
+ * Lengths from the start of the track: --_a and --_b are the centres of the handles, with --_ga and
+ * --_gb between them and the tracks. A slider with one handle has the second one.
+ */
+:host {
+  --_track: token(slider.xsmall.active.track.height);
+  --_handle: token(slider.xsmall.active.handle.height);
+  --_corner: token(slider.xsmall.active.track.shape.leading);
+  --_active: token(slider.active.track.color);
+  --_inactive: token(slider.inactive.track.color);
+  --_on-active: token(slider.active.stop-indicator.container.color);
+  --_on-inactive: token(slider.inactive.stop-indicator.container.color);
+  --_handle-color: token(slider.handle.color);
+
+  position: relative;
+  display: block;
+  min-inline-size: 120px;
+  block-size: var(--_handle);
+  outline: none;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  /* Vertical moves scroll the page. */
+  touch-action: pan-y;
+}
+
+:host(:active) {
+  cursor: grabbing;
+}
+
+:host([vertical]) {
+  display: inline-block;
+  min-inline-size: 0;
+  inline-size: var(--_handle);
+  min-block-size: 120px;
+  block-size: 200px;
+  vertical-align: middle;
+  touch-action: pan-x;
+}
+
+:host([size='s']) {
+  --_track: token(slider.small.active.track.height);
+  --_handle: token(slider.small.active.handle.height);
+  --_corner: token(slider.small.active.track.shape.leading);
+}
+
+:host([size='m']) {
+  --_track: token(slider.medium.active.track.height);
+  --_handle: token(slider.medium.active.handle.height);
+  --_corner: token(slider.medium.active.track.shape.leading);
+  --_icon: token(slider.medium.icon.size);
+  --_icon-padding: token(slider.medium.icon.padding);
+}
+
+:host([size='l']) {
+  --_track: token(slider.large.active.track.height);
+  --_handle: token(slider.large.active.handle.height);
+  --_corner: token(slider.large.active.track.shape.leading);
+  --_icon: token(slider.large.icon.size);
+  --_icon-padding: token(slider.large.icon.padding);
+}
+
+:host([size='xl']) {
+  --_track: token(slider.xlarge.active.track.height);
+  --_handle: token(slider.xlarge.active.handle.height);
+  --_corner: token(slider.xlarge.active.track.shape.leading);
+  --_icon: token(slider.xlarge.icon.size);
+  --_icon-padding: token(slider.xlarge.icon.padding);
+}
+
+:host(:disabled) {
+  --_active: token-mix(slider.disabled.active.track.color, slider.disabled.active.track.opacity);
+  --_inactive: token-mix(
+    slider.disabled.inactive.track.color,
+    slider.disabled.inactive.track.opacity
+  );
+  --_on-active: token(slider.disabled.active.stop-indicator.container.color);
+  --_on-inactive: token-mix(
+    slider.disabled.inactive.stop-indicator.container.color,
+    slider.disabled.stop-indicator.container.opacity
+  );
+  --_handle-color: token-mix(slider.disabled.handle.color, slider.disabled.handle.opacity);
+
+  cursor: default;
+}
+
+/* Its size is the unit of all lengths. */
+.slider {
+  position: relative;
+  /* What sticks out, such as the target, is nothing to scroll to. */
+  contain: layout;
+  container-type: size;
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+/* At least 48px to touch, without taking part in the layout. */
+.slider::before {
+  content: '';
+  position: absolute;
+  inset: min(0px, (100% - 48px) / 2) 0;
+}
+
+:host([vertical]) .slider::before {
+  inset: 0 min(0px, (100% - 48px) / 2);
+}
+
+.body {
+  --_length: 100cqw;
+  /* At rest all edges are on whole pixels. On the way that would show as steps. */
+  --_grid: 1px;
+  --_b: round(
+    6px + (var(--_length) - 12px) *
+      clamp(0, var(--m3e-slider-end) + var(--m3e-slider-end-offset), 100) / 100,
+    var(--_grid)
+  );
+  --_gb: calc(token(slider.active.handle.leading-space) + var(--m3e-slider-end-half));
+
+  position: absolute;
+  inset: 0;
+  direction: ltr;
+}
+
+.body.ready {
+  transition:
+    --m3e-slider-start-half token(sys.motion.spring.fast.spatial),
+    --m3e-slider-end-half token(sys.motion.spring.fast.spatial),
+    --m3e-slider-swap token(sys.motion.spring.default.effects);
+}
+
+.body.moving {
+  --_grid: 0.01px;
+}
+
+.body.hold-start {
+  --m3e-slider-start-half: calc(token(slider.pressed.handle.width) / 2);
+}
+
+.body.hold-end {
+  --m3e-slider-end-half: calc(token(slider.pressed.handle.width) / 2);
+}
+
+.body.swapped {
+  --m3e-slider-swap: 1;
+}
+
+:host(:dir(rtl):not([vertical])) .body {
+  scale: -1 1;
+}
+
+/* The start is at the bottom. */
+:host([vertical]) .body {
+  --_length: 100cqh;
+
+  inset: 100% auto auto 0;
+  inline-size: 100cqh;
+  block-size: 100cqw;
+  transform-origin: 0 0;
+  rotate: -90deg;
+}
+
+/* Tracks. Each one is as long as the slider, and cut to its part. */
+.body {
+  --_from: 0px;
+  --_to: calc(var(--_b) - var(--_gb));
+  --_rest: calc(var(--_b) + var(--_gb));
+}
+
+.body.centered {
+  --_middle: round(50cqw, 1px);
+  --_before: min(var(--_middle) - 2px, var(--_b) - var(--_gb));
+  --_from: min(var(--_middle) + 2px, var(--_b) + var(--_gb));
+  --_to: max(var(--_middle) - 2px, var(--_b) - var(--_gb));
+  --_rest: max(var(--_middle) + 2px, var(--_b) + var(--_gb));
+}
+
+:host([vertical]) .body.centered {
+  --_middle: round(50cqh, 1px);
+}
+
+/* Handles that meet push each other apart, and keep the gap between them. */
+.body.range {
+  --_start: calc(
+    6px + (var(--_length) - 12px) *
+      clamp(0, var(--m3e-slider-start) + var(--m3e-slider-start-offset), 100) / 100
+  );
+  --_stop: calc(
+    6px + (var(--_length) - 12px) *
+      clamp(0, var(--m3e-slider-end) + var(--m3e-slider-end-offset), 100) / 100
+  );
+  --_apart: calc(
+    (
+        token(slider.active.handle.leading-space) + var(--m3e-slider-start-half) +
+          var(--m3e-slider-end-half)
+      ) /
+      2
+  );
+  --_between: clamp(
+    6px + var(--_apart),
+    (var(--_start) + var(--_stop)) / 2,
+    var(--_length) - 6px - var(--_apart)
+  );
+  --_a: round(min(var(--_start), var(--_between) - var(--_apart)), var(--_grid));
+  --_b: round(max(var(--_stop), var(--_between) + var(--_apart)), var(--_grid));
+  --_ga: calc(token(slider.active.handle.leading-space) + var(--m3e-slider-start-half));
+  --_before: calc(var(--_a) - var(--_ga));
+  --_from: calc(var(--_a) + var(--_ga));
+}
+
+.track {
+  position: absolute;
+  inset: calc(50% - var(--_track) / 2) 0;
+  background: var(--_inactive);
+  color: var(--_on-inactive);
+}
+
+/* Round at the ends of the slider, with 2px corners next to a handle. */
+.track.before,
+.standard > .track.active {
+  border-radius: var(--_corner) 0 0 var(--_corner);
+}
+
+.track.after {
+  border-radius: 0 var(--_corner) var(--_corner) 0;
+}
+
+.track.before {
+  clip-path: inset(0 calc(100% - var(--_before)) 0 0 round 2px);
+}
+
+.track.active {
+  clip-path: inset(0 calc(100% - var(--_to)) 0 var(--_from) round 2px);
+  background: var(--_active);
+  color: var(--_on-active);
+}
+
+.track.after {
+  clip-path: inset(0 0 0 var(--_rest) round 2px);
+}
+
+/* Dots as wide as the line, from the first possible place of a handle to the last one. */
+.stops {
+  --_dot: token(slider.stop-indicator.size);
+  --_edge: calc(token(slider.stop-indicator.trailing-space) + var(--_dot) / 2);
+
+  position: absolute;
+  inset-block: 0;
+  left: var(--_edge);
+  inline-size: calc(100% - 2 * var(--_edge));
+  block-size: 100%;
+  overflow: visible;
+  stroke: currentColor;
+  stroke-width: var(--_dot);
+  stroke-linecap: round;
+  stroke-dasharray: 0 1;
+}
+
+/* The one at the end goes before the handle cuts it off. */
+.before > .stops {
+  stroke-width: clamp(0px, var(--_before) - 2 * var(--_dot), var(--_dot));
+}
+
+.after > .stops {
+  stroke-width: clamp(0px, var(--_length) - var(--_rest) - 2 * var(--_dot), var(--_dot));
+}
+
+/* No dots behind the icon, on the track where it is. */
+.active:has(~ .icon-place) > .stops,
+.after:has(~ .icon-place) > .stops {
+  --_side: round(var(--m3e-slider-swap), 1);
+  --_behind: calc(var(--_icon-padding) + var(--_icon) + var(--_dot) - var(--_edge));
+
+  clip-path: inset(0 -4px 0 calc((1 - var(--_side)) * var(--_behind) - 4px));
+}
+
+.after:has(~ .icon-place) > .stops {
+  clip-path: inset(0 -4px 0 calc(var(--_side) * (var(--_rest) + var(--_behind)) - 4px));
+}
+
+/*
+ * The icon has no room in a short active track. It fades out there and in again behind the handle:
+ * halfway, --_side goes from 0 to 1.
+ */
+.icon-place {
+  --_side: round(var(--m3e-slider-swap), 1);
+  --m3e-icon-size: var(--_icon);
+
+  position: absolute;
+  inset-block-start: calc(50% - var(--_icon) / 2);
+  left: 0;
+  display: grid;
+  place-items: center;
+  inline-size: var(--_icon);
+  block-size: var(--_icon);
+  translate: calc(var(--_icon-padding) + var(--_side) * var(--_rest));
+  color: color-mix(in srgb, var(--_on-inactive) calc(var(--_side) * 100%), var(--_on-active));
+  opacity: max(1 - 2 * var(--m3e-slider-swap), 2 * var(--m3e-slider-swap) - 1);
+  pointer-events: none;
+}
+
+::slotted(svg),
+::slotted(img) {
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+/* Handles */
+.handle {
+  --_center: var(--_b);
+  --_half: var(--m3e-slider-end-half);
+
+  position: absolute;
+  z-index: 1;
+  inset-block-start: calc(50% - var(--_handle) / 2);
+  left: 0;
+  inline-size: calc(2 * var(--_half));
+  block-size: var(--_handle);
+  border-radius: token(slider.active.handle.shape);
+  outline: 0 solid token(sys.color.secondary);
+  outline-offset: 0;
+  background: var(--_handle-color);
+  translate: calc(var(--_center) - var(--_half));
+}
+
+.handle[data-side='start'] {
+  --_center: var(--_a);
+  --_half: var(--m3e-slider-start-half);
+}
+
+/* The ring covers the gaps. */
+:host(:focus-visible) .handle,
+.body:not(.pointed) .handle:focus-visible {
+  z-index: 2;
+  outline-width: token(sys.state.focus-indicator.thickness);
+  outline-offset: token(slider.active.handle.leading-space);
+  transition: outline-offset token(sys.motion.spring.fast.spatial);
+}
+
+/* A point 4px above the handle that the value indicator stands on. */
+.tip {
+  position: absolute;
+  /* The focus ring is in front of it. */
+  z-index: -1;
+  inset-block-end: calc(100% + 4px);
+  left: 50%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  inline-size: 0;
+  block-size: 0;
+  pointer-events: none;
+}
+
+:host(:dir(rtl):not([vertical])) :is(.tip, .icon-place) {
+  scale: -1 1;
+}
+
+.value {
+  flex: none;
+  /* Three digits fit into 48px, as in the design kit. */
+  min-inline-size: 48px;
+  padding: 12px 11px;
+  border-radius: token(sys.shape.corner.full);
+  background: token(slider.value-indicator.container.color);
+  color: token(slider.value-indicator.label.label-text.color);
+  typescale: token(sys.typescale.label-large);
+  text-align: center;
+  white-space: nowrap;
+  transform-origin: 50% calc(100% + 4px);
+  scale: 0;
+}
+
+.value.shown {
+  scale: 1;
+}
+
+:host([vertical]) :is(.tip, .icon-place) {
+  rotate: 90deg;
+}
+
+:host([vertical]) .tip {
+  align-items: center;
+  justify-content: right;
+}
+
+:host([vertical]) .value {
+  transform-origin: calc(100% + 4px) 50%;
+}
+
+:host([vertical]:dir(rtl)) .tip {
+  inset-block: calc(100% + 4px) auto;
+  justify-content: left;
+}
+
+:host([vertical]:dir(rtl)) .value {
+  transform-origin: -4px 50%;
+}
+
+@media (forced-colors: active) {
+  :host {
+    --_active: Highlight;
+    --_inactive: CanvasText;
+    --_on-active: HighlightText;
+    --_on-inactive: Canvas;
+    --_handle-color: Highlight;
+  }
+
+  :host(:disabled) {
+    --_active: GrayText;
+    --_inactive: GrayText;
+    --_on-active: Canvas;
+    --_on-inactive: Canvas;
+    --_handle-color: GrayText;
+  }
+
+  .track,
+  .handle,
+  .icon-place {
+    forced-color-adjust: none;
+  }
+
+  .handle {
+    outline-color: Highlight;
+  }
+
+  .value {
+    border: 1px solid CanvasText;
+  }
+}

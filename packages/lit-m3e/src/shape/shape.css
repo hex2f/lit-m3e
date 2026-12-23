@@ -1,0 +1,75 @@
+:host {
+  display: inline-block;
+  flex: none;
+  vertical-align: middle;
+  inline-size: 48px;
+  aspect-ratio: 1;
+  color: token(sys.color.on-primary-container);
+}
+
+.shape {
+  inline-size: 100%;
+  block-size: 100%;
+  background: var(--m3e-shape-color, token(sys.color.primary-container));
+  rotate: var(--_rotation, 0deg);
+}
+
+/* Turned back, so that only the outline rotates and an image stays upright. */
+.content {
+  display: grid;
+  grid: 100% / 100%;
+  place-items: center;
+  inline-size: 100%;
+  block-size: 100%;
+  rotate: calc(var(--_rotation, 0deg) * -1);
+}
+
+::slotted(:is(img, picture, video, canvas)) {
+  display: block;
+  inline-size: calc(100% * var(--_cover, 1));
+  block-size: calc(100% * var(--_cover, 1));
+  max-inline-size: none;
+  object-fit: cover;
+  transition:
+    inline-size token(sys.motion.spring.default.spatial),
+    block-size token(sys.motion.spring.default.spatial);
+}
+
+:host([spin]) .shape {
+  animation: spin var(--m3e-shape-spin-duration, 24s) linear infinite;
+}
+
+:host([spin]) .content {
+  animation: spin var(--m3e-shape-spin-duration, 24s) linear infinite reverse;
+}
+
+:host(:not(:state(visible))) :is(.shape, .content) {
+  animation-play-state: paused;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :host([spin]) :is(.shape, .content) {
+    animation: none;
+  }
+}
+
+@supports not (clip-path: shape(from 0 0, line to 1px 1px)) {
+  .shape {
+    border-radius: 50%;
+    overflow: hidden;
+  }
+}
+
+@media (forced-colors: active) {
+  .shape {
+    forced-color-adjust: none;
+    background: CanvasText;
+    color: Canvas;
+  }
+}

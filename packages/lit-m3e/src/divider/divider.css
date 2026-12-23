@@ -1,0 +1,42 @@
+:host {
+  --_start: 0px;
+  --_end: 0px;
+
+  display: block;
+  /* The subhead, from the kit: 4px below the line and always indented. */
+  color: token(sys.color.on-surface-variant);
+  typescale: token(sys.typescale.title-small);
+}
+
+/* A border and not a background, which forced colours would remove. */
+.line {
+  margin-inline: var(--_start) var(--_end);
+  border-block-start: token(divider.thickness) solid token(divider.color);
+}
+
+:host([inset]) {
+  --_start: token(sys.measurement.space200);
+}
+
+:host([inset='middle']) {
+  --_end: token(sys.measurement.space200);
+}
+
+::slotted(*) {
+  display: block;
+  margin: token(sys.measurement.space50) token(sys.measurement.space200) 0 !important;
+  font: inherit !important;
+}
+
+:host([vertical]) {
+  display: inline-flex;
+  flex: none;
+  align-self: stretch;
+  vertical-align: middle;
+}
+
+:host([vertical]) .line {
+  margin: var(--_start) 0 var(--_end);
+  border-block-start: 0;
+  border-inline-start: token(divider.thickness) solid token(divider.color);
+}

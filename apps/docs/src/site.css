@@ -1,0 +1,780 @@
+/* The site around the demos. */
+:root {
+  --display: 'Roboto Flex', Roboto, system-ui, sans-serif;
+  --code-foreground: var(--md-sys-color-on-surface);
+  --code-token-comment: var(--md-sys-color-on-surface-variant);
+  --code-token-keyword: var(--md-sys-color-primary);
+  --code-token-string: var(--md-sys-color-tertiary);
+  --code-token-string-expression: var(--md-sys-color-tertiary);
+  --code-token-function: var(--md-sys-color-secondary);
+  --code-token-constant: var(--md-sys-color-tertiary);
+  --code-token-parameter: var(--md-sys-color-on-surface);
+  --code-token-punctuation: var(--md-sys-color-on-surface-variant);
+  --code-token-link: var(--md-sys-color-primary);
+
+  scrollbar-color: var(--md-sys-color-outline-variant) transparent;
+  /* Pages have the same width, whether they scroll or not. */
+  scrollbar-gutter: stable;
+  scroll-padding-block-start: 88px;
+}
+
+:is(h1, h2, h3, h4, p, dl, dd, pre) {
+  margin: 0;
+}
+
+/* The tracking of the body is for its own size only. */
+:is(h1, h2, h3, h4) {
+  letter-spacing: normal;
+}
+
+a {
+  color: var(--md-sys-color-primary);
+}
+
+code,
+pre,
+kbd {
+  font-family: 'Roboto Mono', ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, monospace;
+  font-size: 0.875em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--md-sys-color-secondary);
+  outline-offset: 2px;
+}
+
+h1:focus-visible {
+  outline: none;
+}
+
+.hidden {
+  position: absolute;
+  clip-path: inset(50%);
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.skip {
+  position: fixed;
+  z-index: 10;
+  inset: 8px auto auto 8px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+  font: var(--md-sys-typescale-label-large);
+
+  &:not(:focus) {
+    translate: 0 -200%;
+  }
+}
+
+/* Shell */
+.shell {
+  display: flex;
+  min-block-size: 100dvb;
+}
+
+.column {
+  flex: 1;
+  min-inline-size: 0;
+}
+
+.below {
+  display: flex;
+}
+
+main {
+  flex: 1;
+  min-inline-size: 0;
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-inline: 12px;
+  border-radius: 8px;
+  color: inherit;
+  font: 700 1.25rem / 1 var(--display);
+  font-stretch: 120%;
+  text-decoration: none;
+
+  & m3e-shape {
+    inline-size: 32px;
+    --m3e-shape-color: var(--md-sys-color-primary);
+  }
+}
+
+kbd {
+  display: grid;
+  place-items: center;
+  inline-size: 24px;
+  aspect-ratio: 1;
+  margin-inline-end: 12px;
+  border-radius: 8px;
+  background: var(--md-sys-color-surface-container-highest);
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.nothing {
+  padding: 24px;
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.pane {
+  position: sticky;
+  inset-block-start: 64px;
+  flex: none;
+  box-sizing: border-box;
+  inline-size: 232px;
+  block-size: calc(100dvb - 64px);
+  padding: 8px 12px 48px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+
+  & h2 {
+    padding: 20px 16px 8px;
+    color: var(--md-sys-color-on-surface-variant);
+    font: var(--md-sys-typescale-title-small);
+  }
+
+  & a {
+    display: block;
+    padding: 10px 16px;
+    border-radius: 20px;
+    color: var(--md-sys-color-on-surface-variant);
+    font: var(--md-sys-typescale-label-large);
+    text-decoration: none;
+    transition: background-color var(--md-sys-motion-spring-fast-effects);
+
+    &:hover {
+      background: color-mix(in srgb, var(--md-sys-color-on-surface) 8%, transparent);
+    }
+
+    &:focus-visible {
+      outline-offset: -3px;
+    }
+
+    &[aria-current='page'] {
+      background: var(--md-sys-color-secondary-container);
+      color: var(--md-sys-color-on-secondary-container);
+    }
+  }
+}
+
+body > m3e-navigation-bar {
+  z-index: 2;
+
+  /* So that the longest label fits into a fifth of the smallest phones. */
+  @media (width < 390px) {
+    --md-comp-nav-bar-item-vertical-label-text-font-tracking: 0;
+  }
+}
+
+/* Pages */
+.page {
+  flex: 1;
+  box-sizing: border-box;
+  min-inline-size: 0;
+  max-inline-size: 928px;
+  padding: 32px 24px 96px;
+
+  & h2 {
+    font: var(--md-sys-typescale-emphasized-headline-medium);
+    text-wrap: balance;
+  }
+
+  & :is(h2, h3) > a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover::after {
+      content: ' #';
+      color: var(--md-sys-color-primary);
+    }
+  }
+}
+
+.page-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+  margin-block-end: 64px;
+
+  & h1 {
+    font: 700 clamp(2.5rem, 6vw, 3.5625rem) / 1.1 var(--display);
+    font-stretch: 112%;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  & > div:first-child > p {
+    max-inline-size: 60ch;
+    margin-block-start: 16px;
+    color: var(--md-sys-color-on-surface-variant);
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    letter-spacing: 0.01em;
+    text-wrap: pretty;
+  }
+
+  & .code {
+    margin-block-start: 24px;
+  }
+}
+
+.links {
+  display: flex;
+  gap: 8px;
+  margin-block-start: 12px;
+}
+
+.preview {
+  display: grid;
+  place-items: center;
+  block-size: 280px;
+  overflow: clip;
+  border-radius: 28px;
+  background: var(--md-sys-color-surface-container-high);
+
+  & > div {
+    display: grid;
+    place-items: center;
+  }
+}
+
+/*
+ * It flies between a card and the page. The two have other proportions, so their pictures follow the
+ * height only and stay in the middle: what is in them is always as large in one as in the other.
+ */
+::view-transition-image-pair(preview) {
+  overflow: clip;
+  border-radius: 28px;
+}
+
+::view-transition-old(preview),
+::view-transition-new(preview) {
+  inset-inline: 50% auto;
+  inline-size: auto;
+  block-size: 100%;
+  translate: -50%;
+  /* The rest of the width, and what the corners of the picture leave free. */
+  background: var(--md-sys-color-surface-container-high);
+  box-shadow: 0 0 0 100vmax var(--md-sys-color-surface-container-high);
+}
+
+/* In step with the size, which has the duration and easing of the browser. */
+:root[data-preview='opens']::view-transition-image-pair(preview) {
+  animation: preview-opens 250ms ease both;
+}
+
+:root[data-preview='closes']::view-transition-image-pair(preview) {
+  animation: preview-closes 250ms ease both;
+}
+
+@keyframes preview-opens {
+  from {
+    border-radius: 20px;
+  }
+}
+
+@keyframes preview-closes {
+  to {
+    border-radius: 20px;
+  }
+}
+
+/* Without a card it comes and goes with the rest of the page. */
+::view-transition-old(preview):only-child {
+  animation: preview-out 90ms cubic-bezier(0.3, 0, 1, 1) both;
+}
+
+::view-transition-new(preview):only-child {
+  animation: preview-in 210ms 90ms cubic-bezier(0, 0, 0, 1) both;
+}
+
+@keyframes preview-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes preview-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.page-header > .preview > div {
+  /* As much larger than in a card as the box is higher, so that the two match while it flies. */
+  zoom: calc(0.85 * 280 / 208);
+}
+
+.example {
+  display: grid;
+  gap: 8px;
+  margin-block-end: 64px;
+
+  & > p {
+    max-inline-size: 68ch;
+    color: var(--md-sys-color-on-surface-variant);
+    text-wrap: pretty;
+  }
+}
+
+.frame {
+  min-inline-size: 0;
+  margin-block-start: 12px;
+  overflow: clip;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: 24px;
+
+  & > .demo {
+    padding: 40px 24px;
+    /* What swings out of it for a moment is no reason for a scroll bar. */
+    overflow: clip;
+    border-radius: 0;
+
+    &.row {
+      justify-content: safe center;
+    }
+  }
+}
+
+/* Code */
+.code {
+  display: flex;
+  align-items: flex-start;
+  border-radius: 20px;
+  background: var(--md-sys-color-surface-container);
+
+  & > m3e-icon-button {
+    margin: 4px;
+  }
+
+  &.single {
+    inline-size: fit-content;
+    max-inline-size: 100%;
+    align-items: center;
+    border-radius: 16px;
+
+    & > pre {
+      padding-block: 12px;
+    }
+  }
+}
+
+pre {
+  flex: 1;
+  min-inline-size: 0;
+  padding: 20px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  border-radius: inherit;
+  color: var(--code-foreground);
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  direction: ltr;
+  text-align: left;
+  tab-size: 2;
+
+  &:focus-visible {
+    outline-offset: -3px;
+  }
+
+  & code {
+    font-size: inherit;
+  }
+}
+
+.code-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-block-size: 48px;
+  padding-inline: 12px 4px;
+  border-block-start: 1px solid var(--md-sys-color-outline-variant);
+  background: var(--md-sys-color-surface-container-low);
+}
+
+.code-box {
+  display: grid;
+  grid-template-rows: 0fr;
+  background: var(--md-sys-color-surface-container-low);
+  transition: grid-template-rows var(--md-sys-motion-spring-default-spatial);
+
+  &[data-open] {
+    grid-template-rows: 1fr;
+  }
+
+  /* It uncovers the code. That has its full height from the start, or it would show scroll bars. */
+  & > div {
+    min-inline-size: 0;
+    min-block-size: 0;
+    overflow: clip;
+  }
+
+  & pre {
+    max-block-size: 480px;
+    padding-block: 0;
+    overflow: auto;
+
+    & > code {
+      display: block;
+      padding-block: 8px 20px;
+    }
+
+    /* Long lines go on below, without a scroll bar. Narrow windows would break almost all lines. */
+    @media (width >= 600px) {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    @media (width < 600px) {
+      & > code {
+        inline-size: max-content;
+      }
+    }
+  }
+}
+
+/* API */
+.element {
+  padding-block: 24px 32px;
+
+  & h3 {
+    font: var(--md-sys-typescale-title-large);
+    font-family: 'Roboto Mono', ui-monospace, Consolas, monospace;
+  }
+
+  & h4 {
+    margin-block: 32px 8px;
+    font: var(--md-sys-typescale-emphasized-title-medium);
+  }
+}
+
+.api {
+  border-radius: 20px;
+  background: var(--md-sys-color-surface-container-low);
+
+  & > div {
+    display: grid;
+    grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+    gap: 4px 24px;
+    padding: 14px 20px;
+
+    & + div {
+      border-block-start: 2px solid var(--md-sys-color-surface);
+    }
+  }
+
+  & dt {
+    display: grid;
+    gap: 2px;
+    align-content: start;
+    overflow-wrap: anywhere;
+
+    & > code {
+      color: var(--md-sys-color-primary);
+      font-weight: 600;
+    }
+
+    & small {
+      color: var(--md-sys-color-on-surface-variant);
+      font: var(--md-sys-typescale-body-small);
+    }
+  }
+
+  & dd {
+    display: grid;
+    gap: 6px;
+    font: var(--md-sys-typescale-body-medium);
+  }
+
+  & .type {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    color: var(--md-sys-color-on-surface-variant);
+    font: var(--md-sys-typescale-body-small);
+    overflow-wrap: anywhere;
+  }
+}
+
+.neighbours {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-block-start: 48px;
+}
+
+.neighbour {
+  display: grid;
+  gap: 4px;
+  padding: 20px 24px;
+  border-radius: 28px;
+  background: var(--md-sys-color-surface-container);
+  color: var(--md-sys-color-on-surface);
+  font: var(--md-sys-typescale-title-large);
+  text-decoration: none;
+  transition: border-radius var(--md-sys-motion-spring-fast-spatial);
+
+  &.start {
+    border-start-end-radius: 8px;
+    border-end-end-radius: 8px;
+  }
+
+  &.end {
+    border-start-start-radius: 8px;
+    border-end-start-radius: 8px;
+    text-align: end;
+  }
+
+  &:hover {
+    border-radius: 28px;
+  }
+
+  & small {
+    color: var(--md-sys-color-on-surface-variant);
+    font: var(--md-sys-typescale-label-medium);
+  }
+}
+
+/* On this page */
+.toc {
+  flex: none;
+  inline-size: 200px;
+
+  & nav {
+    position: sticky;
+    inset-block-start: 64px;
+    box-sizing: border-box;
+    max-block-size: calc(100dvb - 64px);
+    padding-block: 40px;
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+
+  & h2 {
+    padding: 0 16px 8px;
+    font: var(--md-sys-typescale-title-small);
+  }
+
+  & a {
+    display: block;
+    padding: 6px 16px;
+    border-inline-start: 2px solid var(--md-sys-color-outline-variant);
+    color: var(--md-sys-color-on-surface-variant);
+    font: var(--md-sys-typescale-body-medium);
+    text-decoration: none;
+    transition: 150ms linear;
+    transition-property: color, border-color;
+
+    &[data-level='2'] {
+      padding-inline-start: 32px;
+      font: var(--md-sys-typescale-body-small);
+    }
+
+    &:hover {
+      color: var(--md-sys-color-on-surface);
+    }
+
+    &[aria-current='true'] {
+      border-color: var(--md-sys-color-primary);
+      color: var(--md-sys-color-primary);
+    }
+  }
+}
+
+/* Texts */
+.prose {
+  & :is(p, ul, ol) {
+    max-inline-size: 68ch;
+    margin: 12px 0 0;
+    text-wrap: pretty;
+  }
+
+  & li + li {
+    margin-block-start: 4px;
+  }
+
+  & :is(p, li, td) > code {
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: var(--md-sys-color-surface-container-high);
+  }
+
+  & > pre {
+    margin-block-start: 16px;
+    border-radius: 20px;
+    background: var(--md-sys-color-surface-container);
+  }
+}
+
+@media (width < 600px) {
+  .prose > pre {
+    white-space: pre-wrap;
+  }
+}
+
+.element > .prose {
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+.guide {
+  max-inline-size: 808px;
+
+  & > section {
+    margin-block-end: 56px;
+  }
+
+  & .code {
+    margin-block-start: 16px;
+  }
+}
+
+.page > .guide {
+  max-inline-size: none;
+}
+
+.missing {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 16px;
+  min-block-size: 60vb;
+  text-align: center;
+
+  & h1 {
+    font: var(--md-sys-typescale-emphasized-headline-large);
+  }
+}
+
+/* Settings */
+#settings {
+  --m3e-side-sheet-width: 320px;
+}
+
+.settings {
+  display: grid;
+  gap: 28px;
+  padding-block: 8px 24px;
+
+  & h3 {
+    margin-block-end: 12px;
+    font: var(--md-sys-typescale-title-small);
+  }
+
+  & m3e-button-group {
+    inline-size: 100%;
+  }
+
+  & [data-off] {
+    opacity: 0.38;
+  }
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+  gap: 12px;
+}
+
+.swatch {
+  position: relative;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--swatch);
+  cursor: pointer;
+  transition: border-radius var(--md-sys-motion-spring-fast-spatial);
+
+  &[aria-pressed='true'],
+  &[data-on] {
+    border-radius: 30%;
+    outline: 3px solid var(--md-sys-color-primary);
+    outline-offset: 3px;
+  }
+
+  &:active {
+    border-radius: 20%;
+  }
+
+  &.own:not([data-on]) {
+    border: 2px dashed var(--md-sys-color-outline);
+  }
+
+  & input {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    block-size: 100%;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  &:has(input:focus-visible) {
+    outline: 3px solid var(--md-sys-color-secondary);
+  }
+}
+
+/* Windows */
+@media (width >= 840px) {
+  body > m3e-navigation-bar {
+    display: none;
+  }
+}
+
+@media (width < 840px) {
+  .shell > m3e-navigation-rail,
+  .logo,
+  .repository,
+  kbd {
+    display: none;
+  }
+
+  .page {
+    padding: 24px 16px 64px;
+  }
+}
+
+@media (width < 1100px) {
+  .pane {
+    display: none;
+  }
+}
+
+@media (width < 1360px) {
+  .toc {
+    display: none;
+  }
+}
+
+/* Some demos are wider than a small window. */
+@media (width < 840px) {
+  .frame > .demo {
+    overflow: auto hidden;
+    scrollbar-width: thin;
+  }
+}
+
+@media (width < 600px) {
+  .api > div {
+    grid-template-columns: 1fr;
+  }
+
+  .frame > .demo {
+    padding: 24px 16px;
+  }
+}

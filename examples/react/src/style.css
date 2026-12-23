@@ -1,0 +1,119 @@
+@import 'lit-m3e/theme.css';
+@import '@fontsource-variable/material-symbols-rounded/full.css';
+@import '@fontsource-variable/roboto/index.css';
+
+:root {
+  /* A list on the surface of the page. */
+  --m3e-list-item-container-color: var(--md-sys-color-surface-container);
+
+  --md-ref-typeface-brand: 'Roboto Variable', system-ui, sans-serif;
+  --md-ref-typeface-plain: 'Roboto Variable', system-ui, sans-serif;
+
+  background: var(--md-sys-color-surface);
+  color: var(--md-sys-color-on-surface);
+  font: var(--md-sys-typescale-body-large);
+}
+
+body {
+  margin: 0;
+}
+
+.shell {
+  display: flex;
+  min-block-size: calc(100dvb - 64px);
+}
+
+main {
+  flex: 1;
+  min-inline-size: 0;
+}
+
+.content {
+  display: grid;
+  gap: 16px;
+  max-inline-size: 720px;
+  padding: 8px 16px 120px;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-radius: 28px;
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  font: var(--md-sys-typescale-title-large);
+}
+
+.done .title {
+  color: var(--md-sys-color-on-surface-variant);
+  text-decoration: line-through;
+}
+
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  padding: 48px;
+
+  & m3e-shape {
+    inline-size: 120px;
+    --m3e-shape-color: var(--md-sys-color-tertiary-container);
+  }
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+  padding-block-start: 8px;
+}
+
+.swatches {
+  display: flex;
+  gap: 8px;
+
+  & button {
+    inline-size: 32px;
+    aspect-ratio: 1;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: border-radius var(--md-sys-motion-spring-fast-spatial);
+
+    &[aria-pressed='true'] {
+      border-radius: 30%;
+      outline: 2px solid var(--md-sys-color-primary);
+      outline-offset: 2px;
+    }
+  }
+}
+
+.size {
+  inline-size: 180px;
+}
+
+.floating {
+  position: fixed;
+  inset: auto 16px 80px auto;
+}
+
+/* A rail where there is room for it, a bar at the bottom where there is not. */
+@media (width >= 600px) {
+  m3e-navigation-bar,
+  .floating {
+    display: none;
+  }
+}
+
+@media (width < 600px) {
+  :root {
+    /* Messages appear above the bar. */
+    --m3e-snackbar-offset: 80px;
+  }
+
+  m3e-navigation-rail {
+    display: none;
+  }
+}

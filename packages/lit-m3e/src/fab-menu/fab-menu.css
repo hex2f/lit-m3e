@@ -1,0 +1,207 @@
+/*
+ * The FAB and the items are one popup. While it is closed it is a part of the page. When it opens it
+ * goes to the top layer, and stays exactly where it was.
+ */
+:host {
+  --_fab: token(extended-fab.small.container.height);
+  --_fab-icon: token(extended-fab.small.icon.size);
+  /* How far the items can scroll below the FAB. */
+  --_below: 64px;
+
+  --_close: token(fab-menu.primary.close-button.container.color);
+  --_close-content: token(fab-menu.primary.close-button.icon.color);
+  --_fab-menu-item-container: token(fab-menu.primary-container.list-item.container.color);
+  --_fab-menu-item-content: token(fab-menu.primary-container.list-item.label-text.color);
+
+  anchor-name: --m3e-fab-menu;
+  position: relative;
+  display: inline-block;
+  inline-size: var(--_fab);
+  block-size: var(--_fab);
+  vertical-align: middle;
+}
+
+:host([size='m']) {
+  --_fab: token(extended-fab.medium.container.height);
+  --_fab-icon: token(extended-fab.medium.icon.size);
+}
+
+:host([size='l']) {
+  --_fab: token(extended-fab.large.container.height);
+  --_fab-icon: token(extended-fab.large.icon.size);
+}
+
+:host([variant^='secondary']) {
+  --_close: token(fab-menu.secondary.close-button.container.color);
+  --_close-content: token(fab-menu.secondary.close-button.icon.color);
+  --_fab-menu-item-container: token(fab-menu.secondary-container.list-item.container.color);
+  --_fab-menu-item-content: token(fab-menu.secondary-container.list-item.label-text.color);
+}
+
+:host([variant^='tertiary']) {
+  --_close: token(fab-menu.tertiary.close-button.container.color);
+  --_close-content: token(fab-menu.tertiary.close-button.icon.color);
+  --_fab-menu-item-container: token(fab-menu.tertiary-container.list-item.container.color);
+  --_fab-menu-item-content: token(fab-menu.tertiary-container.list-item.label-text.color);
+}
+
+.popup {
+  display: block;
+  position: absolute;
+  inset: 0;
+}
+
+/* From the top of the window to the bottom of the FAB. Between the items the page can be used. */
+.popup:popover-open {
+  position: fixed;
+  position-anchor: --m3e-fab-menu;
+  inset-block: 0 anchor(bottom);
+  inset-inline: auto anchor(self-end);
+  pointer-events: none;
+}
+
+/* The space of the FAB. It hangs in the top corner at the trailing edge. */
+.place {
+  position: absolute;
+  z-index: 1;
+  inset-block-end: 0;
+  inset-inline-end: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  inline-size: var(--_fab);
+  block-size: var(--_fab);
+}
+
+.fab {
+  flex: none;
+  pointer-events: auto;
+}
+
+:host([open]) .fab {
+  --_size: token(fab-menu.close-button.container.height);
+  --_shape: token(fab-menu.close-button.container.shape);
+  --_container: var(--_close);
+  --_content: var(--_close-content);
+}
+
+/* Both icons are in the same place and fade into each other. */
+.icons {
+  display: grid;
+  place-items: center;
+}
+
+.start,
+.end {
+  display: flex;
+  grid-area: 1 / 1;
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    scale token(sys.motion.spring.fast.spatial);
+}
+
+.start {
+  --m3e-icon-size: var(--_fab-icon);
+}
+
+.end {
+  --m3e-icon-size: token(fab-menu.close-button.icon.size);
+}
+
+:host([open]) .start,
+:host(:not([open])) .end {
+  scale: 0.5;
+  opacity: 0;
+}
+
+::slotted(svg),
+::slotted(img) {
+  flex: none;
+  inline-size: var(--_fab-icon);
+  block-size: var(--_fab-icon);
+}
+
+/*
+ * The items scroll behind the FAB if the window is too low. It starts at the bottom, because the
+ * direction is reversed. The padding is room for shadows and for the focus ring.
+ */
+.scroller {
+  position: absolute;
+  inset-block: 0 calc(-1 * var(--_below));
+  inset-inline-end: -16px;
+  display: flex;
+  flex-direction: column-reverse;
+  inline-size: max-content;
+  max-inline-size: 100vw;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+  pointer-events: none;
+}
+
+.popup:not(:popover-open) .scroller {
+  display: none;
+}
+
+.list {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: token(fab-menu.menu-item.between-space);
+  padding-block: 16px calc(var(--_below) + var(--_fab) + token(fab-menu.close-button.between-space));
+  padding-inline: 32px 16px;
+}
+
+/* A FAB near the top of the window: the items go down from the close button. */
+:host(:state(down)) .popup:popover-open {
+  inset-block: anchor(top) 0;
+}
+
+:host(:state(down)) .place {
+  inset-block: 0 auto;
+}
+
+:host(:state(down)) .scroller {
+  inset-block: calc(-1 * var(--_below)) 0;
+  flex-direction: column;
+}
+
+:host(:state(down)) .list {
+  padding-block: calc(
+      var(--_below) + token(fab-menu.close-button.container.height) +
+        token(fab-menu.close-button.between-space)
+    )
+    16px;
+}
+
+/* A FAB near the leading edge: the items grow away from it. */
+:host(:state(start)) {
+  --_fab-menu-item-side: flex-start;
+}
+
+:host(:state(start)) .popup:popover-open {
+  inset-inline: anchor(self-start) auto;
+}
+
+:host(:state(start)) .place {
+  inset-inline: 0 auto;
+  justify-content: flex-start;
+}
+
+:host(:state(start)) .scroller {
+  inset-inline: -16px auto;
+}
+
+:host(:state(start)) .list {
+  align-items: flex-start;
+  padding-inline: 16px 32px;
+}
+
+slot:not([name])::slotted(*) {
+  pointer-events: auto;
+}
+
+:host(:not([open])) slot:not([name])::slotted(*) {
+  opacity: 0;
+}

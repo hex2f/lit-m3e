@@ -1,0 +1,532 @@
+/*
+ * The box of the element only depends on its content and the room there is. What the user sees, the
+ * surface, can be smaller: when actions are in the overflow menu, or while it is collapsed.
+ */
+:host {
+  --_thickness: token(toolbar.floating.container.height);
+  --_padding: token(toolbar.floating.container.leading-space);
+  --_between: token(toolbar.floating.container.between-space);
+  --_shape: token(toolbar.floating.container.shape);
+  --_elevation: token(toolbar.floating.container.elevation);
+  --_margin: token(toolbar.floating.container.external-padding);
+
+  --_container: token(toolbar.standard.container.color);
+  --_icon-color: token(toolbar.standard.icon.color);
+  --_label-color: token(toolbar.standard.label-text.color);
+  --_selected-container: token(toolbar.standard.selected.button.container.color);
+  --_selected-icon: token(toolbar.standard.selected.icon.color);
+  --_selected-label: token(toolbar.standard.selected.label-text.color);
+  --_fab: token(toolbar.floating.fab.standard.container.color);
+  --_fab-icon: token(toolbar.floating.fab.standard.icon.color);
+
+  /* It is as wide as its content, and gives way in any layout. */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  inline-size: fit-content;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  pointer-events: none;
+}
+
+:host([color='vibrant']) {
+  --_container: token(toolbar.vibrant.container.color);
+  --_icon-color: token(toolbar.vibrant.icon.color);
+  --_label-color: token(toolbar.vibrant.label-text.color);
+  --_selected-container: token(toolbar.vibrant.selected.button.container.color);
+  --_selected-icon: token(toolbar.vibrant.selected.icon.color);
+  --_selected-label: token(toolbar.vibrant.selected.label-text.color);
+  --_fab: token(toolbar.floating.fab.vibrant.container.color);
+  --_fab-icon: token(toolbar.floating.fab.vibrant.icon.color);
+}
+
+:host([flat]) {
+  --_elevation: none;
+}
+
+:host([variant='docked']) {
+  --_thickness: token(toolbar.docked.container.height);
+  --_padding: token(toolbar.docked.container.leading-space);
+  --_between: token(toolbar.docked.container.min-spacing);
+  --_shape: token(toolbar.docked.container.shape);
+  --_elevation: none;
+
+  inline-size: auto;
+}
+
+:host([vertical]:not([variant='docked'])) {
+  --_margin: token(toolbar.floating.vertical.container.external-space);
+
+  display: flex;
+  flex-direction: column;
+  max-inline-size: none;
+  min-block-size: 0;
+  max-block-size: 100%;
+}
+
+.root {
+  display: flex;
+  align-items: center;
+  gap: token(toolbar.floating.fab.between-space);
+}
+
+.bar {
+  position: relative;
+  flex: 0 1 auto;
+  min-inline-size: 0;
+  block-size: var(--_thickness);
+}
+
+:host([variant='docked']) .bar {
+  flex: 1;
+}
+
+.surface {
+  position: absolute;
+  inset-block: 0;
+  inset-inline: var(--_cut-start, 0px) var(--_cut-end, 0px);
+  border-radius: var(--_shape);
+  background-color: var(--_container);
+  box-shadow: var(--_elevation);
+  pointer-events: auto;
+  transition: background-color token(sys.motion.spring.default.effects);
+}
+
+/* Cuts what is outside of the surface. What is in the menu does not make the page scroll. */
+.clip {
+  position: relative;
+  overflow: clip;
+  block-size: 100%;
+}
+
+.clip.cut {
+  clip-path: var(--_cut);
+}
+
+/* The width that the toolbar would like to have, while a text field in it gives way. */
+.clip::before {
+  content: '';
+  display: block;
+  inline-size: var(--_wish, 0px);
+}
+
+.items {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--_between);
+  box-sizing: border-box;
+  inline-size: max-content;
+  min-inline-size: 100%;
+  block-size: 100%;
+  padding-inline: var(--_padding);
+  color: var(--_label-color);
+  translate: var(--_shift, none);
+}
+
+/* Docked: from edge to edge on phones, and together in the middle on anything larger. */
+:host([variant='docked']) .items {
+  inline-size: 100%;
+  justify-content: space-between;
+}
+
+:host([variant='docked']) .items.wide {
+  justify-content: center;
+}
+
+:host([variant='docked']) .items.sides {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+
+:host([variant='docked']) .items.sides.hides {
+  grid-template-columns: 1fr auto 1fr auto;
+}
+
+.sides > slot {
+  display: flex;
+  align-items: center;
+  gap: var(--_between);
+}
+
+.sides > slot[name='trailing'] {
+  justify-content: flex-end;
+}
+
+/* Slots. They hand the colours of the toolbar to the controls. */
+slot {
+  display: contents;
+
+  --md-comp-icon-button-standard-icon-color: var(--_icon-color);
+  --md-comp-icon-button-standard-selected-icon-color: var(--_selected-icon);
+  --md-comp-button-text-label-text-color: var(--_label-color);
+  --md-comp-button-text-icon-color: var(--_icon-color);
+  --md-comp-divider-color: token(sys.color.outline-variant);
+  /* Selected buttons stay round in a toolbar. */
+  --md-comp-icon-button-small-selected-container-shape-round: token(sys.shape.corner.full);
+  --md-comp-button-small-selected-container-shape-round: token(sys.shape.corner.full);
+}
+
+:host([color='vibrant']) slot {
+  --md-comp-divider-color: token-mix(sys.color.on-primary-container, 0.24);
+}
+
+/* A cell of 48px for each icon button, whatever its width. */
+.items ::slotted(*),
+.more {
+  flex: none;
+  pointer-events: auto;
+}
+
+.more {
+  margin-inline: 4px;
+}
+
+.items ::slotted(m3e-icon-button) {
+  margin-inline: 4px !important;
+}
+
+.items ::slotted(m3e-icon-button[width='narrow']) {
+  margin-inline: 8px !important;
+}
+
+.items ::slotted(m3e-icon-button[width='wide']),
+.items ::slotted(m3e-icon-button:is([size='m'], [size='l'], [size='xl'])) {
+  margin-inline: 0 !important;
+}
+
+.items ::slotted(m3e-divider) {
+  align-self: center !important;
+  margin-inline: 4px !important;
+  block-size: 40px;
+}
+
+/* The round end of the surface leaves as much room beside a button as above it. */
+:host(:not([variant='docked'])) .items ::slotted(m3e-button:first-child) {
+  margin-inline-start: 4px !important;
+}
+
+:host(:not([variant='docked']))
+  .items
+  ::slotted(m3e-button:nth-last-child(1 of :not([slot='fab']))) {
+  margin-inline-end: 4px;
+}
+
+/* A text field gives way before the actions do. The element says how wide it can be. */
+.items
+  ::slotted(
+    :is(
+      input:not([type='checkbox'], [type='radio'], [type='button'], [type='range']),
+      textarea,
+      m3e-text-field,
+      m3e-search-bar,
+      m3e-search-view
+    )
+  ) {
+  box-sizing: border-box;
+  flex: 1 1 auto;
+  min-inline-size: 96px;
+  max-inline-size: var(--_field, none);
+}
+
+/* One of the browser looks like a part of the toolbar. */
+.items ::slotted(input:is(:not([type]), [type='text'], [type='search'], [type='url'])) {
+  block-size: 48px;
+  padding-inline: 16px;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: var(--_label-color);
+  caret-color: token(sys.color.primary);
+  typescale: token(sys.typescale.body-large);
+}
+
+/* Toggle buttons have no container until they are selected. */
+.items ::slotted([toggle]:is([variant='standard'], [variant='tonal'], [variant='text'])) {
+  --_container: transparent;
+  --_icon: var(--_icon-color);
+  --_content: var(--_label-color);
+}
+
+.items ::slotted([toggle][selected]:is([variant='standard'], [variant='tonal'], [variant='text'])) {
+  --_container: var(--_selected-container);
+  --_icon: var(--_selected-icon);
+  --_content: var(--_selected-label);
+}
+
+/* In a button group they get their colours from the tokens. A connected one keeps its containers. */
+.items ::slotted(m3e-button-group[selection]:not([selection='none'], [variant='connected'])) {
+  --md-comp-icon-button-tonal-container-color: transparent;
+  --md-comp-icon-button-tonal-icon-color: var(--_icon-color);
+  --md-comp-icon-button-tonal-selected-container-color: var(--_selected-container);
+  --md-comp-icon-button-tonal-selected-icon-color: var(--_selected-icon);
+  --md-comp-button-tonal-container-color: transparent;
+  --md-comp-button-tonal-label-text-color: var(--_label-color);
+  --md-comp-button-tonal-icon-color: var(--_icon-color);
+  --md-comp-button-tonal-selected-container-color: var(--_selected-container);
+  --md-comp-button-tonal-selected-label-text-color: var(--_selected-label);
+  --md-comp-button-tonal-selected-icon-color: var(--_selected-icon);
+}
+
+/* What is in the overflow menu. It stays where it was, so that it can fade in place. */
+.items ::slotted(*) {
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+.items ::slotted([data-overflow]) {
+  order: 1;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    visibility token(sys.motion.spring.fast.effects);
+}
+
+:host([variant='docked']) .items ::slotted([data-overflow]) {
+  display: none !important;
+}
+
+.more {
+  --md-comp-icon-button-standard-icon-color: var(--_icon-color);
+
+  position: absolute;
+  inset-inline-start: var(--_more, 0px);
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+/* While the menu is open. */
+.more[aria-expanded='true'] {
+  --_container: var(--_selected-container);
+  --_icon: var(--_selected-icon);
+}
+
+/* It can take the focus as soon as it appears. */
+.more.off {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    visibility token(sys.motion.spring.fast.effects);
+}
+
+:host([variant='docked']) .more {
+  position: static;
+}
+
+:host([variant='docked']) .more.off {
+  display: none;
+}
+
+/* 4px away from the container, and not from the button. */
+m3e-menu {
+  --_gap: calc((var(--_thickness) - 40px) / 2 + 4px);
+
+  pointer-events: auto;
+}
+
+/* FAB. --m3e-toolbar-fab goes from 0 to 1 while it grows. */
+.fab {
+  --_size: calc(56px + 24px * var(--m3e-toolbar-fab, 0));
+
+  flex: none;
+  position: relative;
+  inline-size: 56px;
+  block-size: 56px;
+}
+
+.fab.none {
+  display: none;
+}
+
+.fab.grown {
+  --m3e-toolbar-fab: 1;
+}
+
+/* It grows away from the edge of the window. */
+.fab ::slotted(*) {
+  position: absolute !important;
+  inset-block-start: calc((56px - var(--_size)) / 2);
+  inset-inline-end: 0;
+  pointer-events: auto;
+}
+
+slot[name='fab'] {
+  --md-comp-extended-fab-small-container-height: var(--_size);
+  --md-comp-extended-fab-small-container-shape: calc(
+    token(toolbar.floating.fab.container.shape) + 4px * var(--m3e-toolbar-fab, 0)
+  );
+  --md-comp-extended-fab-small-icon-size: calc(
+    token(toolbar.floating.fab.icon.size) + 4px * var(--m3e-toolbar-fab, 0)
+  );
+  --md-comp-fab-primary-container-container-color: var(--_fab);
+  --md-comp-fab-primary-container-icon-color: var(--_fab-icon);
+  --md-comp-fab-primary-container-container-elevation: token(
+    toolbar.floating.fab.container.elevation
+  );
+}
+
+.grown > slot[name='fab'] {
+  --md-comp-fab-primary-container-container-elevation: token(
+    toolbar.floating.fab.medium.container.elevation
+  );
+}
+
+/* Behind the FAB. */
+.bar.gone {
+  opacity: 0;
+}
+
+/* Vertical */
+:host([vertical]:not([variant='docked'])) {
+  .root {
+    flex-direction: column;
+    min-block-size: 0;
+  }
+
+  .bar {
+    display: flex;
+    flex-direction: column;
+    min-inline-size: auto;
+    min-block-size: 0;
+    inline-size: token(toolbar.floating.vertical.container.width);
+    block-size: auto;
+  }
+
+  .surface {
+    inset-inline: 0;
+    inset-block: var(--_cut-start, 0px) var(--_cut-end, 0px);
+  }
+
+  .fab ::slotted(*) {
+    inset-block: auto 0;
+    inset-inline: calc((56px - var(--_size)) / 2) auto;
+  }
+
+  .clip {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-block-size: 0;
+    block-size: auto;
+  }
+
+  .items {
+    flex: 1 0 auto;
+    flex-direction: column;
+    inline-size: 100%;
+    min-inline-size: 0;
+    block-size: auto;
+    padding-inline: 0;
+    padding-block: var(--_padding);
+  }
+
+  .items ::slotted(m3e-icon-button) {
+    margin-block: 4px !important;
+    margin-inline: 0 !important;
+  }
+
+  .items ::slotted(m3e-icon-button:is([size='m'], [size='l'], [size='xl'])) {
+    margin-block: 0 !important;
+  }
+
+  .items ::slotted(m3e-divider) {
+    margin-block: 4px !important;
+    margin-inline: 0 !important;
+    block-size: auto;
+    inline-size: 40px;
+  }
+
+  .more {
+    inset-block-start: var(--_more, 0px);
+    inset-inline-start: auto;
+    margin-block: 4px;
+    margin-inline: 0;
+  }
+}
+
+/* Places in the window. The distances are the smallest that the guidelines allow. */
+:host([position]) {
+  --_safe-bottom: env(safe-area-inset-bottom, 0px);
+  --_safe-top: env(safe-area-inset-top, 0px);
+
+  position: fixed;
+  z-index: 1;
+  max-inline-size: calc(100% - 2 * var(--_margin));
+}
+
+:host([position^='bottom']) {
+  inset-inline: var(--_margin);
+  inset-block-end: calc(var(--_margin) + var(--_safe-bottom));
+  margin-inline: auto !important;
+}
+
+:host([position^='top']) {
+  inset-inline: var(--_margin);
+  inset-block-start: calc(var(--_margin) + var(--_safe-top));
+  margin-inline: auto !important;
+}
+
+:host([position$='-start']) {
+  margin-inline-start: 0 !important;
+}
+
+:host([position$='-end']) {
+  margin-inline-end: 0 !important;
+}
+
+:host([vertical][position]:not([variant='docked'])) {
+  max-block-size: calc(100% - 2 * var(--_margin) - var(--_safe-top) - var(--_safe-bottom));
+}
+
+:host(:is([position='start'], [position='end'])) {
+  inset-block: calc(var(--_margin) + var(--_safe-top)) calc(var(--_margin) + var(--_safe-bottom));
+  block-size: fit-content;
+  margin-block: auto !important;
+}
+
+:host([position='start']) {
+  inset-inline-start: calc(var(--_margin) + env(safe-area-inset-left, 0px));
+}
+
+:host([position='end']) {
+  inset-inline-end: calc(var(--_margin) + env(safe-area-inset-right, 0px));
+}
+
+:host([variant='docked'][position]) {
+  inset-inline: 0;
+  inset-block: auto 0;
+  max-inline-size: none;
+  margin: 0 !important;
+  padding-block-end: var(--_safe-bottom) !important;
+}
+
+/* It covers the system bar, and there is no gap below when it swings up. */
+:host([variant='docked'][position]) .surface {
+  inset-block-end: calc(-32px - var(--_safe-bottom));
+}
+
+/* Off the screen. */
+.root.away {
+  translate: var(--_away);
+}
+
+:host(:not([position])) .root.away {
+  opacity: 0;
+}
+
+:host([exited]) .root.away {
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* It fades in its place. */
+  .root.away {
+    opacity: 0;
+    transition: translate 0s 150ms;
+  }
+}
+
+@media (forced-colors: active) {
+  .surface {
+    border: 1px solid CanvasText;
+  }
+}

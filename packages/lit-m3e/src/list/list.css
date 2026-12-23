@@ -1,0 +1,66 @@
+:host {
+  /* What sticks out of it on its way is nothing to scroll to. */
+  contain: layout;
+  /* For the items. */
+  --_list-container: transparent;
+  --_list-outer: initial;
+  --_list-gap: 0px;
+  /*
+   * An open or swiped item has a container in every list. The tokens think of a list on
+   * surface-container. A standard one stands on surface, so there the item and its arrow swap
+   * their colours, as in the videos of the guidelines.
+   */
+  --_list-group: token(list.expand.expanded.list-item.trailing-icon.container.color);
+  --_list-arrow: token(list.expand.expanded.list-item.container.color);
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+}
+
+:host([variant='segmented']) {
+  --_list-container: token(list.list-item.segmented.container.color);
+  --_list-outer: token(list.container.shape);
+  --_list-gap: token(list.segmented.gap);
+  --_list-group: token(list.expand.expanded.list-item.segmented.container.color);
+  --_list-arrow: token(list.expand.expanded.list-item.trailing-icon.container.color);
+  gap: var(--_list-gap);
+}
+
+/* Not even while the list grows or shrinks. */
+::slotted(*) {
+  flex: none;
+}
+
+/* Browsers would scroll along with an element that is moved to another place. */
+:host([reorderable]) {
+  overflow-anchor: none;
+}
+
+:host([data-reordering]) {
+  cursor: grabbing;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Where a lifted item will land. */
+.drop-zone {
+  position: absolute;
+  z-index: -1;
+  inset-block-start: 0;
+  border-radius: token(list.reorder.list-item.shape);
+  background: token(list.reorder.list-item.drop-zone.color);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity token(sys.motion.spring.default.effects);
+}
+
+.drop-zone.active {
+  opacity: 1;
+}
+
+@media (forced-colors: active) {
+  .drop-zone {
+    border: 1px dashed;
+  }
+}

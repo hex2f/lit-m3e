@@ -1,0 +1,136 @@
+.popup {
+  inset-inline: 16px;
+  inset-block-end: calc(
+    max(
+      var(--m3e-snackbar-offset, 16px) + env(safe-area-inset-bottom, 0px),
+      var(--_keyboard, 0px) + 16px
+    )
+  );
+  pointer-events: none;
+}
+
+.container {
+  position: relative;
+  pointer-events: auto;
+  touch-action: pan-y;
+}
+
+/* Transparent while it is closed, so that it does not show up again after its fade. */
+:host(:not([open])) .container {
+  opacity: 0;
+}
+
+/* It grows with its text, up to a line of about 60 characters and an action. */
+@media (width >= 600px) {
+  .container {
+    inline-size: fit-content;
+    min-inline-size: 208px;
+    max-inline-size: min(var(--m3e-snackbar-max-width, 672px), 100%);
+    margin-inline: auto;
+  }
+
+  :host([placement='start']) .container {
+    margin-inline: 0;
+  }
+}
+
+.surface {
+  position: absolute;
+  inset: 0;
+  border-radius: token(snackbar.container.shape);
+  background-color: token(snackbar.container.color);
+  box-shadow: token(snackbar.container.elevation);
+}
+
+.clip {
+  position: relative;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  min-block-size: token(snackbar.with-single-line.container.height);
+}
+
+.text {
+  position: relative;
+  flex: 1;
+  padding-block: 14px;
+  padding-inline: 16px;
+  color: token(snackbar.supporting-text.color);
+  typescale: token(snackbar.supporting-text);
+  overflow-wrap: anywhere;
+}
+
+.text:has(+ .buttons:not([hidden])) {
+  padding-inline-end: 4px;
+}
+
+.text:has(+ .buttons > .close:only-child) {
+  padding-inline-end: 0;
+}
+
+/* What screen readers find. It has the place of the text, for those who explore by touch. */
+.live {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.buttons {
+  flex: none;
+  display: flex;
+  align-items: center;
+  padding-inline-end: 8px;
+}
+
+/* The icon has 12px on both sides, a part of which belongs to its target. */
+.buttons:has(.close) {
+  gap: 4px;
+  padding-inline-end: 4px;
+}
+
+.text + .buttons > .close:only-child {
+  margin-inline-start: 4px;
+}
+
+/*
+ * The colour of the focus ring in the pictures has too little contrast on this container. It is the
+ * colour of the action instead.
+ */
+.action,
+.close {
+  --md-sys-color-secondary: token(sys.color.inverse-primary);
+}
+
+.action {
+  --_padding: 12px;
+  --_content: token(snackbar.action.label-text.color);
+}
+
+.close {
+  --_icon: token(snackbar.icon.color);
+}
+
+/* A long action has a line of its own. */
+:host(:state(stacked)) .row {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+:host(:state(stacked)) .text {
+  padding-inline-end: 16px;
+}
+
+:host(:state(stacked)) .buttons {
+  justify-content: flex-end;
+  padding-block-end: 4px;
+}
+
+@media (forced-colors: active) {
+  .surface {
+    border: 1px solid CanvasText;
+  }
+}

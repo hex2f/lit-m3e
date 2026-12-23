@@ -1,0 +1,228 @@
+/* No shadow: the page rules it out by default, although a token sets level 3. */
+:host {
+  --_container: token(search-bar.container.color);
+  --_leading: token(search-bar.leading-icon.color);
+  --_trailing: token(search-bar.trailing-icon.color);
+  --_input: token(search-bar.input-text.color);
+  --_hint: token(search-bar.supporting-text.color);
+  --_state-layer: token(search-bar.hover.state-layer.color);
+
+  display: block;
+  /* Browsers take `align` for the old attribute, which centres all text. */
+  text-align: start;
+  min-inline-size: min(360px, 100%);
+  max-inline-size: 720px;
+  outline: none;
+  cursor: text;
+}
+
+:host([expanded]) {
+  --_container: token(search-view.container.color);
+  --_leading: token(search-view.header.leading-icon.color);
+  --_trailing: token(search-view.header.trailing-icon.color);
+  --_input: token(search-view.header.input-text.color);
+  --_hint: token(search-view.header.supporting-text.color);
+}
+
+:host(:disabled) {
+  --_leading: token-mix(sys.color.on-surface, 0.38);
+  --_trailing: token-mix(sys.color.on-surface, 0.38);
+  --_input: token-mix(sys.color.on-surface, 0.38);
+  --_hint: token-mix(sys.color.on-surface, 0.38);
+
+  cursor: default;
+}
+
+.surface {
+  display: flex;
+  align-items: center;
+  block-size: token(search-bar.container.height);
+  border-radius: token(search-bar.container.shape);
+  background-color: var(--_container);
+  transition: background-color token(sys.motion.spring.slow.effects);
+}
+
+:host([expanded]) .surface {
+  transition: background-color token(sys.motion.spring.fast.effects);
+}
+
+/* While people type, only the buttons inside have states. */
+:host(:focus-within) .surface::before,
+:host([expanded]) .surface::before {
+  opacity: 0;
+}
+
+/* The press that opens the view fades out while the bar grows. */
+:host([expanded]) .surface::after {
+  background-color: transparent;
+  transition: background-color token(sys.motion.spring.fast.effects);
+}
+
+/* The field always counts as focused by keyboard. The element knows better. */
+:host(:focus-visible) .surface {
+  outline-width: 0;
+}
+
+:host(:state(ring):not([expanded])) .surface {
+  outline: token(search-bar.focus.indicator.thickness) solid token(search-bar.focus.indicator.color);
+  outline-offset: token(search-bar.focus.indicator.outline.offset);
+}
+
+/* A cell of 48px for each icon, 4px away from the edge and from the text. */
+.leading {
+  position: relative;
+  flex: none;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  inline-size: calc(
+    token(search-bar.contained.leading-space) + 48px + token(search-bar.contained.icon-label.gap)
+  );
+  overflow: clip;
+  overflow-clip-margin: 8px;
+  color: var(--_leading);
+  transition: inline-size token(search-bar.contained.motion.spring);
+
+  --md-comp-icon-button-standard-icon-color: var(--_leading);
+}
+
+.leading.empty {
+  inline-size: token(search-bar.contained.no-actions.leading-space);
+}
+
+.leading > * {
+  grid-area: 1 / 1;
+}
+
+.trailing {
+  position: relative;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: token(search-bar.contained.trailing-actions.gap);
+  padding-inline: token(search-bar.contained.trailing-actions.leading-space)
+    token(search-bar.contained.trailing-actions.trailing-space);
+  color: var(--_trailing);
+
+  --md-comp-icon-button-standard-icon-color: var(--_trailing);
+}
+
+.trailing.empty {
+  padding-inline: token(search-bar.contained.no-actions.trailing-space) 0;
+}
+
+slot {
+  --m3e-icon-size: token(search-bar.icon.size);
+
+  display: flex;
+  align-items: center;
+}
+
+/* Icon buttons are 40px wide, plain icons 24px, and both have a cell of 48px. */
+.trailing m3e-icon-button,
+slot[name='trailing']::slotted(*) {
+  flex: none;
+}
+
+.trailing m3e-icon-button {
+  margin-inline: 4px;
+}
+
+slot[name='trailing']::slotted(*) {
+  margin-inline: 4px !important;
+}
+
+slot[name='trailing']::slotted(m3e-icon),
+slot[name='trailing']::slotted(svg) {
+  margin-inline: 12px !important;
+}
+
+::slotted(svg) {
+  inline-size: token(search-bar.icon.size);
+  block-size: token(search-bar.icon.size);
+  fill: currentColor;
+}
+
+slot[name='avatar'] {
+  --m3e-avatar-size: token(search-bar.avatar.size);
+  --md-comp-icon-button-small-icon-size: token(search-bar.avatar.size);
+  --md-comp-icon-button-small-default-leading-space: calc(
+    (40px - token(search-bar.avatar.size)) / 2
+  );
+
+  justify-content: center;
+  min-inline-size: token(search-bar.contained.avatar.target-size);
+}
+
+slot[name='avatar']::slotted(img) {
+  inline-size: token(search-bar.avatar.size);
+  block-size: token(search-bar.avatar.size);
+  border-radius: token(search-bar.avatar.shape);
+  object-fit: cover;
+}
+
+/* What is not there at the moment. It fades in place, on top of what comes instead. */
+.leading > *,
+.trailing > * {
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    visibility token(sys.motion.spring.fast.effects);
+}
+
+.off {
+  position: absolute;
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* The clear button has its place before the others if both are there. */
+.beside > .clear.off {
+  margin-inline-end: 52px;
+}
+
+input {
+  flex: 1;
+  min-inline-size: 0;
+  align-self: stretch;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  appearance: none;
+  background: none;
+  color: var(--_input);
+  caret-color: token(sys.color.primary);
+  text-overflow: ellipsis;
+  cursor: inherit;
+  typescale: token(search-bar.input-text.type);
+}
+
+input::placeholder {
+  color: var(--_hint);
+  opacity: 1;
+}
+
+input::-webkit-search-cancel-button,
+input::-webkit-search-decoration {
+  display: none;
+}
+
+/* Only the hint is centred. What people type starts where the hint ends up in the view. */
+:host([align='center']:not([expanded])) input:placeholder-shown {
+  text-align: center;
+}
+
+@media (forced-colors: active) {
+  .surface {
+    border: var(--_border, 1px) solid ButtonBorder;
+  }
+
+  :host(:disabled) .surface {
+    border-color: GrayText;
+  }
+
+  :host(:disabled) :is(.leading, .trailing) {
+    color: GrayText;
+  }
+}

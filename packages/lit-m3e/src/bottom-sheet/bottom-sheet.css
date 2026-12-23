@@ -1,0 +1,233 @@
+/* What fades is transparent while it is closed, so that nothing shows up again after its fade. */
+:host(:not([open])) .scrim {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :host(:not([open])) .sheet {
+    opacity: 0;
+  }
+}
+
+.popup {
+  container-type: inline-size;
+  overflow: clip;
+}
+
+/* A standard sheet lies on the page and lets it through everywhere else. */
+:host([variant='standard']) .popup {
+  z-index: var(--m3e-bottom-sheet-z-index, 1);
+  inset-block-end: var(--m3e-bottom-sheet-offset, 0px);
+  block-size: auto;
+  pointer-events: none;
+}
+
+.sheet {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: var(--_keyboard, 0px);
+  max-inline-size: var(--m3e-bottom-sheet-max-width, 640px);
+  margin-inline: auto;
+  color: token(sys.color.on-surface);
+  typescale: token(sys.typescale.body-medium);
+  pointer-events: auto;
+  will-change: translate;
+}
+
+:host([variant='standard']) .sheet {
+  inset-block-end: max(0px, var(--_keyboard, 0px) - var(--m3e-bottom-sheet-offset, 0px));
+}
+
+/* In a window that is wider than the sheet it keeps a distance to both sides. */
+@container (width > 640px) {
+  .sheet {
+    max-inline-size: min(var(--m3e-bottom-sheet-max-width, 640px), 100% - 2 * 56px);
+  }
+}
+
+/* It goes on below the edge, so that nothing shows through when it swings up. */
+.surface {
+  position: absolute;
+  inset: 0;
+  inset-block-end: -50vh;
+  border-start-start-radius: calc(var(--_round, 1) * token(sys.shape.corner.extra-large));
+  border-start-end-radius: calc(var(--_round, 1) * token(sys.shape.corner.extra-large));
+  background-color: token(sheet.bottom.docked.container.color);
+  box-shadow: token(sheet.bottom.docked.modal.container.elevation);
+}
+
+:host([variant='standard']) .surface {
+  box-shadow: token(sheet.bottom.docked.standard.container.elevation);
+}
+
+.clip {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  block-size: 100%;
+  overflow: clip;
+  border-start-start-radius: calc(var(--_round, 1) * token(sys.shape.corner.extra-large));
+  border-start-end-radius: calc(var(--_round, 1) * token(sys.shape.corner.extra-large));
+}
+
+.top {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  touch-action: pan-x;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* The handle with 16px above and below. */
+.grip {
+  position: relative;
+  block-size: calc(token(sheet.bottom.docked.drag-handle.height) + 2 * 16px);
+  transition: block-size token(sys.motion.spring.default.spatial);
+}
+
+/* A target of 48px. It reaches over the content by 12px. */
+.handle {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: calc(50% - 32px);
+  display: grid;
+  place-content: start center;
+  block-size: 48px;
+  margin: 0;
+  padding: 16px 0 0;
+  border: 0;
+  background: none;
+  outline: none;
+  cursor: grab;
+  touch-action: pan-x;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.handle:active {
+  cursor: grabbing;
+}
+
+/*
+ * The tokens have an opacity of 0.4 as well. The page, its pictures and the kit show it without,
+ * and a control needs a contrast of 3:1.
+ */
+.pill {
+  inline-size: token(sheet.bottom.docked.drag-handle.width);
+  block-size: token(sheet.bottom.docked.drag-handle.height);
+  border-radius: token(sys.shape.corner.full);
+  background-color: token(sheet.bottom.docked.drag-handle.color);
+  opacity: var(--_handle, 1);
+}
+
+.handle:focus-visible .pill {
+  outline: token(sys.state.focus-indicator.thickness) solid
+    token(sheet.bottom.focus.indicator.color);
+  outline-offset: token(sys.state.focus-indicator.outer-offset);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  min-block-size: 0px;
+  padding-block-start: 0px;
+  transition:
+    min-block-size token(sys.motion.spring.default.spatial),
+    padding-block-start token(sys.motion.spring.default.spatial);
+}
+
+.title {
+  flex: 1;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+/* The button of a page. The title makes room for it. */
+.leave {
+  display: flex;
+  align-items: center;
+  inline-size: 0px;
+  block-size: 0px;
+  overflow: clip;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    inline-size token(sys.motion.spring.default.spatial),
+    block-size token(sys.motion.spring.default.spatial),
+    margin token(sys.motion.spring.default.spatial),
+    opacity token(sys.motion.spring.default.effects),
+    visibility token(sys.motion.spring.default.effects);
+}
+
+.leave m3e-icon-button {
+  margin-inline-start: 4px;
+}
+
+.body {
+  position: relative;
+  flex: 1;
+  min-block-size: 0;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  outline: none;
+}
+
+/* It would come and go with the size of the sheet. The handle says that there is more. */
+:host(:state(fits)) .body {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.body:focus-visible {
+  outline: token(sys.state.focus-indicator.thickness) solid token(sys.color.secondary);
+  outline-offset: calc(-1 * token(sys.state.focus-indicator.thickness));
+}
+
+/* What sticks out of it, such as the target of a button at the end, does not make it scroll. */
+.inner {
+  contain: layout;
+  padding-block-end: env(safe-area-inset-bottom, 0px);
+}
+
+/* Margins in the content count for its height. */
+.content {
+  display: flow-root;
+}
+
+/* As a page it has a header with a button in the place of the handle. */
+:host(:state(page)) {
+  .grip {
+    block-size: 0px;
+  }
+
+  .handle {
+    visibility: hidden;
+  }
+
+  .header {
+    min-block-size: calc(56px + env(safe-area-inset-top, 0px));
+    padding-block-start: env(safe-area-inset-top, 0px);
+  }
+
+  .leave {
+    inline-size: 44px;
+    margin-inline-end: -4px;
+    block-size: 48px;
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+@media (forced-colors: active) {
+  .surface {
+    border: 1px solid CanvasText;
+  }
+
+  .pill {
+    forced-color-adjust: none;
+    background-color: ButtonText;
+  }
+}

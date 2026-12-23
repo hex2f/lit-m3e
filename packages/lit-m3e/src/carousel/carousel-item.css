@@ -1,0 +1,277 @@
+:host {
+  --_shape: token(carousel-item.container.shape);
+  --_state-layer: token(carousel-item.hover.state-layer.color);
+
+  position: relative;
+  flex: none;
+  display: flex;
+  inline-size: 186px;
+  min-inline-size: 0;
+  outline: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+:host(:state(vertical)) {
+  inline-size: auto;
+}
+
+/*
+ * The carousel puts every item at its start and moves it from there. The boxes are as large as a
+ * large item and lie over each other. Only what the mask shows can be hit.
+ */
+:host(:state(masked)) {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  pointer-events: none;
+}
+
+:host(:state(masked):state(vertical)) {
+  inset-block: 0 auto;
+  inset-inline: 0;
+}
+
+.box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+
+.container {
+  position: relative;
+  isolation: isolate;
+  flex: 1;
+  min-block-size: 0;
+}
+
+/* Around the visible part: shadow, focus ring and outline. */
+.frame {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: var(--_shape);
+  outline: 0 solid token(carousel-item.focus.indicator.color);
+  outline-offset: token(carousel-item.focus.indicator.outline.offset);
+  box-shadow: token(carousel-item.container.elevation);
+  transition: box-shadow token(sys.motion.spring.default.effects);
+}
+
+.surface {
+  position: absolute;
+  inset: 0;
+  /* The mask cuts instead. It lets a pressed item grow beyond its box. */
+  overflow: visible;
+  clip-path: inset(0 round var(--_shape));
+  color: token(sys.color.on-surface);
+  pointer-events: auto;
+}
+
+/* Over the picture. */
+.surface::before,
+.surface::after {
+  z-index: 1;
+}
+
+:host(:not(:state(acts))) .surface::before {
+  opacity: 0;
+}
+
+/* A little wider than the item, for the time when it is pressed. */
+.picture {
+  position: absolute;
+  inset-block: 0;
+  inset-inline: -8px;
+  background: var(--m3e-carousel-item-container-color, token(carousel-item.container.color));
+}
+
+:host(:state(vertical)) .picture {
+  inset-inline: 0;
+}
+
+.media {
+  position: absolute;
+  inset: 0;
+}
+
+.media ::slotted(*) {
+  display: block;
+  inline-size: 100%;
+  block-size: 100% !important;
+}
+
+.media ::slotted(:is(img, picture, video)) {
+  object-fit: cover;
+}
+
+/* Text ------------------------------------------------------------------------------------------ */
+
+.text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 16px 24px;
+  color: #fff;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgb(0 0 0 / 0%), rgb(0 0 0 / 50%));
+}
+
+:host(:state(vertical)) .text {
+  padding-inline: 16px;
+}
+
+.lines {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-start;
+}
+
+/* They have to fit in a medium item. */
+.label,
+.supporting {
+  max-inline-size: var(--_width, 100%);
+  overflow-wrap: anywhere;
+}
+
+/* A medium item can do without the first of two lines. */
+.label:has(+ .supporting:not([hidden])) {
+  max-inline-size: 100%;
+}
+
+.label {
+  typescale: token(sys.typescale.title-medium);
+}
+
+.supporting {
+  typescale: token(sys.typescale.label-small);
+}
+
+.content {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 16px;
+  color: #fff;
+  pointer-events: none;
+}
+
+.content ::slotted(*) {
+  pointer-events: auto;
+}
+
+/* Action --------------------------------------------------------------------------------------- */
+
+.action {
+  position: absolute;
+  z-index: 1;
+  inset-block: 0;
+  inset-inline: -8px;
+  appearance: none;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.action:disabled {
+  cursor: default;
+}
+
+@media (hover: hover) {
+  :host(:state(acts):hover) .frame {
+    box-shadow: token(carousel-item.hover.container.elevation);
+  }
+}
+
+:host(:is(:state(pressed), :state(disabled))) .frame {
+  box-shadow: token(carousel-item.pressed.container.elevation);
+}
+
+:host(:focus-visible) .frame,
+.container:has(.action:focus-visible) .frame {
+  outline-width: token(carousel-item.focus.indicator.thickness);
+  animation: focus-ring token(sys.motion.spring.fast.spatial);
+}
+
+.surface:has(> .action:focus-visible)::before {
+  opacity: token(carousel-item.focus.state-layer.opacity);
+}
+
+/* The surface draws no ring of its own: the mask would cut it. */
+:host(:focus-visible) .surface {
+  outline-width: 0;
+}
+
+/* From edge to edge there is no room around it, so the ring and its gap are inside. */
+:host(:state(vertical)) .frame {
+  z-index: 1;
+  outline-offset: calc(-2 * token(carousel-item.focus.indicator.thickness));
+  box-shadow: none;
+  pointer-events: none;
+}
+
+:host(:state(vertical):focus-visible) .frame,
+:host(:state(vertical)) .container:has(.action:focus-visible) .frame {
+  box-shadow: inset 0 0 0 calc(2 * token(carousel-item.focus.indicator.thickness))
+    token(sys.color.surface);
+}
+
+/* Outline -------------------------------------------------------------------------------------- */
+
+:host([outlined]) .frame {
+  z-index: 1;
+  border: token(carousel-item.with-outline.outline.width) solid
+    token(carousel-item.with-outline.outline.color);
+  pointer-events: none;
+}
+
+:host([outlined]:focus-visible) .frame,
+:host([outlined]) .container:has(.action:focus-visible) .frame {
+  border-color: token(carousel-item.with-outline.focus.outline.color);
+}
+
+:host([outlined]:state(disabled)) .frame {
+  border-color: token-mix(
+    carousel-item.with-outline.disabled.outline.color,
+    carousel-item.with-outline.disabled.outline.opacity
+  );
+}
+
+/* Disabled ------------------------------------------------------------------------------------- */
+
+:host(:state(disabled)) :is(.picture, .content) {
+  opacity: token(carousel-item.disabled.container.opacity);
+}
+
+@media (forced-colors: active) {
+  .frame {
+    z-index: 1;
+    border: 1px solid ButtonBorder;
+    outline-color: Highlight;
+    pointer-events: none;
+  }
+
+  :host(:state(disabled)) .frame {
+    border-color: GrayText;
+  }
+
+  .text {
+    forced-color-adjust: none;
+  }
+}

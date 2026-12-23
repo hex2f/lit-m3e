@@ -1,0 +1,114 @@
+/* A panel at the leading edge, in the page or on top of it. The parts are in navigation-panel.ts. */
+:host {
+  /* What the notch of a phone takes at the leading edge. */
+  --_safe: env(safe-area-inset-left, 0px);
+
+  position: sticky;
+  inset-block-start: 0;
+  display: block;
+  flex: none;
+  align-self: start;
+  inline-size: max-content;
+  block-size: 100dvh;
+  max-block-size: 100%;
+  color: token(sys.color.on-surface);
+  /* Browsers take `align` for the old attribute of HTML, which centers all text. */
+  text-align: start;
+}
+
+:host(:dir(rtl)) {
+  --_safe: env(safe-area-inset-right, 0px);
+}
+
+/* The panel in the page. It is anchored where it hides, so the content does not move or wrap. */
+.home {
+  display: flex;
+  block-size: 100%;
+  overflow: clip;
+}
+
+.panel {
+  position: relative;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  box-sizing: content-box;
+  block-size: 100%;
+  padding-inline-start: var(--_safe);
+}
+
+/* The background of a modal panel. In the page `.home` has one, as wide as the page makes room. */
+.sheet {
+  display: none;
+}
+
+.items {
+  position: relative;
+  flex: 1;
+  min-block-size: 0;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  /* A bar would push the items out of line. The wheel, touch and the arrow keys scroll as well. */
+  scrollbar-width: none;
+}
+
+/* Nothing of it is ever in the page. */
+:host(:state(apart)) {
+  display: contents;
+}
+
+:host(:state(apart)) .home {
+  display: none;
+}
+
+/* A standard panel does not use the dialog. */
+:host(:not([variant='modal'])) .popup {
+  display: none;
+}
+
+/*
+ * The dialog fills the window. The stage is the place of the panel in it, and cuts off what is
+ * beyond the leading edge.
+ */
+dialog.popup:popover-open {
+  display: block;
+  pointer-events: none;
+}
+
+.stage {
+  position: absolute;
+  inset-block-start: var(--_top, 0px);
+  inset-inline: var(--_edge, 0px) 0;
+  display: flex;
+  block-size: var(--_size, 100%);
+  clip-path: inset(-100vh -100vw -100vh 0);
+  pointer-events: none;
+}
+
+:host(:dir(rtl)) .stage {
+  clip-path: inset(-100vh 0 -100vh -100vw);
+}
+
+.stage .panel {
+  pointer-events: auto;
+  touch-action: pan-y;
+}
+
+/* There is more of the sheet beyond the edge, for when it swings past its place. */
+.stage .sheet {
+  position: absolute;
+  inset-block: 0;
+  inset-inline: -48px 0;
+  display: block;
+}
+
+:host(:not([open])) .scrim {
+  opacity: 0;
+}
+
+@media (forced-colors: active) {
+  .home,
+  .sheet {
+    border-inline-end: 1px solid CanvasText;
+  }
+}
