@@ -172,6 +172,15 @@
   outline: none;
 }
 
+/* It would come and go with the size of the sheet. The handle says that there is more. */
+:host(:state(fits)) .body {
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
 .body:focus-visible {
   outline: token(sys.state.focus-indicator.thickness) solid token(sys.color.secondary);
   outline-offset: calc(-1 * token(sys.state.focus-indicator.thickness));

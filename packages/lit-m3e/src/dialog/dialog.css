@@ -52,8 +52,13 @@
   display: flex;
   flex-direction: column;
   min-inline-size: 0;
-  overflow: auto;
+  overflow: clip;
   border-radius: token(dialog.container.shape);
+}
+
+/* Without room for the headline and the actions, everything scrolls. */
+:host(:state(cramped):not(:state(full))) .content {
+  overflow: auto;
 }
 
 .head {

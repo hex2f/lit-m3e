@@ -1,6 +1,6 @@
 import { html, type TemplateResult } from 'lit';
 import { page, userEvent } from 'vitest/browser';
-import { afterEach, beforeEach, expect, test } from 'vitest';
+import { afterEach, beforeEach, expect, test, vi } from 'vitest';
 import '../src/button/button.js';
 import { M3eBottomSheet } from '../src/bottom-sheet/bottom-sheet.js';
 import type { OverlayEvent } from '../src/core/overlay.js';
@@ -104,6 +104,25 @@ test('is as high as its content, and follows it', async () => {
   (el.firstElementChild as HTMLElement).style.height = '300px';
   const tops = await recordSmooth(() => top(el), 600, 45);
   expect(tops.at(-1)).toBeCloseTo(800 - 36 - 300, 0);
+});
+
+test('has a scroll bar only if its content is too long for its largest size', async () => {
+  const el = await fixture<M3eBottomSheet>(
+    sheet(html`<div style="height:600px"></div>`, 'half full'),
+  );
+  const errors = vi.fn();
+  addEventListener('error', errors);
+  el.show();
+  await still(700);
+  // At half height some of it is hidden, but it is the handle that shows more.
+  expect(top(el)).toBe(400);
+  expect(el.matches(':state(fits)')).toBe(true);
+  (el.firstElementChild as HTMLElement).style.height = '1500px';
+  await still(700);
+  expect(el.matches(':state(fits)')).toBe(false);
+  // The room for the bar changes sizes that are observed. Browsers report such loops.
+  removeEventListener('error', errors);
+  expect(errors).not.toHaveBeenCalled();
 });
 
 test('the handle is a button that steps through the heights', async () => {

@@ -1,6 +1,6 @@
 import { html } from 'lit';
 import { page, userEvent } from 'vitest/browser';
-import { afterEach, expect, test } from 'vitest';
+import { afterEach, expect, test, vi } from 'vitest';
 import '../src/button/button.js';
 import '../src/button-group/button-group.js';
 import type { OverlayEvent } from '../src/core/overlay.js';
@@ -321,7 +321,10 @@ test('buttons at the end of the text do not make it scroll', async () => {
   const body = part(el, '.body');
   await still();
   // Their targets of 48px stick out of it, and must not be cut off.
-  expect(body.scrollHeight).toBeGreaterThan(body.offsetHeight);
+  const last = el.querySelector('m3e-button-group m3e-button')!;
+  const { left, bottom } = last.getBoundingClientRect();
+  expect(bottom).toBeCloseTo(body.getBoundingClientRect().bottom, 0);
+  expect(document.elementFromPoint(left + 40, bottom + 3)).toBe(last);
   expect(getComputedStyle(body).overflow).toBe('visible');
   const tops = await record(() => box(el, '.foot').top, 200);
   expect(new Set(tops).size).toBe(1);
@@ -373,4 +376,43 @@ test('the focus has a ring after a key, but not after a click', async () => {
   await userEvent.keyboard('{Enter}');
   await expect.poll(() => document.activeElement).toBe(stay);
   expect(stay!.matches(':focus-visible')).toBe(true);
+});
+
+test('has no scroll bar while it opens and closes, only without room for its actions', async () => {
+  const root = await fixture(html`<div>${basic()}</div>`);
+  const el = root.querySelector('m3e-dialog')!;
+  const content = part(el, '.content');
+  // How it swings makes it larger than itself for a moment.
+  const scrolls = () => Number(/auto|scroll/.test(getComputedStyle(content).overflowY));
+  const bar = () => scrolls() + content.offsetWidth - content.clientWidth;
+  el.show();
+  expect(new Set(await record(bar, 700))).toEqual(new Set([0]));
+  el.hide();
+  expect(new Set(await record(bar, 400))).toEqual(new Set([0]));
+
+  await page.viewport(400, 330);
+  const actions = Array.from({ length: 6 }, (_, i) => {
+    const button = document.createElement('m3e-button');
+    button.slot = 'actions';
+    button.textContent = `A long label for number ${i}`;
+    return button;
+  });
+  const errors = vi.fn();
+  addEventListener('error', errors);
+  el.append(...actions);
+  el.show();
+  await still(600);
+  expect(scrolls()).toBe(1);
+  content.scrollTop = 1e4;
+  const { bottom } = actions.at(-1)!.getBoundingClientRect();
+  expect(bottom).toBeLessThanOrEqual(330);
+
+  // Whether it scrolls changes sizes that are observed. Browsers report such loops as an error.
+  for (const height of [700, 330]) {
+    await page.viewport(400, height);
+    await still(300);
+    expect(scrolls()).toBe(Number(height === 330));
+  }
+  removeEventListener('error', errors);
+  expect(errors).not.toHaveBeenCalled();
 });

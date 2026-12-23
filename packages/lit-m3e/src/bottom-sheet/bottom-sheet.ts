@@ -15,6 +15,7 @@ import {
   type MotionHandle,
 } from '../core/motion.js';
 import { arrival, followKeyboard, OverlayElement, together } from '../core/overlay.js';
+import { SizeObserver } from '../core/sizes.js';
 import { SlotController } from '../core/slots.js';
 import { strings } from '../core/strings.js';
 import '../icon-button/icon-button.js';
@@ -193,12 +194,13 @@ export class M3eBottomSheet extends OverlayElement {
   #coasting = 0;
 
   #keyboard = 0;
+  #fits = false;
   #room = '';
   #initial = '';
   #release: (() => void)[] = [];
   readonly #sizes = isServer
     ? null
-    : new ResizeObserver(() => {
+    : new SizeObserver(() => {
         const room = this.#room;
         this.#room = this.#measure();
         // A window of another size is not a motion.
@@ -287,7 +289,7 @@ export class M3eBottomSheet extends OverlayElement {
     const popup = this.popup!;
     this.#room = this.#measure();
     this.#keyboard = 0;
-    for (const element of [popup, this.top, this.inner]) this.#sizes!.observe(element);
+    this.#sizes!.observe(popup, this.top, this.inner);
     this.#release = [
       () => this.#sizes!.disconnect(),
       followKeyboard(popup, (height) => {
@@ -349,6 +351,15 @@ export class M3eBottomSheet extends OverlayElement {
       .filter(({ height }, i, all) => i === 0 || height - all[i - 1]!.height > 1);
   }
 
+  /** Whether nothing is left to scroll to once it is as high as it can be. */
+  #checkRoom(stops: Stop[]) {
+    const needed = this.top.offsetHeight + this.inner.offsetHeight;
+    const fits = needed <= stops.at(-1)!.height + 1;
+    if (fits === this.#fits) return;
+    this.#fits = fits;
+    this.#sizes!.change(() => this.setState('fits', fits));
+  }
+
   get #names() {
     const names = this.detents.split(/\s+/).filter(Boolean);
     return names.length ? names : ['fit'];
@@ -368,6 +379,7 @@ export class M3eBottomSheet extends OverlayElement {
     const stop = this.#current();
     if (!immediately) {
       if (shift || stop.height !== this.#stop?.height) this.#settle(stop, undefined, shift);
+      else this.#checkRoom(this.#stops());
       return;
     }
     takeMotion(this.sheet, 'translate');
@@ -379,6 +391,7 @@ export class M3eBottomSheet extends OverlayElement {
   /** Move to a height with a spring that takes the speed along. */
   #settle(stop: Stop, velocity?: number, shift = 0): MotionHandle {
     const { sheet, content } = this;
+    this.#checkRoom(this.#stops());
     const moving = takeMotion(sheet, 'translate');
     let y = (moving?.values[1] ?? this.#y) + shift;
     const vy = velocity ?? moving?.velocities[1] ?? 0;
@@ -412,6 +425,7 @@ export class M3eBottomSheet extends OverlayElement {
   #rest() {
     const { sheet, body, handle } = this;
     const stops = this.#stops();
+    this.#checkRoom(stops);
     this.#resize(this.#stop!.height);
     this.#y = 0;
     sheet.style.translate = '';

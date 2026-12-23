@@ -24,6 +24,7 @@ import {
   together,
   type CloseReason,
 } from '../core/overlay.js';
+import { SizeObserver } from '../core/sizes.js';
 import { SlotController } from '../core/slots.js';
 import { strings } from '../core/strings.js';
 import '../icon-button/icon-button.js';
@@ -138,7 +139,9 @@ export class M3eDialog extends OverlayElement {
 
   readonly #slots = new SlotController(this);
   readonly #compact = isServer ? null : matchMedia(COMPACT);
-  readonly #sizes = isServer ? null : new ResizeObserver(() => this.#measure());
+  readonly #sizes = isServer ? null : new SizeObserver(() => this.#measure());
+  #cramped = false;
+  #scrolls = false;
   #stopKeyboard: (() => void) | null = null;
   #submitter: EventTarget | null = null;
 
@@ -219,11 +222,21 @@ export class M3eDialog extends OverlayElement {
 
   /** Dividers and the header depend on whether there is more to see. */
   readonly #measure = () => {
-    const { body, text } = this;
+    const { body, content, foot, head, text } = this;
+    // Something may swing out of it for a moment. That is no reason to scroll either.
+    const height = [head, body, foot].reduce((sum, { offsetHeight }) => sum + offsetHeight, 0);
+    const cramped = height > content.clientHeight + 1;
     // Touch targets and focus rings stick out of the text, and are no reason to scroll. The padding
     // that comes with the state only makes it higher, so the answer stays the same.
     const scrolls = text.offsetHeight > body.clientHeight + 1;
-    this.setState('scrolls', scrolls);
+    if (cramped !== this.#cramped || scrolls !== this.#scrolls) {
+      this.#cramped = cramped;
+      this.#scrolls = scrolls;
+      this.#sizes!.change(() => {
+        this.setState('cramped', cramped);
+        this.setState('scrolls', scrolls);
+      });
+    }
     this.setState('scrolled', body.scrollTop > 0);
     if (scrolls) reachable(body);
     else body.removeAttribute('tabindex');
@@ -241,8 +254,7 @@ export class M3eDialog extends OverlayElement {
   protected override enter(popup: HTMLElement) {
     this.#stopKeyboard?.();
     this.#stopKeyboard = followKeyboard(popup);
-    this.#sizes!.observe(this.body);
-    this.#sizes!.observe(this.text);
+    this.#sizes!.observe(this.content, this.body, this.text);
     return this.#move(true);
   }
 
