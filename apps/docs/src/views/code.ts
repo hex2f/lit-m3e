@@ -69,7 +69,7 @@ export class DocsCode extends LitElement {
         ${code ? copyButton(code.text) : nothing}
       </div>
       <div class="code-box" ?inert=${!code} data-open=${code ? '' : nothing}>
-        <pre tabindex="0">${last ? unsafeHTML(last.html) : nothing}</pre>
+        <div><pre tabindex="0">${last ? unsafeHTML(last.html) : nothing}</pre></div>
       </div>
     `;
   }

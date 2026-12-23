@@ -13,6 +13,8 @@
   --code-token-link: var(--md-sys-color-primary);
 
   scrollbar-color: var(--md-sys-color-outline-variant) transparent;
+  /* Pages have the same width, whether they scroll or not. */
+  scrollbar-gutter: stable;
   scroll-padding-block-start: 88px;
 }
 
@@ -294,7 +296,8 @@ body > m3e-navigation-bar {
 
   & > .demo {
     padding: 40px 24px;
-    overflow-x: auto;
+    /* What swings out of it for a moment is no reason for a scroll bar. */
+    overflow: clip;
     border-radius: 0;
 
     &.row {
@@ -369,8 +372,14 @@ pre {
     grid-template-rows: 1fr;
   }
 
-  & > pre {
+  /* It uncovers the code. That has its full height from the start, or it would show scroll bars. */
+  & > div {
+    min-inline-size: 0;
     min-block-size: 0;
+    overflow: clip;
+  }
+
+  & pre {
     max-block-size: 480px;
     padding-block: 0;
     overflow: auto;
@@ -696,6 +705,14 @@ pre {
 @media (width < 1360px) {
   .toc {
     display: none;
+  }
+}
+
+/* Some demos are wider than a small window. */
+@media (width < 840px) {
+  .frame > .demo {
+    overflow: auto hidden;
+    scrollbar-width: thin;
   }
 }
 
