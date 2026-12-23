@@ -787,6 +787,7 @@ class LayoutScope {
     const sized = new Set<Element>();
     const fresh = new Set<HTMLElement>();
     const steps: Step[] = [];
+    let resizes = false;
     items.forEach((item, i) => {
       const next = after[i]!;
       const { offset, width, height } = moving[i]!;
@@ -814,6 +815,9 @@ class LayoutScope {
         sized.add(item);
         return;
       }
+
+      // Also if the item takes care of that itself.
+      resizes ||= !near(from.width, next.width) || !near(from.height, next.height);
 
       // Items can contain each other. The outer one already takes the inner one along.
       let carried: Point | undefined;
@@ -896,7 +900,7 @@ class LayoutScope {
     const effects = looks.size ? resolveSpring(area, 'slow-effects') : spring;
     for (const look of looks.values()) look.run(spring, effects);
     // What moves next to something that changes its size has to keep the distance.
-    const sync = steps.some(({ sizes, late }) => sizes.length > 0 || late);
+    const sync = resizes || steps.some(({ sizes, late }) => sizes.length > 0 || late);
     const move = ({ item, next: { shift }, start, velocities }: Step, along: Point): Point => {
       const from: Point = [start[0] - along[0], start[1] - along[1]];
       if (velocities || !near(from[0], shift[0]) || !near(from[1], shift[1])) {
@@ -1419,8 +1423,8 @@ class LiveScope extends LayoutScope {
       this.#sync();
       return;
     }
-    // The user resizes the window: follow directly.
-    if (this.width !== area.clientWidth || this.#hasLoaded()) {
+    // The user resizes the window, or its scroll bar comes or goes: follow directly.
+    if (this.#hasLoaded() || this.width !== area.clientWidth) {
       this.record();
       return;
     }

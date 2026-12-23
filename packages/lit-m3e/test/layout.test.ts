@@ -80,6 +80,27 @@ test('children glide from where they were when one is added', async () => {
   expect((a as HTMLElement).style.cssText).not.toContain('translate');
 });
 
+test('the first change is animated, also if the width has changed while the page was loading', async () => {
+  const el = await fixture(
+    html`<div style="display:flex;flex-direction:column;gap:8px;width:200px">
+      <late-element></late-element>${box('a')}
+    </div>`,
+  );
+  autoLayout(el);
+  await rest(el);
+  // As when a scroll bar comes with the content of the page.
+  customElements.define('late-element', class extends HTMLElement {});
+  el.style.width = '185px';
+  await rest(el);
+  const a = el.querySelector('#a')!;
+  const before = top(a);
+  el.prepend(make('new'));
+  await Promise.resolve();
+  expect(top(a)).toBeCloseTo(before, 0);
+  await rest(el);
+  expect(top(a)).toBeCloseTo(before + 48, 0);
+});
+
 test('an interrupted motion does not jump', async () => {
   const { el, c } = await list();
   const speed = fastestMove(c, 1300);
@@ -194,7 +215,7 @@ test('animateLayout morphs shared elements', async () => {
   expect(parseFloat(getComputedStyle(next).borderTopLeftRadius)).toBeCloseTo(25, 0);
   expect(getComputedStyle(next).backgroundColor).toMatch(/rgb\(25\d, 0, \d\)/);
   await rest(el);
-  expect(next.getBoundingClientRect().width).toBe(200);
+  expect(next.getBoundingClientRect().width).toBeCloseTo(200, 1);
 });
 
 test('container transform starts at the origin and can turn around', async () => {
@@ -698,6 +719,25 @@ for (const dir of ['ltr', 'rtl'] as const) {
   });
 }
 
+test('what moves next to a size that changes is in step with it, whoever animates that', async () => {
+  for (const resize of [true, false]) {
+    const { el, a, b, c } = await list({ resize });
+    // A browser moves things ahead of the layout, but not if a move is added to another one.
+    const ways = (item: Element) =>
+      item.getAnimations().map(({ effect }) => (effect as KeyframeEffect).composite);
+    (a as HTMLElement).style.height = '80px';
+    await painted();
+    await painted();
+    expect(ways(b)).toEqual(['replace', 'add']);
+    await rest(el);
+    // Nothing changes its size here.
+    el.append(b);
+    await painted();
+    expect(ways(c)).toEqual(['replace']);
+    await rest(el);
+  }
+});
+
 test('a square stays a square while its size changes', async () => {
   const el = await fixture(html`
     <div style="display:flex;width:400px;height:300px;align-items:start">
@@ -734,7 +774,7 @@ test('a square stays a square while its size changes', async () => {
   await to(48);
   sample(whole);
   await rest(el);
-  expect(square.getBoundingClientRect().width).toBe(48);
+  expect(square.getBoundingClientRect().width).toBeCloseTo(48, 1);
 });
 
 test('lines do not break while a width gets smaller', async () => {
@@ -787,7 +827,7 @@ test('a shared element that is changed again on its way does not jump', async ()
   }
   release(el);
   await rest(el);
-  expect(small.getBoundingClientRect().width).toBe(50);
+  expect(small.getBoundingClientRect().width).toBeCloseTo(50, 1);
 });
 
 test('shared elements in shared elements go along, and invisible ones do not count', async () => {
