@@ -84,15 +84,20 @@ class DocsLayoutDemo extends LitElement {
 }
 customElements.define('docs-layout-demo', DocsLayoutDemo);
 
-const throwBall = (event: PointerEvent) => {
+/** The shapes follow a press, and the pointer for as long as it is held down. */
+const lead = (event: PointerEvent) => {
+  if (!(event.buttons & 1)) return;
   const field = event.currentTarget as HTMLElement;
+  // Goes on outside of the field. The shapes stay in it.
+  if (event.type === 'pointerdown') field.setPointerCapture(event.pointerId);
   const { left, top, width, height } = field.getBoundingClientRect();
+  const within = (at: number, size: number) => Math.min(Math.max(at, 0), size) - size / 2;
   // From the middle, where they start.
-  const to = `${event.clientX - left - width / 2}px ${event.clientY - top - height / 2}px`;
+  const to = `${within(event.clientX - left, width)}px ${within(event.clientY - top, height)}px`;
   for (const ball of field.querySelectorAll<HTMLElement>('m3e-shape')) {
-    const from = ball.style.translate || '0px 0px';
+    // `null` is where it is now, also in the middle of its way. So the style changes afterwards.
+    animate(ball, { translate: [null, to] }, { spring: ball.dataset['spring'] as 'slow-spatial' });
     ball.style.translate = to;
-    animate(ball, { translate: [from, to] }, { spring: ball.dataset['spring'] as 'slow-spatial' });
   }
 };
 
@@ -239,11 +244,11 @@ export const homeView = () => html`
       <div>
         <h2 id="springs">Springs, not durations</h2>
         <p>
-          Every movement runs on the springs of the motion scheme. Press anywhere, and again before
-          they arrive: they turn around with the speed they have.
+          Every movement runs on the springs of the motion scheme. Press anywhere, or hold and drag:
+          they turn around at any time, with the speed they have.
         </p>
       </div>
-      <div class="panel field" @pointerdown=${throwBall}>
+      <div class="panel field" @pointerdown=${lead} @pointermove=${lead}>
         <m3e-shape name="circle" data-spring="fast-spatial"></m3e-shape>
         <m3e-shape name="4-sided-cookie" data-spring="default-spatial"></m3e-shape>
         <m3e-shape name="9-sided-cookie" data-spring="slow-spatial"></m3e-shape>

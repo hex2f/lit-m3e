@@ -171,8 +171,13 @@ docs-layout-demo.panel {
 
 .field {
   position: relative;
+  /* The levels of the shapes are for each other, and not for the bar at the top of the page. */
+  isolation: isolate;
   overflow: clip;
-  touch-action: manipulation;
+  /* Up and down still scrolls the page, sideways the shapes follow. */
+  touch-action: pan-y pinch-zoom;
+  -webkit-user-select: none;
+  user-select: none;
   cursor: crosshair;
 
   & > m3e-shape {
