@@ -20,7 +20,7 @@ export function Settings() {
   const pick = (source: string) => {
     setColor(source);
     if (source) void applyTheme(root, { source, variant: 'expressive', crossfade: true });
-    else clearTheme(root);
+    else void clearTheme(root, { crossfade: true });
   };
 
   return (

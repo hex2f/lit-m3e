@@ -52,7 +52,7 @@ async function apply(crossfade: boolean) {
   set('motion', motion, 'expressive');
   root.dir = dir;
   if (source) await applyTheme(root, { source, variant, crossfade });
-  else await clearTheme(root);
+  else await clearTheme(root, { crossfade });
 }
 
 export async function change(values: Partial<Settings>) {

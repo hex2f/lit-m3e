@@ -365,7 +365,10 @@ export default page({
             </m3e-button>
           `,
         )}
-        <m3e-button variant="outlined" @click=${() => clearTheme(document.documentElement)}>
+        <m3e-button
+          variant="outlined"
+          @click=${() => clearTheme(document.documentElement, { crossfade: true })}
+        >
           Back to the baseline
         </m3e-button>
       `,
