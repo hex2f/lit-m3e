@@ -33,3 +33,10 @@ declare module 'virtual:api' {
   const api: Record<string, ElementApi>;
   export default api;
 }
+
+/** The same with descriptions as Markdown. Only for the build. */
+declare module 'virtual:api-markdown' {
+  export type { ElementApi } from 'virtual:api';
+  const api: Record<string, import('virtual:api').ElementApi>;
+  export default api;
+}

@@ -33,10 +33,16 @@ function patternOf(from: string, to: string): PagePattern {
   return depth(to) > depth(from) ? 'forward' : 'backward';
 }
 
+/** Address of the same page as Markdown. The build makes these files. */
+export const markdownHref = (path = '') => `${href(path || 'index')}.md`;
+
 export async function start({ load, region }: Router) {
   let current = pathOf(location.href);
   const show = ({ title, show: render }: Route) => {
     document.title = title ? `${title} – lit-m3e` : 'lit-m3e';
+    document
+      .querySelector('link[type="text/markdown"]')
+      ?.setAttribute('href', markdownHref(current));
     return render();
   };
 
