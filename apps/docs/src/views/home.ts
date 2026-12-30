@@ -563,8 +563,8 @@ export const homeView = () => html`
       <div>
         <h2 id="theming">Pick a colour, any colour</h2>
         <p>
-          Go on, try one. The whole site changes with it: <code>applyTheme()</code> makes every
-          colour from the one you give it, for light and dark. A photo works too.
+          <code>applyTheme()</code> takes one colour, or a photo, and makes all the others from it,
+          for light and dark. The swatches here change the whole site.
         </p>
         ${codeBlock(THEME)}
         <m3e-button variant="text" href=${href('theming')}>More about theming</m3e-button>
