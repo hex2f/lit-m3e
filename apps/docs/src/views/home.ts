@@ -323,7 +323,7 @@ const AUTO_LAYOUT = snippet(
   `
   import { autoLayout } from 'lit-m3e/motion';
 
-  autoLayout(list); // that is all
+  autoLayout(list);
   `,
 );
 
@@ -333,8 +333,8 @@ export const homeView = () => html`
       <h1 tabindex="-1">Material 3 Expressive for every framework</h1>
       <div>
         <p>
-          The whole design system as web components, built with Lit. True to the specification down
-          to the token, on springs that people can catch in the middle.
+          61 web components built with Lit, including buttons, date pickers, menus and navigation.
+          They use the official Material design tokens and spring animations.
         </p>
         <div class="hero-actions">
           <m3e-button size="m" href=${href('start')}>Get started</m3e-button>
@@ -347,11 +347,10 @@ export const homeView = () => html`
 
     <section class="feature" aria-labelledby="layout">
       <div>
-        <h2 id="layout">Layout that moves by itself</h2>
+        <h2 id="layout">Animated layout changes</h2>
         <p>
-          Change the DOM any way you like. Everything glides from where it was to where it belongs,
-          keeps its speed when you change your mind, and nothing stretches on the way. Pick
-          something up, and the others make room.
+          Call <code>autoLayout()</code> on a container, and its children animate to their new
+          positions when you add, remove or reorder them. Drag an item to try it.
         </p>
         ${codeBlock(AUTO_LAYOUT)}
         <m3e-button variant="text" href=${href('motion')}>More about motion</m3e-button>
@@ -361,10 +360,11 @@ export const homeView = () => html`
 
     <section class="feature reverse" aria-labelledby="springs">
       <div>
-        <h2 id="springs">Springs, not durations</h2>
+        <h2 id="springs">Spring animations</h2>
         <p>
-          Every movement runs on the springs of the motion scheme. Press anywhere, or hold and drag:
-          they turn around at any time, with the speed they have.
+          Components move with the springs of the Material motion scheme. If you interrupt an
+          animation, it continues from its current position and speed. Press or drag in the panel to
+          try it.
         </p>
       </div>
       <div class="panel field" @pointerdown=${lead} @pointermove=${lead}>
@@ -376,10 +376,10 @@ export const homeView = () => html`
 
     <section class="feature" aria-labelledby="shapes">
       <div>
-        <h2 id="shapes">35 shapes, and everything between them</h2>
+        <h2 id="shapes">35 shapes that morph</h2>
         <p>
-          Shapes morph into each other without a library of keyframes. Use them as a crop, a
-          background, a loading indicator or a button.
+          All the shapes in the Material library are included, and each can morph into any other.
+          Use them to crop images or as backgrounds. Click a shape to change it.
         </p>
         <m3e-button variant="text" href=${href('components/shape')}>All shapes</m3e-button>
       </div>
@@ -395,10 +395,10 @@ export const homeView = () => html`
     </section>
 
     <section class="frameworks" aria-labelledby="frameworks">
-      <h2 id="frameworks">Works where you work</h2>
+      <h2 id="frameworks">Use it with any framework</h2>
       <p>
-        Real elements with real forms, real links and server rendering. With types for React,
-        Svelte, Vue and plain HTML.
+        The components are custom elements that work in forms and can be rendered on the server.
+        There are typed components for React, and types for Svelte, Vue and JSX.
       </p>
       ${codeBlock(INSTALL)}
       <m3e-tabs aria-label="Framework">
