@@ -20,9 +20,9 @@ export const copyButton = (text: string, label = 'Copy') => html`
 `;
 
 /** A block of code that is always there. */
-export const codeBlock = ({ text, html: markup }: Code) => html`
+export const codeBlock = ({ text, html: markup, lang }: Code) => html`
   <div class="code">
-    <pre tabindex="0">${unsafeHTML(markup)}</pre>
+    <pre tabindex="0" data-lang=${lang ?? nothing}>${unsafeHTML(markup)}</pre>
     ${copyButton(text)}
   </div>
 `;

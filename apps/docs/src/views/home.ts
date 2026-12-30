@@ -218,7 +218,7 @@ export const homeView = () => html`
           <m3e-button size="m" variant="outlined" href=${href('components')}>Components</m3e-button>
         </div>
       </div>
-      <a class="skip" href="#layout">Skip the apps</a>
+      <a class="skip" href="#layout" data-site-only>Skip the apps</a>
       <docs-wall></docs-wall>
     </section>
 
