@@ -7,3 +7,10 @@
 # then ask again, while they already show what they have.
 /assets/*
   Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+# Cloudflare does not say the encoding of these, and browsers then guess wrong: quotes and dashes
+# break. `wrangler dev` does say it, so this only shows on the real site.
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
