@@ -1,9 +1,10 @@
 import { html, LitElement } from 'lit';
 import { state } from 'lit/decorators.js';
+import { ref } from 'lit/directives/ref.js';
 import { repeat } from 'lit/directives/repeat.js';
 import 'lit-m3e/button';
 import 'lit-m3e/icon';
-import { animate, animateLayout } from 'lit-m3e/motion';
+import { animate, animateLayout, autoLayout, stopMotion } from 'lit-m3e/motion';
 import 'lit-m3e/shape';
 import type { M3eShape, ShapeName } from 'lit-m3e/shape';
 import 'lit-m3e/tabs';
@@ -25,10 +26,17 @@ const THINGS = [
   ['Side table', 'room-3'],
 ] as const;
 
-/** A list that becomes a grid, with one line of code. */
+const glide = (list?: Element) => {
+  if (list) autoLayout(list as HTMLElement);
+};
+
+/** A list that becomes a grid, with one line of code. Things can be dragged to another place. */
 class DocsLayoutDemo extends LitElement {
   @state() private grid = false;
   @state() private items = THINGS.map(([name, file], i) => ({ name, file, i }));
+  /** What a screen reader says after a step with the keyboard. */
+  @state() private news = '';
+  #dragged?: HTMLElement | undefined;
 
   protected override createRenderRoot() {
     return this;
@@ -46,6 +54,99 @@ class DocsLayoutDemo extends LitElement {
     );
   }
 
+  /** Only the order changes. That everything glides to its new place is up to `autoLayout()`. */
+  #move(thing: Element, to: number) {
+    const from = [...thing.parentElement!.children].indexOf(thing);
+    this.items = this.items.toSpliced(from, 1).toSpliced(to, 0, this.items[from]!);
+    this.performUpdate();
+  }
+
+  /** Pick something up, and let the others make room for it. */
+  readonly #pick = (event: PointerEvent) => {
+    const list = event.currentTarget as HTMLElement;
+    const thing = (event.target as Element).closest<HTMLElement>('.thing');
+    if (!thing || this.#dragged || event.button || !event.isPrimary) return;
+    const { pointerId } = event;
+    const end = new AbortController();
+    const { signal } = end;
+    /** Where the pointer holds it. */
+    let grip: { x: number; y: number } | undefined;
+    let last = event;
+
+    const follow = () => {
+      if (!grip) return;
+      const { left, top } = list.getBoundingClientRect();
+      const [x, y] = [last.clientX - left, last.clientY - top];
+      // The places in the layout, whatever is on its way to them.
+      const things = [...list.children] as HTMLElement[];
+      const to = things.findIndex(
+        ({ offsetLeft, offsetTop, offsetWidth, offsetHeight }) =>
+          x > offsetLeft &&
+          x < offsetLeft + offsetWidth &&
+          y > offsetTop &&
+          y < offsetTop + offsetHeight,
+      );
+      if (to >= 0 && things[to] !== thing) this.#move(thing, to);
+      thing.style.translate = `${x - grip.x - thing.offsetLeft}px ${y - grip.y - thing.offsetTop}px`;
+    };
+    const move = (moved: PointerEvent) => {
+      if (moved.pointerId !== pointerId) return;
+      last = moved;
+      if (!grip) {
+        if (Math.hypot(moved.clientX - event.clientX, moved.clientY - event.clientY) < 6) return;
+        // It may still be on its way from the last time.
+        const { left, top } = thing.getBoundingClientRect();
+        grip = { x: moved.clientX - left, y: moved.clientY - top };
+        stopMotion(thing, 'translate');
+        this.#dragged = thing;
+        thing.dataset['drag'] = 'held';
+        list.setPointerCapture(pointerId);
+      }
+      follow();
+    };
+    const drop = (up: PointerEvent) => {
+      if (up.pointerId !== pointerId) return;
+      end.abort();
+      if (!grip) return;
+      const { translate } = thing.style;
+      thing.style.translate = '';
+      this.#dragged = undefined;
+      // Above the others, until it is in its place.
+      thing.dataset['drag'] = 'dropped';
+      void animate(thing, { translate: [translate, '0px 0px'] }).finished.then(() => {
+        if (this.#dragged !== thing) delete thing.dataset['drag'];
+      });
+    };
+    window.addEventListener('pointermove', move, { signal });
+    window.addEventListener('pointerup', drop, { signal });
+    window.addEventListener('pointercancel', drop, { signal });
+    window.addEventListener('scroll', follow, { signal, passive: true });
+  };
+
+  /** The same with the arrow keys. */
+  readonly #step = (event: KeyboardEvent) => {
+    const handle = event.currentTarget as HTMLElement;
+    const thing = handle.closest('.thing')!;
+    const list = thing.parentElement!;
+    const { gridTemplateColumns, direction } = getComputedStyle(list);
+    const columns = gridTemplateColumns.split(' ').length;
+    const onwards = columns === 1 ? 0 : direction === 'rtl' ? -1 : 1;
+    const by = {
+      ArrowUp: -columns,
+      ArrowDown: columns,
+      ArrowLeft: -onwards,
+      ArrowRight: onwards,
+    }[event.key];
+    if (!by) return;
+    event.preventDefault();
+    const to = [...list.children].indexOf(thing) + by;
+    if (to < 0 || to >= this.items.length || this.#dragged) return;
+    this.#move(thing, to);
+    // An element that moves in the document loses the focus.
+    handle.focus({ preventScroll: true });
+    this.news = `${this.items[to]!.name}, ${to + 1} of ${this.items.length}`;
+  };
+
   protected override render() {
     return html`
       <div class="demo-controls">
@@ -61,12 +162,19 @@ class DocsLayoutDemo extends LitElement {
           ${this.grid ? 'List' : 'Grid'}
         </m3e-button>
       </div>
-      <div class="things" ?data-grid=${this.grid}>
+      <div
+        class="things"
+        role="list"
+        ?data-grid=${this.grid}
+        @pointerdown=${this.#pick}
+        @dragstart=${(event: Event) => event.preventDefault()}
+        ${ref(glide)}
+      >
         ${repeat(
           this.items,
           ({ i }) => i,
           ({ name, file, i }) => html`
-            <div class="thing" data-layout-id="thing-${i}">
+            <div class="thing" role="listitem" data-layout-id="thing-${i}">
               <img
                 data-layout-id="picture-${i}"
                 src=${picture(file)}
@@ -75,10 +183,18 @@ class DocsLayoutDemo extends LitElement {
                 alt=""
               />
               <span data-layout-id="name-${i}">${name}</span>
+              <button
+                data-layout-id="handle-${i}"
+                aria-label="Move ${name} with the arrow keys"
+                @keydown=${this.#step}
+              >
+                <m3e-icon>drag_indicator</m3e-icon>
+              </button>
             </div>
           `,
         )}
       </div>
+      <span class="hidden" role="status">${this.news}</span>
     `;
   }
 }
@@ -234,7 +350,8 @@ export const homeView = () => html`
         <h2 id="layout">Layout that moves by itself</h2>
         <p>
           Change the DOM any way you like. Everything glides from where it was to where it belongs,
-          keeps its speed when you change your mind, and nothing stretches on the way.
+          keeps its speed when you change your mind, and nothing stretches on the way. Pick
+          something up, and the others make room.
         </p>
         ${codeBlock(AUTO_LAYOUT)}
         <m3e-button variant="text" href=${href('motion')}>More about motion</m3e-button>
