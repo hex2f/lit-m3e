@@ -323,7 +323,7 @@ const AUTO_LAYOUT = snippet(
   `
   import { autoLayout } from 'lit-m3e/motion';
 
-  autoLayout(list);
+  autoLayout(list); // that is all
   `,
 );
 
@@ -333,8 +333,8 @@ export const homeView = () => html`
       <h1 tabindex="-1">Material 3 Expressive for every framework</h1>
       <div>
         <p>
-          61 web components built with Lit, including buttons, date pickers, menus and navigation.
-          They use the official Material design tokens and spring animations.
+          Every Material 3 Expressive component, built with Lit. Use them in React, Svelte, Vue or a
+          plain HTML file.
         </p>
         <div class="hero-actions">
           <m3e-button size="m" href=${href('start')}>Get started</m3e-button>
@@ -347,10 +347,10 @@ export const homeView = () => html`
 
     <section class="feature" aria-labelledby="layout">
       <div>
-        <h2 id="layout">Animated layout changes</h2>
+        <h2 id="layout">Layout that moves by itself</h2>
         <p>
-          Call <code>autoLayout()</code> on a container, and its children animate to their new
-          positions when you add, remove or reorder them. Drag an item to try it.
+          Give <code>autoLayout()</code> a list or a grid. From then on, whenever you add, remove or
+          reorder something in it, the rest slides into place. Try dragging something.
         </p>
         ${codeBlock(AUTO_LAYOUT)}
         <m3e-button variant="text" href=${href('motion')}>More about motion</m3e-button>
@@ -360,11 +360,11 @@ export const homeView = () => html`
 
     <section class="feature reverse" aria-labelledby="springs">
       <div>
-        <h2 id="springs">Spring animations</h2>
+        <h2 id="springs">Everything is a little springy</h2>
         <p>
-          Components move with the springs of the Material motion scheme. If you interrupt an
-          animation, it continues from its current position and speed. Press or drag in the panel to
-          try it.
+          Components move on Material’s own springs. Interrupt one halfway and it changes course
+          from where it is, without a jump or a restart. Press anywhere in the panel, or drag
+          around.
         </p>
       </div>
       <div class="panel field" @pointerdown=${lead} @pointermove=${lead}>
@@ -376,10 +376,10 @@ export const homeView = () => html`
 
     <section class="feature" aria-labelledby="shapes">
       <div>
-        <h2 id="shapes">35 shapes that morph</h2>
+        <h2 id="shapes">Shapes that morph</h2>
         <p>
-          All the shapes in the Material library are included, and each can morph into any other.
-          Use them to crop images or as backgrounds. Click a shape to change it.
+          All 35 shapes in the Material library are included, and each can morph into any other. Use
+          them to crop images or as backgrounds. Click a shape to change it.
         </p>
         <m3e-button variant="text" href=${href('components/shape')}>All shapes</m3e-button>
       </div>
