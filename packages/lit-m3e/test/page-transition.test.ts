@@ -1,5 +1,6 @@
 import { html, LitElement } from 'lit';
 import { afterEach, expect, test } from 'vitest';
+import { page, server } from 'vitest/browser';
 import { pageTransition } from '../src/core/page-transition.js';
 import '../src/search-bar/search-bar.js';
 import type { M3eSearchView } from '../src/search-view/search-view.js';
@@ -61,6 +62,60 @@ test('the old screen leaves from where it was, even if the page scrolls to its t
   go();
   await over();
 });
+
+/** The colour in the middle of an element, as it is painted. */
+async function painted(element: Element) {
+  const base64 = await page.elementLocator(element).screenshot({ save: false });
+  const image = new Image();
+  image.src = `data:image/png;base64,${base64}`;
+  await image.decode();
+  const context = new OffscreenCanvas(1, 1).getContext('2d')!;
+  context.drawImage(image, -Math.floor(image.width / 2), -Math.floor(image.height / 2));
+  return context.getImageData(0, 0, 1, 1).data;
+}
+
+test('a fade animates a transform too, without a shift', async () => {
+  // Without it, Chromium paints nothing far down a long page. Not in a frame, where the tests run.
+  const el = await fixture<HTMLElement>(html`<main style="height:200px">Old</main>`);
+  await pageTransition(() => (el.textContent = 'New'), { region: el });
+  const go = await started();
+  for (const name of ['old', 'new']) {
+    const picture = `::view-transition-${name}(m3e-page)`;
+    const effects = document
+      .getAnimations()
+      .map(({ effect }) => effect as KeyframeEffect)
+      .filter(({ pseudoElement }) => pseudoElement === picture);
+    const transforms = effects.flatMap((effect) =>
+      effect.getKeyframes().flatMap(({ transform }) => (transform ? [String(transform)] : [])),
+    );
+    expect(transforms.length).toBeGreaterThan(0);
+    for (const transform of transforms)
+      expect(new DOMMatrix(transform === 'none' ? '' : transform).isIdentity).toBe(true);
+  }
+  go();
+  await over();
+});
+
+// The others do not show the pictures of a transition in a screenshot, or crash.
+test.runIf(server.browser === 'chromium')(
+  'a screen that gets shorter while it comes in can be seen',
+  async () => {
+    const block = (height: number) => `<div style="height:${height}px;background:#00f"></div>`;
+    const el = await fixture<HTMLElement>(html`<div><main></main></div>`);
+    const main = el.querySelector('main')!;
+    main.innerHTML = block(400);
+    await pageTransition(() => (main.innerHTML = block(4000)), { region: main });
+    const go = await started();
+    main.innerHTML = block(400);
+    for (const animation of document.getAnimations()) animation.currentTime = 250;
+    await wait(50);
+    const [red, , blue] = await painted(main);
+    expect(blue).toBeGreaterThan(200);
+    expect(red).toBeLessThan(100);
+    go();
+    await over();
+  },
+);
 
 test('what floats over the region keeps its place in front of it, and gets its style back', async () => {
   const el = await app();

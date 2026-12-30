@@ -65,7 +65,7 @@ const previews: Record<string, () => TemplateResult> = {
     </div>
   `,
   'bottom-sheet': () => html`
-    <div class="screen">
+    <div class="mock-screen">
       ${sheet(
         'position: absolute; inset: 40% 0 0; border-radius: 28px 28px 0 0; padding: 12px 20px; gap: 12px',
         html`<span class="handle"></span>${lines(60, 90, 75)}`,
@@ -345,7 +345,7 @@ const previews: Record<string, () => TemplateResult> = {
     </div>
   `,
   'side-sheet': () => html`
-    <div class="screen">
+    <div class="mock-screen">
       ${sheet(
         'position: absolute; inset: 0 0 0 45%; border-radius: 16px 0 0 16px; padding: 20px; gap: 12px; align-content: start',
         lines(60, 90, 75, 85),

@@ -367,8 +367,10 @@ const follow = (field: HTMLElement, x: number, y: number) => {
     // They gather around the pointer, so that all of them can be seen.
     const angle = (i / FOLLOWERS.length) * 2 * Math.PI;
     const place = `${x - 28 + 48 * Math.sin(angle)}px ${y - 28 - 48 * Math.cos(angle)}px`;
+    // Before the style changes: `null` is where the shape is now. At first it is not anywhere yet.
+    if (shape.style.translate)
+      animate(shape, { translate: [null, place] }, { spring: { stiffness, damping } });
     shape.style.translate = place;
-    animate(shape, { translate: [null, place] }, { spring: { stiffness, damping } });
   });
 };
 

@@ -59,7 +59,10 @@ export interface MotionHandle {
   cancel(): void;
 }
 
-/** `null` as the start stands for what is on screen now. */
+/**
+ * `null` as the start stands for what is on screen now. Call `animate()` before the style changes
+ * then: if CSS has the new value already, an element at rest has no way to go.
+ */
 export type MotionTargets = Record<
   string,
   readonly [from: string | number | null, to: string | number]

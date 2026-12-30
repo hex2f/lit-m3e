@@ -34,6 +34,8 @@ docs-wall {
 
   container-type: inline-size;
   position: relative;
+  /* Its levels stay below the bar at the top of the page. */
+  isolation: isolate;
   display: block;
   block-size: clamp(520px, calc(100dvb - 320px), 760px);
   overflow: clip;

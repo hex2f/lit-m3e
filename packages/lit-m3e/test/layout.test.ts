@@ -502,6 +502,29 @@ test('nothing moves while people scroll through a list in motion', async () => {
   stop();
 });
 
+test('a list that is registered before it is in the page knows how far people scroll', async () => {
+  // As with `ref()` in Lit: the element gets its children and its place in the page after that.
+  const outer = await fixture<HTMLElement>(
+    html`<div style="height:300px;width:200px;overflow:auto;overflow-anchor:none"></div>`,
+  );
+  const el = document.createElement('div');
+  el.style.cssText = 'display:grid;gap:8px;padding-block:400px';
+  autoLayout(el);
+  const [a, b, c] = ['a', 'b', 'c'].map(make);
+  el.append(a!, b!, c!);
+  outer.append(el);
+  await rest(el);
+  outer.scrollTop = 250;
+  await painted();
+  const before = top(c!);
+  el.prepend(c!);
+  await Promise.resolve();
+  expect(top(c!)).toBeCloseTo(before, 0);
+  await rest(el);
+  expect(top(c!)).toBeCloseTo(before - 96, 0);
+  expect(getComputedStyle(el).position).toBe('relative');
+});
+
 test('a header that sticks to the edge stays there', async () => {
   const outer = await fixture(html`
     <div style="height:300px;width:200px;overflow:auto;display:flex;flex-direction:column">

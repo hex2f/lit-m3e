@@ -108,6 +108,19 @@ function inPixels(translate: string, width: number, height: number): Point {
   return [lengthOf(parts[0], width), lengthOf(parts[1], height)];
 }
 
+/** How much larger an element will be than it is now, if its size is on its way. */
+function growthOf(element: Element, style: CSSStyleDeclaration, side: Side) {
+  const left = (property: string) => {
+    const motion = currentMotion(element, property);
+    return motion ? motion.targets[0]! - parseFloat(style.getPropertyValue(property)) : 0;
+  };
+  const limit = LIMITS[side][0];
+  if (!isMoving(element, limit)) return 0;
+  // With `border-box`, the padding is a part of the size.
+  const paddings = style.boxSizing === 'border-box' ? [] : EDGES[side];
+  return paddings.reduce((sum, edge) => sum + left(`padding-${edge}`), left(limit));
+}
+
 /** How an element is scaled and turned: nothing if that is not in the plane of the page. */
 function matrixOf({ rotate, scale, transform }: CSSStyleDeclaration) {
   const angle = rotate === 'none' ? 0 : /^[-\d.e]+deg$/.test(rotate) ? parseFloat(rotate) : NaN;
@@ -261,16 +274,10 @@ class Ruler {
     const shown = inPixels(style.translate, width, height);
     x -= shown[0];
     y -= shown[1];
-    const [wide, tall] = [
-      currentMotion(element, 'min-width'),
-      currentMotion(element, 'min-height'),
-    ];
-    if (wide) {
-      const more = wide.targets[0]! - parseFloat(style.minWidth);
-      width += more;
-      if (this.rtl) x -= more;
-    }
-    if (tall) height += tall.targets[0]! - parseFloat(style.minHeight);
+    const more = growthOf(element, style, 'width');
+    width += more;
+    if (this.rtl) x -= more;
+    height += growthOf(element, style, 'height');
     const shift = (currentMotion(element, 'translate')?.targets as Point | undefined) ?? shown;
     const sticky = style.position === 'sticky';
     return { x, y, width, height, shift, turned, sticky, row: rowIn(element, style) };
@@ -404,6 +411,8 @@ type Side = 'width' | 'height';
 
 const EDGE = { width: 'margin-inline-end', height: 'margin-block-end' } as const;
 const EDGES = { width: ['left', 'right'], height: ['top', 'bottom'] } as const;
+/** What opens together with the height of a new element. */
+const PADDINGS = ['padding-top', 'padding-bottom'] as const;
 const LIMITS = {
   width: ['min-width', 'max-width'],
   height: ['min-height', 'max-height'],
@@ -458,6 +467,10 @@ function pin(
   });
 }
 
+/** Whether the page lets content show outside of an element. The motion may hold it back already. */
+const showsAll = (element: Element, { overflow }: CSSStyleDeclaration) =>
+  overflow === 'visible' || !!pins.get(element)?.has('overflow');
+
 /** What a motion of the size has to know about an element. */
 interface Edges {
   margin: number;
@@ -496,6 +509,8 @@ function resize(
   spring: Spring,
 ) {
   const { margin, isContent, border, padding } = edges;
+  // Nothing is smaller than its own edges, and a negative size is none at all.
+  from = Math.max(from, border + padding[0]);
   const inset = padding.map((value) => (isContent ? value + border : 0)) as Point;
   resizing.set(item, { ...resizing.get(item), [side]: edges });
   const size = (property: string): MotionLeg => ({
@@ -745,14 +760,15 @@ class LayoutScope {
 
     // What is on screen now, with velocities. Then stop it all, to see the new layout.
     items.forEach((item, i) => {
-      if (!taken[i] && !looks.has(item) && isScaling(item)) looks.set(item, new Look(item, true));
+      if (taken[i] || looks.has(item) || unseen.has(item)) return;
+      if (isScaling(item)) looks.set(item, new Look(item, true));
     });
     for (const [item, look] of looks) {
       if (present.has(item)) look.stop();
       else looks.delete(item);
     }
     const moving = items.map((item, i) => {
-      if (unseen.has(item)) stopMotion(item, 'opacity', 'scale', 'clip-path');
+      if (unseen.has(item)) stopMotion(item, 'opacity', 'scale', 'clip-path', ...PADDINGS);
       const own = motionOf(item, looks.get(item), !taken[i]);
       return handed.get(item) ?? own;
     });
@@ -894,10 +910,7 @@ class LayoutScope {
       // A transform that depends on the size moves it.
       step.late ||= next.turned;
       // The surface of our own elements holds its content, and has a shadow around it.
-      step.clips =
-        surfaceOf(item) === item &&
-        !looks.get(item)?.isText &&
-        (style.overflow === 'visible' || !!pins.get(item)?.has('overflow'));
+      step.clips = surfaceOf(item) === item && !looks.get(item)?.isText && showsAll(item, style);
     });
     const news = [...fresh].filter((item) => {
       unseen.add(item);
@@ -1008,17 +1021,25 @@ class LayoutScope {
       const style = getComputedStyle(item);
       const { opacity } = style;
       const { height } = this.boxes.get(item)!;
-      const clips = style.overflow === 'visible' && surfaceOf(item) === item;
+      const clips = surfaceOf(item) === item && showsAll(item, style);
       const window = enter === 'expand' && isRow && this.shutter(item);
       // Down the page it grows with the gap that opens for it, so its corners and its shadow are
       // whole. Across, its text would break into other lines on the way.
       const edges = enter === 'expand' && !isRow && edgesOf(style, 'height');
+      // With its padding it would be too large for the gap at first.
+      const paddings = PADDINGS.map((property) => ({
+        property,
+        from: [0],
+        to: style.getPropertyValue(property),
+      }));
       return () => {
         animate(item, { opacity: [0, opacity] }, { spring: effects, essential: true });
         if (enter === 'scale') animate(item, { scale: [0.8, 1] }, { spring: own });
         if (window) openWindow(item, numbersIn(window[0]), window[1], own);
         if (!edges) return [];
-        const growth = resize(item, 'height', [0, height], 0, edges, own);
+        const opening: Edges = { ...edges, padding: [0, edges.padding[1]] };
+        const growth = resize(item, 'height', [0, height], 0, opening, own);
+        startMotion(item, paddings, { spring: own });
         if (clips && isResizing(item))
           pin(item, 'overflow', 'clip', growth, () => !isResizing(item));
         return [growth];
@@ -1218,6 +1239,13 @@ const rawIn = (container: Element) =>
     (element) => (element as { hasUpdated?: boolean }).hasUpdated === false,
   ).length;
 
+/** The same for one element, itself included. */
+const rawOf = (element: Element) =>
+  rawIn(element) +
+  Number(
+    !element.matches(':defined') || (element as { hasUpdated?: boolean }).hasUpdated === false,
+  );
+
 /** Sizes are being observed. */
 let observing = false;
 
@@ -1229,7 +1257,11 @@ class LiveScope extends LayoutScope {
   pending: MutationRecord[] | null = null;
   /** How many elements in it have no content yet. */
   #raw = 0;
+  /** New children that were measured before all of their content was there, and how much was not. */
+  readonly #unfinished = new Map<HTMLElement, number>();
   #releases: (() => void)[] = [];
+  /** It has seen the container in the page. A ref in Lit gets it before that. */
+  #isIn = false;
   #observed = new Set<Element>();
   /** Everything around the container. A class out there can say how it is laid out. */
   #around = new Set<Node>();
@@ -1280,6 +1312,7 @@ class LiveScope extends LayoutScope {
   /** The container has come to the page. */
   #enter() {
     this.#leave();
+    this.#isIn = this.container.isConnected;
     this.#raw = rawIn(this.container);
     this.record();
     // Leaving elements are positioned in the container, behind the others.
@@ -1291,6 +1324,7 @@ class LiveScope extends LayoutScope {
   }
 
   #leave() {
+    this.#isIn = false;
     for (const release of this.#releases.splice(0)) release();
   }
 
@@ -1340,6 +1374,14 @@ class LiveScope extends LayoutScope {
 
   override play(options = this.options) {
     super.play(options);
+    for (const item of this.#unfinished.keys())
+      if (!this.boxes.has(item)) this.#unfinished.delete(item);
+    for (const item of this.boxes.keys()) {
+      if (!unseen.has(item) && !this.#unfinished.has(item)) continue;
+      const raw = rawOf(item);
+      if (raw) this.#unfinished.set(item, raw);
+      else this.#unfinished.delete(item);
+    }
     // Many groups in it can change at the same time.
     this.#isFresh = true;
     queueMicrotask(() => (this.#isFresh = false));
@@ -1362,6 +1404,12 @@ class LiveScope extends LayoutScope {
 
   override apply(records: MutationRecord[], options = this.options) {
     const { container } = this;
+    // Its content came together with it. Nothing was on screen before.
+    if (!this.#isIn && container.isConnected) {
+      this.#enter();
+      this.#observe();
+      return;
+    }
     for (const { addedNodes, removedNodes } of records) {
       for (const node of [...addedNodes, ...removedNodes]) {
         const ghost = ghosts.get(node);
@@ -1450,7 +1498,10 @@ class LiveScope extends LayoutScope {
       if (!boxes.has(target as HTMLElement)) return isRendered(target); // It was hidden.
       return !isResizing(target) && this.#isResized(target as HTMLElement);
     });
-    if (changed) this.play();
+    // Custom elements render right after they are added. While a new child opens, its size does not
+    // tell that there is more in it now.
+    const isFilled = [...this.#unfinished].some(([item, raw]) => rawOf(item) < raw);
+    if (changed || isFilled) this.play();
     // Something else in the layout has changed, such as the height of a row.
     else if (entries.some(({ target }) => target === area)) this.record();
   }
