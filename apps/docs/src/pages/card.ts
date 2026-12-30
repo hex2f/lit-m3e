@@ -123,8 +123,8 @@ const carry = (event: PointerEvent) => {
     }
     const others = [...grid.querySelectorAll('m3e-card')];
     const over = others.find((other) => {
-      const x = moved.clientX - grid.getBoundingClientRect().left + grid.offsetLeft;
-      const y = moved.clientY - grid.getBoundingClientRect().top + grid.offsetTop;
+      const x = moved.clientX - grid.getBoundingClientRect().left;
+      const y = moved.clientY - grid.getBoundingClientRect().top;
       const { offsetLeft: left, offsetTop: top, offsetWidth, offsetHeight } = other;
       return x > left && x < left + offsetWidth && y > top && y < top + offsetHeight;
     });
@@ -458,7 +458,7 @@ export default page({
         ${styles}
         <div
           class="cards"
-          style="display:grid;grid-template-columns:repeat(2,176px);touch-action:pan-y"
+          style="position:relative;display:grid;grid-template-columns:repeat(2,176px);touch-action:pan-y"
           @pointerdown=${carry}
           @dragstart=${(event: Event) => event.preventDefault()}
           ${ref((grid) => grid && autoLayout(grid as HTMLElement))}
