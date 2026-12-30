@@ -147,8 +147,8 @@ export default page({
           `
           import { animate, transition } from 'lit-m3e/motion';
 
-          panel.style.height = '240px';
           animate(panel, { height: [null, '240px'] }, { spring: 'fast-spatial' }); // null: from here
+          panel.style.height = '240px'; // after it, or the panel is there already
 
           // Or change the state, and name what should move.
           transition(card, ['border-radius', 'width'], () => card.classList.toggle('open'));
