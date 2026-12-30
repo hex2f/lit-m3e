@@ -1,0 +1,11 @@
+/* Elements that leave are placed in the group, behind the others. */
+:host {
+  display: block;
+  position: relative;
+  isolation: isolate;
+}
+
+/* The children are laid out by the host, so `display: flex` on it reaches them. */
+slot {
+  display: contents;
+}

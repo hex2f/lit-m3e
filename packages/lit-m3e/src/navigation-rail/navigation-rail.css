@@ -1,0 +1,198 @@
+:host {
+  --_width: token(nav-rail.collapsed.container.width);
+  --_gap: token(nav-rail.collapsed.item.vertical-space);
+  --_end: 56px;
+}
+
+:host(:state(wide)) {
+  --_gap: token(nav-rail.expanded.between-item-space);
+  --_end: 20px;
+}
+
+:host([narrow]) {
+  --_width: token(nav-rail.collapsed.narrow.container.width);
+}
+
+/* The room in the page. A modal rail keeps the one of the closed rail while it is open. */
+:host(:not([open])),
+:host([variant='modal']) {
+  inline-size: calc(var(--_width) + var(--_safe));
+}
+
+:host([hide-collapsed]:not([open])) {
+  inline-size: 0;
+}
+
+:host([hide-collapsed]) .home {
+  justify-content: flex-end;
+}
+
+:host([hide-collapsed]:not([open], :state(shown))) .panel {
+  display: none;
+}
+
+.panel {
+  inline-size: var(--_width);
+}
+
+:host(:state(wide)) .panel {
+  inline-size: var(--m3e-navigation-rail-width, max-content);
+  min-inline-size: token(nav-rail.expanded.container.width.minimum);
+  max-inline-size: token(nav-rail.expanded.container.width.maximum);
+}
+
+/* On the way back the items are narrow already. The panel keeps its width, to not cut them off. */
+:host(:state(shown):not(:state(wide))) .panel {
+  inline-size: calc(var(--_open) - var(--_safe));
+}
+
+.home {
+  border-radius: token(nav-rail.collapsed.container.shape);
+  background-color: token(nav-rail.collapsed.container.color);
+  box-shadow: token(nav-rail.collapsed.container.elevation);
+  transition:
+    background-color token(sys.motion.spring.default.effects),
+    box-shadow token(sys.motion.spring.default.effects);
+}
+
+:host([filled]) .home {
+  background-color: token(sys.color.surface-container);
+}
+
+:host([elevated]) .home {
+  box-shadow: token(sys.elevation.level1);
+}
+
+:host([divider]) .home {
+  border-inline-end: 1px solid token(sys.color.outline-variant);
+}
+
+.sheet {
+  border-start-end-radius: token(nav-rail.expanded.modal.container.shape);
+  border-end-end-radius: token(nav-rail.expanded.modal.container.shape);
+  background-color: token(nav-rail.expanded.modal.container.color);
+  box-shadow: token(nav-rail.expanded.modal.container.elevation);
+}
+
+:host([hide-collapsed]:not([open])) :is(.header, .items) {
+  opacity: 0;
+}
+
+.header {
+  position: relative;
+  flex: none;
+  display: grid;
+  justify-items: start;
+  row-gap: 4px;
+  inline-size: fit-content;
+  margin-inline-start: calc((var(--_width) - 56px) / 2);
+  padding-block: max(token(nav-rail.collapsed.top-space), env(safe-area-inset-top, 0px))
+    token(nav-rail.item.header-space-minimum);
+}
+
+/* The focus ring reaches over the gap, and what comes next must not cover it. */
+m3e-icon-button:focus-visible,
+::slotted(:focus-visible) {
+  z-index: 1;
+}
+
+.header.empty {
+  padding-block-end: 0;
+}
+
+:host(:state(wide)) .header {
+  margin-inline-start: token(nav-rail.expanded.vertical.trailing-space);
+}
+
+/* A FAB that is a part of something else lies flat on it. */
+::slotted(m3e-fab) {
+  --_elevation: token(sys.elevation.level0);
+  --_hover-elevation: token(sys.elevation.level1);
+}
+
+/* The icon turns while the lines change. The open one is upside down, to end upright. */
+.toggle {
+  display: grid;
+}
+
+.toggle > * {
+  grid-area: 1 / 1;
+  transition: opacity token(sys.motion.spring.default.effects);
+}
+
+.toggle > :last-child {
+  rotate: 180deg;
+  opacity: 0;
+}
+
+:host([open]) .toggle {
+  rotate: 180deg;
+}
+
+/* The arrow points to the side where the rail is, and the turn is the mirrored one. */
+:host(:dir(rtl)) .toggle {
+  scale: -1 1;
+}
+
+:host([open]:dir(rtl)) .toggle {
+  rotate: -180deg;
+}
+
+:host([open]) .toggle > :first-child {
+  opacity: 0;
+}
+
+:host([open]) .toggle > :last-child {
+  opacity: 1;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--_gap);
+  /* Room for the focus ring of the first item, which would be cut off at the edge. */
+  margin-block-start: -6px;
+  padding-block: 6px calc(var(--_end) + env(safe-area-inset-bottom, 0px));
+  scroll-padding-block: 6px;
+}
+
+/*
+ * The middle of the whole rail, and not of what the header leaves: the space below the items is
+ * larger by as much as the header is higher than the padding at the end. With many items there is no
+ * such space, and they start right below the header.
+ */
+:host([align='center']) .items::before,
+:host([align='center']) .items::after {
+  content: '';
+  flex: 1 1 max(0px, var(--_end) - var(--_header, 0px));
+  margin-block: 0 calc(-1 * var(--_gap));
+}
+
+:host([align='center']) .items::after {
+  flex-basis: max(0px, var(--_header, 0px) - var(--_end));
+  margin-block: calc(-1 * var(--_gap)) 0;
+}
+
+::slotted(*) {
+  flex: none;
+}
+
+:host(:not(:state(wide))) .items ::slotted(m3e-navigation-item) {
+  inline-size: var(--_width);
+}
+
+::slotted(m3e-divider) {
+  margin-block: 12px 0 !important;
+  margin-inline: 36px 20px !important;
+}
+
+/* Secondary destinations. While they leave they take no room, and are still visible. */
+::slotted(:is(m3e-navigation-section, m3e-divider)[layout='rail']) {
+  display: none;
+}
+
+::slotted([layout='rail leaving']) {
+  block-size: 0;
+  margin-block: 0 !important;
+  opacity: 0;
+}

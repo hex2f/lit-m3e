@@ -1,0 +1,53 @@
+:host {
+  position: sticky;
+  inset-block-end: 0;
+  display: block;
+}
+
+/*
+ * Tokens ask for the shadow of level 2. The page, its text and the kit say that the bar has none,
+ * and so do all pictures.
+ */
+.items {
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  min-block-size: token(nav-bar.container.height);
+  padding: 0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px)
+    env(safe-area-inset-left, 0px);
+  border-radius: token(nav-bar.container.shape);
+  background-color: token(nav-bar.container.color);
+}
+
+/* More of it below the edge, for when it swings past its place. A shadow adds nothing to scroll. */
+:host([scroll-behavior='hide']) .items {
+  box-shadow: 0 16px token(nav-bar.container.color);
+}
+
+/*
+ * The kit gives 421px to three items, and 80px more to every other. The rest stays free at both
+ * ends. Long labels take of it, and only break when nothing is left.
+ */
+:host(:state(wide)) .items {
+  grid-template-columns: repeat(
+    var(--_count),
+    minmax(min(181px / var(--_count) + 80px, (100% - 40px) / var(--_count)), max-content)
+  );
+  justify-content: center;
+}
+
+:host([variant='baseline']) .items {
+  min-block-size: token(navigation-bar.container.height);
+  background-color: token(navigation-bar.container.color);
+}
+
+:host(:state(away)) {
+  translate: 0 100%;
+}
+
+@media (forced-colors: active) {
+  .items {
+    border-block-start: 1px solid CanvasText;
+  }
+}

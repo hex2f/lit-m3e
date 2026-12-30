@@ -1,0 +1,616 @@
+/*
+ * Heights follow from the paddings and the text: 52, 64 and 84px for one, two and three lines, as
+ * in the measurements of the expressive list and in the design kit. The 56, 72 and 88px of the
+ * tokens belong to the baseline list with its other paddings.
+ */
+:host {
+  --_container: var(--m3e-list-item-container-color, var(--_list-container, transparent));
+  --_label: token(list.list-item.label-text.color);
+  --_secondary: token(list.list-item.supporting-text.color);
+  --_icon: token(list.list-item.leading-icon.color);
+  --_state-layer: token(list.list-item.hover.state-layer.color);
+  --_layer: 0;
+  --_focus-offset: token(list.focus.indicator.outline.offset);
+
+  /* Corners between items, and the ones at the top and the bottom of this one. */
+  --_inner: token(list.list-item.container.expressive.shape);
+  --_top: var(--_inner);
+  --_bottom: var(--_inner);
+
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+  outline: none;
+}
+
+/* With the items inside it is one group of filled shapes, also in a standard list. */
+:host(:state(expanded)),
+.nested {
+  --_list-container: var(--_list-group);
+  --_list-outer: token(list.expand.container.shape);
+  --_list-gap: token(list.segmented.gap);
+}
+
+/* Only a group of filled shapes has outer corners that show. */
+:host(:state(first)) {
+  --_top: var(--_list-outer, var(--_inner));
+}
+
+:host(:state(last)) {
+  --_bottom: var(--_list-outer, var(--_inner));
+}
+
+:host(:state(hovered)) {
+  --_inner: token(list.list-item.hovered.container.expressive.shape);
+  --_layer: token(list.list-item.hover.state-layer.opacity);
+}
+
+:host([selected]) {
+  --_container: token(list.list-item.selected.container.color);
+  --_label: token(list.list-item.selected.label-text.color);
+  --_secondary: token(list.list-item.selected.supporting-text.color);
+  --_icon: token(list.list-item.selected.leading-icon.color);
+  --_top: token(list.list-item.selected.container.expressive.shape);
+  --_bottom: var(--_top);
+}
+
+:host(:state(focused)) {
+  --_layer: token(list.list-item.focus.state-layer.opacity);
+  --_top: token(list.list-item.focused.container.expressive.shape);
+  --_bottom: var(--_top);
+}
+
+:host(:state(pressed)) {
+  --_top: token(list.list-item.pressed.container.expressive.shape);
+  --_bottom: var(--_top);
+}
+
+:host(:state(swiped)) {
+  --_list-container: var(--_list-group);
+  --_top: token(list.reveal.list-item.container.shape);
+  --_bottom: var(--_top);
+  overflow-x: clip;
+}
+
+:host(:disabled) {
+  --_label: token-mix(
+    list.list-item.disabled.label-text.color,
+    list.list-item.disabled.label-text.opacity
+  );
+  --_secondary: token-mix(
+    list.list-item.disabled.supporting-text.color,
+    list.list-item.disabled.supporting-text.opacity
+  );
+  --_icon: token-mix(
+    list.list-item.disabled.leading-icon.color,
+    list.list-item.disabled.leading-icon.opacity
+  );
+}
+
+/*
+ * The container has an opacity token of 0.38, but the guidelines and the kit draw 0.1, which is
+ * also the token of the state layer. With 0.38 the text would be hard to read.
+ */
+:host([selected]:disabled) {
+  --_container: token-mix(
+    list.list-item.selected.disabled.container.color,
+    list.list-item.selected.disabled.state-layer.opacity
+  );
+}
+
+:host(:state(dragged)) {
+  --_container: token(list.reorder.list-item.container.color);
+  --_label: token(list.reorder.list-item.label-text.color);
+  --_secondary: token(list.reorder.list-item.supporting-text.color);
+  --_icon: token(list.reorder.list-item.leading-icon.color);
+  --_state-layer: token(list.reorder.list-item.state-layer.color);
+  --_layer: token(list.reorder.list-item.state-layer.opacity);
+  --_top: token(list.reorder.list-item.shape);
+  --_bottom: var(--_top);
+}
+
+/* Above the others, until it has settled in its place. */
+:host(:state(dragged)),
+:host(:state(settling)) {
+  z-index: 2;
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-block-size: 48px;
+  padding-inline-end: token(list.list-item.trailing-space);
+  border-radius: var(--_top) var(--_top) var(--_bottom) var(--_bottom);
+  background-color: var(--_container);
+  color: var(--_label);
+  transition:
+    background-color token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects),
+    box-shadow token(sys.motion.spring.default.effects);
+}
+
+:host(:state(dragged)) .container {
+  box-shadow: token(list.list-item.dragged.container.elevation);
+}
+
+/* The browser leaves sideways moves of a finger to the item. */
+.swipes {
+  touch-action: pan-y pinch-zoom;
+}
+
+/* The item knows on its own when it is hovered: not while the pointer is on an item inside. */
+:host .surface::before {
+  opacity: 0;
+}
+
+:host .container.surface::before,
+:host .action.surface::before {
+  opacity: var(--_layer);
+}
+
+/* Also where the item has no action. */
+:host(:state(dragged)) .container::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--_state-layer);
+  opacity: var(--_layer);
+}
+
+:host(:state(dragged)) .action.surface::before {
+  opacity: 0;
+}
+
+:host(:state(focused)) .surface:not(.expander) {
+  outline-width: token(list.focus.indicator.thickness);
+  outline-offset: var(--_focus-offset);
+}
+
+/* The action: a button, a link or only a box. */
+.action {
+  appearance: none;
+  flex: 1;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: token(list.list-item.between-space);
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  padding-block: token(list.list-item.top-space) token(list.list-item.bottom-space);
+  padding-inline-start: token(list.list-item.leading-space);
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+}
+
+.action:not(.surface) {
+  outline: none;
+}
+
+/* With further actions next to it, it has the shape of the item for itself. */
+.action.surface {
+  border-radius: inherit;
+}
+
+/* A single action covers the whole item. */
+.single > .action::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.single,
+.action.surface {
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+button.action,
+a.action {
+  cursor: pointer;
+}
+
+:host(:disabled) :is(.single, .action) {
+  cursor: default;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-inline-size: 0;
+  /* One line of text is this high in the measurements. */
+  min-block-size: 32px;
+  overflow-wrap: break-word;
+}
+
+.label,
+.supporting-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.label {
+  -webkit-line-clamp: var(--m3e-list-item-label-lines, none);
+  typescale: token(list.list-item.label-text);
+}
+
+.supporting-text {
+  -webkit-line-clamp: var(--m3e-list-item-supporting-text-lines, 3);
+  color: var(--_secondary);
+  typescale: token(list.list-item.supporting-text);
+}
+
+/* The kit draws these two a step larger. The tokens and the guidelines agree on label small. */
+.overline {
+  color: var(--_secondary);
+  typescale: token(list.list-item.overline);
+}
+
+.trailing-text {
+  flex: none;
+  color: var(--_secondary);
+  typescale: token(list.list-item.trailing-supporting-text);
+}
+
+.overline,
+.supporting-text,
+.trailing-text,
+.leading,
+.end {
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+/* Slots ---------------------------------------------------------------------------------------- */
+
+.leading,
+.end {
+  --m3e-icon-size: token(list.list-item.leading-icon.expressive.size);
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--_icon);
+}
+
+.end {
+  padding-block: token(list.list-item.top-space) token(list.list-item.bottom-space);
+  margin-inline-start: token(list.list-item.between-space);
+}
+
+.text > .end {
+  margin-inline-start: 8px;
+}
+
+:host([selected]) .leading {
+  --m3e-icon-fill: 1;
+}
+
+.leading ::slotted(m3e-icon),
+.leading ::slotted(svg),
+.end ::slotted(m3e-icon),
+.end ::slotted(svg) {
+  flex: none;
+  /* In the middle of the first line, where everything is aligned to the top. */
+  margin-block: 4px !important;
+}
+
+.leading ::slotted(svg),
+.end ::slotted(svg) {
+  inline-size: token(list.list-item.leading-icon.expressive.size);
+  block-size: token(list.list-item.leading-icon.expressive.size);
+}
+
+/* Pictures. With the ratio, `img { height: auto }` of a page changes nothing. */
+.leading ::slotted(img),
+.leading ::slotted(picture),
+:host([media='image']) .leading ::slotted(*) {
+  inline-size: token(list.list-item.leading-image.width);
+  block-size: token(list.list-item.leading-image.height);
+  aspect-ratio: 1;
+  border-radius: token(list.list-item.leading-image.expressive.shape);
+  object-fit: cover;
+  overflow: hidden;
+}
+
+.leading ::slotted(video),
+:host([media='video']) .leading ::slotted(*) {
+  inline-size: token(list.list-item.small.leading-video.width);
+  block-size: token(list.list-item.small.leading-video.height);
+  aspect-ratio: 25 / 14;
+  border-radius: token(list.list-item.leading-video.shape);
+  object-fit: cover;
+  overflow: hidden;
+}
+
+:host([media='large-video']) .leading ::slotted(*) {
+  inline-size: token(list.list-item.large.leading-video.width);
+  block-size: token(list.list-item.large.leading-video.height);
+  aspect-ratio: 57 / 32;
+  border-radius: token(list.list-item.leading-video.shape);
+  object-fit: cover;
+  overflow: hidden;
+}
+
+:host(:disabled) .leading ::slotted(:not(m3e-icon, svg, :disabled)) {
+  opacity: token(list.list-item.disabled.leading-icon.opacity);
+}
+
+/* Controls stand in a target of 48px. */
+.leading ::slotted(m3e-checkbox),
+.leading ::slotted(m3e-radio),
+.end ::slotted(m3e-checkbox),
+.end ::slotted(m3e-radio) {
+  margin: 4px !important;
+}
+
+/*
+ * A 40px high button fits into an item with one line, without making it higher. Narrow
+ * ones are 48px from middle to middle, so that their targets touch.
+ */
+.leading ::slotted(m3e-icon-button),
+.end ::slotted(m3e-icon-button) {
+  margin: -4px 4px !important;
+}
+
+.end.buttons {
+  padding-inline: 4px;
+}
+
+.end ::slotted(m3e-switch) {
+  flex: none;
+}
+
+/* From three lines on everything is aligned to the top. */
+:host(:state(top)) :is(.container, .action, .leading, .end) {
+  align-items: flex-start;
+}
+
+:host(:state(top)) .end {
+  align-self: flex-start;
+}
+
+:host(:state(top)) :is(.leading, .end) ::slotted(m3e-icon-button) {
+  margin-block: 4px !important;
+}
+
+:host(:state(top)) .trailing-text {
+  /* On the line of the icon next to it. */
+  margin-block-start: 6px;
+}
+
+/* The arrow of an item with items inside ------------------------------------------------------- */
+
+.expander {
+  appearance: none;
+  flex: none;
+  position: relative;
+  display: grid;
+  place-content: center;
+  inline-size: 32px;
+  block-size: 40px;
+  margin: -4px 0;
+  padding: 0;
+  border: 0;
+  border-radius: token(list.expand.trailing-icon.shape);
+  background: token(list.expand.collapsed.list-item.trailing-icon.container.color);
+  color: token(list.expand.collapsed.list-item.trailing-icon.icon.color);
+  transition:
+    background-color token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects);
+}
+
+/* The kit gives this shape. There is no token. */
+.expander.pressed {
+  border-radius: token(sys.shape.corner.small);
+}
+
+.expander svg {
+  inline-size: token(list.list-item.trailing-icon.expressive.size);
+  block-size: token(list.list-item.trailing-icon.expressive.size);
+}
+
+:host([open]) .expander {
+  background: var(--_list-arrow);
+  color: token(list.expand.expanded.list-item.trailing-icon.icon.color);
+}
+
+:host([open]) .expander svg {
+  rotate: 180deg;
+}
+
+:host(:disabled) .expander {
+  background: none;
+  color: var(--_icon);
+}
+
+button.expander {
+  cursor: pointer;
+}
+
+.expander:focus-visible {
+  --_focus-offset: token(sys.state.focus-indicator.outer-offset);
+}
+
+:host .expander.surface:focus-visible::before {
+  opacity: token(sys.state.focus.state-layer-opacity);
+}
+
+@media (hover: hover) {
+  :host .expander.surface:hover::before {
+    opacity: token(sys.state.hover.state-layer-opacity);
+  }
+}
+
+/* The handle for moving the item --------------------------------------------------------------- */
+
+.handle {
+  appearance: none;
+  flex: none;
+  position: relative;
+  z-index: 1;
+  display: grid;
+  margin-block: 4px;
+  padding: 0;
+  border: 0;
+  border-radius: token(sys.shape.corner.extra-small);
+  outline: 0 solid token(sys.color.secondary);
+  background: none;
+  color: var(--_icon);
+  cursor: grab;
+  touch-action: none;
+}
+
+.handle::before {
+  content: '';
+  position: absolute;
+  inset: -14px;
+}
+
+.handle:focus-visible {
+  outline-width: token(sys.state.focus-indicator.thickness);
+  outline-offset: token(sys.state.focus-indicator.outer-offset);
+}
+
+.handle:disabled {
+  cursor: default;
+}
+
+:host(:state(dragged)) .handle {
+  cursor: grabbing;
+}
+
+.handle .icon {
+  inline-size: token(list.list-item.leading-icon.expressive.size);
+  block-size: token(list.list-item.leading-icon.expressive.size);
+}
+
+.handle-start > .handle {
+  margin-inline: token(list.list-item.leading-space) token(list.list-item.between-space);
+}
+
+.handle-start > .action {
+  padding-inline-start: 0;
+}
+
+:host(:state(top)) .handle-start > .handle {
+  margin-block-start: 14px;
+}
+
+.live {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Items inside --------------------------------------------------------------------------------- */
+
+.nested {
+  display: none;
+  margin-block-start: var(--_list-gap, 0px);
+}
+
+.nested.open {
+  display: block;
+}
+
+/* On their way out they take no room any more. */
+.nested.closing {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline: 0;
+  display: block;
+}
+
+.items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--_list-gap, 0px);
+}
+
+/* Swipe actions -------------------------------------------------------------------------------- */
+
+.swipe {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  display: flex;
+  gap: 2px;
+  inline-size: 0;
+  overflow: clip;
+  visibility: hidden;
+}
+
+:host(:is(:state(swiped), [revealed])) .swipe {
+  visibility: visible;
+}
+
+.swipe ::slotted(*) {
+  flex: 1 1 0;
+  min-inline-size: 8px;
+}
+
+.swipe ::slotted(.sliver) {
+  flex-grow: 0;
+}
+
+/* The main action, at the end. */
+.swipe ::slotted(:last-of-type) {
+  --_list-action-container: token(list.reveal.list-item.action.icon-button.container.color);
+  --_list-action-content: token(list.reveal.list-item.action.icon-button.icon.color);
+}
+
+@media (forced-colors: active) {
+  .container {
+    outline: 1px solid ButtonBorder;
+    outline-offset: -1px;
+  }
+
+  :host([selected]:not(:disabled)) .container {
+    forced-color-adjust: none;
+    background: Highlight;
+    color: HighlightText;
+    --_secondary: HighlightText;
+    --_icon: HighlightText;
+    --_state-layer: HighlightText;
+  }
+
+  /* A selected control has the colour of the selected item. */
+  :host([selected]:not(:disabled))
+    :is(.leading, .end)
+    ::slotted(:is(m3e-checkbox, m3e-radio, m3e-switch)) {
+    border-radius: 999px;
+    outline: 2px solid Canvas;
+    background: Canvas;
+  }
+
+  :host(:disabled) .container {
+    outline-color: GrayText;
+    --_label: GrayText;
+    --_secondary: GrayText;
+    --_icon: GrayText;
+    color: GrayText;
+  }
+
+  .expander {
+    border: 1px solid;
+  }
+}

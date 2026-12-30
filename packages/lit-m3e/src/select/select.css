@@ -1,0 +1,48 @@
+.field {
+  cursor: pointer;
+}
+
+.control {
+  overflow: hidden;
+  min-block-size: 1lh;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  user-select: none;
+}
+
+.placeholder {
+  color: var(--_placeholder);
+}
+
+.arrow {
+  display: flex;
+  flex: none;
+  color: var(--_trailing);
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+/* It flips at once, as in the video. */
+:host([open]) .arrow {
+  rotate: 180deg;
+}
+
+/* There is nothing to clear, and unlike with a text field nobody is about to type. */
+.root:not(.populated) .clear {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* The arrow is small, and so is the distance to it. The text has the room of a hidden button. */
+.end {
+  margin-inline-end: -12px;
+}
+
+.root:not(.focused, .failing):not(:has(.field:hover)) .body:has(~ .end) {
+  margin-inline-end: -28px;
+}
+
+@media (forced-colors: active) {
+  .disabled .arrow {
+    color: GrayText;
+  }
+}

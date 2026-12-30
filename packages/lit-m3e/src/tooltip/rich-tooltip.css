@@ -1,0 +1,73 @@
+/* Gone from the page while closed. Screen readers then read a reference to it as one text. */
+:host(:not(:state(shown))) {
+  display: none;
+}
+
+.popup {
+  --_gap: var(--m3e-tooltip-gap, token(plain-tooltip.gap.trigger-tooltip));
+
+  /* Does not shrink before it has tried the other places. 312px as drawn in the measurements and in the design kit. */
+  inline-size: max-content;
+  max-inline-size: min(312px, 100vw - 16px);
+}
+
+.popup[data-bare] {
+  --_gap: var(--m3e-tooltip-gap, 8px);
+}
+
+.container {
+  position: relative;
+}
+
+.surface {
+  position: absolute;
+  inset: 0;
+  border-radius: token(rich-tooltip.container.shape);
+  background-color: token(rich-tooltip.container.color);
+  box-shadow: token(rich-tooltip.container.elevation);
+}
+
+/* The paddings and gaps come from the measurements. No token has them. */
+.content {
+  position: relative;
+  padding: 12px 16px;
+  overflow-wrap: anywhere;
+}
+
+.content:has(.actions:not([hidden])) {
+  padding-block-end: 8px;
+}
+
+.subhead {
+  margin-block-end: 4px;
+  color: token(rich-tooltip.subhead.color);
+  typescale: token(rich-tooltip.subhead);
+}
+
+.text {
+  color: token(rich-tooltip.supporting-text.color);
+  typescale: token(rich-tooltip.supporting-text);
+}
+
+::slotted(a) {
+  color: token(sys.color.primary);
+}
+
+/* The labels line up with the text, because the padding of a text button is as wide as that here. */
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-block-start: 12px;
+  margin-inline: -16px;
+}
+
+@media (forced-colors: active) {
+  .surface {
+    border: 1px solid CanvasText;
+  }
+
+  /* Text buttons have an outline here, which lines up with the text itself. */
+  .actions {
+    margin-inline: 0;
+  }
+}

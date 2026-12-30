@@ -1,0 +1,9 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# The names of these change with what is in them. It also counts for a file that is missing, as
+# scripts can be for some seconds after a deployment. So browsers only trust it for five minutes, and
+# then ask again, while they already show what they have.
+/assets/*
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400

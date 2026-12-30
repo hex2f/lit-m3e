@@ -1,0 +1,160 @@
+:host {
+  --_outline: token(checkbox.unselected.outline.color);
+  --_container: transparent;
+  --_icon: token(checkbox.selected.icon.color);
+  --_state-layer: token(checkbox.unselected.hover.state-layer.color);
+  --_pressed-layer: token(checkbox.unselected.pressed.state-layer.color);
+}
+
+/* The round state layer. The box lies in its middle. */
+.surface {
+  display: grid;
+  place-content: center;
+  inline-size: token(checkbox.state-layer.size);
+  block-size: token(checkbox.state-layer.size);
+  border-radius: token(checkbox.state-layer.shape);
+}
+
+.surface::after {
+  background: var(--_pressed-layer);
+}
+
+.box {
+  box-sizing: border-box;
+  position: relative;
+  inline-size: token(checkbox.container.width);
+  block-size: token(checkbox.container.height);
+  border: token(checkbox.unselected.outline.width) solid var(--_outline);
+  border-radius: token(checkbox.container.shape);
+  background: var(--_container) border-box;
+  transition:
+    background-color token(sys.motion.spring.fast.effects),
+    border-color token(sys.motion.spring.fast.effects);
+}
+
+/*
+ * The mark is a filled box, cut to a check mark or a dash. Both have the same six points, so that
+ * one turns into the other: corner, both corners of the start, inner corner, both of the end.
+ */
+.mark {
+  position: absolute;
+  inset: calc(-1 * token(checkbox.unselected.outline.width));
+  background: var(--_icon);
+  opacity: 0;
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    background-color token(sys.motion.spring.fast.effects);
+}
+
+/* Not shown: a hairline. The check mark opens up from its corner, and thins out where it is. */
+.mark[data-rest='opening'] {
+  clip-path: polygon(7px 12px, 6px 11px, 6px 11px, 7px 12px, 9.2px 9.8px, 9.2px 9.8px);
+}
+
+.mark[data-rest='closing'] {
+  clip-path: polygon(7px 12px, 3.7px 8.7px, 3.7px 8.7px, 7px 12px, 14.3px 4.7px, 14.3px 4.7px);
+}
+
+.mark[data-rest='dash'] {
+  clip-path: polygon(9px 9px, 5px 9px, 5px 9px, 9px 9px, 13px 9px, 13px 9px);
+}
+
+/* A mark that goes first thins out in the full box, and then both fade. */
+:host(:not([checked], [indeterminate])) .box:has(.mark:not([data-rest='opening'])) {
+  &,
+  .mark {
+    transition-delay: 50ms;
+  }
+}
+
+:host([checked]) .mark {
+  clip-path: polygon(7px 13.4px, 3px 9.4px, 4.4px 8px, 7px 10.6px, 13.6px 4px, 15px 5.4px);
+  opacity: 1;
+}
+
+:host([indeterminate]) .mark {
+  clip-path: polygon(9px 10px, 3px 10px, 3px 8px, 9px 8px, 15px 8px, 15px 10px);
+  opacity: 1;
+}
+
+/* States. The pressed layer has the colour that the next state has. */
+:host(:focus-visible),
+:host(:state(pressed)) {
+  --_outline: token(checkbox.unselected.focus.outline.color);
+}
+
+@media (hover: hover) {
+  :host(:hover) {
+    --_outline: token(checkbox.unselected.hover.outline.color);
+  }
+}
+
+:host([checked]),
+:host([indeterminate]) {
+  --_outline: transparent;
+  --_container: token(checkbox.selected.container.color);
+  --_state-layer: token(checkbox.selected.hover.state-layer.color);
+}
+
+:host(:state(pressed-on)) {
+  --_pressed-layer: token(checkbox.selected.pressed.state-layer.color);
+}
+
+:host([error]) {
+  --_outline: token(checkbox.unselected.error.outline.color);
+  --_icon: token(checkbox.selected.error.icon.color);
+  --_state-layer: token(checkbox.error.hover.state-layer.color);
+  --_pressed-layer: token(checkbox.error.pressed.state-layer.color);
+}
+
+:host([error][checked]),
+:host([error][indeterminate]) {
+  --_outline: transparent;
+  --_container: token(checkbox.selected.error.container.color);
+}
+
+:host(:disabled) {
+  --_outline: token-mix(
+    checkbox.unselected.disabled.outline.color,
+    checkbox.unselected.disabled.container.opacity
+  );
+  --_icon: token(checkbox.selected.disabled.icon.color);
+}
+
+:host(:disabled[checked]),
+:host(:disabled[indeterminate]) {
+  --_outline: transparent;
+  --_container: token-mix(
+    checkbox.selected.disabled.container.color,
+    checkbox.selected.disabled.container.opacity
+  );
+}
+
+@media (forced-colors: active) {
+  :host {
+    --_outline: ButtonText !important;
+    --_icon: HighlightText !important;
+  }
+
+  :host([checked]),
+  :host([indeterminate]) {
+    --_outline: transparent !important;
+    --_container: Highlight !important;
+  }
+
+  :host(:disabled) {
+    --_outline: GrayText !important;
+    --_icon: Canvas !important;
+  }
+
+  :host(:disabled[checked]),
+  :host(:disabled[indeterminate]) {
+    --_outline: transparent !important;
+    --_container: GrayText !important;
+  }
+
+  .box,
+  .mark {
+    forced-color-adjust: none;
+  }
+}

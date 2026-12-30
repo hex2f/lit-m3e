@@ -1,0 +1,21 @@
+/* Has no box of its own, so it does not get between a layout and its children. */
+:host {
+  display: contents;
+}
+
+/* `color` is inherited as a finished colour. Set it again where the scheme changes. */
+:host(:is([data-theme], [data-contrast], [data-colors])) {
+  color: token(sys.color.on-surface);
+}
+
+:host([data-theme='light']) {
+  color-scheme: light;
+}
+
+:host([data-theme='dark']) {
+  color-scheme: dark;
+}
+
+:host([data-theme='auto']) {
+  color-scheme: light dark;
+}

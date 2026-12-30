@@ -1,0 +1,152 @@
+:host {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  vertical-align: middle;
+}
+
+/* The host lies over the icon box of the element around it, and the badge finds its corner. */
+:host([attached]) {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* An icon in a button has the size of the icons there. */
+::slotted(svg),
+::slotted(img) {
+  inline-size: var(--m3e-icon-size, auto);
+  block-size: var(--m3e-icon-size, auto);
+}
+
+.badge {
+  position: relative;
+  flex: none;
+  overflow: clip;
+  inline-size: token(badge.size);
+  block-size: token(badge.size);
+  border-radius: token(badge.shape);
+  background-color: token(badge.color);
+  color: token(badge.large.label-text.color);
+  typescale: token(badge.large.label-text);
+  text-align: center;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-user-select: none;
+  pointer-events: none;
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    visibility token(sys.motion.spring.fast.effects),
+    mask-size token(sys.motion.spring.fast.spatial);
+}
+
+/*
+ * Distance from the top trailing corner of the icon to the bottom leading corner of the badge. The
+ * start edge stays where it is, so a longer label grows away from the icon.
+ */
+.over {
+  position: absolute;
+  inset-inline-start: calc(100% - 6px - var(--m3e-badge-inset, 0px));
+  inset-block-end: calc(100% - 6px - var(--m3e-badge-inset, 0px));
+}
+
+.large {
+  display: grid;
+  align-content: center;
+  inline-size: max-content;
+  min-inline-size: token(badge.large.size);
+  block-size: token(badge.large.size);
+  padding-inline: 4px;
+  border-radius: token(badge.large.shape);
+  background-color: token(badge.large.color);
+}
+
+.large.over {
+  inset-inline-start: calc(100% - 12px - var(--m3e-badge-inset, 0px));
+  inset-block-end: calc(100% - 14px - var(--m3e-badge-inset, 0px));
+}
+
+/* Four characters always fit, whatever the font. The width is that of the longest label. */
+.long {
+  max-inline-size: 34px;
+}
+
+/* Centred by the height of the digits. At this size the line box is visibly off. */
+.label,
+.ghost {
+  min-inline-size: 0;
+  /* The space after the last character counts as width, and would push the label off centre. */
+  margin-inline-end: calc(-1 * token(badge.large.label-text.tracking));
+  text-box: trim-both cap alphabetic;
+}
+
+.long .label {
+  overflow-x: clip;
+  text-overflow: ellipsis;
+}
+
+.ghost {
+  position: absolute;
+  inset-inline: 4px;
+  align-self: center;
+  opacity: 0;
+}
+
+:host([invisible]) .badge {
+  visibility: hidden;
+  opacity: 0;
+  scale: 0;
+}
+
+/* The dot comes as a ring that closes, and goes the same way back. From the official film. */
+.badge:not(.large) {
+  mask:
+    radial-gradient(closest-side, #000 90%, transparent) center / 0% 0% no-repeat exclude,
+    linear-gradient(#000 0 0);
+}
+
+:host([invisible]) .badge:not(.large) {
+  scale: 1.9;
+  mask-size:
+    92% 92%,
+    auto;
+  transition-delay: 80ms, 80ms, 0s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .badge {
+    transition-property: opacity, visibility;
+  }
+
+  :host([invisible]) .badge:not(.large) {
+    transition-delay: 0s;
+  }
+}
+
+/*
+ * In a control with a label of its own, checkers take the text for a part of that label that is
+ * missing. CSS writes it there, and screen readers have the real one, or what the control says.
+ */
+:host(:state(apart)) .label::before {
+  content: attr(data-text);
+  content: attr(data-text) / '';
+}
+
+/* Text for screen readers only. */
+.spoken,
+:host(:state(apart)) .value {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (forced-colors: active) {
+  .badge {
+    forced-color-adjust: none;
+    background-color: CanvasText;
+    color: Canvas;
+  }
+}

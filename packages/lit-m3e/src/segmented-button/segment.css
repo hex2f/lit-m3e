@@ -1,0 +1,127 @@
+/* The segmented button around it gives the height and the round corners at its ends. */
+:host {
+  --_height: var(--_segment-height, token(outlined-segmented-button.container.height));
+  --_content: token(outlined-segmented-button.unselected.label-text.color);
+  --_icon: token(outlined-segmented-button.unselected.with-icon.icon.color);
+  --_outline: token(outlined-segmented-button.outline.color);
+  --_icon-size: token(outlined-segmented-button.with-icon.icon.size);
+  --_gap: 8px;
+
+  min-inline-size: 48px;
+}
+
+:host([selected]) {
+  --_container: token(outlined-segmented-button.selected.container.color);
+  --_content: token(outlined-segmented-button.selected.label-text.color);
+  --_icon: token(outlined-segmented-button.selected.with-icon.icon.color);
+}
+
+.surface {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: var(--_height);
+  padding-inline: 11px;
+  border: token(outlined-segmented-button.outline.width) solid var(--_outline);
+  border-start-start-radius: var(--_segment-start, 0);
+  border-end-start-radius: var(--_segment-start, 0);
+  border-start-end-radius: var(--_segment-end, 0);
+  border-end-end-radius: var(--_segment-end, 0);
+  /* The outlines of two neighbours share a place, so nothing may cover them. */
+  background-clip: padding-box;
+  background-color: var(--_container, transparent);
+  color: var(--_content);
+  typescale: token(outlined-segmented-button.label-text);
+  white-space: nowrap;
+  transition:
+    background-color token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects);
+}
+
+/* The check mark is in the first column, with the icon in the same place if there is a label. */
+.content {
+  display: grid;
+  grid-template-columns: var(--_icon-size) minmax(0, auto);
+  align-items: center;
+  column-gap: var(--_gap);
+  min-inline-size: 0;
+}
+
+/* Only a label or only an icon. It is in the centre as long as there is no check mark. */
+:host(:not([selected])) .single {
+  translate: calc((var(--_icon-size) + var(--_gap)) / -2);
+}
+
+:host(:not([selected]):dir(rtl)) .single {
+  translate: calc((var(--_icon-size) + var(--_gap)) / 2);
+}
+
+.icon,
+slot[name='icon'] {
+  --m3e-icon-size: var(--_icon-size);
+
+  grid-area: 1 / 1;
+  color: var(--_icon);
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    color token(sys.motion.spring.fast.effects);
+}
+
+slot[name='icon'] {
+  display: grid;
+}
+
+::slotted(svg),
+::slotted(img) {
+  inline-size: var(--_icon-size);
+  block-size: var(--_icon-size);
+}
+
+.label {
+  grid-area: 1 / 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.single slot[name='icon'] {
+  grid-column: 2;
+}
+
+:host(:not([selected])) .icon,
+:host([selected]) .content:not(.single) slot[name='icon'] {
+  opacity: 0;
+}
+
+:host(:disabled),
+:host([soft-disabled]) {
+  --_content: token-mix(
+    outlined-segmented-button.disabled.label-text.color,
+    outlined-segmented-button.disabled.label-text.opacity
+  );
+  --_icon: token-mix(
+    outlined-segmented-button.disabled.icon.color,
+    outlined-segmented-button.disabled.icon.opacity
+  );
+  --_outline: token-mix(
+    outlined-segmented-button.disabled.outline.color,
+    outlined-segmented-button.disabled.outline.opacity
+  );
+}
+
+@media (forced-colors: active) {
+  :host([selected]) .surface {
+    forced-color-adjust: none;
+    border-color: ButtonText;
+    background: SelectedItem;
+    color: SelectedItemText;
+    --_icon: SelectedItemText;
+  }
+
+  :host(:disabled) .surface,
+  :host([soft-disabled]) .surface {
+    border-color: GrayText;
+    background: ButtonFace;
+    color: GrayText;
+    --_icon: GrayText;
+  }
+}

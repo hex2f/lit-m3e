@@ -1,0 +1,565 @@
+/*
+ * The frame of a field: container, label, icons and the line below. Text field, select and
+ * autocomplete put their control into it.
+ */
+:host {
+  --_height: token(text-fields.container.min-height);
+  --_shape: var(--m3e-field-shape, token(text-fields.container.shape));
+  --_container: token(text-fields.filled.container.color);
+  --_inset: token(text-fields.padding.horizontal);
+  --_inset-icon: token(text-fields.padding.horizontal);
+  --_text: token(text-fields.input-text.color);
+  --_placeholder: token(text-fields.input-text.placeholder.color);
+  --_affix: token(text-fields.input-text.prefix.color);
+  --_label: token(text-fields.label-text.color);
+  --_leading: token(text-fields.leading-icon.color);
+  --_trailing: token(text-fields.trailing-icon.color);
+  --_supporting: token(text-fields.supporting-text.color);
+  --_supporting-gap: token(text-fields.gap.container-supporting-text);
+  --_caret: token(text-fields.caret.color);
+  /* Height of the label at the top. It follows the font size and the script of the language. */
+  --_label-line: token(sys.typescale.label-small.line-height);
+  --_outline: token(text-fields.outline.color);
+  --_outline-width: 0px;
+  --_state-layer: token(text-fields.state-layer.color);
+
+  display: inline-flex;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  vertical-align: top;
+  text-align: start;
+}
+
+:host([variant='outlined']) {
+  --_container: transparent;
+  --_outline-width: token(text-fields.outline.width);
+}
+
+.root {
+  flex: 1;
+  min-inline-size: 0;
+  /*
+   * The width of the design kit, whatever is in the field. It is not a fixed one, so the field
+   * fills the columns of a form.
+   */
+  contain: inline-size;
+  contain-intrinsic-inline-size: 210px;
+}
+
+.field {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  gap: token(text-fields.gap.horizontal);
+  min-block-size: var(--_height);
+  padding-inline: var(--_inset);
+  border-radius: var(--_shape);
+  background-color: var(--_container);
+  color: var(--_text);
+  cursor: text;
+  typescale: token(text-fields.input-text.type);
+  transition: background-color token(sys.motion.spring.fast.effects);
+}
+
+.with-leading .field {
+  padding-inline-start: var(--_inset-icon);
+}
+
+.with-trailing .field {
+  padding-inline-end: var(--_inset-icon);
+}
+
+/* State layer. */
+.field::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background-color: var(--_state-layer);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+@media (hover: hover) {
+  .field:hover::before {
+    opacity: token(text-fields.hovered.state-layer.opacity);
+  }
+}
+
+/*
+ * The tokens have a ring inside the edge, but the pictures of the focused state do not. So it is
+ * there when the keyboard brought the focus, and not after a press.
+ */
+.keyboard.focused .field {
+  outline: token(text-fields.focused.indicator.thickness) solid
+    token(text-fields.focused.indicator.color);
+  outline-offset: token(text-fields.focused.indicator.outline.offset);
+}
+
+.outline {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border: var(--_outline-width) solid var(--_outline);
+  border-radius: inherit;
+  pointer-events: none;
+  transition:
+    border-color token(sys.motion.spring.fast.effects),
+    border-width token(sys.motion.spring.fast.effects);
+}
+
+/* Icons */
+.leading,
+.trailing,
+.error-icon {
+  --m3e-icon-size: token(text-fields.leading-icon.size);
+}
+
+.leading {
+  color: var(--_leading);
+}
+
+.trailing {
+  color: var(--_trailing);
+}
+
+.leading,
+.trailing {
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+.leading::slotted(*),
+.trailing::slotted(*) {
+  flex: none;
+}
+
+.leading::slotted(:is(svg, img)),
+.trailing::slotted(:is(svg, img)) {
+  block-size: token(text-fields.leading-icon.size);
+}
+
+/* The target of a button is larger than the 24px that an icon has here. */
+.leading::slotted(m3e-icon-button),
+.trailing::slotted(m3e-icon-button),
+m3e-icon-button {
+  margin: -8px !important;
+}
+
+.end {
+  display: grid;
+  flex: none;
+  align-items: center;
+  justify-items: center;
+}
+
+.end > * {
+  grid-area: 1 / 1;
+}
+
+.error-icon {
+  display: flex;
+  color: token(text-fields.error.trailing-icon.color);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    visibility token(sys.motion.spring.fast.effects);
+}
+
+.failing .error-icon {
+  opacity: 1;
+  visibility: visible;
+  animation: appear token(sys.motion.spring.fast.effects);
+}
+
+.clear {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    visibility token(sys.motion.spring.fast.effects);
+}
+
+/* As in the pictures: with the focus, and when a field with a value is hovered. */
+.focused .clear,
+.populated .field:hover .clear {
+  opacity: 1;
+  visibility: visible;
+}
+
+.failing .clear,
+.disabled .clear,
+.readonly .clear {
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+/* Text */
+.body {
+  position: relative;
+  flex: 1;
+  align-self: stretch;
+  min-inline-size: 0;
+}
+
+.label {
+  position: absolute;
+  /* In the middle of a field with one line. */
+  inset-block-start: calc(token(text-fields.padding.vertical) + var(--_label-line) / 2);
+  inset-inline-start: 0;
+  overflow: hidden;
+  max-inline-size: 100%;
+  color: var(--_label);
+  cursor: inherit;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  /* It grows and shrinks from here. */
+  transform-origin: 0 50%;
+  typescale: token(text-fields.label-text.without-placeholder.type);
+  transition:
+    color token(sys.motion.spring.fast.effects),
+    font-weight token(sys.motion.spring.fast.effects);
+}
+
+:host(:dir(rtl)) .label {
+  transform-origin: 100% 50%;
+}
+
+.floating .label {
+  inset-block-start: token(text-fields.padding.vertical);
+  typescale: token(text-fields.label-text.type);
+}
+
+.line {
+  display: flex;
+  min-block-size: 100%;
+  padding-block: token(text-fields.with-input-text.padding.vertical);
+}
+
+.labelled .line {
+  padding-block: calc(token(text-fields.padding.vertical) + var(--_label-line))
+    token(text-fields.padding.vertical);
+}
+
+.control {
+  flex: 1;
+  min-inline-size: 0;
+  inline-size: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: inherit;
+  caret-color: var(--_caret);
+}
+
+.control::placeholder {
+  color: var(--_placeholder);
+  opacity: 1;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+.affix {
+  display: block;
+  flex: none;
+  color: var(--_affix);
+  white-space: pre;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+/* The label has their place. */
+.labelled:not(.floating) .affix,
+.labelled:not(.floating) .control::placeholder {
+  opacity: 0;
+}
+
+/* Below the container */
+.below {
+  display: flex;
+  gap: token(text-fields.supporting-text.gap.horizontal);
+  padding-inline: token(text-fields.supporting-text.padding.horizontal);
+  color: var(--_supporting);
+  typescale: token(text-fields.supporting-text.type);
+}
+
+.below.filled {
+  padding-block-start: var(--_supporting-gap);
+}
+
+.texts {
+  display: grid;
+  flex: 1;
+  min-inline-size: 0;
+}
+
+.supporting,
+.message {
+  grid-area: 1 / 1;
+  overflow-wrap: anywhere;
+}
+
+.failing.explained .supporting {
+  display: none;
+}
+
+.message > span,
+.counter {
+  animation: appear token(sys.motion.spring.fast.effects);
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+
+.silent {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Error */
+.failing {
+  --_label: token(text-fields.error.label-text.color);
+  --_trailing: token(text-fields.error.trailing-icon.color);
+  --_supporting: token(text-fields.error.supporting-text.color);
+  --_caret: token(text-fields.error.caret.color);
+  --_outline: token(text-fields.error.container.outline);
+}
+
+:host(:not([variant='outlined'])) .failing {
+  --_container: token(text-fields.error.container.color);
+}
+
+/* Disabled */
+.disabled {
+  --_container: token-mix(sys.color.on-surface, text-fields.disabled.container.opacity);
+  --_outline: token-mix(sys.color.on-surface, text-fields.disabled.container.opacity);
+  --_text: token-mix(sys.color.on-surface, text-fields.disabled.input-text.opacity);
+  --_label: token-mix(sys.color.on-surface, text-fields.disabled.label-text.opacity);
+  --_placeholder: var(--_text);
+  --_affix: var(--_text);
+  --_leading: token-mix(sys.color.on-surface, text-fields.disabled.leading-icon.opacity);
+  --_trailing: token-mix(sys.color.on-surface, text-fields.disabled.trailing-icon.opacity);
+  --_supporting: token-mix(sys.color.on-surface, text-fields.disabled.supporting-text.opacity);
+}
+
+:host([variant='outlined']) .disabled {
+  --_container: transparent;
+}
+
+.disabled .field {
+  cursor: default;
+}
+
+.disabled .field::before {
+  display: none;
+}
+
+/* The style before M3 Expressive: square, with a line below or a gap in the outline. */
+:host([baseline]) {
+  --_height: token(filled-text-field.container.height);
+  --_shape: var(--m3e-field-shape, token(filled-text-field.container.shape));
+  --_container: token(filled-text-field.container.color);
+  --_inset-icon: 12px;
+  --_affix: token(filled-text-field.input-text.prefix.color);
+  --_supporting-gap: 4px;
+  --_label-line: token(sys.typescale.body-small.line-height);
+  --_indicator: token(filled-text-field.active-indicator.color);
+}
+
+:host([baseline][variant='outlined']) {
+  --_shape: var(--m3e-field-shape, token(outlined-text-field.container.shape));
+  --_container: transparent;
+  --_outline: token(outlined-text-field.outline.color);
+  --_outline-width: token(outlined-text-field.outline.width);
+}
+
+.indicator {
+  display: none;
+}
+
+:host([baseline]:not([variant='outlined'])) .indicator {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 0;
+  display: block;
+  /* `focus.active-indicator.height` is 2px. The pictures, the video and the design kit have 3px. */
+  block-size: token(filled-text-field.focus.active-indicator.thickness);
+  background-color: var(--_indicator);
+  transform-origin: bottom;
+  scale: 1 calc(1 / 3);
+  pointer-events: none;
+  transition:
+    background-color token(sys.motion.spring.fast.effects),
+    scale token(sys.motion.spring.fast.effects);
+}
+
+:host([baseline]) .focused .indicator {
+  scale: 1 1;
+}
+
+:host([baseline]) .floating .label,
+:host([baseline]) .below {
+  typescale: token(filled-text-field.supporting-text);
+}
+
+:host([baseline]) .keyboard.focused .field {
+  outline: none;
+}
+
+:host([baseline]) .focused {
+  --_label: token(filled-text-field.focus.label-text.color);
+  --_indicator: token(filled-text-field.focus.active-indicator.color);
+}
+
+:host([baseline]) .root:not(.focused, .disabled):has(.field:hover) {
+  --_indicator: token(filled-text-field.hover.active-indicator.color);
+}
+
+:host([baseline]) .failing {
+  --_container: token(filled-text-field.container.color);
+  --_label: token(filled-text-field.error.label-text.color);
+  --_indicator: token(filled-text-field.error.active-indicator.color);
+}
+
+:host([baseline]) .failing:not(.focused):has(.field:hover) {
+  --_label: token(filled-text-field.error.hover.label-text.color);
+  --_trailing: token(filled-text-field.error.hover.trailing-icon.color);
+  --_indicator: token(filled-text-field.error.hover.active-indicator.color);
+}
+
+:host([baseline]) .disabled {
+  --_container: token-mix(
+    filled-text-field.disabled.container.color,
+    filled-text-field.disabled.container.opacity
+  );
+  --_label: token-mix(sys.color.on-surface, text-fields.disabled.label-text.opacity);
+  --_indicator: token-mix(
+    filled-text-field.disabled.active-indicator.color,
+    filled-text-field.disabled.active-indicator.opacity
+  );
+}
+
+/* Outlined: the label sits on the edge, and the outline makes room for it. */
+:host([baseline][variant='outlined']) .field::before {
+  display: none;
+}
+
+:host([baseline][variant='outlined']) .labelled .line {
+  padding-block: token(text-fields.with-input-text.padding.vertical);
+}
+
+:host([baseline][variant='outlined']) .label {
+  inset-block-start: token(text-fields.with-input-text.padding.vertical);
+}
+
+:host([baseline][variant='outlined']) .floating .body {
+  position: static;
+}
+
+:host([baseline][variant='outlined']) .floating .label {
+  inset-block-start: calc(var(--_label-line) / -2);
+  inset-inline-start: var(--_inset);
+  max-inline-size: calc(100% - 2 * var(--_inset));
+}
+
+:host([baseline][variant='outlined']) .labelled .outline {
+  /* The gap has 4px on both sides of the text and opens from its middle. */
+  --_middle: calc(var(--_inset) + var(--_notch, 0px) / 2);
+  --_a: var(--_middle);
+  --_b: var(--_middle);
+
+  clip-path: polygon(
+    0 0,
+    var(--_a) 0,
+    var(--_a) 4px,
+    var(--_b) 4px,
+    var(--_b) 0,
+    100% 0,
+    100% 100%,
+    0 100%
+  );
+}
+
+:host([baseline][variant='outlined']) .labelled.floating .outline {
+  --_a: calc(var(--_inset) - 4px);
+  --_b: calc(var(--_inset) + var(--_notch, 0px) + 4px);
+}
+
+:host([baseline][variant='outlined']:dir(rtl)) .labelled .outline {
+  clip-path: polygon(
+    100% 0,
+    calc(100% - var(--_a)) 0,
+    calc(100% - var(--_a)) 4px,
+    calc(100% - var(--_b)) 4px,
+    calc(100% - var(--_b)) 0,
+    0 0,
+    0 100%,
+    100% 100%
+  );
+}
+
+:host([baseline][variant='outlined']) .root:not(.focused, .failing, .disabled):has(.field:hover) {
+  --_label: token(outlined-text-field.hover.label-text.color);
+  --_outline: token(outlined-text-field.hover.outline.color);
+}
+
+:host([baseline][variant='outlined']) .focused {
+  --_outline: token(outlined-text-field.focus.outline.color);
+  --_outline-width: token(outlined-text-field.focus.outline.width);
+}
+
+:host([baseline][variant='outlined']) .failing {
+  --_container: transparent;
+  --_outline: token(outlined-text-field.error.outline.color);
+}
+
+:host([baseline][variant='outlined']) .failing:not(.focused):has(.field:hover) {
+  --_outline: token(outlined-text-field.error.hover.outline.color);
+}
+
+:host([baseline][variant='outlined']) .disabled {
+  --_container: transparent;
+  --_outline: token-mix(
+    outlined-text-field.disabled.outline.color,
+    outlined-text-field.disabled.outline.opacity
+  );
+}
+
+@media (forced-colors: active) {
+  .outline {
+    border-width: max(1px, var(--_outline-width));
+    border-color: CanvasText;
+  }
+
+  .focused .outline {
+    border-width: 2px;
+    border-color: Highlight;
+  }
+
+  .indicator {
+    display: none !important;
+  }
+
+  .disabled .outline {
+    border-color: GrayText;
+  }
+
+  .disabled :is(.field, .label, .leading, .trailing, .affix),
+  .disabled .control::placeholder,
+  .disabled .below {
+    color: GrayText;
+  }
+}

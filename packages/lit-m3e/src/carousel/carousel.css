@@ -1,0 +1,156 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+
+:host(:state(vertical)) {
+  block-size: 100%;
+}
+
+.scroller {
+  flex: 1 1 calc(var(--m3e-carousel-item-height, 205px) + 16px);
+  min-block-size: 0;
+  display: grid;
+  overflow: auto hidden;
+  overscroll-behavior-inline: contain;
+  scroll-padding-inline: 16px;
+  scrollbar-width: none;
+  outline: none;
+}
+
+.scroller::-webkit-scrollbar {
+  display: none;
+}
+
+:host(:state(vertical)) .scroller {
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scroll-padding: 0;
+}
+
+.scroller.dragged {
+  cursor: grabbing;
+}
+
+.stage {
+  display: flex;
+  gap: 8px;
+  inline-size: max-content;
+  min-inline-size: 100%;
+  padding: 8px 16px;
+}
+
+:host([centered]) .stage {
+  justify-content: center;
+}
+
+:host(:state(vertical)) .stage {
+  flex-direction: column;
+  gap: 16px;
+  inline-size: auto;
+  padding: 0;
+}
+
+.track {
+  display: none;
+}
+
+/* Items that keep their size: the browser moves them --------------------------------------------- */
+
+.scroller.snap:not(.masked) {
+  scroll-snap-type: x mandatory;
+}
+
+:host(:state(vertical)) .scroller.snap:not(.masked) {
+  scroll-snap-type: y mandatory;
+}
+
+.scroller:not(.masked) ::slotted(*) {
+  scroll-snap-align: start;
+}
+
+:host([centered]) .scroller:not(.masked) ::slotted(*) {
+  scroll-snap-align: center;
+}
+
+/*
+ * Items that change their size. The stage stays in view, and the track behind it is what scrolls.
+ * So the items only move when they are drawn, and never apart from their masks.
+ */
+.scroller.masked {
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0;
+}
+
+:host(:state(vertical)) .scroller.masked {
+  scroll-snap-type: y mandatory;
+}
+
+.masked > * {
+  grid-area: 1 / 1;
+}
+
+.masked > .stage {
+  position: sticky;
+  inset-inline-start: 16px;
+  justify-self: start;
+  display: block;
+  inline-size: calc(var(--_extent) - 32px);
+  min-inline-size: 0;
+  margin-block: 8px;
+  margin-inline-start: 16px;
+  padding: 0;
+  /* Items go over the edge where the large ones start. Focus rings need some room. */
+  clip-path: inset(-8px -6px);
+}
+
+:host(:state(vertical)) .masked > .stage {
+  inset: 0 auto auto;
+  align-self: start;
+  justify-self: stretch;
+  inline-size: auto;
+  block-size: var(--_extent);
+  margin: 0;
+  clip-path: none;
+}
+
+.masked > .track {
+  display: flex;
+  pointer-events: none;
+}
+
+:host(:state(vertical)) .masked > .track {
+  flex-direction: column;
+}
+
+.track > i {
+  flex: none;
+  inline-size: var(--_pitch);
+  scroll-snap-align: start;
+}
+
+:host(:state(vertical)) .track > i {
+  inline-size: auto;
+  block-size: var(--_pitch);
+}
+
+.track > i:last-child {
+  inline-size: var(--_extent);
+}
+
+:host(:state(vertical)) .track > i:last-child {
+  inline-size: auto;
+  block-size: var(--_extent);
+}
+
+/* One flick, one item. */
+.single .track > i,
+.single:not(.masked) ::slotted(*) {
+  scroll-snap-stop: always;
+}
+
+/* While the carousel scrolls on its own. */
+.scroller.free {
+  scroll-snap-type: none !important;
+}

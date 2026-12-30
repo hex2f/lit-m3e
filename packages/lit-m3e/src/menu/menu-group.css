@@ -1,0 +1,99 @@
+/*
+ * With a gap, the group is a container of its own. The shadow lies below the containers of all
+ * groups (z-index in the stacking context of the menu), so that it only shows in the gap.
+ */
+:host {
+  --_start: var(--_menu-group-corner);
+  --_end: var(--_menu-group-corner);
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  padding-block: var(--_menu-padding) !important;
+}
+
+:host(:first-of-type) {
+  --_start: var(--_menu-corner);
+}
+
+:host(:last-of-type) {
+  --_end: var(--_menu-corner);
+}
+
+:host::before,
+:host::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: var(--_start) var(--_start) var(--_end) var(--_end);
+  background-color: var(--_menu-container);
+  transition: border-radius token(sys.motion.spring.fast.spatial);
+}
+
+:host::before {
+  z-index: -2;
+  box-shadow: var(--_menu-shadow);
+}
+
+/* Without a gap, a line. */
+.divider {
+  display: none;
+  block-size: 1px;
+  margin-block: var(--_menu-divider-space);
+  margin-inline: var(--_menu-divider-inset);
+  background-color: var(--_menu-divider);
+}
+
+:host(:state(divided)) {
+  padding-block: 0 !important;
+}
+
+:host(:state(divided))::before,
+:host(:state(divided))::after {
+  content: none;
+}
+
+:host(:state(divided):not(:nth-child(1 of :not([hidden])))) .divider {
+  display: block;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-block-size: 32px;
+  /* From the design kit: 6px above the text, none below. */
+  padding-block-start: 6px;
+  padding-inline: calc(var(--_menu-item-inset) + var(--_menu-item-padding));
+  color: var(--_menu-section);
+  typescale: token(menus.menu-item.label-text);
+}
+
+::slotted(m3e-divider),
+::slotted(hr) {
+  flex: none;
+  margin-block: var(--_menu-divider-space) !important;
+  margin-inline: var(--_menu-divider-inset) !important;
+}
+
+::slotted(hr) {
+  block-size: 1px !important;
+  border: 0 !important;
+  background-color: var(--_menu-divider);
+}
+
+::slotted(m3e-divider) {
+  --md-comp-divider-color: var(--_menu-divider);
+}
+
+@media (forced-colors: active) {
+  :host::after {
+    border: 1px solid CanvasText;
+  }
+
+  .divider {
+    background-color: CanvasText;
+  }
+}

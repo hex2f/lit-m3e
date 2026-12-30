@@ -1,0 +1,40 @@
+/* All segments are as wide as the widest. The outlines of neighbours lie on top of each other. */
+:host {
+  --_segment-height: token(outlined-segmented-button.container.height);
+
+  display: inline-grid;
+  grid-auto-columns: minmax(48px, 1fr);
+  grid-auto-flow: column;
+  max-inline-size: 100%;
+  padding-inline-start: 1px !important;
+  vertical-align: middle;
+}
+
+:host([density='-1']) {
+  --_segment-height: 36px;
+}
+
+:host([density='-2']) {
+  --_segment-height: 32px;
+}
+
+:host([density='-3']) {
+  --_segment-height: 28px;
+}
+
+::slotted(*) {
+  margin-inline-start: -1px !important;
+}
+
+/* The focus ring is not covered by the next segment. */
+::slotted(:focus-within) {
+  z-index: 1;
+}
+
+::slotted(:nth-child(1 of :not([hidden], [data-leaving]))) {
+  --_segment-start: token(sys.shape.corner.full);
+}
+
+::slotted(:nth-last-child(1 of :not([hidden], [data-leaving]))) {
+  --_segment-end: token(sys.shape.corner.full);
+}

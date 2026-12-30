@@ -1,0 +1,491 @@
+/*
+ * One item for all containers. The container writes its layout into the `layout` attribute, as
+ * words: `bar`, `rail` or `drawer`, and how the item looks there.
+ *
+ *   (nothing)  icon with the label below, in the flexible bar and the collapsed rail
+ *   wide       icon and label side by side in one indicator
+ *   tall       the baseline bar
+ *   narrow     the narrow rail
+ *   unlabelled the collapsed rail without labels
+ *   fill       the indicator is as wide as the container, not as the content
+ *
+ * The parts are always the same, and all of the layout is in here. So the layout changes at once,
+ * and morph.ts can move every part from where it was.
+ */
+:host {
+  --_pill-width: token(nav-bar.item.vertical.active-indicator.width);
+  --_pill-height: token(nav-bar.item.vertical.active-indicator.height);
+  --_space: token(nav-bar.item.vertical.container.between-space);
+  --_gap: token(nav-bar.item.vertical.active-indicator.icon-label-space);
+
+  --_indicator: token(nav-bar.item.active.indicator.color);
+  --_icon: token(nav-bar.item.inactive.icon.color);
+  --_label: token(nav-bar.item.inactive.label-text.color);
+  --_active-icon: token(nav-bar.item.active.icon.color);
+  --_active-label: token(nav-bar.item.active.label-text.color);
+  --_state-layer: token(nav-bar.item.inactive.hovered.state-layer.color);
+
+  display: flex;
+  min-inline-size: 0;
+}
+
+.link {
+  position: relative;
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  justify-items: center;
+  align-content: center;
+  row-gap: var(--_gap);
+  min-inline-size: 0;
+  padding-block: var(--_space);
+  border-radius: 15px;
+  outline: 0 solid token(sys.color.secondary);
+  color: var(--_label);
+  text-decoration: none;
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+:host([selected]) {
+  --_icon: var(--_active-icon);
+  --_label: var(--_active-label);
+}
+
+/* The place of the indicator in the layout. What moves is inside of it. */
+.pill {
+  position: relative;
+  grid-area: 1 / 1;
+  inline-size: var(--_pill-width);
+  block-size: var(--_pill-height);
+}
+
+.shape,
+.surface,
+.indicator {
+  position: absolute;
+  inset: 0;
+}
+
+.surface,
+.indicator {
+  border-radius: token(nav-bar.item.active-indicator.shape);
+}
+
+.indicator {
+  inset-inline: 50%;
+  background-color: var(--_indicator);
+  opacity: 0;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+:host([selected]) .indicator {
+  inset-inline: 0;
+  opacity: 1;
+}
+
+.glyph {
+  position: relative;
+  grid-area: 1 / 1;
+  place-self: center;
+  display: grid;
+  inline-size: token(nav-bar.item.icon.size);
+  block-size: token(nav-bar.item.icon.size);
+  color: var(--_icon);
+  transition: color token(sys.motion.spring.fast.effects);
+}
+
+.plain .glyph {
+  display: none;
+}
+
+/* Icons are styled through their slot, so that they keep their own transitions. */
+slot[name] {
+  --m3e-icon-size: token(nav-bar.item.icon.size);
+}
+
+::slotted(svg),
+::slotted(img) {
+  inline-size: token(nav-bar.item.icon.size);
+  block-size: token(nav-bar.item.icon.size);
+}
+
+:host([selected]) slot[name] {
+  --m3e-icon-fill: 1;
+}
+
+.label {
+  position: relative; /* Above the indicator. */
+  grid-row: 2;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  typescale: token(nav-bar.item.vertical.label-text.font);
+}
+
+.text {
+  display: block;
+  text-align: center;
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+/* What screen readers say for the badge, after the label. */
+.spoken {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The label at its old place, while it fades. See morph.ts. */
+.ghost {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.end {
+  display: none;
+}
+
+/* The ring may lie outside of the item. Its neighbours do not cover it. */
+:host(:focus-within) {
+  z-index: 1;
+}
+
+/* Focus: around the whole item where the label is outside of the indicator. */
+:host(:focus-visible) .link,
+.link:focus-visible {
+  outline-width: token(sys.state.focus-indicator.thickness);
+  outline-offset: token(sys.state.focus-indicator.inner-offset);
+}
+
+:host(:focus-visible) .surface {
+  outline-width: 0;
+}
+
+.link:focus-visible .surface::before {
+  opacity: token(sys.state.focus.state-layer-opacity);
+}
+
+:host([layout~='wide']) .link {
+  outline-width: 0;
+}
+
+:host([layout~='wide']:focus-visible) .surface,
+:host([layout~='wide']) .link:focus-visible .surface {
+  outline-width: token(sys.state.focus-indicator.thickness);
+  outline-offset: var(--_focus-offset, token(sys.state.focus-indicator.outer-offset));
+}
+
+:host(:disabled),
+:host([soft-disabled]) {
+  --_icon: token-mix(sys.color.on-surface, 0.38);
+  --_label: token-mix(sys.color.on-surface, 0.38);
+}
+
+/*
+ * Icon and label side by side. The indicator goes around both, so the label has the colour of what
+ * lies on it, as in the pictures and in the kit. Tokens have the one of a label below it.
+ */
+:host([layout~='wide']) {
+  --_active-label: token(sys.color.on-secondary-container);
+  --_pill-width: 100%;
+  --_pill-height: token(nav-bar.item.horizontal.active-indicator.height);
+  --_leading: token(nav-bar.item.horizontal.active-indicator.leading-space);
+  --_trailing: token(nav-bar.item.horizontal.active-indicator.trailing-space);
+  --_gap: token(nav-bar.item.horizontal.active-indicator.icon-label-space);
+  --_space: 4px;
+}
+
+:host([layout~='wide']) .link {
+  grid-template-columns: auto auto;
+  grid-template-rows: auto;
+  justify-content: center;
+  justify-items: stretch;
+  align-items: center;
+  row-gap: 0;
+}
+
+:host([layout~='wide']) .pill {
+  grid-area: 1 / 1 / auto / -1;
+  block-size: 100%;
+  min-block-size: var(--_pill-height);
+}
+
+:host([layout~='wide']) .glyph {
+  margin-inline-start: var(--_leading);
+}
+
+:host([layout~='wide']) .label {
+  grid-area: 1 / 2;
+  display: flex;
+  align-items: center;
+  margin-inline: var(--_gap) var(--_trailing);
+  /* For more than one line, and for large text. */
+  padding-block: 8px;
+  typescale: token(nav-bar.item.horizontal.label-text.font);
+}
+
+:host([layout~='wide']) .plain .label {
+  grid-area: 1 / 1 / auto / -1;
+  margin-inline-start: var(--_leading);
+}
+
+:host([layout~='wide']) .text {
+  text-align: start;
+}
+
+/*
+ * The badge is on the icon, and ends where the label starts if it has one character. The label makes
+ * room for more of them: the copy at its end is as wide, so it stands in for the badge.
+ */
+:host([layout~='bar'][layout~='wide']) .end {
+  display: flex;
+  order: -1;
+  visibility: hidden;
+  margin-inline-start: calc(-1 * token(badge.large.size));
+}
+
+/* Baseline bar: 80px, a wider indicator and a bold label. */
+:host([layout~='tall']) {
+  --_pill-width: token(navigation-bar.active-indicator.width);
+  --_pill-height: token(navigation-bar.active-indicator.height);
+  --_indicator: token(navigation-bar.active-indicator.color);
+  --_icon: token(navigation-bar.inactive.icon.color);
+  --_label: token(navigation-bar.inactive.label-text.color);
+  --_active-icon: token(navigation-bar.active.icon.color);
+  --_active-label: token(navigation-bar.active.label-text.color);
+  --_state-layer: token(navigation-bar.inactive.hover.state-layer.color);
+}
+
+:host([layout~='tall'][selected]) {
+  --_icon: var(--_active-icon);
+  --_label: var(--_active-label);
+}
+
+:host([layout~='tall']) .link {
+  align-content: start;
+  padding-block: 12px 16px;
+}
+
+:host([layout~='tall'][selected]) .label {
+  font-weight: token(navigation-bar.active.label-text.weight);
+}
+
+@media (hover: hover) {
+  :host([layout~='tall']:not([selected]):hover) {
+    --_icon: token(navigation-bar.inactive.hover.icon.color);
+    --_label: token(navigation-bar.inactive.hover.label-text.color);
+  }
+}
+
+/* Rail */
+:host([layout~='rail']) {
+  --_pill-width: token(nav-rail.item.vertical.active-indicator.width);
+  --_pill-height: token(nav-rail.item.vertical.active-indicator.height);
+  --_space: token(nav-rail.item.container.vertical-space);
+  --_gap: token(nav-rail.item.vertical.icon-label-space);
+  --_indicator: token(nav-rail.item.active.indicator.color);
+  --_icon: token(nav-rail.item.inactive.icon.color);
+  --_label: token(nav-rail.item.inactive.label-text.color);
+  --_active-icon: token(nav-rail.item.active.icon.color);
+  --_active-label: token(nav-rail.item.active.label-text.color);
+  --_state-layer: token(nav-rail.item.inactive.hovered.state-layer.color);
+
+  min-block-size: token(nav-rail.item.container.height);
+}
+
+:host([layout~='rail'][selected]) {
+  --_icon: var(--_active-icon);
+  --_label: var(--_active-label);
+}
+
+:host([layout~='rail']) .label {
+  typescale: token(nav-rail.item.vertical.label-text.font);
+}
+
+:host([layout~='narrow']) {
+  --_space: 2px;
+
+  min-block-size: token(nav-rail.item.short.container.height);
+}
+
+/* Without labels the indicator is a circle. The label stays for screen readers. */
+:host([layout~='unlabelled']) {
+  --_pill-width: token(navigation-rail.no-label.active-indicator.height);
+  --_pill-height: token(navigation-rail.no-label.active-indicator.height);
+  --_space: 4px;
+}
+
+:host([layout~='unlabelled']) .link {
+  row-gap: 0;
+}
+
+:host([layout~='unlabelled']) .label {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+:host([layout~='rail'][layout~='wide']) {
+  --_active-label: token(sys.color.on-secondary-container);
+  --_pill-width: 100%;
+  --_pill-height: token(nav-rail.item.horizontal.active-indicator.height);
+  --_leading: token(nav-rail.item.active-indicator.leading-space);
+  --_trailing: token(nav-rail.item.active-indicator.trailing-space);
+  --_gap: token(nav-rail.item.horizontal.icon-label-space);
+  --_space: 0px;
+
+  min-block-size: 0;
+}
+
+/* The target is as wide as the rail, also where the indicator is not. */
+:host([layout~='rail'][layout~='wide']) .link {
+  justify-content: start;
+  padding-inline: token(nav-rail.expanded.vertical.trailing-space);
+}
+
+:host([layout~='rail'][layout~='wide']) .label {
+  typescale: token(nav-rail.item.horizontal.label-text.font);
+}
+
+:host([layout~='wide'][layout~='fill']) .link {
+  grid-template-columns: auto minmax(0, 1fr);
+}
+
+.glyph .large {
+  transition:
+    opacity token(sys.motion.spring.fast.effects),
+    visibility token(sys.motion.spring.fast.effects);
+}
+
+/*
+ * A large badge is next to the label in an expanded rail, as in the kit and the text of the
+ * guidelines. Some of their pictures leave it on the icon.
+ */
+:host([layout~='rail'][layout~='wide']) .glyph .large,
+:host([layout~='drawer']) .glyph .large {
+  visibility: hidden;
+  opacity: 0;
+}
+
+:host([layout~='rail'][layout~='wide']) .end {
+  display: flex;
+  margin-inline-start: token(nav-rail.item.active-indicator.icon-label-space);
+}
+
+.count {
+  display: none;
+}
+
+/* Drawer */
+:host([layout~='drawer']) {
+  --_space: 0px;
+  --_pill-height: token(navigation-drawer.active-indicator.height);
+  --_leading: 16px;
+  --_trailing: 24px;
+  --_gap: 12px;
+  --_indicator: token(navigation-drawer.active-indicator.color);
+  --_icon: token(navigation-drawer.inactive.icon.color);
+  --_label: token(navigation-drawer.inactive.label-text.color);
+  --_active-icon: token(navigation-drawer.active.icon.color);
+  --_active-label: token(navigation-drawer.active.label-text.color);
+  --_state-layer: token(navigation-drawer.inactive.hover.state-layer.color);
+  --_focus-offset: token(navigation-drawer.focus.indicator.outline.offset);
+}
+
+@media (hover: hover) {
+  :host([layout~='drawer']:hover) {
+    --_icon: token(navigation-drawer.inactive.hover.icon.color);
+    --_label: token(navigation-drawer.inactive.hover.label-text.color);
+  }
+}
+
+:host([layout~='drawer']:focus-visible),
+:host([layout~='drawer']:state(pressed)) {
+  --_icon: token(navigation-drawer.inactive.focus.icon.color);
+  --_label: token(navigation-drawer.inactive.focus.label-text.color);
+}
+
+:host([layout~='drawer']:state(pressed)) {
+  --_state-layer: token(navigation-drawer.inactive.pressed.state-layer.color);
+}
+
+:host([layout~='drawer'][selected]) {
+  --_icon: var(--_active-icon);
+  --_label: var(--_active-label);
+  --_state-layer: token(navigation-drawer.active.hover.state-layer.color);
+}
+
+:host([layout~='drawer']) .indicator {
+  inset: 0;
+}
+
+:host([layout~='drawer']) .label {
+  typescale: token(navigation-drawer.label-text);
+}
+
+:host([layout~='drawer']) .plain .label {
+  margin-inline-start: 24px;
+}
+
+:host([layout~='drawer'][selected]) .label {
+  font-weight: token(navigation-drawer.active.label-text.weight);
+}
+
+:host([layout~='drawer']) .text {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+:host([layout~='drawer']) .end {
+  display: flex;
+  margin-inline-start: 12px;
+}
+
+:host([layout~='drawer']) .end m3e-badge {
+  display: none;
+}
+
+:host([layout~='drawer']) .count {
+  display: block;
+}
+
+/* As in the badge, which has no text for checkers either. */
+.count::before {
+  content: attr(data-text);
+}
+
+@media (forced-colors: active) {
+  :host([selected][layout]) {
+    --_indicator: Highlight;
+    --_icon: HighlightText;
+  }
+
+  :host([selected][layout~='wide']) {
+    --_label: HighlightText;
+  }
+
+  .indicator,
+  :host([selected]) .glyph,
+  :host([selected][layout~='wide']) .label {
+    forced-color-adjust: none;
+  }
+
+  .link {
+    outline-color: Highlight;
+  }
+
+  :host(:is(:disabled, [soft-disabled])[layout]) {
+    --_icon: GrayText;
+    --_label: GrayText;
+  }
+}

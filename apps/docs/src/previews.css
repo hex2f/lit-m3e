@@ -1,0 +1,196 @@
+/* The overview of all components, and what the previews draw by hand. */
+.page.overview {
+  max-inline-size: 1240px;
+
+  & section {
+    margin-block-end: 64px;
+  }
+
+  & h2 {
+    margin-block-end: 20px;
+  }
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: 12px;
+
+  & m3e-card::part(surface) {
+    border-radius: 28px;
+    background-color: var(--md-sys-color-surface-container-low);
+  }
+
+  & .preview {
+    block-size: 208px;
+    border-radius: 20px;
+    background: var(--md-sys-color-surface-container-high);
+
+    & > div {
+      zoom: 0.85;
+      opacity: 0;
+      scale: 0.96;
+      transition:
+        opacity var(--md-sys-motion-spring-default-effects),
+        scale var(--md-sys-motion-spring-default-spatial);
+    }
+
+    &[data-ready] > div {
+      opacity: 1;
+      scale: 1;
+    }
+  }
+
+  & docs-preview {
+    display: block;
+    padding: 8px 8px 0;
+  }
+}
+
+.card-text {
+  display: grid;
+  gap: 4px;
+  padding: 16px 20px 20px;
+
+  & h3 {
+    font: var(--md-sys-typescale-emphasized-title-medium);
+  }
+
+  & p {
+    color: var(--md-sys-color-on-surface-variant);
+    font: var(--md-sys-typescale-body-medium);
+    text-wrap: pretty;
+  }
+}
+
+.mock {
+  box-sizing: border-box;
+  display: grid;
+  background: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-on-surface);
+  box-shadow: var(--md-sys-elevation-level1);
+
+  & .handle {
+    inline-size: 32px;
+    block-size: 4px;
+    margin-inline: auto;
+    border-radius: 2px;
+    background: var(--md-sys-color-outline);
+  }
+
+  & .option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 4px;
+    font: var(--md-sys-typescale-label-large);
+
+    &[data-on] {
+      border-radius: 12px;
+      background: var(--md-sys-color-tertiary-container);
+      color: var(--md-sys-color-on-tertiary-container);
+    }
+
+    &.pill[data-on] {
+      border-radius: 24px;
+      background: var(--md-sys-color-secondary-container);
+      color: var(--md-sys-color-on-secondary-container);
+    }
+  }
+
+  & .day {
+    display: grid;
+    place-items: center;
+    box-sizing: border-box;
+    inline-size: 24px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    font: var(--md-sys-typescale-body-small);
+
+    &[data-today] {
+      border: 1px solid var(--md-sys-color-primary);
+    }
+
+    &[data-on] {
+      background: var(--md-sys-color-primary);
+      color: var(--md-sys-color-on-primary);
+    }
+  }
+}
+
+.text-line {
+  block-size: 8px;
+  border-radius: 4px;
+  background: var(--md-sys-color-outline-variant);
+}
+
+.screen {
+  position: relative;
+  inline-size: 240px;
+  block-size: 170px;
+  overflow: clip;
+  border-radius: 20px;
+  background: var(--md-sys-color-surface-dim);
+}
+
+.fab-item,
+.fab-close {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  block-size: 48px;
+  padding-inline: 20px;
+  border-radius: 24px;
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  font: var(--md-sys-typescale-title-medium);
+}
+
+.fab-close {
+  inline-size: 48px;
+  padding: 0;
+  justify-content: center;
+  background: var(--md-sys-color-primary);
+  color: var(--md-sys-color-on-primary);
+}
+
+.mock-snackbar {
+  display: flex;
+  justify-content: space-between;
+  box-sizing: border-box;
+  inline-size: 280px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: var(--md-sys-color-inverse-surface);
+  color: var(--md-sys-color-inverse-on-surface);
+  font: var(--md-sys-typescale-body-medium);
+
+  & > :last-child {
+    color: var(--md-sys-color-inverse-primary);
+    font: var(--md-sys-typescale-label-large);
+  }
+}
+
+.mock-tooltip {
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--md-sys-color-inverse-surface);
+  color: var(--md-sys-color-inverse-on-surface);
+  font: var(--md-sys-typescale-body-small);
+}
+
+.mock-time {
+  font: var(--md-sys-typescale-display-medium);
+
+  & > span {
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: var(--md-sys-color-surface-container-highest);
+
+    &[data-on] {
+      background: var(--md-sys-color-primary-container);
+      color: var(--md-sys-color-on-primary-container);
+    }
+  }
+}

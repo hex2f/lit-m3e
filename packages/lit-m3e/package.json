@@ -1,0 +1,125 @@
+{
+  "name": "lit-m3e",
+  "version": "0.1.0",
+  "description": "Material 3 Expressive web components, built with Lit",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://m3e.leah.dog",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hex2f/lit-m3e.git",
+    "directory": "packages/lit-m3e"
+  },
+  "keywords": [
+    "material",
+    "material 3",
+    "material you",
+    "m3",
+    "expressive",
+    "web components",
+    "custom elements",
+    "lit"
+  ],
+  "sideEffects": [
+    "./dist/*/*.js",
+    "./dist/index.js",
+    "./src/*/*.ts",
+    "./src/index.ts",
+    "*.css"
+  ],
+  "files": [
+    "dist",
+    "styles",
+    "custom-elements.json",
+    "THIRD-PARTY-LICENSES.txt"
+  ],
+  "customElements": "custom-elements.json",
+  "exports": {
+    ".": {
+      "@lit-m3e/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./*.css": "./styles/*.css",
+    "./custom-elements.json": "./custom-elements.json",
+    "./package.json": "./package.json",
+    "./react": {
+      "types": "./dist/frameworks/react/index.d.ts",
+      "default": "./dist/frameworks/react/index.js"
+    },
+    "./react/*": {
+      "types": "./dist/frameworks/react/*.d.ts",
+      "default": "./dist/frameworks/react/*.js"
+    },
+    "./jsx": {
+      "types": "./dist/frameworks/jsx.d.ts",
+      "default": "./dist/frameworks/jsx.js"
+    },
+    "./svelte": {
+      "types": "./dist/frameworks/svelte.d.ts",
+      "default": "./dist/frameworks/svelte.js"
+    },
+    "./vue": {
+      "types": "./dist/frameworks/vue.d.ts",
+      "default": "./dist/frameworks/vue.js"
+    },
+    "./*": {
+      "@lit-m3e/source": "./src/*/*.ts",
+      "types": "./dist/*/*.d.ts",
+      "default": "./dist/*/*.js"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:theme": "node scripts/build-theme.mjs",
+    "build:icons": "node scripts/build-icons.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "build:index": "node scripts/build-index.mjs",
+    "test:ssr": "node --test test/ssr.mjs test/hydration.mjs",
+    "size": "node scripts/size.mjs"
+  },
+  "peerDependencies": {
+    "@types/react": ">=19",
+    "react": ">=19",
+    "svelte": ">=5",
+    "vue": ">=3.5"
+  },
+  "peerDependenciesMeta": {
+    "@types/react": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    },
+    "svelte": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "lit": "^3.3.3"
+  },
+  "devDependencies": {
+    "@custom-elements-manifest/analyzer": "^0.11.0",
+    "@fontsource-variable/roboto": "^5.3.0",
+    "@lit-labs/ssr": "^4.1.0",
+    "@lit-labs/ssr-client": "^1.1.8",
+    "@material/material-color-utilities": "^0.4.0",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitest/browser-playwright": "^5.1.2",
+    "axe-core": "^4.14.1",
+    "lightningcss": "^1.33.0",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "rolldown": "^1.5.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

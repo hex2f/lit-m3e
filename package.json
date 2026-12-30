@@ -1,0 +1,25 @@
+{
+  "name": "lit-m3e-monorepo",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.5.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "dev": "bun run --filter @lit-m3e/docs dev",
+    "build": "bun run build:lib && bun run --filter './apps/*' --filter './examples/*' build",
+    "build:lib": "bun run --filter lit-m3e build",
+    "test": "bun run --filter lit-m3e test",
+    "typecheck": "bun run --filter '*' typecheck",
+    "lint": "oxlint packages apps examples",
+    "format": "prettier --write \"{packages,apps,examples}/**/*.{ts,tsx,css,js,mjs,json,md}\"",
+    "format:check": "prettier --check \"{packages,apps,examples}/**/*.{ts,tsx,css,js,mjs,json,md}\""
+  },
+  "devDependencies": {
+    "oxlint": "^1.99.0",
+    "prettier": "^3.10.3"
+  }
+}

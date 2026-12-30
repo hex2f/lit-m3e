@@ -1,0 +1,36 @@
+/* Shared by every element. */
+:host {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/*
+ * The ring is on the visible part. Many pages have a rule like `:focus-visible { outline: … }` for
+ * everything, and would put a second one around the box. Only `!important` wins over them here.
+ */
+:host(:focus) {
+  outline: none !important;
+}
+
+:host([hidden]),
+[hidden] {
+  display: none !important;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Icons that a component draws on its own. */
+.icon {
+  flex: none;
+  inline-size: var(--m3e-icon-size, 24px);
+  block-size: var(--m3e-icon-size, 24px);
+}
+
+/* Asked of the host: WebKit does not match :dir() on all elements inside of a shadow root. */
+:host(:dir(rtl)) .icon.mirror {
+  scale: -1 1;
+}

@@ -1,0 +1,82 @@
+/*
+ * Container of a picker. The picker sets these on the element:
+ *
+ *   --_container, --_shape, --_elevation
+ *   --_reference  dialogs only: the height that is centred. A dialog that then grows or shrinks
+ *                 keeps its top in place. Without it, the dialog is always in the middle.
+ *
+ * The content can use --_window-inline and --_window-block, the size of the window. In WebKit an
+ * element that appears after the window has changed still gets the old size from 100vw and 100dvh.
+ */
+.container {
+  position: relative;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  max-block-size: 100%;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  border-radius: var(--_shape);
+  background-color: var(--_container);
+  box-shadow: var(--_elevation);
+  color: token(sys.color.on-surface);
+}
+
+/*
+ * With too little room for all of it, the popup becomes lower and the container scrolls. The
+ * script sets --_room to what is free on one side of the field. If that is not enough, the popup
+ * covers the field.
+ */
+.popup[data-placement] {
+  max-block-size: var(--_room);
+  position-try-fallbacks:
+    flip-block,
+    flip-inline,
+    flip-block flip-inline,
+    --m3e-picker-over;
+}
+
+@position-try --m3e-picker-over {
+  position-area: span-all span-self-inline-end;
+  align-self: center;
+  margin-block: 8px;
+}
+
+.popup:popover-open {
+  display: flex;
+  flex-direction: column;
+}
+
+:host([blocking]) .container {
+  position: absolute;
+  inset: 0;
+  block-size: fit-content;
+  max-inline-size: calc(100% - 2 * var(--_margin-inline, var(--_margin, 16px)));
+  max-block-size: calc(100% - 2 * var(--_margin, 16px));
+  margin: auto;
+  /* Into the full window and back. */
+  transition:
+    inset-block-start token(sys.motion.spring.default.spatial),
+    max-inline-size token(sys.motion.spring.default.spatial),
+    max-block-size token(sys.motion.spring.default.spatial),
+    border-radius token(sys.motion.spring.default.effects),
+    box-shadow token(sys.motion.spring.default.effects);
+}
+
+:host([blocking][data-top]) .container {
+  --_top: max(16px, (100% - var(--_reference)) / 2);
+  inset-block: var(--_top) auto;
+  max-block-size: calc(100% - var(--_top) - 16px);
+}
+
+:host([blocking][data-full]) .container {
+  inset-block: 0 auto;
+  max-inline-size: 100%;
+  max-block-size: 100%;
+}
+
+@media (forced-colors: active) {
+  .container {
+    border: 1px solid CanvasText;
+  }
+}

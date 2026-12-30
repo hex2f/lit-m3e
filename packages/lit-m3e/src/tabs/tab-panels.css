@@ -1,0 +1,28 @@
+:host {
+  position: relative;
+  display: flow-root;
+}
+
+:host([swipe]) {
+  touch-action: pan-y;
+}
+
+:host(:state(moving)) {
+  overflow: clip;
+}
+
+::slotted([hidden]) {
+  display: none !important;
+}
+
+/* The active panel decides about the height, also while others are on their way. */
+::slotted([data-leaving]) {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: 0;
+}
+
+::slotted(:focus-visible) {
+  outline: token(sys.state.focus-indicator.thickness) solid token(sys.color.secondary);
+  outline-offset: token(sys.state.focus-indicator.inner-offset);
+}

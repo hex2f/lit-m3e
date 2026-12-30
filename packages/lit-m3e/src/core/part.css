@@ -1,0 +1,100 @@
+/*
+ * A control inside of a bigger element, with state layer, ripple and focus ring. See parts.ts.
+ *
+ *   .part          the visible surface
+ *   .target        optional: the larger area around it, which takes the focus and the pointer
+ *   --_state-layer colour of the state layer, default: the content
+ */
+.part {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  outline: 0 solid token(sys.color.secondary);
+  outline-offset: 0;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+:where(button.part) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.target {
+  outline: none;
+  cursor: pointer;
+}
+
+.part::before,
+.part::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  background: var(--_state-layer, currentColor);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.part::before {
+  inset: 0;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+.part::after {
+  inset-block-start: calc(50% - var(--_ripple, 0px) / 2);
+  left: calc(50% - var(--_ripple, 0px) / 2);
+  inline-size: var(--_ripple, 0);
+  block-size: var(--_ripple, 0);
+  border-radius: 50%;
+}
+
+@media (hover: hover) {
+  .part:hover::before,
+  .target:hover .part::before {
+    opacity: token(sys.state.hover.state-layer-opacity);
+  }
+}
+
+.part:focus-visible::before,
+.target:focus-visible .part::before {
+  opacity: token(sys.state.focus.state-layer-opacity);
+}
+
+.part:focus-visible,
+.target:focus-visible .part {
+  outline-width: token(sys.state.focus-indicator.thickness);
+  outline-offset: token(sys.state.focus-indicator.outer-offset);
+  /* A transition would replace the ones of the component. */
+  animation: focus-ring token(sys.motion.spring.fast.spatial);
+}
+
+@keyframes focus-ring {
+  from {
+    outline-offset: 0;
+  }
+}
+
+.part:disabled,
+.target:disabled,
+[aria-disabled='true'] {
+  cursor: default;
+}
+
+.part:disabled::before,
+.target:disabled .part::before,
+.part[aria-disabled='true']::before,
+[aria-disabled='true'] .part::before {
+  display: none;
+}
+
+@media (forced-colors: active) {
+  .part {
+    outline-color: Highlight;
+  }
+}

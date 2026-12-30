@@ -1,0 +1,184 @@
+/*
+ * Two buttons with corners, paddings and an icon size of their own. Those private properties of
+ * m3e-button are set here. Everything else is a button.
+ */
+:host {
+  --_outer: calc(token(split-button.small.container.height) / 2);
+  --_inner: token(split-button.small.inner-corner.corner-size);
+  --_inner-hovered: token(split-button.small.inner-corner.hovered.corner-size);
+  --_inner-pressed: token(split-button.small.inner-corner.pressed.corner-size);
+  --_leading-padding: token(split-button.small.leading-button.leading-space)
+    token(split-button.small.leading-button.trailing-space);
+  --_trailing-padding: token(split-button.small.trailing-button.leading-space)
+    token(split-button.small.trailing-button.trailing-space);
+  --_chevron: token(split-button.small.trailing-button.icon.size);
+  /* How far the closed chevron is off the centre, towards the leading button. No token has it. */
+  --_offset: 1px;
+
+  display: inline-flex;
+  vertical-align: middle;
+  gap: token(split-button.small.between-space);
+}
+
+:host([size='xs']) {
+  --_outer: calc(token(split-button.xsmall.container.height) / 2);
+  --_inner: token(split-button.xsmall.inner-corner.corner-size);
+  --_inner-hovered: token(split-button.xsmall.inner-corner.hovered.corner-size);
+  --_inner-pressed: token(split-button.xsmall.inner-corner.pressed.corner-size);
+  --_leading-padding: token(split-button.xsmall.leading-button.leading-space)
+    token(split-button.xsmall.leading-button.trailing-space);
+  --_trailing-padding: token(split-button.xsmall.trailing-button.leading-space)
+    token(split-button.xsmall.trailing-button.trailing-space);
+  --_chevron: token(split-button.xsmall.trailing-button.icon.size);
+}
+
+:host([size='m']) {
+  --_outer: calc(token(split-button.medium.container.height) / 2);
+  --_inner: token(split-button.medium.inner-corner.corner-size);
+  --_inner-hovered: token(split-button.medium.inner-corner.hovered.corner-size);
+  --_inner-pressed: token(split-button.medium.inner-corner.pressed.corner-size);
+  --_leading-padding: token(split-button.medium.leading-button.leading-space)
+    token(split-button.medium.leading-button.trailing-space);
+  --_trailing-padding: token(split-button.medium.trailing-button.leading-space)
+    token(split-button.medium.trailing-button.trailing-space);
+  --_chevron: token(split-button.medium.trailing-button.icon.size);
+  --_offset: 2px;
+}
+
+:host([size='l']) {
+  --_outer: calc(token(split-button.large.container.height) / 2);
+  --_inner: token(split-button.large.inner-corner.corner-size);
+  --_inner-hovered: token(split-button.large.inner-corner.hovered.corner-size);
+  --_inner-pressed: token(split-button.large.inner-corner.pressed.corner-size);
+  --_leading-padding: token(split-button.large.leading-button.leading-space)
+    token(split-button.large.leading-button.trailing-space);
+  --_trailing-padding: token(split-button.large.trailing-button.leading-space)
+    token(split-button.large.trailing-button.trailing-space);
+  --_chevron: token(split-button.large.trailing-button.icon.size);
+  --_offset: 3px;
+}
+
+:host([size='xl']) {
+  --_outer: calc(token(split-button.xlarge.container.height) / 2);
+  --_inner: token(split-button.xlarge.inner-corner.corner-size);
+  --_inner-hovered: token(split-button.xlarge.inner-corner.hovered.corner-size);
+  --_inner-pressed: token(split-button.xlarge.inner-corner.pressed.corner-size);
+  --_leading-padding: token(split-button.xlarge.leading-button.leading-space)
+    token(split-button.xlarge.leading-button.trailing-space);
+  --_trailing-padding: token(split-button.xlarge.trailing-button.leading-space)
+    token(split-button.xlarge.trailing-button.trailing-space);
+  --_chevron: token(split-button.xlarge.trailing-button.icon.size);
+  --_offset: 6px;
+}
+
+.leading,
+.trailing {
+  --_corner: var(--_inner);
+}
+
+.hovered {
+  --_corner: var(--_inner-hovered);
+}
+
+/* The selected inner corner is 50%. */
+.open {
+  --_corner: var(--_outer);
+}
+
+.leading {
+  --_padding: var(--_leading-padding);
+  --_shape: var(--_outer) var(--_corner) var(--_corner) var(--_outer);
+  --_pressed: var(--_outer) var(--_inner-pressed) var(--_inner-pressed) var(--_outer);
+
+  flex: 1 1 auto;
+  min-inline-size: 0;
+}
+
+.trailing {
+  --_padding: var(--_trailing-padding);
+  --_icon-size: var(--_chevron);
+  --_shape: var(--_corner) var(--_outer) var(--_outer) var(--_corner);
+  --_pressed: var(--_inner-pressed) var(--_outer) var(--_outer) var(--_inner-pressed);
+
+  flex: none;
+}
+
+:host(:dir(rtl)) .leading {
+  --_shape: var(--_corner) var(--_outer) var(--_outer) var(--_corner);
+  --_pressed: var(--_inner-pressed) var(--_outer) var(--_outer) var(--_inner-pressed);
+}
+
+:host(:dir(rtl)) .trailing {
+  --_shape: var(--_outer) var(--_corner) var(--_corner) var(--_outer);
+  --_pressed: var(--_outer) var(--_inner-pressed) var(--_inner-pressed) var(--_outer);
+}
+
+/* The space between the button and the menu. */
+::slotted([slot='menu']) {
+  --_gap: 4px;
+}
+
+/* The focus ring of one half lies over the other half. */
+:focus-within {
+  z-index: 1;
+}
+
+/*
+ * Next to the straight side it looks centred only with an offset. It goes to the centre with a press,
+ * and turns inwards when the menu opens: over the side of the leading button.
+ */
+.chevron {
+  display: flex;
+  translate: calc(-1 * var(--_offset)) 0;
+  rotate: 0deg;
+}
+
+.pressed .chevron,
+.open .chevron {
+  translate: 0 0;
+}
+
+.open .chevron {
+  rotate: 180deg;
+}
+
+:host(:dir(rtl)) .chevron {
+  translate: var(--_offset) 0;
+}
+
+:host(:dir(rtl)) :is(.pressed, .open) .chevron {
+  translate: 0 0;
+}
+
+:host(:dir(rtl)) .open .chevron {
+  rotate: -180deg;
+}
+
+/*
+ * While it is open, the trailing button keeps the state layer of a press. A button with a menu does
+ * so anyway. This is for other surfaces.
+ */
+.layer {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: currentColor;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity token(sys.motion.spring.fast.effects);
+}
+
+.open:not([aria-haspopup='menu']) .layer {
+  opacity: token(sys.state.pressed.state-layer-opacity);
+}
+
+:host(:disabled) .layer,
+:host([soft-disabled]) .layer {
+  display: none;
+}
+
+@media (forced-colors: active) {
+  .layer {
+    display: none;
+  }
+}
