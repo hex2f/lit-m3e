@@ -9,7 +9,9 @@ import 'lit-m3e/theme';
 import { page, snippet } from '../page.js';
 import { href } from '../router.js';
 import { codeBlock } from '../views/code.js';
-import { toggleSettings } from '../views/settings-panel.js';
+
+// Loaded late, because it needs a browser and the build also reads this page without one.
+const openPanel = async () => (await import('../views/settings-panel.js')).toggleSettings();
 
 const sample = html`
   <div
@@ -28,14 +30,14 @@ export default page({
     'Everything the components show comes from tokens: custom properties that you can set for the page, or for a part of it.',
   order: 6,
   body: () => html`
-    <section>
+    <section data-site-only>
       <h2>Try it on this site</h2>
       <p>
         The panel changes the colours, the contrast and the motion of all pages here, in the ways
         that this page is about.
       </p>
       <p>
-        <m3e-button variant="tonal" @click=${toggleSettings}>
+        <m3e-button variant="tonal" @click=${openPanel}>
           <m3e-icon slot="icon">tune</m3e-icon>Open the panel
         </m3e-button>
       </p>

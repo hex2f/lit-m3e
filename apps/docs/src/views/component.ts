@@ -15,7 +15,7 @@ import { onThisPage, slug } from './toc.js';
 const withCode = (text: string) =>
   text.split('`').map((part, i) => (i % 2 ? html`<code>${part}</code>` : part));
 
-const SOURCE = 'https://github.com/hex2f/lit-m3e/tree/main/packages/lit-m3e/src/';
+export const SOURCE = 'https://github.com/hex2f/lit-m3e/tree/main/packages/lit-m3e/src/';
 
 const example = (demo: Demo) => html`
   <section class="example" aria-labelledby=${slug(demo.title)}>

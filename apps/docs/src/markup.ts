@@ -1,4 +1,6 @@
 import { nothing, type TemplateResult } from 'lit';
+import { getDirectiveClass } from 'lit/directive-helpers.js';
+import { UnsafeHTMLDirective } from 'lit/directives/unsafe-html.js';
 import type { Code } from './page.js';
 
 /** Attributes that say nothing about how to use a component. */
@@ -6,12 +8,14 @@ const isNoise = (value: unknown) =>
   value === nothing || value === undefined || value === null || typeof value === 'function';
 
 /** The HTML that a template stands for, with all lists and values filled in. */
-function flatten(value: unknown): string {
+export function flatten(value: unknown): string {
   if (value === nothing || value === undefined || value === null) return '';
   if (typeof value === 'string' || typeof value === 'number') {
     return String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;');
   }
   if (Array.isArray(value)) return value.map(flatten).join('');
+  if (getDirectiveClass(value) === UnsafeHTMLDirective)
+    return String((value as { values: unknown[] }).values[0]);
   if (typeof value !== 'object' || !('strings' in value)) return '';
   const { strings, values } = value as TemplateResult;
   let result = '';
@@ -100,17 +104,22 @@ function printAttribute(attribute: Attr, indent: string, lines: Piece[]) {
   });
 }
 
+/** Not from `Node`, which is not there when the build makes the Markdown. */
+const ELEMENT = 1;
+const TEXT = 3;
+
 function print(node: Node, indent: string, lines: Piece[]) {
-  if (node.nodeType === Node.TEXT_NODE) {
+  if (node.nodeType === TEXT) {
     const text = node.textContent!.trim().replace(/\s+/g, ' ');
     if (!text) return;
     for (const line of wrap(text.split(/(?<= )/), WIDTH - indent.length))
       lines.push([indent + line, indent + escape(line)]);
     return;
   }
-  if (!(node instanceof Element)) return;
-  const tag = node.localName;
-  const list = [...node.attributes].map((attribute) => printed(attribute));
+  if (node.nodeType !== ELEMENT) return;
+  const element = node as Element;
+  const tag = element.localName;
+  const list = [...element.attributes].map((attribute) => printed(attribute));
   const space: Piece = [' ', ' '];
   const start: Piece = [`<${tag}`, token('punctuation', '<') + token('keyword', tag)];
   const close: Piece = ['>', token('punctuation', '>')];
@@ -132,7 +141,7 @@ function print(node: Node, indent: string, lines: Piece[]) {
   }
 
   const inner: Piece[] = [];
-  const children = node instanceof HTMLTemplateElement ? node.content : node;
+  const children = tag === 'template' ? (element as HTMLTemplateElement).content : element;
   for (const child of children.childNodes) print(child, '', inner);
 
   const oneLine = join([start, ...list.flatMap((a) => [space, a]), close]);
@@ -151,7 +160,7 @@ function print(node: Node, indent: string, lines: Piece[]) {
     lines.push(join([[indent, indent], oneLine]));
   } else {
     lines.push(join([[indent, indent], start]));
-    for (const attribute of node.attributes) printAttribute(attribute, `${indent}  `, lines);
+    for (const attribute of element.attributes) printAttribute(attribute, `${indent}  `, lines);
     lines.push(join([[indent, indent], close]));
   }
   for (const child of children.childNodes) print(child, `${indent}  `, lines);
@@ -159,8 +168,8 @@ function print(node: Node, indent: string, lines: Piece[]) {
 }
 
 /** What someone would write in HTML to get a demo, without its scripts. */
-export function markupOf(template: TemplateResult): Code {
-  const holder = document.createElement('template');
+export function markupOf(template: TemplateResult, owner: Document = document): Code {
+  const holder = owner.createElement('template');
   holder.innerHTML = flatten(template);
   const lines: Piece[] = [];
   for (const child of holder.content.childNodes) print(child, '', lines);

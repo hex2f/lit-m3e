@@ -4,6 +4,7 @@ import { html, type TemplateResult } from 'lit';
 export interface Code {
   text: string;
   html: string;
+  lang?: string;
 }
 
 export interface Demo {
