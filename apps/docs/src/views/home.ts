@@ -4,10 +4,14 @@ import { ref } from 'lit/directives/ref.js';
 import { repeat } from 'lit/directives/repeat.js';
 import 'lit-m3e/button';
 import 'lit-m3e/icon';
+import 'lit-m3e/icon-button';
 import { animate, animateLayout, autoLayout, stopMotion } from 'lit-m3e/motion';
+import 'lit-m3e/progress';
 import 'lit-m3e/shape';
 import type { M3eShape, ShapeName } from 'lit-m3e/shape';
+import 'lit-m3e/switch';
 import 'lit-m3e/tabs';
+import { createTheme } from 'lit-m3e/theme';
 import { picture } from '../pictures.js';
 import { snippet } from '../page.js';
 import { href } from '../router.js';
@@ -236,6 +240,167 @@ const nextShape = (event: PointerEvent | MouseEvent) => {
   shape.rotation += 45;
 };
 
+const COLORS = [
+  ['', 'Baseline'],
+  ['#c25e00', 'Orange'],
+  ['#c2185b', 'Pink'],
+  ['#146c2e', 'Green'],
+  ['#0b57d0', 'Blue'],
+] as const;
+const PHOTOS = [
+  ['arches', 'Photo of arches in the water'],
+  ['cover-1', 'Photo of blue and pink glass'],
+  ['cover-3', 'Photo of green glass'],
+] as const;
+const PLANTS = 5;
+
+/** Gives the whole site another colour, like the panel for the theme does, and a small app to see it. */
+class DocsThemeDemo extends LitElement {
+  @state() private watered = 3;
+  /** Loaded late, because it needs a browser and the build also reads this page without one. */
+  #site?: typeof import('../settings.js');
+  #unfollow?: () => void;
+  /** The colours that were made from photos. */
+  readonly #photos = new Map<string, string>();
+  #latest = '';
+
+  protected override createRenderRoot() {
+    return this;
+  }
+
+  override async connectedCallback() {
+    super.connectedCallback();
+    this.#site ??= await import('../settings.js');
+    if (!this.isConnected) return;
+    this.#unfollow?.();
+    this.#unfollow = this.#site.onSettings(() => this.requestUpdate());
+    this.requestUpdate();
+  }
+
+  override disconnectedCallback() {
+    super.disconnectedCallback();
+    this.#unfollow?.();
+  }
+
+  #pick(source: string) {
+    this.#latest = source;
+    void this.#site?.change({ source });
+  }
+
+  /** The settings keep a colour and no picture, so take the main one out of it. */
+  async #pickPhoto(file: string) {
+    this.#latest = file;
+    if (!this.#photos.has(file)) {
+      const image = new Image();
+      image.src = picture(file);
+      const { primary } = await createTheme({ source: image });
+      this.#photos.set(file, primary!.light);
+    }
+    // Something else may have been picked in the meantime.
+    if (this.#latest === file) this.#pick(this.#photos.get(file)!);
+  }
+
+  readonly #flip = () => {
+    const { scheme } = this.#site!.settings;
+    const isDark =
+      scheme === 'auto' ? matchMedia('(prefers-color-scheme: dark)').matches : scheme === 'dark';
+    void this.#site!.change({ scheme: isDark ? 'light' : 'dark' });
+  };
+
+  #swatch(isOn: boolean, label: string, background: string, pick: () => void) {
+    return html`
+      <button
+        class="swatch"
+        style="--swatch: ${background}"
+        aria-label=${label}
+        aria-pressed=${isOn}
+        @click=${pick}
+      ></button>
+    `;
+  }
+
+  protected override render() {
+    const { watered } = this;
+    const source = this.#site?.settings.source ?? '';
+    const isOwn = ![...COLORS.map(([color]) => color as string), ...this.#photos.values()].includes(
+      source,
+    );
+    return html`
+      <div class="themed-controls">
+        <div class="swatches" role="group" aria-label="Colour of this site">
+          ${COLORS.map(([color, name]) =>
+            this.#swatch(source === color, name, color || '#6750a4', () => this.#pick(color)),
+          )}
+          ${PHOTOS.map(([file, name]) =>
+            this.#swatch(
+              this.#photos.get(file) === source,
+              name,
+              `url(${picture(file)}) center / cover`,
+              () => this.#pickPhoto(file),
+            ),
+          )}
+          <label
+            class="swatch own"
+            style="--swatch: ${isOwn ? source : 'transparent'}"
+            ?data-on=${isOwn}
+            title="Your own"
+          >
+            <m3e-icon>colorize</m3e-icon>
+            <input
+              type="color"
+              aria-label="Your own colour"
+              .value=${isOwn ? source : '#6750a4'}
+              @change=${(event: Event) => this.#pick((event.target as HTMLInputElement).value)}
+            />
+          </label>
+        </div>
+        <m3e-icon-button
+          variant="tonal"
+          aria-label="Switch between light and dark"
+          @click=${this.#flip}
+        >
+          <m3e-icon>contrast</m3e-icon>
+        </m3e-icon-button>
+      </div>
+      <div class="watering">
+        <div class="today">
+          <strong>Sunday watering</strong>
+          <span>${watered} of ${PLANTS} plants done</span>
+          <m3e-linear-progress
+            wavy
+            thickness="8"
+            value=${watered / PLANTS}
+            label="Plants done"
+          ></m3e-linear-progress>
+          <m3e-button size="m" @click=${() => (this.watered = watered < PLANTS ? watered + 1 : 0)}>
+            <m3e-icon slot="icon">${watered < PLANTS ? 'water_drop' : 'replay'}</m3e-icon>
+            ${watered < PLANTS ? 'Water the next one' : 'Start over'}
+          </m3e-button>
+        </div>
+        <div class="driest">
+          <m3e-shape name="9-sided-cookie"><m3e-icon>potted_plant</m3e-icon></m3e-shape>
+          <span><strong>Pilea</strong>Very thirsty</span>
+        </div>
+        <label class="reminder">
+          <span><strong>Remind me</strong>Sundays at 9:00</span>
+          <m3e-switch checked></m3e-switch>
+        </label>
+      </div>
+    `;
+  }
+}
+customElements.define('docs-theme-demo', DocsThemeDemo);
+
+const THEME = snippet(
+  'ts',
+  `
+  import { applyTheme } from 'lit-m3e/theme';
+
+  const page = document.documentElement;
+  applyTheme(page, { source: '#c25e00' });
+  `,
+);
+
 const INSTALL = snippet('sh', `bun add lit-m3e lit`);
 
 const FRAMEWORKS = [
@@ -392,6 +557,19 @@ export const homeView = () => html`
           `,
         )}
       </div>
+    </section>
+
+    <section class="feature reverse" aria-labelledby="theming">
+      <div>
+        <h2 id="theming">Pick a colour, any colour</h2>
+        <p>
+          Go on, try one. The whole site changes with it: <code>applyTheme()</code> makes every
+          colour from the one you give it, for light and dark. A photo works too.
+        </p>
+        ${codeBlock(THEME)}
+        <m3e-button variant="text" href=${href('theming')}>More about theming</m3e-button>
+      </div>
+      <docs-theme-demo class="panel"></docs-theme-demo>
     </section>
 
     <section class="frameworks" aria-labelledby="frameworks">

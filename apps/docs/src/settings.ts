@@ -35,7 +35,11 @@ export const isDefault = () =>
   Object.entries(defaults).every(([key, value]) => settings[key as keyof Settings] === value);
 
 const listeners = new Set<() => void>();
-export const onSettings = (listener: () => void) => listeners.add(listener);
+/** Returns a function that ends it. */
+export const onSettings = (listener: () => void) => {
+  listeners.add(listener);
+  return () => void listeners.delete(listener);
+};
 
 async function apply(crossfade: boolean) {
   const { source, variant, scheme, contrast, motion, dir } = settings;
