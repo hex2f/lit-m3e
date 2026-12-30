@@ -4,10 +4,14 @@ import { ref } from 'lit/directives/ref.js';
 import { repeat } from 'lit/directives/repeat.js';
 import 'lit-m3e/button';
 import 'lit-m3e/icon';
+import 'lit-m3e/icon-button';
 import { animate, animateLayout, autoLayout, stopMotion } from 'lit-m3e/motion';
+import 'lit-m3e/progress';
 import 'lit-m3e/shape';
 import type { M3eShape, ShapeName } from 'lit-m3e/shape';
+import 'lit-m3e/switch';
 import 'lit-m3e/tabs';
+import { createTheme } from 'lit-m3e/theme';
 import { picture } from '../pictures.js';
 import { snippet } from '../page.js';
 import { href } from '../router.js';
@@ -236,6 +240,167 @@ const nextShape = (event: PointerEvent | MouseEvent) => {
   shape.rotation += 45;
 };
 
+const COLORS = [
+  ['', 'Baseline'],
+  ['#c25e00', 'Orange'],
+  ['#c2185b', 'Pink'],
+  ['#146c2e', 'Green'],
+  ['#0b57d0', 'Blue'],
+] as const;
+const PHOTOS = [
+  ['arches', 'Photo of arches in the water'],
+  ['cover-1', 'Photo of blue and pink glass'],
+  ['cover-3', 'Photo of green glass'],
+] as const;
+const PLANTS = 5;
+
+/** Gives the whole site another colour, like the panel for the theme does, and a small app to see it. */
+class DocsThemeDemo extends LitElement {
+  @state() private watered = 3;
+  /** Loaded late, because it needs a browser and the build also reads this page without one. */
+  #site?: typeof import('../settings.js');
+  #unfollow?: () => void;
+  /** The colours that were made from photos. */
+  readonly #photos = new Map<string, string>();
+  #latest = '';
+
+  protected override createRenderRoot() {
+    return this;
+  }
+
+  override async connectedCallback() {
+    super.connectedCallback();
+    this.#site ??= await import('../settings.js');
+    if (!this.isConnected) return;
+    this.#unfollow?.();
+    this.#unfollow = this.#site.onSettings(() => this.requestUpdate());
+    this.requestUpdate();
+  }
+
+  override disconnectedCallback() {
+    super.disconnectedCallback();
+    this.#unfollow?.();
+  }
+
+  #pick(source: string) {
+    this.#latest = source;
+    void this.#site?.change({ source });
+  }
+
+  /** The settings keep a colour and no picture, so take the main one out of it. */
+  async #pickPhoto(file: string) {
+    this.#latest = file;
+    if (!this.#photos.has(file)) {
+      const image = new Image();
+      image.src = picture(file);
+      const { primary } = await createTheme({ source: image });
+      this.#photos.set(file, primary!.light);
+    }
+    // Something else may have been picked in the meantime.
+    if (this.#latest === file) this.#pick(this.#photos.get(file)!);
+  }
+
+  readonly #flip = () => {
+    const { scheme } = this.#site!.settings;
+    const isDark =
+      scheme === 'auto' ? matchMedia('(prefers-color-scheme: dark)').matches : scheme === 'dark';
+    void this.#site!.change({ scheme: isDark ? 'light' : 'dark' });
+  };
+
+  #swatch(isOn: boolean, label: string, background: string, pick: () => void) {
+    return html`
+      <button
+        class="swatch"
+        style="--swatch: ${background}"
+        aria-label=${label}
+        aria-pressed=${isOn}
+        @click=${pick}
+      ></button>
+    `;
+  }
+
+  protected override render() {
+    const { watered } = this;
+    const source = this.#site?.settings.source ?? '';
+    const isOwn = ![...COLORS.map(([color]) => color as string), ...this.#photos.values()].includes(
+      source,
+    );
+    return html`
+      <div class="themed-controls">
+        <div class="swatches" role="group" aria-label="Colour of this site">
+          ${COLORS.map(([color, name]) =>
+            this.#swatch(source === color, name, color || '#6750a4', () => this.#pick(color)),
+          )}
+          ${PHOTOS.map(([file, name]) =>
+            this.#swatch(
+              this.#photos.get(file) === source,
+              name,
+              `url(${picture(file)}) center / cover`,
+              () => this.#pickPhoto(file),
+            ),
+          )}
+          <label
+            class="swatch own"
+            style="--swatch: ${isOwn ? source : 'transparent'}"
+            ?data-on=${isOwn}
+            title="Your own"
+          >
+            <m3e-icon>colorize</m3e-icon>
+            <input
+              type="color"
+              aria-label="Your own colour"
+              .value=${isOwn ? source : '#6750a4'}
+              @change=${(event: Event) => this.#pick((event.target as HTMLInputElement).value)}
+            />
+          </label>
+        </div>
+        <m3e-icon-button
+          variant="tonal"
+          aria-label="Switch between light and dark"
+          @click=${this.#flip}
+        >
+          <m3e-icon>contrast</m3e-icon>
+        </m3e-icon-button>
+      </div>
+      <div class="watering">
+        <div class="today">
+          <strong>Sunday watering</strong>
+          <span>${watered} of ${PLANTS} plants done</span>
+          <m3e-linear-progress
+            wavy
+            thickness="8"
+            value=${watered / PLANTS}
+            label="Plants done"
+          ></m3e-linear-progress>
+          <m3e-button size="m" @click=${() => (this.watered = watered < PLANTS ? watered + 1 : 0)}>
+            <m3e-icon slot="icon">${watered < PLANTS ? 'water_drop' : 'replay'}</m3e-icon>
+            ${watered < PLANTS ? 'Water the next one' : 'Start over'}
+          </m3e-button>
+        </div>
+        <div class="driest">
+          <m3e-shape name="9-sided-cookie"><m3e-icon>potted_plant</m3e-icon></m3e-shape>
+          <span><strong>Pilea</strong>Very thirsty</span>
+        </div>
+        <label class="reminder">
+          <span><strong>Remind me</strong>Sundays at 9:00</span>
+          <m3e-switch checked></m3e-switch>
+        </label>
+      </div>
+    `;
+  }
+}
+customElements.define('docs-theme-demo', DocsThemeDemo);
+
+const THEME = snippet(
+  'ts',
+  `
+  import { applyTheme } from 'lit-m3e/theme';
+
+  const page = document.documentElement;
+  applyTheme(page, { source: '#c25e00' });
+  `,
+);
+
 const INSTALL = snippet('sh', `bun add lit-m3e lit`);
 
 const FRAMEWORKS = [
@@ -333,8 +498,8 @@ export const homeView = () => html`
       <h1 tabindex="-1">Material 3 Expressive for every framework</h1>
       <div>
         <p>
-          The whole design system as web components, built with Lit. True to the specification down
-          to the token, on springs that people can catch in the middle.
+          Every Material 3 Expressive component, built with Lit. Use them in React, Svelte, Vue or a
+          plain HTML file.
         </p>
         <div class="hero-actions">
           <m3e-button size="m" href=${href('start')}>Get started</m3e-button>
@@ -349,9 +514,8 @@ export const homeView = () => html`
       <div>
         <h2 id="layout">Layout that moves by itself</h2>
         <p>
-          Change the DOM any way you like. Everything glides from where it was to where it belongs,
-          keeps its speed when you change your mind, and nothing stretches on the way. Pick
-          something up, and the others make room.
+          Give <code>autoLayout()</code> a list or a grid. From then on, whenever you add, remove or
+          reorder something in it, the rest slides into place. Try dragging something.
         </p>
         ${codeBlock(AUTO_LAYOUT)}
         <m3e-button variant="text" href=${href('motion')}>More about motion</m3e-button>
@@ -361,10 +525,11 @@ export const homeView = () => html`
 
     <section class="feature reverse" aria-labelledby="springs">
       <div>
-        <h2 id="springs">Springs, not durations</h2>
+        <h2 id="springs">Everything is a little springy</h2>
         <p>
-          Every movement runs on the springs of the motion scheme. Press anywhere, or hold and drag:
-          they turn around at any time, with the speed they have.
+          Components move on Material’s own springs. Interrupt one halfway and it changes course
+          from where it is, without a jump or a restart. Press anywhere in the panel, or drag
+          around.
         </p>
       </div>
       <div class="panel field" @pointerdown=${lead} @pointermove=${lead}>
@@ -376,10 +541,10 @@ export const homeView = () => html`
 
     <section class="feature" aria-labelledby="shapes">
       <div>
-        <h2 id="shapes">35 shapes, and everything between them</h2>
+        <h2 id="shapes">Shapes that morph</h2>
         <p>
-          Shapes morph into each other without a library of keyframes. Use them as a crop, a
-          background, a loading indicator or a button.
+          All 35 shapes in the Material library are included, and each can morph into any other. Use
+          them to crop images or as backgrounds. Click a shape to change it.
         </p>
         <m3e-button variant="text" href=${href('components/shape')}>All shapes</m3e-button>
       </div>
@@ -394,11 +559,24 @@ export const homeView = () => html`
       </div>
     </section>
 
+    <section class="feature reverse" aria-labelledby="theming">
+      <div>
+        <h2 id="theming">Pick a colour, any colour</h2>
+        <p>
+          <code>applyTheme()</code> takes one colour, or a photo, and makes all the others from it,
+          for light and dark. The swatches here change the whole site.
+        </p>
+        ${codeBlock(THEME)}
+        <m3e-button variant="text" href=${href('theming')}>More about theming</m3e-button>
+      </div>
+      <docs-theme-demo class="panel"></docs-theme-demo>
+    </section>
+
     <section class="frameworks" aria-labelledby="frameworks">
-      <h2 id="frameworks">Works where you work</h2>
+      <h2 id="frameworks">Use it with any framework</h2>
       <p>
-        Real elements with real forms, real links and server rendering. With types for React,
-        Svelte, Vue and plain HTML.
+        The components are custom elements that work in forms and can be rendered on the server.
+        There are typed components for React, and types for Svelte, Vue and JSX.
       </p>
       ${codeBlock(INSTALL)}
       <m3e-tabs aria-label="Framework">

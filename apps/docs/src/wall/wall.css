@@ -98,17 +98,20 @@ docs-wall {
 
 /* They come up one after the other, from the middle to the sides. */
 @media (prefers-reduced-motion: no-preference) {
-  .wall-column {
+  /* Not the column, which clips them: its edge would move too. `translate` is for the drift. */
+  .wall-track {
     transition:
-      translate var(--md-sys-motion-spring-slow-spatial),
+      transform var(--md-sys-motion-spring-slow-spatial),
       opacity var(--md-sys-motion-spring-slow-effects);
     transition-delay: calc(70ms * var(--away, 0));
 
     @starting-style {
-      translate: 0 96px;
+      transform: translateY(96px);
       opacity: 0;
     }
+  }
 
+  .wall-column {
     &:nth-child(2n) {
       --away: 1;
     }
