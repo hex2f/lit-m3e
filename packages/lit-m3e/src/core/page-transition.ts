@@ -252,29 +252,28 @@ export async function pageTransition(
   const slides = pattern !== 'top-level' && !prefersReducedMotion();
   const isBack = pattern === 'backward' || pattern === 'previous';
   const side = isBack !== isRtl ? -1 : 1;
-  const shifts = slide(isLateral ? 500 : 400);
-  const [out, into] = !slides
-    ? FADE
-    : isLateral
-      ? shifts
-      : FADE.map((fade, i) => `${fade}, ${shifts[i]}`);
+  // What only fades has a slide too, over no distance. Far down a long page, Chromium does not paint
+  // the picture of a region if no transform is animated: the screen would be empty for that long.
+  const shifts = slide(!slides ? 300 : isLateral ? 500 : 400);
+  const [out, into] = slides && isLateral ? shifts : FADE.map((fade, i) => `${fade}, ${shifts[i]}`);
 
   /** Where the pictures are. Everything in pixels of the region, which can be scaled. */
   const css = () => {
     const after = region.isConnected ? region.getBoundingClientRect() : before;
     const scale = after.width / region.offsetWidth || 1;
     const px = (n: number) => `${n / scale}px`;
-    const shift = side * (isLateral ? after.width : 30 * scale);
+    const shift = slides ? side * (isLateral ? after.width : 30 * scale) : 0;
     const sight = sightOf(region);
     // A slide stays in the region, and nothing shows where a container would cut it off.
     const area = slides
       ? overlap(sight, { ...sight, left: after.left, right: after.right })
       : sight;
+    // From the top left corner: the region can still get another size, as its content renders.
     const inset = [
-      area.top - after.top,
-      after.right - area.right,
-      after.bottom - area.bottom,
-      area.left - after.left,
+      px(area.top - after.top),
+      `calc(100% - ${px(area.right - after.left)})`,
+      `calc(100% - ${px(area.bottom - after.top)})`,
+      px(area.left - after.left),
     ];
     return `
       @keyframes m3e-out { to { opacity: 0; } }
@@ -290,7 +289,7 @@ export async function pageTransition(
         isPage
           ? ''
           : `
-      ::view-transition-group(${PAGE}) { clip-path: inset(${inset.map(px).join(' ')}); }
+      ::view-transition-group(${PAGE}) { clip-path: inset(${inset.join(' ')}); }
       ::view-transition-old(${PAGE}) {
         inset: ${px(before.top - after.top)} auto auto ${px(before.left - after.left)};
         width: ${px(before.width)};
