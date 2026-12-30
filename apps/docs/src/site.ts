@@ -83,7 +83,7 @@ function update() {
         <div class="column">
           <m3e-app-bar role="banner">
             <a slot="leading" class="logo" href=${href()} aria-label="lit-m3e, home">
-              <m3e-shape name="9-sided-cookie" hover="soft-burst" press="circle"></m3e-shape>
+              <m3e-shape name="flower" hover="soft-burst" press="circle"></m3e-shape>
               <span>lit-m3e</span>
             </a>
             ${searchView(update)}

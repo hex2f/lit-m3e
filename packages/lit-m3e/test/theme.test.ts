@@ -266,6 +266,21 @@ describe('applyTheme', () => {
     expect(colorOf(a, 'primary')).not.toBe(colorOf(root, 'primary'));
     expect(colorOf(b, 'primary')).not.toBe(colorOf(a, 'primary'));
   });
+
+  it('fades back, unless there are new colours by then', async () => {
+    const box = await fixture(html`<div></div>`);
+    await applyTheme(box, { source: '#006a6a' });
+    const count = await transitions(() => clearTheme(box, { crossfade: true }));
+    expect(count).toBe(1);
+    expect(box.style).toHaveLength(0);
+
+    await applyTheme(box, { source: '#006a6a' });
+    await transitions(() =>
+      Promise.all([clearTheme(box, { crossfade: true }), applyTheme(box, { source: '#c2185b' })]),
+    );
+    const { primary } = await createTheme({ source: '#c2185b' });
+    expect(colorOf(box, 'primary')).toBe(primary!.light);
+  });
 });
 
 describe('m3e-theme', () => {

@@ -40,3 +40,8 @@ declare module 'virtual:api-markdown' {
   const api: Record<string, import('virtual:api').ElementApi>;
   export default api;
 }
+
+declare module '*.svg?raw' {
+  const source: string;
+  export default source;
+}

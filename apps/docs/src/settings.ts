@@ -1,4 +1,5 @@
-import { applyTheme, clearTheme, type ThemeVariant } from 'lit-m3e/theme';
+import { applyTheme, clearTheme, type ThemeColors, type ThemeVariant } from 'lit-m3e/theme';
+import favicon from './favicon.svg?raw';
 
 export interface Settings {
   /** Empty for the baseline colours. */
@@ -41,7 +42,26 @@ export const onSettings = (listener: () => void) => {
   return () => void listeners.delete(listener);
 };
 
+const icon = document.querySelector<HTMLLinkElement>('link[rel="icon"]');
+const standardIcon = icon?.href;
+
+/**
+ * The icon in the tab has the colour of the theme. If it is the one for light or for dark is up to
+ * the system and not to the site, like the colour of the tab around it.
+ */
+function paintIcon(primary?: ThemeColors[string]) {
+  if (!icon) return;
+  icon.href = primary
+    ? `data:image/svg+xml,${encodeURIComponent(
+        favicon.replace('#6750a4', primary.light).replace('#d0bcff', primary.dark),
+      )}`
+    : standardIcon!;
+}
+
+let latest = 0;
+
 async function apply(crossfade: boolean) {
+  const turn = ++latest;
   const { source, variant, scheme, contrast, motion, dir } = settings;
   const set = (name: string, value: string, standard: string) => {
     if (value === standard) delete root.dataset[name];
@@ -51,8 +71,10 @@ async function apply(crossfade: boolean) {
   set('contrast', contrast, 'auto');
   set('motion', motion, 'expressive');
   root.dir = dir;
-  if (source) await applyTheme(root, { source, variant, crossfade });
-  else await clearTheme(root);
+  let colors: ThemeColors | undefined;
+  if (source) colors = await applyTheme(root, { source, variant, crossfade });
+  else await clearTheme(root, { crossfade });
+  if (turn === latest) paintIcon(colors?.['primary']);
 }
 
 export async function change(values: Partial<Settings>) {

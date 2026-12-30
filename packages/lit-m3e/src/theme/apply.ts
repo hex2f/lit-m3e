@@ -148,9 +148,20 @@ export async function applyTheme(
   return colors;
 }
 
-/** Take back what `applyTheme` has set. */
-export function clearTheme(target: HTMLElement) {
-  latest.delete(target);
-  write(target, {});
-  if (origins.delete(target)) announce(target);
+/** Take back what `applyTheme` has set. At once, or with the same fade. */
+export function clearTheme(
+  target: HTMLElement,
+  { crossfade: fade = false }: Pick<ApplyThemeOptions, 'crossfade'> = {},
+): Promise<void> {
+  const ticket = {};
+  latest.set(target, ticket);
+  const change = () => {
+    // A fade starts a moment later. There can be new colours by then.
+    if (latest.get(target) !== ticket) return;
+    write(target, {});
+    if (origins.delete(target)) announce(target);
+  };
+  if (fade) return crossfade(change);
+  change();
+  return Promise.resolve();
 }
