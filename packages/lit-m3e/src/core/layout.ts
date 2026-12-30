@@ -1260,6 +1260,8 @@ class LiveScope extends LayoutScope {
   /** New children that were measured before all of their content was there, and how much was not. */
   readonly #unfinished = new Map<HTMLElement, number>();
   #releases: (() => void)[] = [];
+  /** It has seen the container in the page. A ref in Lit gets it before that. */
+  #isIn = false;
   #observed = new Set<Element>();
   /** Everything around the container. A class out there can say how it is laid out. */
   #around = new Set<Node>();
@@ -1310,6 +1312,7 @@ class LiveScope extends LayoutScope {
   /** The container has come to the page. */
   #enter() {
     this.#leave();
+    this.#isIn = this.container.isConnected;
     this.#raw = rawIn(this.container);
     this.record();
     // Leaving elements are positioned in the container, behind the others.
@@ -1321,6 +1324,7 @@ class LiveScope extends LayoutScope {
   }
 
   #leave() {
+    this.#isIn = false;
     for (const release of this.#releases.splice(0)) release();
   }
 
@@ -1400,6 +1404,12 @@ class LiveScope extends LayoutScope {
 
   override apply(records: MutationRecord[], options = this.options) {
     const { container } = this;
+    // Its content came together with it. Nothing was on screen before.
+    if (!this.#isIn && container.isConnected) {
+      this.#enter();
+      this.#observe();
+      return;
+    }
     for (const { addedNodes, removedNodes } of records) {
       for (const node of [...addedNodes, ...removedNodes]) {
         const ghost = ghosts.get(node);
