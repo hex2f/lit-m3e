@@ -1,8 +1,10 @@
 import { html, nothing } from 'lit';
 import { expect, test } from 'vitest';
 import '../src/button/button.js';
+import '../src/icon-button/icon-button.js';
 import '../src/motion-group/motion-group.js';
 import type { M3eMotionGroup } from '../src/motion-group/motion-group.js';
+import { film } from './film.js';
 import { hold, painted, release, rest } from './frames.js';
 import { expectAccessible, fixture, wait } from './helpers.js';
 
@@ -60,6 +62,47 @@ for (const style of ['display:grid;gap:8px', 'display:flex;flex-direction:column
     expect(el.getAttribute('style')).toBe(`${style};width:200px`);
   });
 }
+
+for (const boxSizing of ['content-box', 'border-box']) {
+  test(`a new child with padding opens together with its gap, with ${boxSizing}`, async () => {
+    const { el, a } = await group();
+    const start = top(el);
+    const added = make(48);
+    added.style.cssText += `;box-sizing:${boxSizing};padding:12px 16px`;
+    el.prepend(added);
+    await painted();
+    const total = boxSizing === 'content-box' ? 72 : 48;
+    const shots = film(
+      () => [added.getBoundingClientRect().height, top(a) - start] as const,
+      [0, 50, 100, 200],
+    );
+    expect(shots[0]![0]).toBeCloseTo(0, 0);
+    shots.forEach(([height, next], i) => {
+      if (i) expect(height).toBeGreaterThan(shots[i - 1]![0]);
+      expect(next).toBeCloseTo((height * (total + 8)) / total, 0);
+    });
+    await rest(el);
+    expect(added.offsetHeight).toBe(total);
+    expect(top(a) - start).toBeCloseTo(total + 8, 0);
+  });
+}
+
+test('a new child opens to the size it has with content that renders late', async () => {
+  const { el, b } = await group();
+  const added = document.createElement('div');
+  added.style.cssText = 'display:flex;padding:4px';
+  added.append(document.createElement('m3e-icon-button'));
+  el.prepend(added);
+  await painted();
+  const [start, end] = film(() => [added.offsetHeight, top(b)] as const, [0, 450]);
+  await rest(el);
+  expect(start![0]).toBe(0);
+  expect(added.offsetHeight).toBeGreaterThan(40);
+  // It gets there with one motion, and not with another one after it.
+  expect(Math.abs(end![0] - added.offsetHeight)).toBeLessThanOrEqual(1);
+  expect(Math.abs(end![1] - top(b))).toBeLessThan(1);
+  expect(moving(added).filter(({ playState }) => playState === 'running')).toHaveLength(0);
+});
 
 test('options count from the next change on', async () => {
   const { el, a, b } = await group();

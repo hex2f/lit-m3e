@@ -118,6 +118,9 @@ docs-layout-demo.panel {
 }
 
 .things {
+  position: relative;
+  /* What is picked up is above the others, and not above the rest of the page. */
+  isolation: isolate;
   display: grid;
   gap: 4px;
 
@@ -134,13 +137,52 @@ docs-layout-demo.panel {
 
 .thing {
   display: grid;
-  grid-template-columns: 56px 1fr;
+  grid-template-columns: 56px 1fr auto;
   align-items: center;
   gap: 16px;
   padding: 8px;
   border-radius: 20px;
   background: var(--md-sys-color-surface-container-lowest);
   font: var(--md-sys-typescale-title-medium);
+  /* A finger scrolls the page up and down, except on the handle. */
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: grab;
+  transition: box-shadow var(--md-sys-motion-spring-default-effects);
+
+  &[data-drag] {
+    z-index: 1;
+  }
+
+  &[data-drag='held'] {
+    z-index: 2;
+    box-shadow: var(--md-sys-elevation-level3);
+    cursor: grabbing;
+  }
+
+  & button {
+    display: grid;
+    place-items: center;
+    inline-size: 40px;
+    block-size: 40px;
+    padding: 0;
+    border: 0;
+    border-radius: 20px;
+    background: none;
+    color: var(--md-sys-color-on-surface-variant);
+    touch-action: none;
+    cursor: inherit;
+
+    &:focus-visible {
+      outline: 3px solid var(--md-sys-color-secondary);
+    }
+
+    /* An icon clips its glyph, and a touch on it would not know the touch-action out here. */
+    & m3e-icon {
+      pointer-events: none;
+    }
+  }
 
   & span {
     justify-self: start;
@@ -155,24 +197,35 @@ docs-layout-demo.panel {
   }
 
   [data-grid] > & {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr auto;
     align-content: start;
-    gap: 8px;
+    gap: 8px 0;
 
     & img {
+      grid-column: 1 / -1;
       inline-size: 100%;
     }
 
     & span {
-      margin: 0 6px 4px;
+      margin-inline-start: 6px;
+    }
+
+    & button {
+      inline-size: 32px;
+      block-size: 32px;
     }
   }
 }
 
 .field {
   position: relative;
+  /* The levels of the shapes are for each other, and not for the bar at the top of the page. */
+  isolation: isolate;
   overflow: clip;
-  touch-action: manipulation;
+  /* Up and down still scrolls the page, sideways the shapes follow. */
+  touch-action: pan-y pinch-zoom;
+  -webkit-user-select: none;
+  user-select: none;
   cursor: crosshair;
 
   & > m3e-shape {

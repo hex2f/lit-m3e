@@ -43,6 +43,8 @@ body {
 
 /* Demos. Helpers for the pages; everything else is up to the component. */
 .demo {
+  /* What floats in it stays below the bar at the top of the page. */
+  isolation: isolate;
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
