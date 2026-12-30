@@ -111,7 +111,9 @@ const SHAPES: ShapeName[] = [
   'very-sunny',
   'gem',
 ];
-const nextShape = (event: Event) => {
+/** As soon as it is pressed. A click only counts if there was no press, such as from the keyboard. */
+const nextShape = (event: PointerEvent | MouseEvent) => {
+  if (event.type === 'click' ? event.detail : event.button) return;
   const button = event.currentTarget as HTMLElement;
   const shape = button.querySelector('m3e-shape') as M3eShape;
   shape.name = SHAPES[(SHAPES.indexOf(shape.name) + 1) % SHAPES.length]!;
@@ -267,8 +269,8 @@ export const homeView = () => html`
       <div class="panel shapes">
         ${[0, 1, 2, 3, 4, 5].map(
           (i) => html`
-            <button aria-label="Next shape" @click=${nextShape}>
-              <m3e-shape name=${SHAPES[i]!} press="circle"></m3e-shape>
+            <button aria-label="Next shape" @pointerdown=${nextShape} @click=${nextShape}>
+              <m3e-shape name=${SHAPES[i]!}></m3e-shape>
             </button>
           `,
         )}
