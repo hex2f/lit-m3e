@@ -338,7 +338,7 @@ export const homeView = () => html`
         </p>
         <div class="hero-actions">
           <m3e-button size="m" href=${href('start')}>Get started</m3e-button>
-          <m3e-button size="m" variant="outlined" href=${href('components')}>Components</m3e-button>
+          <m3e-button size="m" variant="tonal" href=${href('components')}>Components</m3e-button>
         </div>
       </div>
       <a class="skip" href="#layout" data-site-only>Skip the apps</a>
