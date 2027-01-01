@@ -62,6 +62,8 @@ interface Place extends Box {
   sticky: boolean;
   /** Middle of its first child, if it shares free height among its rows. */
   row: number | undefined;
+  /** `content-visibility` leaves out its content, so its size is only a guess. */
+  skipped: boolean;
 }
 
 /** A removed element that is still visible. */
@@ -87,6 +89,8 @@ const waiting = new Set<LayoutScope>();
 
 const near = (a: number, b: number) => Math.abs(a - b) < 0.5;
 const isRendered = (element: Element) => element.checkVisibility({ visibilityProperty: true });
+/** Whether it is in something that `content-visibility` leaves out, far from what people see. */
+const isLeftOut = (element: Element) => !element.checkVisibility({ contentVisibilityAuto: true });
 /** Browsers hold motion back in a hidden tab. People would see all of it when they come back. */
 const isTabHidden = () => document.visibilityState === 'hidden';
 /** Pixels around the visible part that still count, for shadows and springs that swing over. */
@@ -160,14 +164,18 @@ function homeOf(element: Element) {
   return undefined;
 }
 
-/** Let what is around a container react to its new size, before its content starts to move. */
+/**
+ * Let what is around a container react to its new size, before its content starts to move. Returns
+ * whether something around it can.
+ */
 function flushAround(area: HTMLElement) {
   for (let at: HTMLElement | null = area; at; at = at.parentElement) {
     const around = homeOf(at);
     if (!around) continue;
     around.flush(at);
-    return;
+    return true;
   }
+  return false;
 }
 
 /** How far everything around the content of an element is scrolled, together. */
@@ -214,6 +222,25 @@ function rowIn(element: HTMLElement, { display, flexWrap, alignContent }: CSSSty
   return first.offsetTop + first.offsetHeight / 2 - top;
 }
 
+/** Whether browsers leave out the content of an element while it is out of view. */
+const isLazy = (element: Element, style = getComputedStyle(element)) =>
+  style.getPropertyValue('content-visibility') === 'auto';
+
+/** See `Place.skipped`. */
+function isSkipped(element: Element, style = getComputedStyle(element)) {
+  if (!isLazy(element, style)) return false;
+  const first = element.firstElementChild;
+  return !!first?.checkVisibility() && !first.checkVisibility({ contentVisibilityAuto: true });
+}
+
+/** How far down an element is in the page, whatever scrolls or moves it. */
+function depthOf(element: HTMLElement) {
+  let depth = 0;
+  for (let at: Element | null = element; at instanceof HTMLElement; at = at.offsetParent)
+    depth += at.offsetTop;
+  return depth;
+}
+
 /** Measures in the content of an element, whatever ancestors do with it, such as a dialog that opens. */
 class Ruler {
   readonly #outer: DOMRect;
@@ -225,6 +252,11 @@ class Ruler {
     const { width, height } = this.#outer;
     this.#scale = [scaleOf(width, area.offsetWidth), scaleOf(height, area.offsetHeight)];
     this.rtl = getComputedStyle(area).direction === 'rtl';
+  }
+
+  /** Height of the area. Unlike `offsetHeight` it is not rounded. */
+  get height() {
+    return this.#outer.height / this.#scale[1];
   }
 
   /** From the window to the content. */
@@ -280,7 +312,8 @@ class Ruler {
     height += growthOf(element, style, 'height');
     const shift = (currentMotion(element, 'translate')?.targets as Point | undefined) ?? shown;
     const sticky = style.position === 'sticky';
-    return { x, y, width, height, shift, turned, sticky, row: rowIn(element, style) };
+    const [row, skipped] = [rowIn(element, style), isSkipped(element, style)];
+    return { x, y, width, height, shift, turned, sticky, row, skipped };
   }
 }
 
@@ -653,6 +686,8 @@ class LayoutScope {
   /** Scroll position of the last frame. */
   scroll: Point = [0, 0];
   view = { left: 0, top: 0, right: 0, bottom: 0 };
+  /** Where the area is, and how high, without what scrolls or moves it. */
+  stand = { top: 0, height: 0 };
   /** Removed in this change. */
   leaving: HTMLElement[] = [];
   /** Motion that an element takes over from the one it replaces. */
@@ -680,9 +715,10 @@ class LayoutScope {
     this.direction = getComputedStyle(this.area).direction;
     const ruler = new Ruler(this.area);
     this.look(ruler);
+    this.stand = { top: depthOf(this.area), height: ruler.height };
     this.boxes = new Map();
     for (const item of this.items()) {
-      if (ghosts.has(item) || !isRendered(item)) continue;
+      if (ghosts.has(item) || !isRendered(item) || isLeftOut(item)) continue;
       this.boxes.set(item, ruler.place(item));
       owners.set(item, this);
     }
@@ -726,6 +762,21 @@ class LayoutScope {
     );
   }
 
+  /**
+   * How far the area has grown upwards since the last time. In a scroller that holds on to its end,
+   * such as one with `column-reverse`, all of it does: then what is at the end stays where it is on
+   * screen, although it is further down in the content.
+   */
+  #rise(ruler: Ruler) {
+    const { stand } = this;
+    this.stand = { top: depthOf(ruler.area), height: ruler.height };
+    const up = stand.top - this.stand.top;
+    const growth = this.stand.height - stand.height;
+    if (up * growth <= 0) return 0;
+    // How far down it is comes in whole pixels.
+    return Math.abs(up) + 1 < Math.abs(growth) ? up : growth;
+  }
+
   /** Whether another scope moves an element at the moment. */
   isTaken(_item: HTMLElement) {
     return false;
@@ -753,7 +804,10 @@ class LayoutScope {
       return;
     }
     const before = this.boxes;
-    const items = this.items().filter((item) => !ghosts.has(item) && isRendered(item));
+    const items = this.items().filter(
+      // What takes the place of something else may be too new for browsers to know where it is.
+      (item) => !ghosts.has(item) && isRendered(item) && (handed.has(item) || !isLeftOut(item)),
+    );
     const spring = resolveSpring(area, options.spring ?? 'default-spatial');
     const present = new Set<Element>(items);
     const taken = items.map((item) => this.isTaken(item));
@@ -811,8 +865,10 @@ class LayoutScope {
 
     // The container itself starts where it was, in the size it had, if something around it lets it
     // glide as well.
-    flushAround(area);
+    const isInside = flushAround(area);
     const isCarried = isResizing(area);
+    const rise = this.#rise(ruler);
+    const risen = isInside || isCarried ? 0 : rise;
 
     // Plan everything before anything moves: to read a layout again after each step takes long.
     const { rtl } = ruler;
@@ -825,6 +881,7 @@ class LayoutScope {
       const next = after[i]!;
       const { offset, width, height } = moving[i]!;
       let from = before.get(item);
+      if (from && risen) from = { ...from, y: from.y + risen };
       const owner = owners.get(item);
       if (!from && owner && !owner.owns(item)) {
         // It comes from another container: start from where it was over there.
@@ -848,6 +905,9 @@ class LayoutScope {
         sized.add(item);
         return;
       }
+
+      // It has come into view or gone out of it, but it is the same as before.
+      if (from.skipped !== next.skipped) from = { ...from, width: next.width, height: next.height };
 
       // Also if the item takes care of that itself.
       resizes ||= !near(from.width, next.width) || !near(from.height, next.height);
@@ -925,7 +985,7 @@ class LayoutScope {
     const growths: MotionHandle[] = [];
     for (const { style } of this.leaving.splice(0)) {
       style.left = `${parseFloat(style.left) + seen(0, 0)}px`;
-      style.top = `${parseFloat(style.top) + seen(0, 1)}px`;
+      style.top = `${parseFloat(style.top) + seen(risen, 1)}px`;
     }
     const effects = looks.size ? resolveSpring(area, 'slow-effects') : spring;
     for (const look of looks.values()) look.run(spring, effects);
@@ -1262,7 +1322,11 @@ class LiveScope extends LayoutScope {
   #releases: (() => void)[] = [];
   /** It has seen the container in the page. A ref in Lit gets it before that. */
   #isIn = false;
+  /** Its content has not rendered, so nobody has seen it. It is measured after the first layout. */
+  #isNew = false;
   #observed = new Set<Element>();
+  /** What the observer has told the size of. */
+  readonly #reported = new WeakSet<Element>();
   /** Everything around the container. A class out there can say how it is laid out. */
   #around = new Set<Node>();
   /** It knows the layout as it is at the end of this task. */
@@ -1285,6 +1349,26 @@ class LiveScope extends LayoutScope {
 
   constructor(container: HTMLElement, options: LayoutOptions) {
     super(container, () => elementsIn(container), options);
+    this.#raw = rawIn(container);
+    if (!this.#raw || !container.isConnected) {
+      this.#enter();
+      this.#observe();
+      return;
+    }
+    // To measure now, browsers would have to lay out a page that is not complete. With many
+    // containers they would do so for each of them.
+    this.#isNew = true;
+    this.#changes.observe(container, { childList: true });
+    this.#sizes.observe(container);
+    // One without a size is not reported.
+    requestAnimationFrame(() => requestAnimationFrame(() => this.#begin()));
+  }
+
+  /** The content is there. */
+  #begin() {
+    if (!this.#isNew) return;
+    this.#isNew = false;
+    if (active.get(this.container) !== this) return;
     this.#enter();
     this.#observe();
   }
@@ -1329,6 +1413,7 @@ class LiveScope extends LayoutScope {
   }
 
   end() {
+    this.#isNew = false;
     this.#changes.disconnect();
     this.#sizes.disconnect();
     const leaving = [...this.container.children].filter((child) => ghosts.has(child));
@@ -1366,7 +1451,7 @@ class LiveScope extends LayoutScope {
 
   /** A child has another size than before. This would only see it once the page is laid out. */
   flush(child: HTMLElement) {
-    if (this.pending) return;
+    if (this.pending || this.#isNew) return;
     const records = this.#changes.takeRecords();
     if (records.some(this.#counts)) this.apply(records);
     else if (!this.#isFresh && (isResizing(child) || this.#isResized(child))) this.play();
@@ -1395,8 +1480,14 @@ class LiveScope extends LayoutScope {
     );
   }
 
+  /** Somebody else has moved what is in it. */
+  measure() {
+    if (!this.#isNew) this.record();
+  }
+
   /** Catch up with all that has changed, before the change that comes. */
   catchUp() {
+    this.#begin();
     const records = this.#changes.takeRecords();
     if (records.some(this.#counts)) this.apply(records);
     else this.record();
@@ -1404,6 +1495,7 @@ class LiveScope extends LayoutScope {
 
   override apply(records: MutationRecord[], options = this.options) {
     const { container } = this;
+    if (this.#isNew) return;
     // Its content came together with it. Nothing was on screen before.
     if (!this.#isIn && container.isConnected) {
       this.#enter();
@@ -1475,6 +1567,7 @@ class LiveScope extends LayoutScope {
     const { area, boxes } = this;
     // The change that is under way looks at everything at its end.
     if (this.pending) return;
+    if (this.#isNew) return this.#begin();
     if (!this.container.isConnected) {
       if (!this.#releases.length) return;
       boxes.clear();
@@ -1493,17 +1586,28 @@ class LiveScope extends LayoutScope {
       this.record();
       return;
     }
+    let turned = false;
     const changed = entries.some(({ target }) => {
       if (target === area || ghosts.has(target)) return false;
-      if (!boxes.has(target as HTMLElement)) return isRendered(target); // It was hidden.
-      return !isResizing(target) && this.#isResized(target as HTMLElement);
+      const box = boxes.get(target as HTMLElement);
+      if (!box) return isRendered(target); // It was hidden.
+      // People scroll, and the browser gets to know how large it really is.
+      // Which content that is, Firefox only says after the first layout.
+      const isKnown = !isLazy(target) || this.#reported.has(target);
+      this.#reported.add(target);
+      const wasSkipped = box.skipped;
+      box.skipped = isSkipped(target);
+      if (isResizing(target) || !this.#isResized(target as HTMLElement)) return false;
+      if (isKnown && wasSkipped === box.skipped) return true;
+      turned = true;
+      return false;
     });
     // Custom elements render right after they are added. While a new child opens, its size does not
     // tell that there is more in it now.
     const isFilled = [...this.#unfinished].some(([item, raw]) => rawOf(item) < raw);
     if (changed || isFilled) this.play();
     // Something else in the layout has changed, such as the height of a row.
-    else if (entries.some(({ target }) => target === area)) this.record();
+    else if (turned || entries.some(({ target }) => target === area)) this.record();
   }
 }
 
@@ -1630,7 +1734,7 @@ export async function animateLayout(
     homes.add(homeOf(item));
     for (const other of waiting) if (other.boxes.has(item)) other.boxes.set(item, box);
   }
-  for (const home of homes) if (home && !home.pending) home.record();
+  for (const home of homes) if (home && !home.pending) home.measure();
 }
 
 /** An element after a change that counts as another one from before it. */
