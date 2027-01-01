@@ -1,7 +1,7 @@
 import { html, isServer, type CSSResultGroup, type PropertyValues } from 'lit';
 import { property, query, state } from 'lit/decorators.js';
 import { define, flag, M3eElement, option } from '../core/element.js';
-import { beginTransition, type SpringToken } from '../core/motion.js';
+import { beginTransition, inSteps, type SpringToken } from '../core/motion.js';
 import { shapes, type ShapeName } from '../core/shape-data.js';
 import { morphShape, type Shape } from '../core/shapes.js';
 import { VisibleController } from '../core/visible.js';
@@ -11,6 +11,8 @@ export * from '../core/shape-data.js';
 export { mixShapes, morphKeyframes, morphShape, Shape } from '../core/shapes.js';
 
 // Before the element: it can be in the page already, and runs as soon as it is defined.
+/** How far the outline may move in a step while it spins, in pixels. */
+const STRIDE = 0.6;
 const EVENTS = ['pointerenter', 'pointerleave', 'pointerdown', 'pointerup', 'pointercancel'];
 
 /**
@@ -70,11 +72,32 @@ export class M3eShape extends M3eElement {
   /** The first shape is part of the markup, so that it shows without any script. */
   #first?: string;
   #target: Element | null = null;
+  readonly #visible: VisibleController | undefined;
 
   constructor() {
     super();
     if (isServer) return;
-    this.addController(new VisibleController(this, (on) => this.setState('visible', on)));
+    this.#visible = new VisibleController(this, (on) => {
+      this.setState('visible', on);
+      this.#pace();
+    });
+    this.addController(this.#visible);
+  }
+
+  /** A small shape that spins slowly needs few frames. */
+  #pace() {
+    if (!this.spin || !this.#visible?.visible) return;
+    // By then, CSS has started it.
+    requestAnimationFrame(() => {
+      if (!this.spin || !this.#visible!.visible || !this.hasUpdated) return;
+      for (const part of [this.clip, this.content]) {
+        for (const animation of part.getAnimations()) {
+          if ((animation as CSSAnimation).animationName !== 'spin') continue;
+          const seconds = Number(animation.effect?.getTiming().duration) / 1000;
+          inSteps(animation, (Math.PI * this.#visible!.width) / seconds / STRIDE);
+        }
+      }
+    });
   }
 
   get #shape(): Shape {
@@ -125,6 +148,7 @@ export class M3eShape extends M3eElement {
       clip.style.setProperty('--_rotation', `${this.rotation}deg`);
       if (changed.get('rotation') !== undefined) for (const run of parts) run({ spring });
     }
+    if (changed.has('spin')) this.#pace();
     if (changed.has('hover') || changed.has('press')) this.#listen();
   }
 

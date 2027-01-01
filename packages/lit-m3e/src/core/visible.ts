@@ -1,6 +1,6 @@
 import type { ReactiveController } from 'lit';
 
-const callbacks = new WeakMap<Element, (visible: boolean) => void>();
+const callbacks = new WeakMap<Element, (visible: boolean, width: number) => void>();
 let observer: IntersectionObserver | undefined;
 
 /**
@@ -12,6 +12,7 @@ export class VisibleController implements ReactiveController {
   readonly #host: HTMLElement;
   readonly #onChange: (visible: boolean) => void;
   #visible = false;
+  #width = 0;
 
   constructor(host: HTMLElement, onChange: (visible: boolean) => void) {
     this.#host = host;
@@ -22,12 +23,21 @@ export class VisibleController implements ReactiveController {
     return this.#visible;
   }
 
+  /** How wide it was on screen when it came into view. To know it takes no layout. */
+  get width() {
+    return this.#width;
+  }
+
   hostConnected() {
     if (typeof IntersectionObserver !== 'function') return;
     observer ??= new IntersectionObserver((entries) => {
-      for (const { target, isIntersecting } of entries) callbacks.get(target)?.(isIntersecting);
+      for (const { target, isIntersecting, boundingClientRect } of entries)
+        callbacks.get(target)?.(isIntersecting, boundingClientRect.width);
     });
-    callbacks.set(this.#host, (visible) => this.#set(visible));
+    callbacks.set(this.#host, (visible, width) => {
+      this.#width = width;
+      this.#set(visible);
+    });
     observer.observe(this.#host);
   }
 

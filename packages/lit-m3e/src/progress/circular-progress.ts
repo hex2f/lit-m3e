@@ -1,5 +1,5 @@
-import { html } from 'lit';
-import { property } from 'lit/decorators.js';
+import { html, nothing, svg } from 'lit';
+import { property, queryAll } from 'lit/decorators.js';
 import { define, flag } from '../core/element.js';
 import { prefersReducedMotion } from '../core/motion.js';
 import { Glide, now, startAt } from './glide.js';
@@ -30,25 +30,38 @@ const GROW_EASING = [0.2, 0, 0, 1] as const;
 const SHORTEST = 0.11;
 const LONGEST = 0.79;
 
+/** In so many steps of the shortest length or less, the shortest arc gets as long as the longest. */
+const PIECES = Math.ceil(partsOf(LONGEST).way / partsOf(SHORTEST).way) - 1;
+
+/** When a function that grows from 0 to 1 gets to a value. */
+function reach(grows: (x: number) => number, value: number) {
+  let low = 0;
+  let high = 1;
+  for (let i = 0; i < 24; i++) {
+    const middle = (low + high) / 2;
+    if (grows(middle) < value) low = middle;
+    else high = middle;
+  }
+  return value <= 0 ? 0 : value >= 1 ? 1 : high;
+}
+
 /** A CSS easing as a function. */
 function bezier(x1: number, y1: number, x2: number, y2: number) {
   const curve = (a: number, b: number, p: number) =>
     3 * (1 - p) ** 2 * p * a + 3 * (1 - p) * p * p * b + p ** 3;
   return (x: number) => {
     if (x <= 0 || x >= 1) return x <= 0 ? 0 : 1;
-    let low = 0;
-    let high = 1;
-    for (let i = 0; i < 24; i++) {
-      const middle = (low + high) / 2;
-      if (curve(x1, x2, middle) < x) low = middle;
-      else high = middle;
-    }
-    return curve(y1, y2, low);
+    return curve(
+      y1,
+      y2,
+      reach((p) => curve(x1, x2, p), x),
+    );
   };
 }
 
 const quarter = bezier(...QUARTER_EASING);
 const grow = bezier(...GROW_EASING);
+const growsTo = (value: number) => reach(grow, value);
 const css = (points: readonly number[]) => `cubic-bezier(${points.join(',')})`;
 
 /**
@@ -77,6 +90,8 @@ const css = (points: readonly number[]) => `cubic-bezier(${points.join(',')})`;
 export class M3eCircularProgress extends ProgressElement {
   /** For the inside of a button: smaller, in the colour of its text, and without a track. */
   @property(flag) plain = false;
+
+  @queryAll('.piece') private readonly pieces!: NodeListOf<SVGPathElement>;
 
   // Everything on the ring is measured in turns.
   readonly #end = new Glide(0);
@@ -237,12 +252,14 @@ export class M3eCircularProgress extends ProgressElement {
     const [a, b] = room < 1 ? [middle, middle] : [rest.from, rest.to];
     track.setAttribute('d', this.plain || !room ? '' : trace(this.#ring(), a, b, STEP));
     track.style.strokeWidth = room < 1 ? `${(stroke * room).toFixed(2)}px` : '';
+    for (const piece of this.pieces) piece.setAttribute('d', '');
     const angle = turn % 1;
-    this.#svg.style.rotate = angle ? `${angle.toFixed(4)}turn` : '';
+    this.#wheel.style.rotate = angle ? `${angle.toFixed(4)}turn` : '';
   }
 
-  get #svg() {
-    return this.active.ownerSVGElement!;
+  /** What turns. With `rotate` on the SVG itself, Chromium works out every frame on the main thread. */
+  get #wheel() {
+    return this.active.ownerSVGElement!.parentElement!;
   }
 
   protected override loop(time: number): Animation[] {
@@ -251,12 +268,68 @@ export class M3eCircularProgress extends ProgressElement {
   }
 
   #startSearch(time: number) {
+    this.active.style.strokeWidth = this.track.style.strokeWidth = '';
+    this.#wheel.style.rotate = '';
+    const timing = { duration: SEARCH, iterations: Infinity };
+    const animations = [
+      ...this.#startTurn(timing),
+      ...(this.#inPieces ? this.#startPieces(timing) : this.#startDashes(timing)),
+    ];
+    const start = time - ((time - this.#search!) % SEARCH);
+    return animations.map((animation) => startAt(animation, start));
+  }
+
+  /** Pieces lie on top of each other, which shows through in a colour that is not solid. */
+  get #inPieces() {
+    return (
+      this.plain && !this.amplitude.value && !/^rgba|\//.test(getComputedStyle(this.active).stroke)
+    );
+  }
+
+  /**
+   * The arc as two: a short one that runs ahead, and one of `pieces` that fills the way behind it.
+   * They only turn and show, which browsers do without the main thread. A change of dashes costs it
+   * work in each frame.
+   */
+  #startPieces(timing: KeyframeAnimationOptions) {
+    const { active, pieces } = this;
+    const shortest = partsOf(SHORTEST).way;
+    const far = partsOf(this.#longest).way - shortest;
+    const arc = (length: number) => trace(this.#ring(), 0, length, STEP);
+    active.setAttribute('d', arc(shortest));
+    const ahead = active.animate(
+      [0, far, 0].map((turn) => ({ transform: `rotate(${turn}turn)`, easing: css(GROW_EASING) })),
+      timing,
+    );
+    const behind = [...pieces].map((piece, i) => {
+      // Each one takes over where the one before it gets too short, and is not longer than the arc.
+      const [start, end] = [i, i + 1].map((n) => growsTo(n / pieces.length) / 2) as [
+        number,
+        number,
+      ];
+      piece.setAttribute('d', arc(((i + 1) / pieces.length) * far));
+      const shows: [offset: number, opacity: number][] = [
+        [0, 0],
+        [start, 1],
+        [end, 0],
+        [0.5 + growsTo(1 - (i + 1) / pieces.length) / 2, 1],
+        [0.5 + growsTo(1 - i / pieces.length) / 2, 0],
+        [1, 0],
+      ];
+      return piece.animate(
+        shows.map(([offset, opacity]) => ({ offset, opacity, easing: 'step-end' })),
+        timing,
+      );
+    });
+    return [ahead, ...behind];
+  }
+
+  #startDashes(timing: KeyframeAnimationOptions) {
     const { active, track } = this;
     const wave = this.#wave(this.#wavePhase);
     const line = this.#ring(wave);
     const lengthTo = ruler(line, 1 / WAVES);
     active.setAttribute('d', trace(line, 0, 1, ...cuts(wave, STEP)));
-    active.style.strokeWidth = track.style.strokeWidth = '';
     const length = 2 * Math.PI * this.#radius;
     // Backwards from the top, so that only the length changes.
     const end = 1 - this.#space;
@@ -270,12 +343,24 @@ export class M3eCircularProgress extends ProgressElement {
       STEP,
     );
     track.setAttribute('d', this.plain ? '' : back);
-    this.#svg.style.rotate = '';
-
-    const timing = { duration: SEARCH, iterations: Infinity };
     const easing = css(GROW_EASING);
     const lengths = [SHORTEST, this.#longest, SHORTEST].map((value) => partsOf(value).way);
-    const since = time - this.#search!;
+    return [
+      active.animate(
+        lengths.map((to) => ({ ...dashes([[0, lengthTo(to)]]), easing })),
+        timing,
+      ),
+      track.animate(
+        lengths.map((to) => ({
+          ...dashes([[0, Math.max(0, end - to - this.#space) * length]]),
+          easing,
+        })),
+        timing,
+      ),
+    ];
+  }
+
+  #startTurn(timing: KeyframeAnimationOptions) {
     const quarters: Keyframe[] = [];
     for (let i = 0; i < QUARTERS; i++) {
       const transform = `rotate(${(i + 1) / QUARTERS}turn)`;
@@ -289,25 +374,13 @@ export class M3eCircularProgress extends ProgressElement {
       );
     }
     quarters.push({ offset: 1, transform: 'rotate(1turn)' });
-    const animations = [
-      this.#svg.animate(
+    return [
+      this.#wheel.animate(
         [{ rotate: `${this.#base}turn` }, { rotate: `${this.#base + TURNS}turn` }],
         timing,
       ),
-      this.#svg.animate(quarters, timing),
-      active.animate(
-        lengths.map((to) => ({ ...dashes([[0, lengthTo(to)]]), easing })),
-        timing,
-      ),
-      track.animate(
-        lengths.map((to) => ({
-          ...dashes([[0, Math.max(0, end - to - this.#space) * length]]),
-          easing,
-        })),
-        timing,
-      ),
+      this.#wheel.animate(quarters, timing),
     ];
-    return animations.map((animation) => startAt(animation, time - (since % SEARCH)));
   }
 
   /** The wave runs against the clock, while the ends of the arc stay in their place. */
@@ -332,10 +405,20 @@ export class M3eCircularProgress extends ProgressElement {
 
   protected override render() {
     return html`<span class="size" style=${this.thick}></span>
-      <svg part="indicator" aria-hidden="true" style=${this.thick}>
-        <path class="track" part="track"></path>
-        <path class="active" part="active"></path>
-      </svg>`;
+      <div class="wheel">
+        <svg part="indicator" aria-hidden="true" style=${this.thick}>
+          <path class="track" part="track"></path>
+          <path class="active" part="active"></path>
+          ${
+            this.plain
+              ? Array.from(
+                  { length: PIECES },
+                  () => svg`<path class="active piece" part="active"></path>`,
+                )
+              : nothing
+          }
+        </svg>
+      </div>`;
   }
 }
 

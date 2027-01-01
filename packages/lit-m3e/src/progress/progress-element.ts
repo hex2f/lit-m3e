@@ -1,7 +1,12 @@
 import { isServer, nothing, type CSSResultGroup, type PropertyValues } from 'lit';
 import { property, query } from 'lit/decorators.js';
 import { flag, M3eElement } from '../core/element.js';
-import { prefersReducedMotion, resolveSpring, type SpringToken } from '../core/motion.js';
+import {
+  motionSchemes,
+  prefersReducedMotion,
+  resolveSpring,
+  type SpringToken,
+} from '../core/motion.js';
 import { strings } from '../core/strings.js';
 import { VisibleController } from '../core/visible.js';
 import { Glide, now } from './glide.js';
@@ -55,6 +60,8 @@ export abstract class ProgressElement extends M3eElement {
   #loops: Animation[] = [];
   #frame = 0;
   #stale = true;
+  /** New values are shown at once, so it does not matter how they would move. */
+  #jumps = false;
   #sizes: ResizeObserver | undefined;
   readonly #visible: VisibleController | undefined;
 
@@ -89,7 +96,8 @@ export abstract class ProgressElement extends M3eElement {
   protected abstract loop(time: number): Animation[];
 
   protected spring(token: SpringToken) {
-    return resolveSpring(this, token);
+    // To read a token, browsers bring the styles of the whole page up to date.
+    return this.#jumps ? motionSchemes.expressive[token] : resolveSpring(this, token);
   }
 
   /** The wave is flat near both ends: a start and a result are calm. */
@@ -134,7 +142,9 @@ export abstract class ProgressElement extends M3eElement {
   }
 
   readonly #restart = () => {
+    this.#jumps = true;
     this.#take();
+    this.#jumps = false;
     this.finish();
     this.#rest(now());
   };

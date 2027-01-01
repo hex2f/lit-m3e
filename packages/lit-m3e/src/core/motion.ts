@@ -209,6 +209,30 @@ function sample(track: Track): { values: number[]; velocities: number[]; targets
   return { values, velocities, targets: track.parts.map(({ target }) => target) };
 }
 
+/** Steps per second of `inSteps`. All of them divide each other, so they fall on the same frames. */
+const PACES = [7.5, 15, 30];
+
+/**
+ * Let an endless motion advance in steps too small to see, and not with each frame, of which some
+ * screens have 240 per second. For each of them, browsers draw the window again, and for what is not
+ * a transform they also work out its styles. Motions that step at the same time share the work.
+ * @param speed How many steps per second it needs at least. Beyond 30 it stays as it is.
+ * @internal
+ */
+export function inSteps(animation: Animation, speed = 30) {
+  const { effect, startTime } = animation;
+  const pace = PACES.find((steps) => steps >= speed);
+  const duration = Number(effect?.getTiming().duration);
+  if (!pace || !(duration > 0)) return animation;
+  effect!.updateTiming({ easing: `steps(${Math.max(1, Math.round((duration / 1000) * pace))})` });
+  // It has no start yet if it is about to run.
+  const start =
+    startTime ?? Number(document.timeline.currentTime) - Number(animation.currentTime ?? 0);
+  const step = 1000 / pace;
+  animation.startTime = Math.floor(Number(start) / step) * step;
+  return animation;
+}
+
 const done: MotionHandle = { finished: Promise.resolve(true), cancel() {} };
 
 const GEOMETRY = /width|height|-size$|^margin|^padding|^inset|^clip-path$|^flex/;
