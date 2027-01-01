@@ -51,6 +51,8 @@ export class PressController implements ReactiveController {
   }
 
   hostDisconnected() {
+    // Most leave at rest, and often many at once.
+    if (this.#pointer === null && !this.#pressed && !this.#ripple) return;
     this.#listen(false);
     clearTimeout(this.#delay);
     clearTimeout(this.#release);

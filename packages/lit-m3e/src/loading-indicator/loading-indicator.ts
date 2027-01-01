@@ -1,7 +1,7 @@
 import { html, isServer, type CSSResultGroup, type PropertyValues } from 'lit';
 import { property, query } from 'lit/decorators.js';
 import { define, flag, M3eElement } from '../core/element.js';
-import { prefersReducedMotion, resolveSpring, springTiming } from '../core/motion.js';
+import { inSteps, prefersReducedMotion, resolveSpring, springTiming } from '../core/motion.js';
 import {
   circle,
   cookie4Sided,
@@ -255,6 +255,10 @@ export class M3eLoadingIndicator extends M3eElement {
       for (const animation of this.#loop) animation.currentTime = this.#time;
     }
     for (const animation of this.#loop) animation.play();
+    // Transforms do not concern the page, but it draws each step of the outline. All of it belongs
+    // together.
+    const { startTime } = inSteps(this.#loop[0]!);
+    for (const animation of this.#loop) animation.startTime = startTime;
   }
 
   protected override willUpdate(changed: PropertyValues) {

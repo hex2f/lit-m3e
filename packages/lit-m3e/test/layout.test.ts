@@ -439,6 +439,73 @@ test('new messages push the others up when a script shows the end', async () => 
   stop();
 });
 
+/** A list that holds on to its end without a script, as in a chat. */
+async function chat(style = '') {
+  const outer = await fixture(html`
+    <div style="height:300px;width:200px;overflow:auto;display:flex;flex-direction:column-reverse">
+      <div style="margin-bottom:auto">
+        <div style="display:flex;flex-direction:column">
+          ${Array.from(
+            { length: 20 },
+            (_, i) => html`<div style=${style}><div style="height:50px">${i}</div></div>`,
+          )}
+        </div>
+      </div>
+    </div>
+  `);
+  const inner = outer.firstElementChild!.firstElementChild as HTMLElement;
+  const stop = autoLayout(inner);
+  for (let i = 0; i < 3; i++) await painted();
+  return { outer, inner, last: inner.lastElementChild!, stop };
+}
+const movesIn = (el: Element) => el.getAnimations({ subtree: true }).length;
+
+test('a list that holds on to its end stays still when older things come in above', async () => {
+  const { inner, last, stop } = await chat();
+  const before = top(last);
+  const old = Array.from({ length: 5 }, (_, i) => make(`old${i}`));
+  old[0]!.style.height = '40.5px';
+  inner.prepend(...old);
+  await Promise.resolve();
+  expect(top(last)).toBeCloseTo(before, 0);
+  expect(movesIn(inner)).toBe(0);
+  stop();
+});
+
+test('a list that holds on to its end is pushed up by something new', async () => {
+  const { outer, inner, last, stop } = await chat();
+  const before = top(last);
+  inner.append(make('new'));
+  await Promise.resolve();
+  expect(top(last)).toBeCloseTo(before, 0);
+  await rest(outer);
+  expect(top(last)).toBeCloseTo(before - 40, 0);
+  // What leaves goes from where it was, and the others come back down.
+  const gone = inner.lastElementChild!;
+  const from = [top(gone), top(last)];
+  gone.remove();
+  await Promise.resolve();
+  expect(top(gone)).toBeCloseTo(from[0]!, 0);
+  expect(top(last)).toBeCloseTo(from[1]!, 0);
+  await rest(outer);
+  expect(top(last)).toBeCloseTo(before, 0);
+  stop();
+});
+
+test('content that is only rendered in view does not move when people scroll to it', async () => {
+  const { outer, inner, stop } = await chat(
+    'content-visibility:auto;contain-intrinsic-size:auto 20px',
+  );
+  for (let i = 0; i < 20; i++) {
+    outer.scrollTop -= 40;
+    await painted();
+    expect(movesIn(inner)).toBe(0);
+  }
+  stop();
+  // Firefox says so as soon as an observer reads a size while this happens.
+  if (navigator.userAgent.includes('Firefox')) problems.length = 0;
+});
+
 // Firefox scrolls after an element that an animation moves, if that makes the content longer.
 for (const shownBefore of [true, false]) {
   test(`the scroll position stays when elements move ${shownBefore ? 'after' : 'before'} the first paint`, async () => {

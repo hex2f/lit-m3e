@@ -34,6 +34,8 @@ export const isServed = (host: Element) => isServer || served.has(host);
 export class SlotController implements ReactiveController {
   readonly #host: ReactiveControllerHost & HTMLElement;
   #listening = false;
+  /** What there was at the last update. */
+  #content: unknown[] = [];
 
   constructor(host: ReactiveControllerHost & HTMLElement) {
     this.#host = host;
@@ -41,9 +43,27 @@ export class SlotController implements ReactiveController {
   }
 
   hostUpdated() {
+    this.#content = this.#look();
     if (this.#listening || !this.#host.shadowRoot) return;
     this.#listening = true;
-    this.#host.shadowRoot.addEventListener('slotchange', () => this.#host.requestUpdate());
+    this.#host.shadowRoot.addEventListener('slotchange', (event) => {
+      // Slots also report what was there when they were rendered, which would be a second update for
+      // every element. In a slot in a slot, it is the content of another element.
+      const now = this.#look();
+      const isOwn = (event.target as Node).getRootNode() === this.#host.shadowRoot;
+      const isSame = now.length === this.#content.length;
+      if (isOwn && isSame && now.every((part, i) => part === this.#content[i])) return;
+      this.#host.requestUpdate();
+    });
+  }
+
+  /** All that the answers below depend on. */
+  #look() {
+    return [...this.#host.childNodes].flatMap<unknown>((node) =>
+      node instanceof Element
+        ? [node, node.slot, ghostly(node)]
+        : [node, Boolean(node.textContent!.trim())],
+    );
   }
 
   /**

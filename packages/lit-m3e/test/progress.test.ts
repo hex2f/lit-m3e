@@ -37,13 +37,12 @@ function ends(line: SVGPathElement): [DOMPoint, DOMPoint] {
 const head = (el: Element) => ends(path(el))[1].x;
 
 /** From the top, in degrees, with the turn of the ring. */
-function angles(el: Element) {
-  const line = path(el);
+function angles(el: Element, line = path(el)) {
   const svg = line.ownerSVGElement!;
   const { transform } = getComputedStyle(line);
   const turn = new DOMMatrix(transform);
   const centre = svg.clientWidth / 2;
-  const { rotate, transform: quarter } = getComputedStyle(svg);
+  const { rotate, transform: quarter } = getComputedStyle(svg.parentElement!);
   const q = new DOMMatrix(quarter);
   const more =
     (parseFloat(rotate) || 0) +
@@ -275,6 +274,36 @@ describe('circular', () => {
     expect(path(el, 'track').getAttribute('d')).toBe('');
     const [from, to] = ends(path(el));
     expect(Math.hypot(from.x - to.x, from.y - to.y)).toBeLessThan(0.1);
+  });
+
+  test('a plain ring is as long in pieces as in one', async () => {
+    const both = ['rgb(0 0 0)', 'rgb(0 0 0 / 0.5)'].map((color) =>
+      fixture<M3eCircularProgress>(
+        html`<m3e-circular-progress plain style="color:${color}"></m3e-circular-progress>`,
+      ),
+    );
+    const [pieces, line] = [await both[0]!, await both[1]!];
+    await wait(100);
+    expect(animations(line)).toHaveLength(4);
+    expect(animations(pieces)).toHaveLength(10);
+    for (let at = 0; at < 6000; at += 130) {
+      for (const el of [pieces, line])
+        for (const animation of animations(el)) {
+          animation.pause();
+          animation.currentTime = at;
+        }
+      const [start, end] = angles(line) as [number, number];
+      const arcs = [...pieces.shadowRoot!.querySelectorAll<SVGPathElement>('.active')]
+        .filter((arc) => getComputedStyle(arc).opacity === '1')
+        .map((arc) => angles(pieces, arc).map((angle) => (angle - start + 361) % 360))
+        .toSorted((a, b) => a[0]! - b[0]!);
+      // The one that runs ahead, and the one that fills the way behind it.
+      expect(arcs.length).toBeLessThanOrEqual(2);
+      expect(arcs[0]![0]).toBeCloseTo(1, 0);
+      expect(arcs.at(-1)![0]).toBeLessThan(arcs[0]![1]! + 1);
+      const tips = arcs.map(([, to]) => to!);
+      expect(Math.abs(Math.max(...tips) - ((end - start + 361) % 360))).toBeLessThan(1);
+    }
   });
 
   test('goes from the search to a value and back without jumps', async () => {
