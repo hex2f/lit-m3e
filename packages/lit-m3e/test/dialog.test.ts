@@ -272,6 +272,20 @@ test('grows out of an element and goes back into it', async () => {
   expect(end.width).toBeCloseTo(card.width, 0);
 });
 
+test('the shadow keeps its size while the surface grows', async () => {
+  const el = await fixture<M3eDialog>(basic());
+  el.show();
+  await el.updateComplete;
+  const [shade, surface] = [part(el, '.shade'), part(el, '.surface')];
+  const whole = box(el).height;
+  expect(surface.offsetHeight).toBeLessThan(whole * 0.6);
+  expect(shade.offsetHeight).toBe(part(el, '.container').offsetHeight);
+  expect(getComputedStyle(surface).boxShadow).toBe('none');
+  await still(700);
+  expect(getComputedStyle(shade).boxShadow).not.toBe('none');
+  expect(getComputedStyle(shade).opacity).toBe('1');
+});
+
 test('a dialog in a full-screen dialog can ask before it closes', async () => {
   const root = await fixture<M3eDialog>(html`
     <m3e-dialog fullscreen>

@@ -53,6 +53,8 @@ const START_OFFSET = -48;
 const CONTAINER_DELAY = 50;
 const CONTENT_DELAY = 100;
 const ACTIONS_DELAY = 170;
+/** The shadow does not grow, so it waits until the container is nearly as large. */
+const SHADE_DELAY = 150;
 
 /**
  * Interrupts with critical information, a decision, or a short task. Use it sparingly: a snackbar
@@ -130,6 +132,7 @@ export class M3eDialog extends OverlayElement {
 
   @query('.scrim') private readonly scrim!: HTMLElement;
   @query('.container') private readonly container!: HTMLElement;
+  @query('.shade') private readonly shade!: HTMLElement;
   @query('.surface') private readonly surface!: HTMLElement;
   @query('.content') private readonly content!: HTMLElement;
   @query('.head') private readonly head!: HTMLElement;
@@ -283,6 +286,7 @@ export class M3eDialog extends OverlayElement {
 
     const dim = this.full ? null : fade(scrim, 0, open ? 'slow-effects' : 'default-effects', SCRIM);
     const quick = open ? 'default-effects' : 'fast-effects';
+    fade(this.shade, SHADE_DELAY, quick);
     fade(head, origin ? CONTAINER_DELAY : CONTENT_DELAY, quick);
     fade(body, origin ? CONTAINER_DELAY : CONTENT_DELAY, quick);
 
@@ -333,6 +337,7 @@ export class M3eDialog extends OverlayElement {
   ) {
     const { surface, head, body, foot } = this;
     const back = fade(surface, 0, 'default-effects');
+    fade(this.shade, 0, 'default-effects');
     fade(head, 0, open ? 'default-effects' : 'fast-effects');
     fade(foot, 0, open ? 'default-effects' : 'fast-effects');
     if (prefersReducedMotion()) {
@@ -365,6 +370,7 @@ export class M3eDialog extends OverlayElement {
     >
       <div class="scrim" part="scrim"></div>
       <div class="container" part="container">
+        <div class="shade"></div>
         <div class="surface"></div>
         <div class="content">
           <div class="head">
