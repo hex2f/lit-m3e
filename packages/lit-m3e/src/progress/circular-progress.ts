@@ -1,4 +1,4 @@
-import { html, nothing, svg } from 'lit';
+import { html, nothing } from 'lit';
 import { property, queryAll } from 'lit/decorators.js';
 import { define, flag } from '../core/element.js';
 import { prefersReducedMotion } from '../core/motion.js';
@@ -57,6 +57,22 @@ function bezier(x1: number, y1: number, x2: number, y2: number) {
       reach((p) => curve(x1, x2, p), x),
     );
   };
+}
+
+/** Keyframes for something that is only there in some parts of the time. */
+function showsIn(spans: readonly (readonly [from: number, to: number])[]): Keyframe[] {
+  const FADE = 0.0005;
+  const frames = spans
+    .flatMap(([from, to]) => [
+      { offset: from - FADE, opacity: 0 },
+      { offset: from, opacity: 1 },
+      { offset: to, opacity: 1 },
+      { offset: to + FADE, opacity: 0 },
+    ])
+    .filter(({ offset }) => offset >= 0 && offset <= 1);
+  if (frames[0]!.offset > 0) frames.unshift({ offset: 0, opacity: 0 });
+  if (frames.at(-1)!.offset < 1) frames.push({ offset: 1, opacity: 0 });
+  return frames;
 }
 
 const quarter = bezier(...QUARTER_EASING);
@@ -289,7 +305,8 @@ export class M3eCircularProgress extends ProgressElement {
   /**
    * The arc as two: a short one that runs ahead, and one of `pieces` that fills the way behind it.
    * They only turn and show, which browsers do without the main thread. A change of dashes costs it
-   * work in each frame.
+   * work in each frame. Each one is an SVG of its own, because Safari draws all of an SVG again when
+   * something in it moves. It also keeps steps on the main thread, so they are very short fades.
    */
   #startPieces(timing: KeyframeAnimationOptions) {
     const { active, pieces } = this;
@@ -297,29 +314,19 @@ export class M3eCircularProgress extends ProgressElement {
     const far = partsOf(this.#longest).way - shortest;
     const arc = (length: number) => trace(this.#ring(), 0, length, STEP);
     active.setAttribute('d', arc(shortest));
-    const ahead = active.animate(
+    const ahead = active.ownerSVGElement!.animate(
       [0, far, 0].map((turn) => ({ transform: `rotate(${turn}turn)`, easing: css(GROW_EASING) })),
       timing,
     );
+    const count = pieces.length;
     const behind = [...pieces].map((piece, i) => {
+      piece.setAttribute('d', arc(((i + 1) / count) * far));
       // Each one takes over where the one before it gets too short, and is not longer than the arc.
-      const [start, end] = [i, i + 1].map((n) => growsTo(n / pieces.length) / 2) as [
-        number,
-        number,
-      ];
-      piece.setAttribute('d', arc(((i + 1) / pieces.length) * far));
-      const shows: [offset: number, opacity: number][] = [
-        [0, 0],
-        [start, 1],
-        [end, 0],
-        [0.5 + growsTo(1 - (i + 1) / pieces.length) / 2, 1],
-        [0.5 + growsTo(1 - i / pieces.length) / 2, 0],
-        [1, 0],
-      ];
-      return piece.animate(
-        shows.map(([offset, opacity]) => ({ offset, opacity, easing: 'step-end' })),
-        timing,
-      );
+      const grows = [i, i + 1].map((n) => growsTo(n / count) / 2) as [number, number];
+      const shrinks = [i + 1, i].map((n) => 0.5 + growsTo(1 - n / count) / 2) as [number, number];
+      const isLast = i === count - 1;
+      const spans = isLast ? [[grows[0], shrinks[1]] as const] : [grows, shrinks];
+      return piece.ownerSVGElement!.animate(showsIn(spans), timing);
     });
     return [ahead, ...behind];
   }
@@ -409,15 +416,18 @@ export class M3eCircularProgress extends ProgressElement {
         <svg part="indicator" aria-hidden="true" style=${this.thick}>
           <path class="track" part="track"></path>
           <path class="active" part="active"></path>
-          ${
-            this.plain
-              ? Array.from(
-                  { length: PIECES },
-                  () => svg`<path class="active piece" part="active"></path>`,
-                )
-              : nothing
-          }
         </svg>
+        ${
+          this.plain
+            ? Array.from(
+                { length: PIECES },
+                () =>
+                  html`<svg aria-hidden="true" style=${this.thick}>
+                    <path class="active piece" part="active"></path>
+                  </svg>`,
+              )
+            : nothing
+        }
       </div>`;
   }
 }
