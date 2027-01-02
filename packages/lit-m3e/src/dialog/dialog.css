@@ -1,5 +1,5 @@
 /* What fades is transparent while it is closed, so that nothing shows up again after its fade. */
-:host(:not([open])) :is(.scrim, .surface, .head, .body, .foot) {
+:host(:not([open])) :is(.scrim, .shade, .surface, .head, .body, .foot) {
   opacity: 0;
 }
 
@@ -38,12 +38,23 @@
   max-block-size: 100%;
 }
 
+.shade,
 .surface {
   position: absolute;
   inset: 0;
   border-radius: token(dialog.container.shape);
-  background-color: token(dialog.container.color);
+}
+
+/*
+ * It has the size of the open dialog at all times, and only fades. On a surface that grows, browsers
+ * would paint the shadow again in each frame, and Safari takes long for that.
+ */
+.shade {
   box-shadow: token(dialog.container.elevation);
+}
+
+.surface {
+  background-color: token(dialog.container.color);
 }
 
 .content {
@@ -201,10 +212,17 @@
     min-block-size: 0;
   }
 
+  .shade,
   .surface {
     border-radius: token(full-screen-dialog.container.shape);
-    background-color: token(full-screen-dialog.container.color);
+  }
+
+  .shade {
     box-shadow: token(full-screen-dialog.container.elevation);
+  }
+
+  .surface {
+    background-color: token(full-screen-dialog.container.color);
   }
 
   .content {

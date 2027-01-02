@@ -41,12 +41,14 @@ function angles(el: Element, line = path(el)) {
   const svg = line.ownerSVGElement!;
   const { transform } = getComputedStyle(line);
   const turn = new DOMMatrix(transform);
+  const own = new DOMMatrix(getComputedStyle(svg).transform);
   const centre = svg.clientWidth / 2;
   const { rotate, transform: quarter } = getComputedStyle(svg.parentElement!);
   const q = new DOMMatrix(quarter);
   const more =
     (parseFloat(rotate) || 0) +
-    (Math.atan2(q.b, q.a) + Math.atan2(turn.b, turn.a)) * (180 / Math.PI);
+    (Math.atan2(q.b, q.a) + Math.atan2(turn.b, turn.a) + Math.atan2(own.b, own.a)) *
+      (180 / Math.PI);
   line.style.transform = 'none';
   const plain = ends(line).map(({ x, y }) => {
     const back = turn.inverse().transformPoint(new DOMPoint(x, y));
@@ -294,7 +296,7 @@ describe('circular', () => {
         }
       const [start, end] = angles(line) as [number, number];
       const arcs = [...pieces.shadowRoot!.querySelectorAll<SVGPathElement>('.active')]
-        .filter((arc) => getComputedStyle(arc).opacity === '1')
+        .filter((arc) => getComputedStyle(arc.ownerSVGElement!).opacity === '1')
         .map((arc) => angles(pieces, arc).map((angle) => (angle - start + 361) % 360))
         .toSorted((a, b) => a[0]! - b[0]!);
       // The one that runs ahead, and the one that fills the way behind it.
